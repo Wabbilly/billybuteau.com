@@ -1,0 +1,170 @@
+{
+ "schema_version": "2.0",
+ "kind": "jersey_gaps",
+ "generated": "2026-11-28",
+ "rule": "jersey = the number on the full-season roster of the club where he played most that season (next club by share if that one has none); 2026 roster players use their current club's number. No number on any roster that season = null (the card shows --).",
+ "seasons": {
+  "2015": {
+   "players": 1083,
+   "with_number": 1081,
+   "without_number": 2,
+   "coverage": 0.9982,
+   "ids_without": [
+    453222,
+    571553
+   ]
+  },
+  "2016": {
+   "players": 1079,
+   "with_number": 1077,
+   "without_number": 2,
+   "coverage": 0.9981,
+   "ids_without": [
+    445968,
+    643338
+   ]
+  },
+  "2017": {
+   "players": 1096,
+   "with_number": 1092,
+   "without_number": 4,
+   "coverage": 0.9964,
+   "ids_without": [
+    543652,
+    543706,
+    621446,
+    643329
+   ]
+  },
+  "2018": {
+   "players": 1108,
+   "with_number": 1101,
+   "without_number": 7,
+   "coverage": 0.9937,
+   "ids_without": [
+    519299,
+    543031,
+    592094,
+    596071,
+    607257,
+    621141,
+    621559
+   ]
+  },
+  "2019": {
+   "players": 1145,
+   "with_number": 1142,
+   "without_number": 3,
+   "coverage": 0.9974,
+   "ids_without": [
+    553878,
+    608638,
+    642721
+   ]
+  },
+  "2020": {
+   "players": 995,
+   "with_number": 989,
+   "without_number": 6,
+   "coverage": 0.994,
+   "ids_without": [
+    595981,
+    607455,
+    608652,
+    621261,
+    623485,
+    665621
+   ]
+  },
+  "2021": {
+   "players": 1168,
+   "with_number": 1162,
+   "without_number": 6,
+   "coverage": 0.9949,
+   "ids_without": [
+    543594,
+    548389,
+    592233,
+    595014,
+    641541,
+    645277
+   ]
+  },
+  "2022": {
+   "players": 1174,
+   "with_number": 1165,
+   "without_number": 9,
+   "coverage": 0.9923,
+   "ids_without": [
+    519008,
+    543281,
+    543548,
+    543829,
+    621532,
+    656811,
+    664285,
+    670770,
+    686610
+   ]
+  },
+  "2023": {
+   "players": 1173,
+   "with_number": 1168,
+   "without_number": 5,
+   "coverage": 0.9957,
+   "ids_without": [
+    579328,
+    664285,
+    676130,
+    680694,
+    686610
+   ]
+  },
+  "2024": {
+   "players": 1141,
+   "with_number": 1137,
+   "without_number": 4,
+   "coverage": 0.9965,
+   "ids_without": [
+    621311,
+    643256,
+    663531,
+    676113
+   ]
+  },
+  "2025": {
+   "players": 1158,
+   "with_number": 1155,
+   "without_number": 3,
+   "coverage": 0.9974,
+   "ids_without": [
+    601713,
+    668904,
+    669422
+   ]
+  },
+  "2026": {
+   "players": 1443,
+   "with_number": 1428,
+   "without_number": 15,
+   "coverage": 0.9896,
+   "ids_without": [
+    471911,
+    592858,
+    641312,
+    641482,
+    664776,
+    664849,
+    680695,
+    680862,
+    681890,
+    686551,
+    689520,
+    691172,
+    700280,
+    802686,
+    805373
+   ]
+  }
+ }
+}

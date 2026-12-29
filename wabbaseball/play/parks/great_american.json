@@ -1,0 +1,2454 @@
+{
+ "schema_version": 1,
+ "id": "great_american",
+ "name": "Great American Ball Park",
+ "generic_name": "Cincinnati 2003-",
+ "team": "CIN",
+ "city": "Cincinnati, OH",
+ "opened": 2003,
+ "years_active": [
+  2003,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (perennial ryegrass) on the bank of the Ohio River.",
+ "altitude_ft": 535,
+ "orientation": {
+  "bearing_deg": 122,
+  "estimated": false,
+  "note": "MLB Stats API venue 2602: azimuth 122 (home plate to centre field, ESE); Clem's table says ESE. Was null (the app's 67 fallback)."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-cin",
+  "alt": "Clem 50, Seamheads 51"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23600,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 23.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 328.0,
+     "off_ft": 6,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 23.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 325.0,
+     "off_ft": 6,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.79,
+   "area_check_sqft": 23600
+  },
+  "lf_line_side_wall_ft": 6,
+  "rf_line_side_wall_ft": 6,
+  "side_wall_estimated": true,
+  "note": "'Miniscule' per Clem's (23,600 sq ft); the grandstand runs parallel to both lines."
+ },
+ "bullpens": {
+  "location": "home: behind the left-centre wall just left of the batter's eye, by section 101; visitors: behind the right-field wall by the pole, behind section 140",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 31,
+   "angle_to_deg": 37.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre wall just left of the batter's eye, by section 101"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 85.4,
+   "angle_to_deg": 90,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-field wall by the pole, behind section 140"
+  },
+  "spans": [
+   [
+    31,
+    37.5
+   ],
+   [
+    85.4,
+    90
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "bob-cin",
+  "note": "Ballparks of Baseball: the Reds in left-centre, the visitors behind the outfield wall near the right-field pole (RateYourSeats: behind section 140); the spans read off Clem's diagram and the photos"
+ },
+ "air": {
+  "temp_f": 77.3,
+  "humidity_pct": 58.1,
+  "roof_closed_share": 0.0,
+  "carry": 0.9929,
+  "carry_fit": {
+   "target_hr": 117.4,
+   "real_hr": 121.4,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 484,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 484,
+   "speed_mph": 7.5,
+   "out_mph": 1.04,
+   "out_share": 0.324,
+   "in_share": 0.209,
+   "most_common": "R To L"
+  },
+  "note": "Open air on the Ohio River, hot (77 F) and humid, 535 ft up (Savant, the Stats API; was 490). Savant's extra carry -0.3 ft in 2025 (temperature +0.1, elevation +0.2, environment -0.6): the high HR factor is the short walls.",
+  "sources": [
+   "statsapi-weather",
+   "iem-LUK",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   62,
+   71,
+   79,
+   83,
+   82,
+   76
+  ],
+  "wind_mph": 7,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2003,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged since opening (Seamheads: the same distances, heights, fair and foul ground every season 2003 to 2025; the MLB Stats API's markers the same every season; Clem: modified very little). From the left-field pole the 12 ft wall juts out along the corner, runs straight to a corner just past the 379 marker (Clem: the marker stands at a non-standard spot, about 368 at the standard left-centre point), then on to centre, where it bends at 404; it drops to 8 ft at the Reds' bullpen; the right-field wall curves down through the 370 corner to the 325 pole. Every angle and the corners between the markers traced off Clem's diagram (rays every half degree, scaled to the posted markers; within about 2 ft of the trace everywhere).",
+   "posted": {
+    "lf_line": 328,
+    "lcf": 379,
+    "cf": 404,
+    "rcf": 370,
+    "rf_line": 325
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 328.0,
+     "height_ft": 12.0,
+     "x_ft": -231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.0,
+     "distance_ft": 338.7,
+     "height_ft": 12.0,
+     "x_ft": -222.2,
+     "y_ft": 255.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-field corner",
+     "note": "the wall turns out from the pole along the corner (Clem's diagram)"
+    },
+    {
+     "angle_deg": 8.89,
+     "distance_ft": 342.2,
+     "height_ft": 12.0,
+     "x_ft": -201.6,
+     "y_ft": 276.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 13.66,
+     "distance_ft": 348.1,
+     "height_ft": 12.0,
+     "x_ft": -181.1,
+     "y_ft": 297.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.23,
+     "distance_ft": 356.3,
+     "height_ft": 12.0,
+     "x_ft": -160.5,
+     "y_ft": 318.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.57,
+     "distance_ft": 366.6,
+     "height_ft": 12.0,
+     "x_ft": -139.9,
+     "y_ft": 338.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 26.65,
+     "distance_ft": 379.0,
+     "height_ft": 12.0,
+     "x_ft": -119.3,
+     "y_ft": 359.7,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 379",
+     "note": "the posted 379 at its spot on the straight left-field wall (Clem's diagram: a non-standard spot; he estimates 368 at the standard left-centre point)"
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 383.7,
+     "height_ft": 12.0,
+     "x_ft": -112.2,
+     "y_ft": 366.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-centre corner",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 385.1,
+     "height_ft": 8.0,
+     "x_ft": -93.2,
+     "y_ft": 373.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 33.77,
+     "distance_ft": 387.3,
+     "height_ft": 8.0,
+     "x_ft": -75.4,
+     "y_ft": 379.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.5,
+     "distance_ft": 390.4,
+     "height_ft": 8.0,
+     "x_ft": -57.7,
+     "y_ft": 386.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "Reds' bullpen gate",
+     "note": "the bend at the end of the Reds' bullpen (Clem's diagram)"
+    },
+    {
+     "angle_deg": 40.82,
+     "distance_ft": 396.1,
+     "height_ft": 8.0,
+     "x_ft": -28.9,
+     "y_ft": 395.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 404.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 404.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 404",
+     "note": "the bend in dead centre (Clem)"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 399.1,
+     "height_ft": 8.0,
+     "x_ft": 31.3,
+     "y_ft": 397.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre bend",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 53.5,
+     "distance_ft": 393.2,
+     "height_ft": 8.0,
+     "x_ft": 58.1,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre bend",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 384.5,
+     "height_ft": 8.0,
+     "x_ft": 89.8,
+     "y_ft": 373.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre bend",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 61.93,
+     "distance_ft": 376.5,
+     "height_ft": 8.0,
+     "x_ft": 109.7,
+     "y_ft": 360.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 65.5,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": 129.6,
+     "y_ft": 346.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 370",
+     "note": "the posted 370 at the corner where the right-field wall straightens (Clem's diagram)"
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 362.0,
+     "height_ft": 8.0,
+     "x_ft": 155.8,
+     "y_ft": 326.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-field bend",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 73.71,
+     "distance_ft": 354.5,
+     "height_ft": 8.0,
+     "x_ft": 170.3,
+     "y_ft": 310.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.05,
+     "distance_ft": 348.1,
+     "height_ft": 8.0,
+     "x_ft": 184.7,
+     "y_ft": 295.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.5,
+     "distance_ft": 342.9,
+     "height_ft": 8.0,
+     "x_ft": 199.1,
+     "y_ft": 279.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-field bend",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 83.21,
+     "distance_ft": 337.6,
+     "height_ft": 8.0,
+     "x_ft": 208.8,
+     "y_ft": 265.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.0,
+     "distance_ft": 333.0,
+     "height_ft": 8.0,
+     "x_ft": 218.5,
+     "y_ft": 251.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "visitors' bullpen",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 325.0,
+     "height_ft": 8.0,
+     "x_ft": 229.8,
+     "y_ft": 229.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 325.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "12 ft in left field to the Reds' bullpen (Seamheads, Clem, Baseball Data Hub; where it drops read off photos).",
+     "angle_from_deg": 0,
+     "angle_to_deg": 31
+    },
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: a shrub-covered slope up to the dark-windowed pavilion with the Riverboat Deck and the Pilot House on top (Clem, Ballparks of Baseball).",
+     "angle_from_deg": 37.5,
+     "angle_to_deg": 53
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2003,
+      null
+     ],
+     "summary": "One configuration since opening: Seamheads gives the same distances, heights, fair (106,100 sq ft) and foul ground (23,600) every season 2003 to 2025, and the MLB Stats API the same markers every season (328 left-field line, 379 left-centre, 404 centre, 370 right-centre, 325 right-field line); Clem: modified very little. The 12 ft left-field wall juts out from the pole along the corner and runs straight past the 379 marker (a non-standard spot: Clem estimates 368 at the standard left-centre point) to a corner, then on to centre, where it bends at 404; it is 8 ft from the Reds' bullpen in left-centre round to the right-field pole. Changes outside the field: the Riverboat Deck on the batter's eye pavilion and the Pilot House on it (2006), the 90 by 31 ft board over the Sun/Moon Deck (2015), the Bow Tie party deck in the right-field corner (2018, a second storey in 2019), the main board rebuilt at 215 by 40 ft (2020), a street clock (2026).",
+     "file_match": "matches (V11 P21: the corners traced off Clem's diagram; the 12 ft wall ends at the Reds' bullpen, not at 40 deg; the file's years start 2003)",
+     "sources": [
+      "https://statsapi.mlb.com/api/v1/venues/2602?hydrate=location,fieldInfo",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=CIN09",
+      "http://andrewclem.com/Baseball/GreatAmericanBallpark.html",
+      "http://andrewclem.com/Baseball/Diag/GreatAmericanBallpark_1st_deck.gif",
+      "https://en.wikipedia.org/wiki/Great_American_Ball_Park",
+      "https://www.mlb.com/news/great-american-ball-park-dimensions-faq",
+      "https://baseballdatahub.com/ballparks/cin09.html",
+      "https://www.ballparksofbaseball.com/ballparks/great-american-ball-park/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 12.7,
+   "distance_ft": 434.0,
+   "width_ft": 215.0,
+   "height_ft": [
+    72.0,
+    112.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the left-field board over the bleachers, 215 x 40 ft (Daktronics 2020: the sixth largest in the majors; Trans-Lux 2003, Daktronics 2009): the game's line score"
+  },
+  {
+   "id": "lf-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 4.699999999999999,
+   "distance_ft": 435.0,
+   "width_ft": 92,
+   "height_ft": [
+    114.0,
+    125.0
+   ],
+   "base_ft": 113.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in lit letters on top of the board's left half (the 2013 and 2016 photos)"
+  },
+  {
+   "id": "lf-clock",
+   "kind": "rooftop-sign",
+   "angle_deg": 14.899999999999999,
+   "distance_ft": 435.0,
+   "width_ft": 16,
+   "height_ft": [
+    114.0,
+    130.0
+   ],
+   "base_ft": 113.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the replica of Crosley Field's clock on top of the board (the audit), in its square sign"
+  },
+  {
+   "id": "lf-top-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 21.2,
+   "distance_ft": 435.0,
+   "width_ft": 44,
+   "height_ft": [
+    114.0,
+    123.0
+   ],
+   "base_ft": 113.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on top of the board's right half (the 2013 and 2016 photos)"
+  },
+  {
+   "id": "ribbon-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 1.0,
+   "angle_to_deg": 27.0,
+   "thick_ft": 4,
+   "led": true,
+   "content": null,
+   "note": "the left-field ribbon on the bleachers' fascia, 196 x 4 ft (Daktronics 2020)"
+  },
+  {
+   "id": "ribbon-3b-home",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -120.0,
+   "angle_to_deg": -91.0,
+   "thick_ft": 4,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-3b",
+   "note": "the third-base ribbon on the club level's fascia, 366.5 x 4 ft (Daktronics 2020): its part behind the plate"
+  },
+  {
+   "id": "ribbon-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -82.0,
+   "angle_to_deg": -4.0,
+   "thick_ft": 4,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-3b",
+   "note": "the third-base ribbon, its part from The Gap to the left-field corner"
+  },
+  {
+   "id": "ribbon-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 94.0,
+   "angle_to_deg": 214.0,
+   "thick_ft": 4,
+   "led": true,
+   "content": null,
+   "note": "the first-base ribbon on the club level's fascia, 322 x 4 ft (Daktronics 2020)"
+  },
+  {
+   "id": "lf-fence-display",
+   "kind": "wall-pad",
+   "angle_from_deg": 4.8,
+   "angle_to_deg": 27.0,
+   "height_ft": [
+    2.5,
+    10.0
+   ],
+   "panel_ft": 400,
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-fence-display",
+   "note": "the LED display along the 12 ft left-field wall, 152.5 x 7.5 ft (Daktronics 2020; an out-of-town board in it before): the game's line score, where the booth sees it (D115: the board is above the booth's picture)"
+  },
+  {
+   "id": "wall-pad-lf-corner",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.4,
+   "angle_to_deg": 4.2,
+   "height_ft": [
+    1.0,
+    10.5
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "a pad on the short wall from the pole to the corner"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 27.4,
+   "angle_to_deg": 30.8,
+   "height_ft": [
+    1.0,
+    10.5
+   ],
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads on the 12 ft wall past the display, to the Reds' bullpen (the 2013 photo)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 53.2,
+   "angle_to_deg": 89.6,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static ad pads along the 8 ft right-field wall (the 2013 and 2016 photos)"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 69.5,
+   "distance_ft": 434.4,
+   "width_ft": 90.5,
+   "height_ft": [
+    52.0,
+    83.5
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "rf-board",
+   "note": "the right-field board over the Sun/Moon Deck, 90.5 x 31.5 ft (Daktronics 2020; 90 x 31 from 2015)"
+  },
+  {
+   "id": "standings-1",
+   "kind": "video-board",
+   "angle_deg": 77.0,
+   "distance_ft": 418.2,
+   "width_ft": 4,
+   "height_ft": [
+    50.0,
+    69.5
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "standings",
+   "size_estimated": false,
+   "note": "a standings display, 4 x 19.5 ft (Daktronics 2020), standing on the back of the right-field seats (the photos)"
+  },
+  {
+   "id": "standings-2",
+   "kind": "video-board",
+   "angle_deg": 83.5,
+   "distance_ft": 407.1,
+   "width_ft": 4,
+   "height_ft": [
+    50.0,
+    69.5
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "standings",
+   "note": "the other standings display"
+  },
+  {
+   "id": "eye-display",
+   "kind": "video-board",
+   "angle_deg": 38.0,
+   "distance_ft": 411.1,
+   "width_ft": 52,
+   "height_ft": [
+    29.5,
+    40.5
+   ],
+   "base_ft": 14.0,
+   "led": true,
+   "content": null,
+   "size_estimated": false,
+   "note": "the batter's-eye display, 52 x 11 ft (Daktronics 2020), on the pavilion's left end (its place estimated)"
+  },
+  {
+   "id": "eye-ribbon",
+   "kind": "video-board",
+   "angle_deg": 47.0,
+   "distance_ft": 420.1,
+   "width_ft": 109.5,
+   "height_ft": [
+    41.5,
+    45.5
+   ],
+   "base_ft": 14.0,
+   "led": true,
+   "content": "linescore",
+   "content_id": "eye-ribbon",
+   "note": "the batter's-eye ribbon along the pavilion's top under the Riverboat Deck, 109.5 x 4 ft (Daktronics 2020): the game's line score, where the umpire's camera and the free camera see it (D115: the board in left field is out of their pictures)"
+  },
+  {
+   "id": "stacks-sign",
+   "kind": "static-billboard",
+   "angle_deg": 55.5,
+   "distance_ft": 421.0,
+   "width_ft": 22,
+   "height_ft": [
+    44.0,
+    54.0
+   ],
+   "base_ft": 40.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign between the smokestacks (the audit's estimate, 20 x 10 ft)"
+  },
+  {
+   "id": "circle-1",
+   "kind": "video-board",
+   "angle_deg": 54.2,
+   "distance_ft": 419.0,
+   "width_ft": 7.5,
+   "height_ft": [
+    31.0,
+    38.5
+   ],
+   "base_ft": 24.0,
+   "led": true,
+   "content": null,
+   "content_id": "circles",
+   "note": "a circle display at the stacks' feet, 7.5 ft across (Daktronics 2020; drawn square)"
+  },
+  {
+   "id": "circle-2",
+   "kind": "video-board",
+   "angle_deg": 56.9,
+   "distance_ft": 417.0,
+   "width_ft": 7.5,
+   "height_ft": [
+    31.0,
+    38.5
+   ],
+   "base_ft": 24.0,
+   "led": true,
+   "content": null,
+   "content_id": "circles",
+   "note": "the other circle display"
+  },
+  {
+   "id": "stacks-ribbon",
+   "kind": "static-billboard",
+   "angle_deg": 55.5,
+   "distance_ft": 418.0,
+   "width_ft": 34,
+   "height_ft": [
+    25.0,
+    28.5
+   ],
+   "base_ft": 24.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign strip along the stacks' platform (the 2013 photo)"
+  },
+  {
+   "id": "pilot-house-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 40.6,
+   "distance_ft": 424.4,
+   "width_ft": 30,
+   "height_ft": [
+    57.0,
+    61.0
+   ],
+   "base_ft": 48.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign on the Pilot House's front"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "the-ohio",
+   "kind": "water",
+   "style": "river",
+   "distance": 554,
+   "face_deg": 64,
+   "depth": 1450,
+   "width": 14000,
+   "color": "#4c6670",
+   "note": "the Ohio River just past right and centre field: its near bank about 554 ft from the plate at its closest (Clem's plan), about 1,450 ft across"
+  },
+  {
+   "id": "river-boats",
+   "kind": "boat",
+   "angle_from": -8.8,
+   "distance": 4397.8,
+   "angle_to": 136.8,
+   "distance_to": 4397.8,
+   "seed": 21,
+   "note": "a riverboat or a towboat with its barges now and then, down the middle of the river"
+  },
+  {
+   "id": "northern-kentucky",
+   "kind": "hills",
+   "angle_from": 10,
+   "angle_to": 150,
+   "beyond": 2900,
+   "depth": 1400,
+   "height": 250,
+   "count": 7,
+   "color": "#6f8a58",
+   "note": "the hills of northern Kentucky across the river (Newport and Covington's ridges, about 250 ft above the field)",
+   "distance": 3302.9
+  },
+  {
+   "id": "covington",
+   "kind": "skyline",
+   "angle_from": 100,
+   "angle_to": 132,
+   "distance": 2900,
+   "depth": 900,
+   "heights": [
+    60,
+    300
+   ],
+   "count": 5,
+   "seed": 33,
+   "palette": [
+    "#b8b2a6",
+    "#9aa2ad",
+    "#c4bcaa"
+   ],
+   "note": "Covington's riverfront towers across the river beyond the right-field corner"
+  },
+  {
+   "id": "newport",
+   "kind": "skyline",
+   "angle_from": 40,
+   "angle_to": 70,
+   "distance": 2600,
+   "depth": 600,
+   "heights": [
+    40,
+    160
+   ],
+   "count": 5,
+   "seed": 34,
+   "palette": [
+    "#b8b2a6",
+    "#a7a39a",
+    "#8f96a0"
+   ],
+   "note": "Newport's riverfront across the river beyond centre"
+  },
+  {
+   "id": "great-american-tower",
+   "kind": "building",
+   "angle": -70,
+   "distance": 880,
+   "width": 150,
+   "height": 665,
+   "color": "#7f9cb8",
+   "note": "the Great American Tower (665 ft, 2011) a block north of the park, over the third-base side: its glass shaft (the crown's arch not drawn)"
+  },
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": -140,
+   "angle_to": -52,
+   "distance": 1300,
+   "depth": 1500,
+   "heights": [
+    140,
+    560
+   ],
+   "count": 14,
+   "seed": 9,
+   "palette": [
+    "#9aa2ae",
+    "#b6b0a2",
+    "#8590a0",
+    "#c2bcae",
+    "#6f7c8e"
+   ],
+   "note": "downtown Cincinnati behind the plate and the third-base side (it shows through The Gap: the audit); Carew Tower and the rest, to about 560 ft"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Great American Ball Park (the Reds, 2003 on) as it stands since the 2020 boards. Sizes with a source are in the checklist; every angle, deck depth and height is read from Clem's diagrams and profiles and from photographs and is an estimate unless the checklist says real. V11 P21 wrote this look from nothing (the park had the generic decks).",
+  "structure": "#c3c1bb",
+  "seat": "#b31f2d",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -91.0,
+    "note": "behind the plate, third-base half: the lower bowl, the club level and the suites, the upper deck split by its wide concourse, the canopy (Clem's first-base profile, which his plan shows round behind the plate)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 107,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 86,
+      "depth": 28,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     },
+     {
+      "front": 96,
+      "depth": 18,
+      "bottom": 62,
+      "top": 70,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 5
+     },
+     {
+      "front": 120,
+      "depth": 42,
+      "bottom": 78,
+      "top": 108,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 120,
+     "front": 142,
+     "depth": 30,
+     "color": "#8a8580",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 112,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": -91.0,
+    "angle_to": -82.0,
+    "note": "The Gap: the 35 ft slot between the upper decks behind home and on the third-base side, lined up with Sycamore Street and bridged by walkways (SI; Clem's plan): the lower bowl runs on under it, downtown shows through",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 94,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": -82.0,
+    "angle_to": -10,
+    "note": "the third-base side: the lower bowl, the deeper middle deck, the smaller upper deck with virtually no overhang (Clem's third-base profile), the canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 94,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 77,
+      "depth": 40,
+      "bottom": 46,
+      "top": 68,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     },
+     {
+      "front": 118,
+      "depth": 40,
+      "bottom": 80,
+      "top": 108,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 120,
+     "front": 142,
+     "depth": 28,
+     "color": "#8a8580",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 112,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": -10,
+    "angle_to": 0,
+    "note": "the left-field corner: the lower bowl and the middle deck run on to the pole, the upper deck ends short of it (Clem's plan)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 94,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 77,
+      "depth": 40,
+      "bottom": 46,
+      "top": 68,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 76,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 28,
+    "note": "left field: the field-level seats behind the 12 ft wall, the double-decked bench bleachers over them (the only outfield upper deck), the 215 ft board on top",
+    "decks": [
+     {
+      "front": 4,
+      "depth": 26,
+      "bottom": 13,
+      "top": 32,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 30,
+      "depth": 56,
+      "bottom": 40,
+      "top": 70,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 74,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 28,
+    "angle_to": 31,
+    "note": "the end of the left-field seats at the left-centre corner",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 22,
+      "bottom": 13,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 31,
+    "angle_to": 37.5,
+    "note": "the Reds' bullpen behind the low left-centre fence (by section 101), the flag poles behind it",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 37.5,
+    "angle_to": 53,
+    "note": "centre: the batter's eye (the shrub slope, the dark-windowed pavilion, the Riverboat Deck and the Pilot House on its roof: pieces)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 53,
+    "angle_to": 59,
+    "note": "right-centre under the smokestacks: a few rows of seats (Clem: the rows decline toward centre), the stacks' platform behind",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 18,
+      "bottom": 10,
+      "top": 22,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 24,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 59,
+    "angle_to": 66,
+    "note": "right-centre: the steep right-field seats (\"much steeper than normal\": Clem), deepening toward the line",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 50,
+      "bottom": 10,
+      "top": 40,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 66,
+    "angle_to": 85.4,
+    "note": "right field: the steep seats and the Sun/Moon Deck (sections 140 to 146) under the right-field board",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 70,
+      "bottom": 10,
+      "top": 46,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 50,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 85.4,
+    "angle_to": 90,
+    "note": "the right-field corner: the visitors' bullpen behind the wall, the seats and the Bow Tie deck behind it (2018)",
+    "decks": [
+     {
+      "front": 44,
+      "depth": 28,
+      "bottom": 10,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 103,
+    "note": "past the right-field pole: the lower bowl and the club level's end (the Riverfront Club and its party deck); the upper deck starts further round",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 107,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 86,
+      "depth": 28,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 60,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 103,
+    "angle_to": 116,
+    "note": "the first-base side toward the corner: the upper deck in its two parts, uncovered here (Clem's plan)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 107,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 86,
+      "depth": 28,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     },
+     {
+      "front": 96,
+      "depth": 18,
+      "bottom": 62,
+      "top": 70,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 5
+     },
+     {
+      "front": 120,
+      "depth": 42,
+      "bottom": 78,
+      "top": 108,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#c3c1bb"
+    }
+   },
+   {
+    "angle_from": 116,
+    "angle_to": 225.01,
+    "note": "the first-base side and behind the plate: the lower bowl, the club level, the upper deck split by its wide concourse, the canopy (Clem's first-base profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 107,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#b31f2d",
+      "fascia": "#1d3b2b",
+      "fascia_ft": 1
+     },
+     {
+      "front": 86,
+      "depth": 28,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#b31f2d",
+      "fascia": "#26282e",
+      "fascia_ft": 6
+     },
+     {
+      "front": 96,
+      "depth": 18,
+      "bottom": 62,
+      "top": 70,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 5
+     },
+     {
+      "front": 120,
+      "depth": 42,
+      "bottom": 78,
+      "top": 108,
+      "seat": "#b31f2d",
+      "fascia": "#a3222d",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 120,
+     "front": 142,
+     "depth": 30,
+     "color": "#8a8580",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 112,
+     "color": "#c3c1bb"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 31,
+    "material": "pad",
+    "color": "#1d3b2b",
+    "top": "yellow",
+    "note": "the 12 ft left-field wall, dark green, the 152.5 ft LED display along it (a slot), the yellow line on top (photos)"
+   },
+   {
+    "angle_from": 31,
+    "angle_to": 37.5,
+    "material": "chainlink",
+    "color": "#1d3b2b",
+    "top": "yellow",
+    "note": "the low open fence in front of the Reds' bullpen (the 2013 photo from behind the plate)"
+   },
+   {
+    "angle_from": 37.5,
+    "angle_to": 53,
+    "material": "pad",
+    "color": "#1d3b2b",
+    "top": "yellow",
+    "note": "the 8 ft centre-field wall, plain dark green under the batter's eye"
+   },
+   {
+    "angle_from": 53,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1d3b2b",
+    "top": "yellow",
+    "note": "the 8 ft right-field wall with its ad pads (slots), round to the pole by the visitors' bullpen"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8a3c",
+    "#4a9a47"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#a8714a",
+   "track": {
+    "width_ft": 15,
+    "color": "#9a6442"
+   },
+   "note": "Perennial ryegrass (Wikipedia) cut in broad stripes across the outfield (the 2013 and 2016 photos from behind the plate); the dirt and track colours are estimates"
+  },
+  "lights": [
+   {
+    "angle": -28.8,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": -34.7,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": -68.0,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": -77.5,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 128.4,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 135.5,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 151.0,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 161.1,
+    "kind": "tower",
+    "height": 172,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 15.7,
+    "kind": "tower",
+    "height": 170,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 20.6,
+    "kind": "tower",
+    "height": 170,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 74.3,
+    "kind": "tower",
+    "height": 160,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 80.7,
+    "kind": "tower",
+    "height": 160,
+    "width": 16,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 9878496,
+    "hemiSky": 15133938,
+    "sun": 1.22,
+    "sunColor": 16773850
+   },
+   "dusk": {
+    "sky": 14723712,
+    "hemiSky": 15783096
+   }
+  },
+  "eye": {
+   "angle_from": 37.5,
+   "angle_to": 53,
+   "height": 14,
+   "depth": 22,
+   "color": "#2f4a2a"
+  },
+  "drop_landmarks": [
+   "riverboat-stacks",
+   "ohio-river",
+   "kentucky-hills",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "gap-walkway-0",
+    "shape": "box",
+    "angle": -86.5,
+    "distance": 166.7,
+    "z": 52,
+    "w": 44,
+    "d": 12,
+    "h": 9,
+    "color": "#e8e8e4",
+    "finish": "windows",
+    "turn_deg": 0,
+    "note": "the walkways that bridge The Gap (SI), at the club and upper concourses"
+   },
+   {
+    "id": "gap-walkway-1",
+    "shape": "box",
+    "angle": -86.5,
+    "distance": 204.7,
+    "z": 104,
+    "w": 44,
+    "d": 12,
+    "h": 8,
+    "color": "#e8e8e4",
+    "finish": "plain",
+    "turn_deg": 0
+   },
+   {
+    "id": "eye-pavilion",
+    "shape": "box",
+    "angle": 44.8,
+    "beyond": 36,
+    "z": 14,
+    "w": 168,
+    "d": 34,
+    "h": 32,
+    "color": "#1b1f24",
+    "finish": "windows",
+    "note": "the Batter's Eye Pavilion: two storeys of dark windows over the shrub slope (Clem: \"a lounge with dark windows\")"
+   },
+   {
+    "id": "eye-pavilion-roof",
+    "shape": "box",
+    "angle": 44.8,
+    "beyond": 36,
+    "z": 46,
+    "w": 172,
+    "d": 36,
+    "h": 2,
+    "color": "#c3c1bb",
+    "note": "its roof, the Riverboat Deck's floor"
+   },
+   {
+    "id": "riverboat-deck-rail",
+    "shape": "box",
+    "angle": 44.8,
+    "beyond": 19.5,
+    "z": 48,
+    "w": 170,
+    "d": 0.6,
+    "h": 3.5,
+    "color": "#e8e8e4",
+    "note": "the Riverboat Deck's rail along its front (2006)"
+   },
+   {
+    "id": "riverboat-deck-seats",
+    "shape": "box",
+    "angle": 45.6,
+    "beyond": 26,
+    "z": 48,
+    "w": 120,
+    "d": 14,
+    "h": 3,
+    "color": "#b31f2d",
+    "note": "the Riverboat Deck's seats and tables on the pavilion's roof"
+   },
+   {
+    "id": "pilot-house",
+    "shape": "box",
+    "angle": 40.6,
+    "beyond": 40,
+    "z": 48,
+    "w": 46,
+    "d": 22,
+    "h": 14,
+    "color": "#eceae4",
+    "finish": "windows",
+    "note": "the Pilot House over the Riverboat Deck's left end: a white riverboat pilot house, its windows on the field"
+   },
+   {
+    "id": "pilot-house-trim",
+    "shape": "box",
+    "angle": 40.6,
+    "beyond": 40,
+    "z": 62,
+    "w": 50,
+    "d": 26,
+    "h": 2.2,
+    "color": "#b8222c",
+    "note": "its red trim and the deck over it"
+   },
+   {
+    "id": "pilot-house-top",
+    "shape": "box",
+    "angle": 40.3,
+    "beyond": 42,
+    "z": 64.2,
+    "w": 30,
+    "d": 16,
+    "h": 9,
+    "color": "#eceae4",
+    "finish": "windows",
+    "note": "its upper level"
+   },
+   {
+    "id": "pilot-house-roof",
+    "shape": "box",
+    "angle": 40.3,
+    "beyond": 42,
+    "z": 73.2,
+    "w": 34,
+    "d": 20,
+    "h": 1.6,
+    "color": "#b8222c"
+   },
+   {
+    "id": "pilot-house-stack",
+    "shape": "cylinder",
+    "angle": 38.6,
+    "beyond": 44,
+    "z": 74.8,
+    "w": 2.4,
+    "d": 2.4,
+    "h": 14,
+    "color": "#b8222c",
+    "note": "its little stack"
+   },
+   {
+    "id": "stack-0-base",
+    "shape": "box",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 16,
+    "w": 13,
+    "d": 13,
+    "h": 8,
+    "color": "#b8222c",
+    "note": "the left stack's red base"
+   },
+   {
+    "id": "stack-0",
+    "shape": "cylinder",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 24,
+    "w": 8.5,
+    "d": 8.5,
+    "h": 54,
+    "color": "#efeee9",
+    "note": "the riverboat's smokestacks in right-centre, about 64 ft tall (Ballparks of Baseball), white"
+   },
+   {
+    "id": "stack-0-band-0",
+    "shape": "cylinder",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 32,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c",
+    "note": "their red bands"
+   },
+   {
+    "id": "stack-0-band-1",
+    "shape": "cylinder",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 50,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-0-band-2",
+    "shape": "cylinder",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 68,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-0-crown",
+    "shape": "cone",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 87,
+    "w": 14,
+    "d": 14,
+    "h": 9,
+    "color": "#efe6cf",
+    "pitch_deg": 180,
+    "note": "the flared crown on top of each stack (its feathered top drawn as a cone)"
+   },
+   {
+    "id": "stack-0-crown-rim",
+    "shape": "cylinder",
+    "angle": 53.75,
+    "distance": 425.0,
+    "z": 86.6,
+    "w": 15,
+    "d": 15,
+    "h": 1.4,
+    "color": "#d9c9a0"
+   },
+   {
+    "id": "stack-1-base",
+    "shape": "box",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 16,
+    "w": 13,
+    "d": 13,
+    "h": 8,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-1",
+    "shape": "cylinder",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 24,
+    "w": 8.5,
+    "d": 8.5,
+    "h": 54,
+    "color": "#efeee9"
+   },
+   {
+    "id": "stack-1-band-0",
+    "shape": "cylinder",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 32,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-1-band-1",
+    "shape": "cylinder",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 50,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-1-band-2",
+    "shape": "cylinder",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 68,
+    "w": 9.6,
+    "d": 9.6,
+    "h": 3.5,
+    "color": "#b8222c"
+   },
+   {
+    "id": "stack-1-crown",
+    "shape": "cone",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 87,
+    "w": 14,
+    "d": 14,
+    "h": 9,
+    "color": "#efe6cf",
+    "pitch_deg": 180
+   },
+   {
+    "id": "stack-1-crown-rim",
+    "shape": "cylinder",
+    "angle": 57.35,
+    "distance": 420.0,
+    "z": 86.6,
+    "w": 15,
+    "d": 15,
+    "h": 1.4,
+    "color": "#d9c9a0"
+   },
+   {
+    "id": "stacks-platform",
+    "shape": "box",
+    "angle": 55.5,
+    "distance": 424,
+    "z": 22,
+    "w": 34,
+    "d": 24,
+    "h": 2,
+    "color": "#c3c1bb",
+    "note": "the platform at the back of the right-centre seats the stacks stand on"
+   },
+   {
+    "id": "stacks-beam",
+    "shape": "box",
+    "angle": 55.5,
+    "distance": 423,
+    "z": 40,
+    "w": 30,
+    "d": 3,
+    "h": 3,
+    "color": "#b8222c",
+    "note": "the red frame between the stacks carrying the sign"
+   },
+   {
+    "id": "paddle-wheel",
+    "shape": "cylinder",
+    "angle": 61.0,
+    "distance": 452,
+    "z": 17,
+    "w": 34,
+    "d": 34,
+    "h": 10,
+    "color": "#b8222c",
+    "pitch_deg": 90,
+    "turn_deg": 0,
+    "note": "the riverboat's paddle wheel behind the right-centre seats (seen from the river and the seats), red, about 34 ft across"
+   },
+   {
+    "id": "paddle-wheel-hub",
+    "shape": "cylinder",
+    "angle": 61.0,
+    "distance": 451.5,
+    "z": 17,
+    "w": 8,
+    "d": 8,
+    "h": 12,
+    "color": "#e8e8e4",
+    "pitch_deg": 90
+   },
+   {
+    "id": "pen-floor",
+    "shape": "box",
+    "angle": 34.2,
+    "beyond": 24,
+    "z": 0.0,
+    "w": 30,
+    "d": 46,
+    "h": 0.2,
+    "color": "#3f8f3f",
+    "turn_deg": 0,
+    "note": "the Reds' bullpen behind the low left-centre fence"
+   },
+   {
+    "id": "pen-mounds",
+    "shape": "cylinder",
+    "angle": 33.0,
+    "beyond": 26,
+    "z": 0.2,
+    "w": 10,
+    "d": 10,
+    "h": 0.8,
+    "color": "#a8714a",
+    "count": 2,
+    "step": 12
+   },
+   {
+    "id": "lcf-back-wall",
+    "shape": "box",
+    "angle": 34.2,
+    "beyond": 48,
+    "z": 0.0,
+    "w": 32,
+    "d": 3,
+    "h": 10,
+    "color": "#1d3b2b",
+    "note": "the pen's back wall, the concourse over it"
+   },
+   {
+    "id": "flag-poles",
+    "shape": "box",
+    "angle": 33.2,
+    "beyond": 58,
+    "z": 0,
+    "w": 1,
+    "d": 1,
+    "h": 64,
+    "color": "#dcdcd8",
+    "count": 3,
+    "step": 12,
+    "note": "the three flag poles behind the Reds' bullpen (the 2016 photo)"
+   },
+   {
+    "id": "flags",
+    "shape": "box",
+    "angle": 33.2,
+    "beyond": 58,
+    "z": 56,
+    "w": 9,
+    "d": 0.3,
+    "h": 5.5,
+    "color": "#b31f2d",
+    "count": 3,
+    "step": 12,
+    "note": "the flags (plain colours)"
+   },
+   {
+    "id": "lf-board-leg-0",
+    "shape": "box",
+    "angle": 1.06,
+    "distance": 446.2,
+    "z": 70,
+    "w": 3,
+    "d": 3,
+    "h": 2.0,
+    "color": "#e8e8e4",
+    "note": "the steel legs carrying the board over the bleachers' back"
+   },
+   {
+    "id": "lf-board-leg-1",
+    "shape": "box",
+    "angle": 8.77,
+    "distance": 438.0,
+    "z": 70,
+    "w": 3,
+    "d": 3,
+    "h": 2.0,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "lf-board-leg-2",
+    "shape": "box",
+    "angle": 16.63,
+    "distance": 438.0,
+    "z": 70,
+    "w": 3,
+    "d": 3,
+    "h": 2.0,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "lf-board-leg-3",
+    "shape": "box",
+    "angle": 24.34,
+    "distance": 446.2,
+    "z": 70,
+    "w": 3,
+    "d": 3,
+    "h": 2.0,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "lf-board-catwalk",
+    "shape": "box",
+    "angle": 12.7,
+    "distance": 437.0,
+    "z": 112.5,
+    "w": 215.0,
+    "d": 4,
+    "h": 1.2,
+    "color": "#5a5d62",
+    "note": "the catwalk along the board's top (the 2013 photo)"
+   },
+   {
+    "id": "bowtie-deck",
+    "shape": "box",
+    "angle": 88.0,
+    "beyond": 30,
+    "z": 26,
+    "w": 40,
+    "d": 26,
+    "h": 2,
+    "color": "#c3c1bb",
+    "note": "the Bow Tie party deck over the visitors' bullpen (2018), linking the right-field seats to the grandstand"
+   },
+   {
+    "id": "bowtie-rail",
+    "shape": "box",
+    "angle": 88.0,
+    "beyond": 17.5,
+    "z": 28,
+    "w": 40,
+    "d": 0.6,
+    "h": 3.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "bowtie-roof",
+    "shape": "box",
+    "angle": 88.0,
+    "beyond": 30,
+    "z": 44,
+    "w": 40,
+    "d": 26,
+    "h": 1.5,
+    "color": "#2b2d33",
+    "note": "its second storey's roof (2019)"
+   },
+   {
+    "id": "tower-0-mast",
+    "shape": "box",
+    "angle": -28.8,
+    "distance": 264.8,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4",
+    "note": "the light towers' white masts (their lattice not drawn)"
+   },
+   {
+    "id": "tower-1-mast",
+    "shape": "box",
+    "angle": -34.7,
+    "distance": 252.8,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-2-mast",
+    "shape": "box",
+    "angle": -68.0,
+    "distance": 225.9,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-3-mast",
+    "shape": "box",
+    "angle": -77.5,
+    "distance": 224.0,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-4-mast",
+    "shape": "box",
+    "angle": 128.4,
+    "distance": 251.1,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-5-mast",
+    "shape": "box",
+    "angle": 135.5,
+    "distance": 242.8,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-6-mast",
+    "shape": "box",
+    "angle": 151.0,
+    "distance": 232.4,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-7-mast",
+    "shape": "box",
+    "angle": 161.1,
+    "distance": 229.1,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 158.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-8-mast",
+    "shape": "box",
+    "angle": 15.7,
+    "distance": 448.4,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 156.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-9-mast",
+    "shape": "box",
+    "angle": 20.6,
+    "distance": 458.6,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 156.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-10-mast",
+    "shape": "box",
+    "angle": 74.3,
+    "distance": 437.3,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 146.5,
+    "color": "#e8e8e4"
+   },
+   {
+    "id": "tower-11-mast",
+    "shape": "box",
+    "angle": 80.7,
+    "distance": 426.5,
+    "z": 0.0,
+    "w": 4.2,
+    "d": 4.2,
+    "h": 146.5,
+    "color": "#e8e8e4"
+   }
+  ],
+  "pole_color": "#f2c832",
+  "backstop": {
+   "padding": "#1d3b2b",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "stacks",
+     "title": "The riverboat's two smokestacks in right-centre with the sign and circle displays between them, the paddle wheel, the Ohio and Kentucky beyond",
+     "x": 150,
+     "y": 380,
+     "z": 50,
+     "yaw": -0.6,
+     "pitch": 0.05,
+     "distance": 260
+    },
+    {
+     "id": "lfboard",
+     "title": "The 215 ft left-field board over the double-decked bleachers, its letters, clock and sign, the two towers behind, the fence display carrying the line score",
+     "x": -170,
+     "y": 330,
+     "z": 80,
+     "yaw": 0.55,
+     "pitch": 0.02,
+     "distance": 380
+    },
+    {
+     "id": "eye",
+     "title": "Centre: the shrub slope, the Batter's Eye Pavilion, the Riverboat Deck and the Pilot House, the Reds' bullpen and its flags at left",
+     "x": 0,
+     "y": 420,
+     "z": 35,
+     "yaw": 0.0,
+     "pitch": 0.08,
+     "distance": 260
+    },
+    {
+     "id": "gap",
+     "title": "The Gap between the upper decks behind home and on the third-base side, downtown and the Great American Tower through it",
+     "x": -60,
+     "y": 60,
+     "z": 60,
+     "yaw": 2.32,
+     "pitch": 0.08,
+     "distance": 380
+    },
+    {
+     "id": "high",
+     "title": "From high behind the plate: the left-field board, the batter's eye, the stacks, the right-field board, the towers, the river",
+     "x": 0,
+     "y": 250,
+     "z": 0,
+     "yaw": 0.0,
+     "pitch": 0.35,
+     "distance": 560
+    }
+   ],
+   "checklist": {
+    "real": [
+     "History: the Reds 2003 on, no other club (the 2015 All-Star Game), one name since it opened, one configuration (Seamheads: the same distances, heights, fair and foul ground every season 2003 to 2025; the MLB Stats API's markers the same every season; Clem: modified very little)",
+     "Distances 328 / 379 / 404 / 370 / 325 (the MLB Stats API, Wikipedia, Clem, Seamheads); the 379 marker at a non-standard spot, about 368 at the standard left-centre point (Clem); the bend in dead centre (Clem)",
+     "Heights 12 ft in left field, 8 ft in centre and right (Seamheads, Clem, Baseball Data Hub at the 328 and 379 markers)",
+     "Orientation ESE, azimuth 122 (the MLB Stats API; Clem ESE); elevation 535 ft (Savant, the Stats API)",
+     "Backstop 55 ft (Wikipedia; Clem 50, Seamheads 51 kept as alternates); foul ground 23,600 sq ft (Clem, Seamheads), the stands parallel to both lines",
+     "Bullpens: the Reds' behind the left-centre wall by section 101, the visitors' behind the right-field wall by the pole behind section 140 (Ballparks of Baseball, RateYourSeats; both on Clem's diagram)",
+     "Home dugout first base (RateYourSeats, From This Seat)",
+     "Every seat bright red (the audit's must; Baseballparks.com); the structure mostly white with little brick (the audit)",
+     "Three levels and a split upper deck: the lower bowl pole to pole, the club and suite level, the upper deck split by The Gap on the third-base side and nearly split by a wide concourse on the first-base side, much smaller on the third-base side with virtually no overhang (Clem; Ballparks of Baseball)",
+     "The Gap: a 35 ft slot in the upper decks between home and third, bridged by walkways (SI, Baseball Pilgrimages)",
+     "The double-decked bench bleachers in left field under the board, the only outfield upper deck (Clem, the audit); the steep right-field seats whose rows decline toward centre (Clem); the Sun/Moon Deck, sections 140 to 146 (RateYourSeats)",
+     "The batter's eye: a shrub-covered slope, the dark-windowed pavilion, the Riverboat Deck on it (2006) and the Pilot House (added a few years later) (Clem, Ballparks of Baseball)",
+     "The two riverboat smokestacks in right-centre, about 64 ft tall (Ballparks of Baseball), the sign between them and the paddle wheel (the photos); fireworks from them after Reds home runs and wins (In The Ballparks)",
+     "The boards (Daktronics 2020): the left-field board 215 x 40 ft, the right-field board 90.5 x 31.5 (90 x 31 from 2015), the ribbons 196 (left field), 322 (first base) and 366.5 ft (third base) x 4, the batter's-eye display 52 x 11 and ribbon 109.5 x 4, the left-field fence display 152.5 x 7.5, two standings displays 4 x 19.5, two circle displays 7.5 across",
+     "The replica of Crosley Field's clock on top of the left-field board, the park's name in letters over its left half (the audit, the 2013 and 2016 photos)",
+     "The lights: twelve white lattice towers with tall heads of lamps, two pairs behind each grandstand, two behind the left-field board and two behind the right-field seats (Clem's plan and profiles; the photos)",
+     "The Ohio River just past right and centre field, the hills of northern Kentucky across it, downtown behind the plate and through The Gap (the audit; Clem's plan)",
+     "The Bow Tie party deck in the right-field corner over the visitors' bullpen (2018, its second storey 2019: Clem, WCPO)"
+    ],
+    "estimated": [
+     "Every corner of the wall and the straight runs between the markers: traced off Clem's lower-deck diagram along rays every half degree at 1.67 ft a pixel, scaled to the poles (328, 325) and centre (404); within about 2 ft of the trace everywhere",
+     "Where the 12 ft wall drops to 8 ft (31 deg, the start of the Reds' bullpen's low fence: the 2013 photo from behind the plate) and the pens' spans (31 to 37.5 and 85.4 to 90: Clem's diagram, the photos)",
+     "The decks' fronts, depths and heights: read off Clem's two profiles (first-base side and behind the plate; third-base side) and his plan; the left-field bleachers' and right-field seats' depths off the plan, their heights off the photos",
+     "The canopy over the upper decks at 120 ft (Clem's profile); The Gap's angles (-91 to -82: Clem's plan) and its two walkways' heights",
+     "The light towers' places (Clem's plan marks them), their heads 158 to 188 ft up (Clem's profile), their sizes",
+     "The left-field board's place and height (Clem's plan: its line from -2.4 deg at 428 ft to 26.4 deg at 468; 72 to 112 ft up off the photos); the letters', clock's and sign's sizes on top",
+     "The right-field board's place over the Sun/Moon Deck (69.5 deg) and height; the standings displays' places on the back of the right-field seats; the batter's-eye display's place on the pavilion's left end",
+     "The smokestacks' places (Clem's plan: the two red dots at 53.8 and 57.4 deg, about 420 ft), their 54 ft shafts from 24 ft up, the crowns, the paddle wheel's place and size, the platform",
+     "The pavilion's, Riverboat Deck's and Pilot House's sizes; the flag poles behind the Reds' bullpen",
+     "The river's near bank (about 554 ft at 64 deg, Clem's plan), its width; the hills' heights; downtown's place and heights; the Great American Tower's place (880 ft at -70 deg from the coordinates)",
+     "Colours: the red seats, the dark green padding and backstop, the light concrete, the red fascias, the roof (photos); the yellow foul poles (photos)",
+     "Every billboard slot's size where no source gives one (marked size_estimated)"
+    ],
+    "missing": [
+     "The smokestacks' flames for Reds strikeouts and the fireworks from them after home runs and wins: no named piece a cue can fire, and look.cues cannot show fire or fireworks (for the setup chat: a landmark that celebrates with flame and fireworks, or a look piece a cue can show)",
+     "The Roebling Suspension Bridge down river from the right-field pole (the audit's nice): the suspension shape's eyebar hangers every 32 ft over its real 1,057 ft span cost about 4,200 counted triangles, over the budget; left out",
+     "The light towers' lattice (white masts drawn round the builders' mast; no lattice shape) and the canopy's bare structural beams at its front (Clem): the triangle budget and no beam shape",
+     "The red arc over the board's letters, the Great American Tower's crown, the paddle wheel's spokes, the stacks' feathered crowns (drawn as plain flared cones): no arc, crown or spoke shape",
+     "Wording and marks: the board's and signs' letters, the clock's face, the Pilot House's sign, the retired numbers (D80); the billboards' art waits on Billy's style call (CLAUDE.md rule 6); every slot is blank",
+     "The 2003 to 2019 boards (the Trans-Lux and 2009 boards with the static banners beside them, no right-field board before 2015): slots carry pictures by season, not shapes by season, so every season shows the 2020 boards",
+     "The Crosley terrace monument, the statues, the Hall of Fame, the mural and the plaza behind the plate; the US Bank arena and the bridges up river: out of every game camera or behind the stands",
+     "The circle displays are drawn square (no round slot)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The left-field board with its letters, clock and signs, its two towers, the batter's eye, the stacks, from behind the plate (must: board, stacks; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_American_Ballpark_View_From_Behind_Home_Plate.jpg"
+    },
+    {
+     "what": "By night from the upper deck behind the plate: the towers lit, the stacks' fireworks, the board, the right-field seats' standings displays (must: stacks; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_American_Ball_Park_Reds_win.JPG"
+    },
+    {
+     "what": "The first-base and home grandstand: the decks, the canopy, the grandstand towers, the club level's ribbon, the red seats (must: red seats; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_game_at_Great_American_Ball_Park_2023.jpg"
+    },
+    {
+     "what": "The Gap from the right-field seats, the towers by it, the paddle wheel, downtown and the Great American Tower (should: The Gap; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:GABP_Cincinatti_Reds_2023vsMilwaukee.jpg"
+    },
+    {
+     "what": "From centre field: both grandstands, The Gap, the eight grandstand towers, the yellow poles, the board (should: The Gap; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_American_Ballpark_outfield_view.JPG"
+    },
+    {
+     "what": "The left-field board, letters, clock and signs, the fence display, the bleachers, from the first-base side (must: board; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Reds_5-23-2016.jpg"
+    },
+    {
+     "what": "From the river: the right-field seats and the board's back, the right-field towers, the stacks (should: river, Sun/Moon Deck and board; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_American_Ball_Park_2022b.jpg"
+    },
+    {
+     "what": "From the river: the paddle wheel, the left-field board's back and towers, downtown (must: stacks; should: river)",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_American_Ball_Park_2022a.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons CIN 2003 on (no other club; the 2015 All-Star Game noted); one name since 2003; one configuration 2003 on, researched (Seamheads and the Stats API: the same every season); nothing clipped (years_active and the history's file range start 2003); Quick Play 2015, 2020, 2026 and Franchise 2015 and 2026 play it in its configuration; every Reds season 2015 to 2026 resolves to it (shots/greatamerican.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 328 / 379 / 404 / 370 / 325 in two or more sources each (the Stats API, Wikipedia, Clem, Seamheads); every corner traced off Clem's diagram (the 379 marker at 26.65 deg, 366.6 at the standard left-centre point against Clem's 368); heights 12 / 8 ft (Seamheads, Clem, Baseball Data Hub), the drop at the Reds' bullpen read off photos; no section 3 difference listed for the park; poles 40 ft flagged; foul ground 23,600 (Clem) and backstop 55 (Wikipedia; Clem 50, Seamheads 51 in alt); pens sourced (Ballparks of Baseball, RateYourSeats, Clem); elevation 535 (Savant, the Stats API; was 490); orientation ESE 122 (the Stats API; was null); air refitted: carry 0.993 (was 0.989), target 117.4; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the two smokestacks with their bands, crowns, sign and circle displays; every seat red; the 215 x 40 ft left-field board with the clock, letters and sign on top); the shoulds drawn (the Ohio and the Kentucky hills; The Gap with its walkways and downtown through it; the Sun/Moon Deck under the 90.5 x 31.5 ft right-field board); the nice batter's eye slope, pavilion, Riverboat Deck and Pilot House; the decks from Clem's two profiles (the split first-base upper deck, the small third-base one); lights as the real ones are: twelve white-masted towers where Clem's plan marks them, lit by night; blank billboard slots where the audit's table and the photos put them, the line score on the board, the left-field fence display and the batter's-eye ribbon (D115: the booth, the umpire's and the free cameras); the stacks landmark at the wrong angle and the generic lights removed; what is not drawn is under missing (the stacks' fire and fireworks need a shape: for the setup chat)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,827 sweep balls, 300 fouls, 139 off the wall, 29 robbed, 0 misses); HR index 117.0 against the target 117.4 (6,000 games; 116.9 before, 3,000), runs 107.5 (107.4 before; Savant 2023-25: 106); booth dots Screenshots/hr_wall/great_american_booth_dots.png (1,635 at rest, no misses)"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman Stadium; the park's close views (the stacks, the left-field board, the batter's eye, The Gap, the bowl from high behind the plate); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Great American joins the look parks), the HR audit, review, boards, boardpicture, depth, parks, features, signage, slots, cost, parkseason, parkpicker, homeparks and the season spec (shots/greatamerican.spec.ts); the three pinned suites took only this park's new game; then the full gate (the build log)"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 208 calls and 17,632 triangles (budget 240 / 18,000; 2 % over Yankee Stadium's 203), was 204 / 13,196; the whole frame 278 / 17,972, was 275 / 13,538. The first full look measured 206 / 22,164: the Roebling bridge (about 4,200 counted triangles) left out and the hills cut from eleven to seven"
+    },
+    "H": {
+     "state": "done",
+     "why": "the park's rows in parks/SOURCES.md, its decision in DECISIONS.md, STATE.md, LOG.md and the build log plan/V11_BUILD_LOG_P21.md; the report to Billy"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_American_Ball_Park",
+   "http://andrewclem.com/Baseball/GreatAmericanBallpark.html",
+   "http://andrewclem.com/Baseball/Diag/GreatAmericanBallpark.gif",
+   "http://andrewclem.com/Baseball/Diag/GreatAmericanBallpark_1st_deck.gif",
+   "https://www.ballparksofbaseball.com/ballparks/great-american-ball-park/",
+   "https://baseballparks.com/indepth/greatamerican/",
+   "https://www.si.com/mlb/2014/08/08/ballpark-quirks-cincinnati-reds-great-american-ballpark-gap",
+   "https://www.daktronics.com/blog/cincinnati-reds-first-to-install-all-hdr-system",
+   "https://statsapi.mlb.com/api/v1/venues/2602?hydrate=location,fieldInfo",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=CIN09",
+   "https://sites.google.com/view/intheballparks/national/greatamerican",
+   "https://www.rateyourseats.com/great-american-ball-park/seating/sections/140",
+   "https://commons.wikimedia.org/wiki/Category:Great_American_Ball_Park"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "statsapi-venue-2602",
+  "seamheads-cin",
+  "clem-diag-cin"
+ ],
+ "number_sources": [
+  {
+   "key": "seamheads-cin",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=CIN09"
+  },
+  {
+   "key": "wiki-cin",
+   "url": "https://en.wikipedia.org/wiki/Great_American_Ball_Park"
+  },
+  {
+   "key": "bob-cin",
+   "url": "https://www.ballparksofbaseball.com/ballparks/great-american-ball-park/"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "328 / 379 / 404 / 370 / 325 (the MLB Stats API, Wikipedia, Clem, Seamheads: the same every season 2003 to 2025); 12 ft in left to the Reds' bullpen, 8 ft from there round to the right-field pole (Seamheads, Clem, Baseball Data Hub); every angle and corner traced off Clem's diagram.",
+ "home_seasons": [
+  {
+   "club": "CIN",
+   "name": "Cincinnati Reds",
+   "from": 2003,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Great American Ball Park",
+   "from": 2003,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Great_American_Ball_Park"
+  }
+ ]
+}

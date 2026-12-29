@@ -1,0 +1,1844 @@
+{
+ "schema_version": 1,
+ "id": "yankee_stadium",
+ "name": "Yankee Stadium",
+ "generic_name": "Bronx 2009-",
+ "team": "NYY",
+ "city": "New York, NY",
+ "opened": 2009,
+ "years_active": [
+  2009,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 30,
+ "orientation": {
+  "bearing_deg": 67.5,
+  "estimated": true,
+  "note": "Clem (andrewclem.com/Baseball/YankeeStadium_II.html): ENE, a compass point, not a measured bearing."
+ },
+ "backstop_ft": 52.33,
+ "backstop": {
+  "estimated": false,
+  "source": "mlb-nyy-guide",
+  "alt": ""
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 19700,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 52.33,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52.3,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 39.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 19.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 318.0,
+     "off_ft": 7,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52.3,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 39.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 19.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 314.0,
+     "off_ft": 7,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.587,
+   "area_check_sqft": 19700
+  },
+  "lf_line_side_wall_ft": 7,
+  "rf_line_side_wall_ft": 7,
+  "side_wall_estimated": true,
+  "note": ""
+ },
+ "bullpens": {
+  "location": "home: behind the RCF wall; visitors: behind the LCF wall",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 57,
+   "angle_to_deg": 72,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the RCF wall"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 20,
+   "angle_to_deg": 33,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the LCF wall"
+  },
+  "spans": [
+   [
+    20,
+    33
+   ],
+   [
+    57,
+    72
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "rys-nyy",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 72.5,
+  "humidity_pct": 53.0,
+  "roof_closed_share": 0.0,
+  "carry": 0.9763,
+  "carry_fit": {
+   "target_hr": 113.3,
+   "real_hr": 116.5,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 485,
+   "speed_mph": 9.4,
+   "out_mph": 1.95,
+   "out_share": 0.379,
+   "in_share": 0.198,
+   "most_common": "R To L"
+  },
+  "note": "Open air, mild. Savant carry -5 ft (environment -3 ft): the high HR factor is the 314 ft right-field line and nothing in the air.",
+  "sources": [
+   "statsapi-weather",
+   "iem-LGA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   59,
+   69,
+   78,
+   83,
+   81,
+   74
+  ],
+  "wind_mph": 8.5,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2009,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged (auxiliary scoreboards replaced by signage before 2022; no dimension change).",
+   "posted": {
+    "lf_line": 318,
+    "lcf": 399,
+    "cf": 408,
+    "rcf": 385,
+    "rf_line": 314
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 318.0,
+     "height_ft": 8.42,
+     "x_ft": -224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.74,
+     "distance_ft": 324.0,
+     "height_ft": 8.42,
+     "x_ft": -209.4,
+     "y_ft": 247.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.27,
+     "distance_ft": 332.1,
+     "height_ft": 8.42,
+     "x_ft": -193.9,
+     "y_ft": 269.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 13.57,
+     "distance_ft": 342.2,
+     "height_ft": 8.42,
+     "x_ft": -178.5,
+     "y_ft": 292.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.59,
+     "distance_ft": 354.2,
+     "height_ft": 8.42,
+     "x_ft": -163.0,
+     "y_ft": 314.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 21.34,
+     "distance_ft": 367.7,
+     "height_ft": 8.42,
+     "x_ft": -147.6,
+     "y_ft": 336.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 24.81,
+     "distance_ft": 382.7,
+     "height_ft": 8.42,
+     "x_ft": -132.1,
+     "y_ft": 359.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 399.0,
+     "height_ft": 8.42,
+     "x_ft": -116.7,
+     "y_ft": 381.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 399",
+     "note": "angle inferred"
+    },
+    {
+     "angle_deg": 32.3,
+     "distance_ft": 397.9,
+     "height_ft": 8.42,
+     "x_ft": -87.5,
+     "y_ft": 388.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.6,
+     "distance_ft": 399.1,
+     "height_ft": 8.42,
+     "x_ft": -58.3,
+     "y_ft": 394.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.84,
+     "distance_ft": 402.4,
+     "height_ft": 8.42,
+     "x_ft": -29.2,
+     "y_ft": 401.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.42,
+     "x_ft": 0.0,
+     "y_ft": 408.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.57,
+     "distance_ft": 399.7,
+     "height_ft": 8.42,
+     "x_ft": 24.9,
+     "y_ft": 399.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.28,
+     "distance_ft": 393.1,
+     "height_ft": 8.42,
+     "x_ft": 49.8,
+     "y_ft": 389.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 56.1,
+     "distance_ft": 388.2,
+     "height_ft": 8.42,
+     "x_ft": 74.7,
+     "y_ft": 380.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 385.0,
+     "height_ft": 8.3,
+     "x_ft": 99.6,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 385",
+     "note": "angle inferred"
+    },
+    {
+     "angle_deg": 63.35,
+     "distance_ft": 370.1,
+     "height_ft": 8.3,
+     "x_ft": 116.5,
+     "y_ft": 351.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.97,
+     "distance_ft": 356.5,
+     "height_ft": 8.3,
+     "x_ft": 133.3,
+     "y_ft": 330.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.85,
+     "distance_ft": 344.4,
+     "height_ft": 8.3,
+     "x_ft": 150.2,
+     "y_ft": 310.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 334.1,
+     "height_ft": 8.1,
+     "x_ft": 167.0,
+     "y_ft": 289.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 78.56,
+     "distance_ft": 327.0,
+     "height_ft": 8.1,
+     "x_ft": 180.8,
+     "y_ft": 272.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.27,
+     "distance_ft": 321.3,
+     "height_ft": 8.1,
+     "x_ft": 194.5,
+     "y_ft": 255.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.09,
+     "distance_ft": 316.9,
+     "height_ft": 8.1,
+     "x_ft": 208.3,
+     "y_ft": 238.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 314.0,
+     "height_ft": 8.1,
+     "x_ft": 222.0,
+     "y_ft": 222.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / short porch"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 314.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "short_porch",
+     "note": "314 ft RF line with a nearly straight wall to RCF, 8 ft.",
+     "angle_from_deg": 60,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2009,
+      null
+     ],
+     "summary": "One configuration. Markers copy the old stadium, but the RF wall is nearly straight and about 5 ft closer on average (up to 9 ft). Seat changes in 2017 (bleacher terraces, party decks) and the manual auxiliary scoreboards in the LF and RF fences replaced by digital ad panels before 2022 did not move the fence. New CF board in 2026.",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Yankee_Stadium",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=NYC21",
+      "https://www.ballparksofbaseball.com/ballparks/yankee-stadium/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 45,
+   "distance_ft": 506.0,
+   "width_ft": 100,
+   "height_ft": [
+    58.0,
+    117.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the centre-field board, 100 x 59 ft since 2026 (101 x 59 from 2009): the game's line score"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 64,
+   "beyond_ft": 40,
+   "on_deck": true,
+   "width_ft": 56,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the bleachers' front fascia (the big board is above the booth's picture; the bleachers' back wall is in its HUD)",
+   "sweet_ft": 20
+  },
+  {
+   "id": "lf-video-board",
+   "kind": "video-board",
+   "angle_deg": 35.74,
+   "distance_ft": 512.7,
+   "width_ft": 59,
+   "height_ft": [
+    58.0,
+    82.0
+   ],
+   "led": true,
+   "content": null,
+   "note": "the left flanking board beside the main board, 59 x 24 ft",
+   "base_ft": 48.0
+  },
+  {
+   "id": "rf-video-board",
+   "kind": "video-board",
+   "angle_deg": 54.26,
+   "distance_ft": 512.7,
+   "width_ft": 59,
+   "height_ft": [
+    58.0,
+    82.0
+   ],
+   "led": true,
+   "content": null,
+   "note": "the right flanking board beside the main board, 59 x 24 ft",
+   "base_ft": 48.0
+  },
+  {
+   "id": "lf-static-11",
+   "kind": "static-billboard",
+   "angle_deg": 23.83,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's left section"
+  },
+  {
+   "id": "lf-static-12",
+   "kind": "static-billboard",
+   "angle_deg": 27.5,
+   "distance_ft": 491.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's left section"
+  },
+  {
+   "id": "lf-static-13",
+   "kind": "static-billboard",
+   "angle_deg": 31.17,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's left section"
+  },
+  {
+   "id": "lf-static-21",
+   "kind": "static-billboard",
+   "angle_deg": 23.83,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's left section"
+  },
+  {
+   "id": "lf-static-22",
+   "kind": "static-billboard",
+   "angle_deg": 27.5,
+   "distance_ft": 491.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's left section"
+  },
+  {
+   "id": "lf-static-23",
+   "kind": "static-billboard",
+   "angle_deg": 31.17,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's left section"
+  },
+  {
+   "id": "rf-static-11",
+   "kind": "static-billboard",
+   "angle_deg": 58.83,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's right section"
+  },
+  {
+   "id": "rf-static-12",
+   "kind": "static-billboard",
+   "angle_deg": 62.5,
+   "distance_ft": 491.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's right section"
+  },
+  {
+   "id": "rf-static-13",
+   "kind": "static-billboard",
+   "angle_deg": 66.17,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    58.0,
+    72.0
+   ],
+   "base_ft": 57.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 1, on the scoreboard structure's right section"
+  },
+  {
+   "id": "rf-static-21",
+   "kind": "static-billboard",
+   "angle_deg": 58.83,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's right section"
+  },
+  {
+   "id": "rf-static-22",
+   "kind": "static-billboard",
+   "angle_deg": 62.5,
+   "distance_ft": 491.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's right section"
+  },
+  {
+   "id": "rf-static-23",
+   "kind": "static-billboard",
+   "angle_deg": 66.17,
+   "distance_ft": 492.7,
+   "width_ft": 28.6,
+   "height_ft": [
+    75.0,
+    89.0
+   ],
+   "base_ft": 74.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard, row 2, on the scoreboard structure's right section"
+  },
+  {
+   "id": "lf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 28.5,
+   "distance_ft": 492.5,
+   "width_ft": 72,
+   "height_ft": [
+    97.0,
+    105.0
+   ],
+   "base_ft": 96,
+   "size_estimated": true,
+   "content": null,
+   "note": "the stadium's name in letters on top of the left section"
+  },
+  {
+   "id": "lf-rooftop-clock",
+   "kind": "rooftop-sign",
+   "angle_deg": 23.2,
+   "distance_ft": 492.5,
+   "width_ft": 12,
+   "height_ft": [
+    97.0,
+    109.0
+   ],
+   "base_ft": 96,
+   "size_estimated": true,
+   "content": null,
+   "note": "the clock at the left section's top left corner"
+  },
+  {
+   "id": "rf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 61.5,
+   "distance_ft": 492.5,
+   "width_ft": 54,
+   "height_ft": [
+    97.0,
+    106.0
+   ],
+   "base_ft": 96,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "lit letters on top of the right section (by 2022)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 25,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads along the left-field wall"
+  },
+  {
+   "id": "wall-led-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 25,
+   "angle_to_deg": 39,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "LED ad panels in the left-centre wall (2022)"
+  },
+  {
+   "id": "wall-led-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 51,
+   "angle_to_deg": 65,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "LED ad panels in the right-centre wall (2022)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 65,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads along the short porch's wall"
+  },
+  {
+   "id": "fascia-signs-lf",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 20.5,
+   "angle_to_deg": 39,
+   "thick_ft": 3,
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "signs on the left-field bleachers' and terrace's fronts"
+  },
+  {
+   "id": "fascia-signs-rf",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 51,
+   "angle_to_deg": 58.5,
+   "thick_ft": 3,
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "signs on the right-centre terrace's and bleachers' fronts"
+  },
+  {
+   "id": "ribbon-200-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-200",
+   "note": "the 200 Level ribbon (614 x 3 ft in all), third-base half: its ends set so the two halves add up to its length"
+  },
+  {
+   "id": "ribbon-200-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 95,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-200",
+   "note": "the 200 Level ribbon (614 x 3 ft in all), first-base half: its ends set so the two halves add up to its length"
+  },
+  {
+   "id": "ribbon-300-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -0.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-300",
+   "note": "the 300 Level ribbon (1,060 x 3 ft in all), third-base half: its ends set so the two halves add up to its length"
+  },
+  {
+   "id": "ribbon-300-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 90.5,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-300",
+   "note": "the 300 Level ribbon (1,060 x 3 ft in all), first-base half: its ends set so the two halves add up to its length"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "elevated-line",
+   "kind": "train",
+   "style": "subway",
+   "angle_from": 60,
+   "angle_to": 96,
+   "beyond": 150,
+   "height": 45,
+   "note": "the elevated subway beyond RF (V11 P1: 60 to 96, seen through the bleachers' cut-out)",
+   "distance": 535.0
+  },
+  {
+   "id": "bronx",
+   "kind": "skyline",
+   "angle_from": 45,
+   "angle_to": 105,
+   "beyond": 280,
+   "depth": 300,
+   "heights": [
+    50,
+    130
+   ],
+   "count": 12,
+   "seed": 4,
+   "palette": [
+    "#8a5a44",
+    "#9a6a50",
+    "#7a4a3a",
+    "#a08a74"
+   ],
+   "distance": 688.0
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Yankee Stadium (2009) as of 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from descriptions and photographs and are estimates unless the checklist says real.",
+  "structure": "#cfc8b6",
+  "seat": "#14305a",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the field level, the main level over it, the terrace over the suites, the grandstand under the roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 52,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#14305a"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 27,
+      "top": 41,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     },
+     {
+      "front": 66,
+      "depth": 36,
+      "bottom": 52,
+      "top": 68,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 9
+     },
+     {
+      "front": 102,
+      "depth": 56,
+      "bottom": 72,
+      "top": 112,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 112,
+     "depth": 50,
+     "color": "#e4e2da",
+     "style": "flat"
+    },
+    "back": {
+     "height": 124,
+     "color": "#59606c"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 52,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#14305a"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 27,
+      "top": 41,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     },
+     {
+      "front": 66,
+      "depth": 36,
+      "bottom": 52,
+      "top": 68,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 9
+     },
+     {
+      "front": 102,
+      "depth": 56,
+      "bottom": 72,
+      "top": 112,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 112,
+     "depth": 50,
+     "color": "#e4e2da",
+     "style": "flat"
+    },
+    "back": {
+     "height": 124,
+     "color": "#59606c"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 4,
+    "note": "third-base line to just past the left-field pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 52,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#14305a"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 27,
+      "top": 41,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     },
+     {
+      "front": 66,
+      "depth": 36,
+      "bottom": 52,
+      "top": 68,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 9
+     },
+     {
+      "front": 102,
+      "depth": 56,
+      "bottom": 72,
+      "top": 112,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 112,
+     "depth": 50,
+     "color": "#e4e2da",
+     "style": "flat"
+    },
+    "back": {
+     "height": 124,
+     "color": "#59606c"
+    }
+   },
+   {
+    "angle_from": 4,
+    "angle_to": 20,
+    "note": "left field: seats behind the wall with the main level above",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 34,
+      "bottom": 9,
+      "top": 22,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 1
+     },
+     {
+      "front": 32,
+      "depth": 44,
+      "bottom": 30,
+      "top": 50,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 56,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 20,
+    "angle_to": 34,
+    "note": "the left-field bleachers (metal benches) set back above the visitors' bullpen",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 58,
+      "bottom": 14,
+      "top": 44,
+      "seat": "#8f99a6",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 50,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 34,
+    "angle_to": 39.5,
+    "note": "the standing terrace in left-centre",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 40,
+      "bottom": 14,
+      "top": 22,
+      "empty": "#8d8f92",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 50.5,
+    "angle_to": 56,
+    "note": "the standing terrace in right-centre",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 40,
+      "bottom": 14,
+      "top": 22,
+      "empty": "#8d8f92",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 56,
+    "angle_to": 67,
+    "note": "the right-field bleachers set back above the home bullpen",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 58,
+      "bottom": 14,
+      "top": 44,
+      "seat": "#8f99a6",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 50,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 67,
+    "angle_to": 72,
+    "note": "the cut-out at the right end of the right-field bleachers: an open concourse the elevated trains are seen through",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 40,
+      "bottom": 9,
+      "top": 10,
+      "empty": "#8d8f92",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 12,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 72,
+    "angle_to": 86,
+    "note": "right field: the short porch seats with the main level above",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 34,
+      "bottom": 9,
+      "top": 22,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 1
+     },
+     {
+      "front": 32,
+      "depth": 44,
+      "bottom": 30,
+      "top": 50,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 56,
+     "color": "#cfc8b6"
+    }
+   },
+   {
+    "angle_from": 86,
+    "angle_to": 150,
+    "note": "the right-field corner and the first-base line",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 52,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#14305a"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 27,
+      "top": 41,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     },
+     {
+      "front": 66,
+      "depth": 36,
+      "bottom": 52,
+      "top": 68,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 9
+     },
+     {
+      "front": 102,
+      "depth": 56,
+      "bottom": 72,
+      "top": 112,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 112,
+     "depth": 50,
+     "color": "#e4e2da",
+     "style": "flat"
+    },
+    "back": {
+     "height": 124,
+     "color": "#59606c"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#0c2340",
+    "top": "none",
+    "note": "navy padding, 8 ft 5 in at the left-field pole falling to about 8 ft in right"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#39883a",
+    "#449645"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#9c5e40",
+   "track": {
+    "width_ft": 16,
+    "color": "#8a4a36"
+   },
+   "note": "Kentucky bluegrass in plain straight stripes; the pattern and the dirt and track colours are estimates."
+  },
+  "lights": [],
+  "eye": null,
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "eye-glass",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 16,
+    "z": 13,
+    "w": 92,
+    "d": 34,
+    "h": 27,
+    "color": "#0b0d11",
+    "note": "the black glass restaurant in dead centre: the batter's eye"
+   },
+   {
+    "id": "eye-piers",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 30,
+    "z": 0,
+    "w": 6,
+    "d": 20,
+    "h": 13,
+    "color": "#3a3f48",
+    "count": 2,
+    "step": 86,
+    "note": "the walls the glass block stands on, either side of the monument court"
+   },
+   {
+    "id": "monument-wall",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 44,
+    "z": 0,
+    "w": 86,
+    "d": 2,
+    "h": 13,
+    "color": "#56606e",
+    "note": "the stone back wall of the monument court"
+   },
+   {
+    "id": "monument-floor",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 4,
+    "z": 0,
+    "w": 86,
+    "d": 40,
+    "h": 0.4,
+    "color": "#8a8f96",
+    "note": "the court's paving"
+   },
+   {
+    "id": "monuments",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 14,
+    "z": 0,
+    "w": 3.2,
+    "d": 2,
+    "h": 5.5,
+    "color": "#6c7786",
+    "count": 5,
+    "step": 9,
+    "note": "the five monuments: small dark slabs"
+   },
+   {
+    "id": "plaques",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 43,
+    "z": 3,
+    "w": 2.2,
+    "d": 0.4,
+    "h": 3,
+    "color": "#9a7340",
+    "count": 6,
+    "step": 12.8,
+    "note": "bronze plaques on the back wall (six stand for the rows)"
+   },
+   {
+    "id": "cf-board-frame",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 103,
+    "z": 0,
+    "w": 104,
+    "d": 5,
+    "h": 121,
+    "color": "#1a2a44",
+    "note": "the structure that carries the main board"
+   },
+   {
+    "id": "board-cap",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 100,
+    "z": 122,
+    "w": 116,
+    "d": 10,
+    "h": 3,
+    "color": "#f4f4f0",
+    "note": "the pale band along the top of the main board's structure"
+   },
+   {
+    "id": "suite-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 160,
+    "z": 35,
+    "w": 170,
+    "d": 4,
+    "h": 13,
+    "color": "#3c4a5e",
+    "finish": "windows",
+    "note": "the suite level between the main level and the terrace, behind the plate"
+   },
+   {
+    "id": "pen-floor-l",
+    "shape": "box",
+    "angle": 27,
+    "beyond": 3,
+    "z": 0,
+    "w": 90,
+    "d": 24,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the visitors' bullpen in left-centre (a strip of grass)"
+   },
+   {
+    "id": "pen-floor-r",
+    "shape": "box",
+    "angle": 64.5,
+    "beyond": 3,
+    "z": 0,
+    "w": 96,
+    "d": 24,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the home bullpen in right-centre"
+   },
+   {
+    "id": "board-wing-l",
+    "shape": "box",
+    "angle": 27.5,
+    "distance": 495.0,
+    "z": 0,
+    "w": 94.7,
+    "d": 6,
+    "h": 96,
+    "color": "#1a2a44",
+    "note": "the scoreboard structure's left section behind the bleachers (static billboards in two rows, letters on top)"
+   },
+   {
+    "id": "board-wing-r",
+    "shape": "box",
+    "angle": 62.5,
+    "distance": 495.0,
+    "z": 0,
+    "w": 94.7,
+    "d": 6,
+    "h": 96,
+    "color": "#1a2a44",
+    "note": "the scoreboard structure's right section behind the bleachers (static billboards in two rows, letters on top)"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "The scoreboard structure: the 100 x 59 ft board, the two 59 x 24 ft side boards, the static billboards and the letters on top",
+     "x": 0,
+     "y": 380,
+     "z": 60,
+     "yaw": 0,
+     "pitch": 0.02,
+     "distance": 380
+    },
+    {
+     "id": "frieze",
+     "title": "The four levels behind the plate, the frieze and the light row on its rim",
+     "x": 0,
+     "y": 60,
+     "z": 90,
+     "yaw": 3.14159,
+     "pitch": -0.12,
+     "distance": 260
+    },
+    {
+     "id": "rim_lf",
+     "title": "The frieze and the light row running out past the left-field pole",
+     "x": -150,
+     "y": 150,
+     "z": 100,
+     "yaw": 1.2,
+     "pitch": -0.08,
+     "distance": 230
+    },
+    {
+     "id": "porch",
+     "title": "The short porch in right, the cut-out at the bleachers' end and the elevated line beyond",
+     "x": 150,
+     "y": 330,
+     "z": 40,
+     "yaw": -0.75,
+     "pitch": 0.04,
+     "distance": 300
+    },
+    {
+     "id": "monuments",
+     "title": "The monument court, the black glass above it and the bullpens",
+     "x": 0,
+     "y": 420,
+     "z": 12,
+     "yaw": 0,
+     "pitch": 0.3,
+     "distance": 170
+    },
+    {
+     "id": "left_pen",
+     "title": "The left-field bleachers over the visitors' bullpen, the wall's pads and LED panels",
+     "x": -122,
+     "y": 376,
+     "z": 15,
+     "yaw": 0.31,
+     "pitch": 0.14,
+     "distance": 190
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 318 / 399 / 408 / 385 / 314, the same since 2009 (wiki, bob; one configuration)",
+     "Wall 8 ft 5 in in left falling to about 8 ft at the right-field pole (wiki-nyy, mlb-nyy-guide)",
+     "Backstop 52 ft 4 in (mlb-nyy-guide); foul ground 19,700 sq ft (clem-stats)",
+     "Bullpens behind the fence either side of the monument court: home in right-centre, visitors in left-centre (rys-nyy)",
+     "Home dugout on the first-base side",
+     "Four levels from pole to pole: field, main, the terrace over the suites, the grandstand under the roof (ballparksofbaseball)",
+     "No light towers: one row of LED fixtures (692 since 2016) on top of the frieze, from the left-field pole round behind the plate to the right-field pole (MLB.com, PLSN, Charlie's Ballparks)",
+     "The white frieze along the front of the grandstand roof, pole to pole: an arcade of round-topped openings (wiki; AISC: the ring is 1,465 ft)",
+     "The main board 100 W x 59 H ft since 2026, 101 x 59 from 2009; two flanking boards 59 W x 24 H ft beside it (Daktronics 2026-04-09)",
+     "The 200 Level ribbon 614 ft and the 300 Level ribbon 1,060 ft, 3 ft high (Daktronics)",
+     "LED ad panels in the outfield wall since 2022, where the two manual boards were (wiki)",
+     "Static billboards in two rows on the scoreboard structure left and right of the boards; letters on its top and a clock at its top left corner (Commons photos 2010, 2022)",
+     "The monument court behind the centre-field fence under the black glass restaurant (the batter's eye); five monuments",
+     "The elevated train beyond right field, seen through a cut-out at the right end of the right-field bleachers (wiki)",
+     "Bleachers are metal benches; the rest of the bowl has navy seats"
+    ],
+    "estimated": [
+     "Every angle: where the four levels end past each pole (4 and 86), the bleachers, the terraces, the glass block, the cut-out (67 to 72)",
+     "Deck depths and heights: field 0 to 52 ft back, main 42 to 92, terrace 66 to 102, grandstand 102 to 158; roof rim at 128 ft (no published figures)",
+     "The light row's ends: where the drawn roof ends, 4 degrees in left and 86 in right (the photos put them just past the poles)",
+     "The frieze drawn as an arcade with one arch every 10 ft (about 150 round the ring, near the real count), six pieces an arch, 12 ft deep, the rim in 5 degree pieces; the light row in 10 degree pieces",
+     "The board structure: how far behind the wall the board stands (98 ft), its height (58 to 117 ft); the side boards on the board's plane in its lower half",
+     "The static billboards (three by two on each side, about 28 x 14 ft), the letters and the clock: sizes from photos, none published",
+     "The ribbons' ends, set so each ribbon's two halves add up to its published length; the 200 Level's on the main level's fascia, the 300 Level's on the terrace's",
+     "The wall's pads (about 44 ft) and LED panels (about 30 ft), 1.5 to 7 ft up; the bleacher and terrace front signs (about 40 ft)",
+     "Orientation ENE (Clem's compass point), drawn as 67.5 degrees",
+     "Seat navy, limestone structure, grey benches, the navy backstop padding, the mowing pattern, the dirt and track colours: from photos and descriptions",
+     "Foul poles 40 ft (no published height)"
+    ],
+    "missing": [
+     "The light row does not chase or pulse for home runs (no light show in the cue hook yet: a setup-chat item)",
+     "The team flags along the roof: no shape for a row of flags along a rim (a setup-chat item)",
+     "The retired numbers and names in the monument court and on the plaques: no wording (D80)",
+     "The manual boards built into the left-centre and right-centre fences from 2009 to 2021: the wall shows the 2022 LED panels in every season (slots carry pictures by season, not shapes by season)",
+     "The billboards' art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6, settle pass 21)",
+     "A backstop sign: none found on the real park, so no slot"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The frieze (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Yankee-stadium-frieze.jpg"
+    },
+    {
+     "what": "The short porch in right (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_upper_deck_2010.jpg"
+    },
+    {
+     "what": "The main board and the two side boards (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:YankeeStadium-9-21-22-7.jpg"
+    },
+    {
+     "what": "The light row on the frieze, by night (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:YankeeStadium-9-21-22-7.jpg"
+    },
+    {
+     "what": "The light row and the frieze from the field (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_Opening_Day_Fly_Over.jpg"
+    },
+    {
+     "what": "Billboards: the scoreboard structure's static boards, letters and clock (2010)",
+     "url": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_upper_deck_2010.jpg"
+    },
+    {
+     "what": "Billboards: the outfield wall's LED panels, the bleacher signs and the lit letters (2022)",
+     "url": "https://commons.wikimedia.org/wiki/File:YankeeStadium-9-21-22-7.jpg"
+    },
+    {
+     "what": "Billboards: the ribbons on the 200 and 300 Level fascias",
+     "url": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_Opening_Day_Fly_Over.jpg"
+    },
+    {
+     "what": "The elevated train beyond right field (should)",
+     "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons NYY 2009 on, names_by_year (one name), one configuration 2009 on, nothing clipped to 2015; Quick Play 2015, 2021 and 2026 and a 2015 Franchise game play Yankee Stadium (2009-)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances two sources each; heights by span sourced; no section 3 difference; poles 40 ft flagged (none published); foul ground and backstop sourced; pens sourced; elevation 30 ft; orientation ENE (Clem's compass point, flagged); air fitted (HR target 113.3, measured 115.1); SOURCES.md row"
+    },
+    "C": {
+     "state": "done",
+     "why": "frieze, short porch and main board drawn (musts); decks, seats, wall, surface, dugout, backstop padding; lights one row on the frieze pole to pole; the frieze a white arcade; board 100 x 59 with side boards 59 x 24; billboard slots blank where the real ones are; what is not drawn is under missing; blank slots a light grey panel, LED faces lit dim by night"
+    },
+    "D": {
+     "state": "done",
+     "why": "the frieze and the light row land as the boxes drawn; TBD_FULL hr-audit clean at every degree; HR index 115.1 (target 113.3, band 8), unchanged by the chat (the wall and air are as they were)"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the bottom of the 7th; the board-picture frame after Kauffman; the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, hr-audit, hr-landing-only; boards, boardpicture, boardlayout, signage, slots, depth, parks, features, look, review, cost, the season test; then the gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 203 calls, 17,314 triangles from the booth (budget 240 / 18,000; before the pilot 209 / 15,520)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row, DECISIONS (D214), STATE, LOG, plan/V11_BUILD_LOG_P1.md; approved by Billy 2026-10-25 with two fixes, merged"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yankee_Stadium",
+   "http://www.andrewclem.com/Baseball/YankeeStadium_II.html",
+   "https://www.ballparksofbaseball.com/ballparks/yankee-stadium/",
+   "https://www.baseballpilgrimages.com/american/newyork.html",
+   "https://www.rateyourseats.com/yankee-stadium/seating/bleachers",
+   "https://en.wikipedia.org/wiki/Monument_Park_(Yankee_Stadium)",
+   "https://facilitiesmanagementadvisor.com/design-and-construction/yankee-stadium-a-star-player-in-the-2024-world-series/",
+   "https://www.intheballparks.com/american/yankee",
+   "https://sabr.org/bioproj/park/yankee-stadium-new-york/",
+   "https://investor.daktronics.com/news-releases/news-release-details/daktronics-and-new-york-yankees-team-display-upgrades-brighter",
+   "https://www.mlb.com/news/yankees-gigatera-and-planled-partner-to-install-led-lighting-at-yankee-stadium/c-133764470",
+   "https://plsn.com/?p=272132",
+   "https://charliesballparks.com/st/NY-Bronx-Yankee2009.htm",
+   "https://www.aisc.org/globalassets/modern-steel/archives/2009/08/2009v08_ruths_digs.pdf",
+   "https://www.sportsvideo.org/?p=86246"
+  ],
+  "shapes": [
+   {
+    "id": "frieze-3b",
+    "kind": "frieze",
+    "angle_from": -135,
+    "angle_to": 4,
+    "drop": 12,
+    "bay_ft": 10,
+    "color": "#f6f6f1",
+    "note": "the white arcade (round-topped openings, filled spandrels) along the grandstand roof's front edge, third-base side",
+    "step_deg": 5,
+    "arch_pieces": 6,
+    "fill": true,
+    "member_ft": 1.2
+   },
+   {
+    "id": "frieze-1b",
+    "kind": "frieze",
+    "angle_from": 86,
+    "angle_to": 225,
+    "drop": 12,
+    "bay_ft": 10,
+    "color": "#f6f6f1",
+    "note": "the frieze, first-base side",
+    "step_deg": 5,
+    "arch_pieces": 6,
+    "fill": true,
+    "member_ft": 1.2
+   },
+   {
+    "id": "rim-lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": 4,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "note": "the LED fixtures on top of the frieze (692 since 2016), third-base side to just past the LF pole",
+    "step_deg": 10.0,
+    "lamps": "housing"
+   },
+   {
+    "id": "rim-lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 86,
+    "angle_to": 225,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "note": "the row on the first-base side to just past the RF pole",
+    "step_deg": 10.0,
+    "lamps": "housing"
+   }
+  ],
+  "backstop": {
+   "padding": "#0c2340",
+   "height": 6
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob"
+ ],
+ "number_sources": [
+  {
+   "key": "wiki-nyy",
+   "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+  },
+  {
+   "key": "mlb-nyy-guide",
+   "url": "https://www.mlb.com/news/featured/yankee-stadium-guide-capacity-seating-chart-parking-and-more"
+  },
+  {
+   "key": "rys-nyy",
+   "url": "https://www.rateyourseats.com/yankee-stadium/seating/bleachers"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Distances match exactly across sources; wall heights 8 ft 5 in LF to 8 ft RF.",
+ "home_seasons": [
+  {
+   "club": "NYY",
+   "name": "New York Yankees",
+   "from": 2009,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Yankee Stadium",
+   "from": 2009,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+  }
+ ]
+}

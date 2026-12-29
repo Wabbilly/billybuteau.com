@@ -1,0 +1,2884 @@
+{
+ "schema_version": 1,
+ "id": "angel_stadium",
+ "name": "Angel Stadium",
+ "generic_name": "Anaheim 1966-",
+ "team": "LAA",
+ "city": "Anaheim, CA",
+ "opened": 1966,
+ "years_active": [
+  1966,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Tifway 419 Bermuda; Wikipedia).",
+ "altitude_ft": 151,
+ "orientation": {
+  "bearing_deg": 43.6,
+  "estimated": false,
+  "note": "MLB Stats API venue 1: azimuth 43.61 (home plate to centre field, NE); OpenStreetMap's field (home plate's circle to the mound, the pitch relation 11995643) reads 43.7; Clem's table says NE."
+ },
+ "backstop_ft": 60.5,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-laa",
+  "alt": "Seamheads 60 every season; Clem's table 56 from 1999 (his text: about 60 until below-ground seats were added between the dugouts in 1997-98)"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 21500,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 60.5,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 60.5,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 38.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 35.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 60.5,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 38.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 35.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.508,
+   "area_check_sqft": 21500
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Clem 21.5 thousand sq ft (his table, 1966 on); Seamheads 21.5 every season"
+ },
+ "bullpens": {
+  "location": "home: behind the visitors' pen, raised, in front of the left-field pavilion; visitors: against the left-field wall at field level",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 5,
+   "angle_to_deg": 22.4,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "behind the visitors' pen, raised, in front of the left-field pavilion"
+  },
+  "visitor": {
+   "side": "LF",
+   "angle_from_deg": 5,
+   "angle_to_deg": 22.4,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "against the left-field wall at field level"
+  },
+  "spans": [
+   [
+    5,
+    22.4
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "fts-laa",
+  "note": "the visitors' pen nearest the field, the Angels' behind it nearest the seats (From This Seat; the Angels use the pen furthest from the field); both in front of the left-field pavilion (sections 257-260); the span, the bullpen gate to the 390 corner, read off Clem's diagram"
+ },
+ "air": {
+  "temp_f": 75.5,
+  "humidity_pct": 62.1,
+  "roof_closed_share": 0.0,
+  "carry": 1.007,
+  "carry_fit": {
+   "target_hr": 103.2,
+   "real_hr": 104.6,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 487,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 487,
+   "speed_mph": 7.8,
+   "out_mph": 5.49,
+   "out_share": 0.698,
+   "in_share": 0.0,
+   "most_common": "Out To CF"
+  },
+  "note": "Open air, warm and dry-season evenings; the box-score wind blows out to centre in 70 % of games. Savant carry about average.",
+  "sources": [
+   "statsapi-weather",
+   "iem-SNA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   68,
+   70,
+   74,
+   79,
+   81,
+   79
+  ],
+  "wind_mph": 6,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1966,
+    1972
+   ],
+   "status": "posted_only",
+   "note": "The original three-deck bowl, open beyond the outfield fence, the Big A scoreboard standing behind the left-field fence. Symmetric: 333 down the lines, 375 in the alleys, 406 to centre (Seamheads; Clem's table 333 / 375 / 406 / 375 / 333); the fence 10 ft, the corners 5 ft (Clem). Backstop 55 (Seamheads) or about 60 (Clem's reading of the photos).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 375,
+    "cf": 406,
+    "rcf": 375,
+    "rf_line": 333
+   },
+   "wall_heights": "10 ft, the corners 5 ft (Clem; Seamheads 10)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+    "http://www.andrewclem.com/Baseball/AngelStadium.html",
+    "https://en.wikipedia.org/wiki/Angel_Stadium"
+   ]
+  },
+  {
+   "seasons": [
+    1973,
+    1973
+   ],
+   "status": "posted_only",
+   "note": "One season with the fence lowered to 8 ft and the alleys posted 369, centre 402 (Seamheads only; Clem gives no change before 1980).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 369,
+    "cf": 402,
+    "rcf": 369,
+    "rf_line": 333
+   },
+   "wall_heights": "8 ft (Seamheads)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims"
+   ]
+  },
+  {
+   "seasons": [
+    1974,
+    1979
+   ],
+   "status": "posted_only",
+   "note": "Seamheads: 333 / 374 (alleys) / 386 (left- and right-centre) / 404 / 386 / 374 / 333, 8 ft. The Big A scoreboard moved from behind the left-field fence to the parking lot in 1979 (Wikipedia).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 386,
+    "cf": 404,
+    "rcf": 386,
+    "rf_line": 333,
+    "lf_alley": 374,
+    "rf_alley": 374
+   },
+   "wall_heights": "8 ft (Seamheads)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+    "https://en.wikipedia.org/wiki/Angel_Stadium",
+    "https://en.wikipedia.org/wiki/Big_A_Sign"
+   ]
+  },
+  {
+   "seasons": [
+    1980,
+    1988
+   ],
+   "status": "posted_only",
+   "note": "The 1979-80 expansion for the Rams: the decks extended round the outfield, the field enclosed (Clem: 333 / 370 / 404 / 370 / 333; Seamheads keeps 374 / 386 / 404 / 386 / 374). 8 ft, 10 ft in front of the bullpens (Clem).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 386,
+    "cf": 404,
+    "rcf": 386,
+    "rf_line": 333,
+    "lf_alley": 374,
+    "rf_alley": 374
+   },
+   "wall_heights": "8 ft, 10 in front of the bullpens (Clem; Seamheads 8, RF 10 from 1981)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+    "http://www.andrewclem.com/Baseball/AngelStadium.html",
+    "https://en.wikipedia.org/wiki/Angel_Stadium"
+   ]
+  },
+  {
+   "seasons": [
+    1989,
+    1997
+   ],
+   "status": "posted_only",
+   "note": "The enclosed football-era stadium; right-centre pulled in to 372 and the right alley 364 (Seamheads). The 1994 earthquake brought down the left-field board onto the upper deck; it was rebuilt at the back of the deck and that part of the roof removed (Clem). The outfield seats were torn down during 1997 (Clem).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 386,
+    "cf": 404,
+    "rcf": 372,
+    "rf_line": 333,
+    "lf_alley": 370,
+    "rf_alley": 364
+   },
+   "wall_heights": "8 ft, RF 10 (Seamheads)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+    "http://www.andrewclem.com/Baseball/AngelStadium.html"
+   ]
+  },
+  {
+   "seasons": [
+    1998,
+    1998
+   ],
+   "status": "posted_only",
+   "note": "The rebuilt park's first season (Edison International Field): the outfield pavilions, the rock pile, the stacked bullpens and the 18 ft right-field wall; deeper in centre and left-centre than from 1999: Seamheads 396 and 408, Clem 387 and 408 ('the fence from centre field to left centre was brought in by about eight feet' for 1999, Clem).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 396,
+    "cf": 408,
+    "rcf": 375,
+    "rf_line": 330,
+    "lf_alley": 376,
+    "rf_alley": 375
+   },
+   "wall_heights": "8 ft, the right-field wall 18 ft, the corners 5 (Seamheads, Clem)",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+    "http://www.andrewclem.com/Baseball/AngelStadium.html",
+    "https://en.wikipedia.org/wiki/Angel_Stadium"
+   ]
+  },
+  {
+   "seasons": [
+    1999,
+    2017
+   ],
+   "status": "researched",
+   "note": "The field since the 1999 move-in (the 1997-98 rebuilding, the centre and left-centre fence brought in about 8 ft for 1999; Clem, Seamheads). From the low corner by the left-field pole the wall bends out sharply, runs past the stacked bullpens to the 390 corner, straight to the deep corner just right of centre (about 403), then the high wall angles in from there to the right-field gate (365 to 370), the low corner to the pole. The wall is 5 ft in both corners (Clem: 'have always been 5 feet tall'), 8 ft from the left-field bullpen gate to the deep corner and 18 ft from there to the right-field gate (MLB.com 2018: the top of the high right-field wall was the home-run line; Wikipedia: 19). The signs were repainted to true distances in 2014 (330 / 387 / 400 / 330 to 347 / 390 / 396 / 350) without moving the wall (MLB.com 2014). Every angle traced off Clem's 2014 diagram (1.66 ft a pixel, read along rays from the plate every half degree, scaled to Savant's fence model: poles 330, centre 398.3, deepest 402.5, fair area 110,240 sq ft; the trace gives 110,214).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 390,
+    "cf": 396,
+    "rcf": 370,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF (2014 sign)",
+      "distance_ft": 347
+     },
+     {
+      "label": "RCF short",
+      "distance_ft": 365
+     },
+     {
+      "label": "RF (2014 sign)",
+      "distance_ft": 350
+     },
+     {
+      "label": "LCF to 2013",
+      "distance_ft": 387
+     },
+     {
+      "label": "CF to 2013",
+      "distance_ft": 400
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 5.0,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 0.5,
+     "distance_ft": 336.9,
+     "height_ft": 5.0,
+     "x_ft": -236.1,
+     "y_ft": 240.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 1.0,
+     "distance_ft": 342.1,
+     "height_ft": 5.0,
+     "x_ft": -237.6,
+     "y_ft": 246.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 1.8,
+     "distance_ft": 347.0,
+     "height_ft": 5.0,
+     "x_ft": -237.5,
+     "y_ft": 253.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF (347)",
+     "note": "the 347 sign, 15 to 20 ft from the pole (MLB.com 2014)"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 351.0,
+     "height_ft": 5.0,
+     "x_ft": -237.1,
+     "y_ft": 258.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 3.5,
+     "distance_ft": 354.9,
+     "height_ft": 5.0,
+     "x_ft": -235.2,
+     "y_ft": 265.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 358.7,
+     "height_ft": 8.0,
+     "x_ft": -230.6,
+     "y_ft": 274.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF bullpen gate",
+     "note": "the 5 ft corner ends where the bullpens begin (Clem's diagram; the ground rules' gate)"
+    },
+    {
+     "angle_deg": 6.5,
+     "distance_ft": 361.5,
+     "height_ft": 8.0,
+     "x_ft": -225.0,
+     "y_ft": 282.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 364.3,
+     "height_ft": 8.0,
+     "x_ft": -219.2,
+     "y_ft": 290.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 366.1,
+     "height_ft": 8.0,
+     "x_ft": -210.0,
+     "y_ft": 299.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 368.9,
+     "height_ft": 8.0,
+     "x_ft": -200.9,
+     "y_ft": 309.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 14.0,
+     "distance_ft": 371.6,
+     "height_ft": 8.0,
+     "x_ft": -191.4,
+     "y_ft": 318.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 16.0,
+     "distance_ft": 375.2,
+     "height_ft": 8.0,
+     "x_ft": -181.9,
+     "y_ft": 328.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 379.2,
+     "height_ft": 8.0,
+     "x_ft": -172.2,
+     "y_ft": 337.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 383.8,
+     "height_ft": 8.0,
+     "x_ft": -162.2,
+     "y_ft": 347.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.4,
+     "distance_ft": 389.0,
+     "height_ft": 8.0,
+     "x_ft": -149.5,
+     "y_ft": 359.1,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF corner (390)",
+     "note": "the corner left of the rocks: the 390 sign (2019 on; 387 before, Seamheads); the Stats API's leftCenter 389"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 385.9,
+     "height_ft": 8.0,
+     "x_ft": -132.0,
+     "y_ft": 362.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 384.7,
+     "height_ft": 8.0,
+     "x_ft": -112.5,
+     "y_ft": 367.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 384.5,
+     "height_ft": 8.0,
+     "x_ft": -93.0,
+     "y_ft": 373.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 34.0,
+     "distance_ft": 385.6,
+     "height_ft": 8.0,
+     "x_ft": -73.6,
+     "y_ft": 378.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 37.0,
+     "distance_ft": 387.9,
+     "height_ft": 8.0,
+     "x_ft": -54.0,
+     "y_ft": 384.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 39.5,
+     "distance_ft": 390.8,
+     "height_ft": 8.0,
+     "x_ft": -37.5,
+     "y_ft": 389.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 393.0,
+     "height_ft": 8.0,
+     "x_ft": -24.0,
+     "y_ft": 392.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 43.8,
+     "distance_ft": 396.0,
+     "height_ft": 8.0,
+     "x_ft": -8.3,
+     "y_ft": 395.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF (396)",
+     "note": "the 396 sign (2014 on; 400 before): its true distance (MLB.com 2014, the Stats API)"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 398.9,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 398.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 47.4,
+     "distance_ft": 403.0,
+     "height_ft": 8.0,
+     "x_ft": 16.9,
+     "y_ft": 402.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF deep corner",
+     "note": "the deepest point, where the wall turns (Clem's diagram; Savant's deepest 402.5)"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 396.2,
+     "height_ft": 8.0,
+     "x_ft": 31.1,
+     "y_ft": 395.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 51.5,
+     "distance_ft": 391.0,
+     "height_ft": 18.0,
+     "x_ft": 44.3,
+     "y_ft": 388.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "high wall begins",
+     "note": "where the wall changes angle in centre and the high wall starts (Clem's diagram; MLB.com 2018: the line runs from the right-field gate to this point)"
+    },
+    {
+     "angle_deg": 54.0,
+     "distance_ft": 384.4,
+     "height_ft": 18.0,
+     "x_ft": 60.1,
+     "y_ft": 379.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 57.0,
+     "distance_ft": 378.0,
+     "height_ft": 18.0,
+     "x_ft": 78.6,
+     "y_ft": 369.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 59.5,
+     "distance_ft": 374.0,
+     "height_ft": 18.0,
+     "x_ft": 93.6,
+     "y_ft": 362.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 61.8,
+     "distance_ft": 370.0,
+     "height_ft": 18.0,
+     "x_ft": 106.9,
+     "y_ft": 354.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF (370)",
+     "note": "the 370 sign (Wikipedia, MLB.com 2014)"
+    },
+    {
+     "angle_deg": 64.0,
+     "distance_ft": 367.1,
+     "height_ft": 18.0,
+     "x_ft": 119.5,
+     "y_ft": 347.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 365.0,
+     "height_ft": 18.0,
+     "x_ft": 130.8,
+     "y_ft": 340.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF short (365)",
+     "note": "the shallow right-centre 365 (Wikipedia, the Stats API's rightCenter)"
+    },
+    {
+     "angle_deg": 68.5,
+     "distance_ft": 363.8,
+     "height_ft": 18.0,
+     "x_ft": 145.1,
+     "y_ft": 333.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 71.0,
+     "distance_ft": 362.4,
+     "height_ft": 18.0,
+     "x_ft": 158.9,
+     "y_ft": 325.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 74.0,
+     "distance_ft": 361.5,
+     "height_ft": 18.0,
+     "x_ft": 175.3,
+     "y_ft": 316.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.0,
+     "distance_ft": 362.6,
+     "height_ft": 18.0,
+     "x_ft": 192.1,
+     "y_ft": 307.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.5,
+     "height_ft": 5.0,
+     "x_ft": 208.5,
+     "y_ft": 297.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF gate",
+     "note": "the right-field gate: the high wall ends, the 5 ft corner wall to the pole (MLB.com 2018, Clem's diagram)"
+    },
+    {
+     "angle_deg": 82.0,
+     "distance_ft": 364.0,
+     "height_ft": 5.0,
+     "x_ft": 219.1,
+     "y_ft": 290.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 84.0,
+     "distance_ft": 362.3,
+     "height_ft": 5.0,
+     "x_ft": 228.0,
+     "y_ft": 281.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 359.4,
+     "height_ft": 5.0,
+     "x_ft": 233.4,
+     "y_ft": 273.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 86.5,
+     "distance_ft": 356.5,
+     "height_ft": 5.0,
+     "x_ft": 236.2,
+     "y_ft": 267.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 87.3,
+     "distance_ft": 353.8,
+     "height_ft": 5.0,
+     "x_ft": 238.1,
+     "y_ft": 261.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 350.0,
+     "height_ft": 5.0,
+     "x_ft": 238.7,
+     "y_ft": 256.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF (350)",
+     "note": "the 350 sign, 15 to 20 ft from the pole (MLB.com 2014; the Stats API 348)"
+    },
+    {
+     "angle_deg": 88.8,
+     "distance_ft": 345.5,
+     "height_ft": 5.0,
+     "x_ft": 239.1,
+     "y_ft": 249.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 89.4,
+     "distance_ft": 339.3,
+     "height_ft": 5.0,
+     "x_ft": 237.4,
+     "y_ft": 242.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 5.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "The 18 ft right-field wall from the deep corner to the right-field gate, the out-of-town board in it; its top was the home-run line until 2017.",
+     "angle_from_deg": 51.5,
+     "angle_to_deg": 80
+    },
+    {
+     "type": "rocks",
+     "note": "The rock pile ('California Spectacular') behind the left-centre wall: artificial rocks, a waterfall, geysers and trees; out of play.",
+     "angle_from_deg": 22.4,
+     "angle_to_deg": 43
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1999,
+      2017
+     ],
+     "summary": "The field since 1999: the low corners, the wall past the stacked bullpens to the 390 corner, straight to the deep corner right of centre, the 18 ft right-field wall (its top the home-run line) to the right-field gate. The signs repainted to true distances in 2014 (330 / 387 / 400 / 330 to 347 / 390 / 396 / 350) without moving the wall (MLB.com 2014). The game plays it for 2015 to 2017: every angle traced off Clem's 2014 diagram and scaled to Savant's fence model.",
+     "file_match": "matches (V11 P26: the file had five points from 2015 and the 18 ft wall to the pole; now the traced wall from 1999 with the low corners)",
+     "sources": [
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+      "http://www.andrewclem.com/Baseball/AngelStadium.html",
+      "http://www.andrewclem.com/Baseball/Diag/AnaheimStadium.gif",
+      "https://en.wikipedia.org/wiki/Angel_Stadium",
+      "https://mlb.com/news/angel-stadiums-wall-markers-get-true-distance-updates/c-70561164",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2016&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2018,
+    null
+   ],
+   "status": "researched",
+   "note": "2018 on: an 8 ft fence built about a foot in front of the 18 ft right-field wall and its new out-of-town board, so the home-run line there is a yellow line at 8 ft from the right-field side of the outfield gate to where the wall changes angle in centre (MLB.com, Ballpark Digest 2018; Clem); the high wall stands behind it (a ball over the fence that strikes it is a home run, the 2022 ground rules #5 and #7). The field is unchanged (Seamheads, Savant's fence model 2016 to 2025: the same distances; Savant's right-gap height 16.8 to 2017, 6.8 from 2018). Every angle as 1999-2017.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 390,
+    "cf": 396,
+    "rcf": 370,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF",
+      "distance_ft": 347
+     },
+     {
+      "label": "RCF short",
+      "distance_ft": 365
+     },
+     {
+      "label": "RF",
+      "distance_ft": 350
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 5.0,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 0.5,
+     "distance_ft": 336.9,
+     "height_ft": 5.0,
+     "x_ft": -236.1,
+     "y_ft": 240.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 1.0,
+     "distance_ft": 342.1,
+     "height_ft": 5.0,
+     "x_ft": -237.6,
+     "y_ft": 246.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 1.8,
+     "distance_ft": 347.0,
+     "height_ft": 5.0,
+     "x_ft": -237.5,
+     "y_ft": 253.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF (347)",
+     "note": "the 347 sign, 15 to 20 ft from the pole (MLB.com 2014)"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 351.0,
+     "height_ft": 5.0,
+     "x_ft": -237.1,
+     "y_ft": 258.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 3.5,
+     "distance_ft": 354.9,
+     "height_ft": 5.0,
+     "x_ft": -235.2,
+     "y_ft": 265.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 358.7,
+     "height_ft": 8.0,
+     "x_ft": -230.6,
+     "y_ft": 274.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF bullpen gate",
+     "note": "the 5 ft corner ends where the bullpens begin (Clem's diagram; the ground rules' gate)"
+    },
+    {
+     "angle_deg": 6.5,
+     "distance_ft": 361.5,
+     "height_ft": 8.0,
+     "x_ft": -225.0,
+     "y_ft": 282.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 364.3,
+     "height_ft": 8.0,
+     "x_ft": -219.2,
+     "y_ft": 290.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 366.1,
+     "height_ft": 8.0,
+     "x_ft": -210.0,
+     "y_ft": 299.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 368.9,
+     "height_ft": 8.0,
+     "x_ft": -200.9,
+     "y_ft": 309.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 14.0,
+     "distance_ft": 371.6,
+     "height_ft": 8.0,
+     "x_ft": -191.4,
+     "y_ft": 318.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 16.0,
+     "distance_ft": 375.2,
+     "height_ft": 8.0,
+     "x_ft": -181.9,
+     "y_ft": 328.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 379.2,
+     "height_ft": 8.0,
+     "x_ft": -172.2,
+     "y_ft": 337.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 383.8,
+     "height_ft": 8.0,
+     "x_ft": -162.2,
+     "y_ft": 347.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.4,
+     "distance_ft": 389.0,
+     "height_ft": 8.0,
+     "x_ft": -149.5,
+     "y_ft": 359.1,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF corner (390)",
+     "note": "the corner left of the rocks: the 390 sign (2019 on; 387 before, Seamheads); the Stats API's leftCenter 389"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 385.9,
+     "height_ft": 8.0,
+     "x_ft": -132.0,
+     "y_ft": 362.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 384.7,
+     "height_ft": 8.0,
+     "x_ft": -112.5,
+     "y_ft": 367.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 384.5,
+     "height_ft": 8.0,
+     "x_ft": -93.0,
+     "y_ft": 373.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 34.0,
+     "distance_ft": 385.6,
+     "height_ft": 8.0,
+     "x_ft": -73.6,
+     "y_ft": 378.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 37.0,
+     "distance_ft": 387.9,
+     "height_ft": 8.0,
+     "x_ft": -54.0,
+     "y_ft": 384.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 39.5,
+     "distance_ft": 390.8,
+     "height_ft": 8.0,
+     "x_ft": -37.5,
+     "y_ft": 389.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 393.0,
+     "height_ft": 8.0,
+     "x_ft": -24.0,
+     "y_ft": 392.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 43.8,
+     "distance_ft": 396.0,
+     "height_ft": 8.0,
+     "x_ft": -8.3,
+     "y_ft": 395.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF (396)",
+     "note": "the 396 sign (2014 on; 400 before): its true distance (MLB.com 2014, the Stats API)"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 398.9,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 398.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 47.4,
+     "distance_ft": 403.0,
+     "height_ft": 8.0,
+     "x_ft": 16.9,
+     "y_ft": 402.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF deep corner",
+     "note": "the deepest point, where the wall turns (Clem's diagram; Savant's deepest 402.5)"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 396.2,
+     "height_ft": 8.0,
+     "x_ft": 31.1,
+     "y_ft": 395.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 51.5,
+     "distance_ft": 391.0,
+     "height_ft": 8.0,
+     "x_ft": 44.3,
+     "y_ft": 388.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "high wall begins",
+     "note": "where the wall changes angle in centre and the high wall starts (Clem's diagram; MLB.com 2018: the line runs from the right-field gate to this point)"
+    },
+    {
+     "angle_deg": 54.0,
+     "distance_ft": 384.4,
+     "height_ft": 8.0,
+     "x_ft": 60.1,
+     "y_ft": 379.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 57.0,
+     "distance_ft": 378.0,
+     "height_ft": 8.0,
+     "x_ft": 78.6,
+     "y_ft": 369.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 59.5,
+     "distance_ft": 374.0,
+     "height_ft": 8.0,
+     "x_ft": 93.6,
+     "y_ft": 362.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 61.8,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": 106.9,
+     "y_ft": 354.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF (370)",
+     "note": "the 370 sign (Wikipedia, MLB.com 2014)"
+    },
+    {
+     "angle_deg": 64.0,
+     "distance_ft": 367.1,
+     "height_ft": 8.0,
+     "x_ft": 119.5,
+     "y_ft": 347.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 365.0,
+     "height_ft": 8.0,
+     "x_ft": 130.8,
+     "y_ft": 340.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF short (365)",
+     "note": "the shallow right-centre 365 (Wikipedia, the Stats API's rightCenter)"
+    },
+    {
+     "angle_deg": 68.5,
+     "distance_ft": 363.8,
+     "height_ft": 8.0,
+     "x_ft": 145.1,
+     "y_ft": 333.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 71.0,
+     "distance_ft": 362.4,
+     "height_ft": 8.0,
+     "x_ft": 158.9,
+     "y_ft": 325.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 74.0,
+     "distance_ft": 361.5,
+     "height_ft": 8.0,
+     "x_ft": 175.3,
+     "y_ft": 316.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.0,
+     "distance_ft": 362.6,
+     "height_ft": 8.0,
+     "x_ft": 192.1,
+     "y_ft": 307.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.5,
+     "height_ft": 5.0,
+     "x_ft": 208.5,
+     "y_ft": 297.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF gate",
+     "note": "the right-field gate: the high wall ends, the 5 ft corner wall to the pole (MLB.com 2018, Clem's diagram)"
+    },
+    {
+     "angle_deg": 82.0,
+     "distance_ft": 364.0,
+     "height_ft": 5.0,
+     "x_ft": 219.1,
+     "y_ft": 290.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 84.0,
+     "distance_ft": 362.3,
+     "height_ft": 5.0,
+     "x_ft": 228.0,
+     "y_ft": 281.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 359.4,
+     "height_ft": 5.0,
+     "x_ft": 233.4,
+     "y_ft": 273.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 86.5,
+     "distance_ft": 356.5,
+     "height_ft": 5.0,
+     "x_ft": 236.2,
+     "y_ft": 267.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 87.3,
+     "distance_ft": 353.8,
+     "height_ft": 5.0,
+     "x_ft": 238.1,
+     "y_ft": 261.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 350.0,
+     "height_ft": 5.0,
+     "x_ft": 238.7,
+     "y_ft": 256.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF (350)",
+     "note": "the 350 sign, 15 to 20 ft from the pole (MLB.com 2014; the Stats API 348)"
+    },
+    {
+     "angle_deg": 88.8,
+     "distance_ft": 345.5,
+     "height_ft": 5.0,
+     "x_ft": 239.1,
+     "y_ft": 249.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 89.4,
+     "distance_ft": 339.3,
+     "height_ft": 5.0,
+     "x_ft": 237.4,
+     "y_ft": 242.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 5.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "The 18 ft right-field wall behind the 8 ft fence; the out-of-town board in it; a ball over the fence that strikes it is a home run.",
+     "angle_from_deg": 51.5,
+     "angle_to_deg": 80
+    },
+    {
+     "type": "rocks",
+     "note": "The rock pile ('California Spectacular') behind the left-centre wall: artificial rocks, a waterfall, geysers and trees; out of play.",
+     "angle_from_deg": 22.4,
+     "angle_to_deg": 43
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2018,
+      null
+     ],
+     "summary": "An 8 ft fence built about a foot in front of the 18 ft right-field wall and its new out-of-town board: the home-run line a yellow line at 8 ft from the right-field side of the outfield gate to where the wall changes angle in centre (MLB.com, Ballpark Digest 2018; Clem). The field unchanged (Seamheads, Savant 2016 to 2025). New boards in 2018: right field 9,500 sq ft, left field 5,488 sq ft, eight ribbons 1,168 ft, two auxiliary displays 2,500 sq ft (Daktronics, MLB.com).",
+     "file_match": "matches (V11 P26: the line runs the whole high wall from the gate to centre, as the audit found)",
+     "sources": [
+      "https://www.mlb.com/angels/news/angels-lower-home-run-boundary-in-right-field-c266776238",
+      "https://ballparkdigest.com/2018/02/22/angels-changing-angel-stadium-outfield-wall-dimensions/",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+      "https://en.wikipedia.org/wiki/Angel_Stadium",
+      "https://statsapi.mlb.com/api/v1/venues/1?hydrate=location,fieldInfo",
+      "https://img.mlbstatic.com/mlb-images/image/upload/mlb/eadrk65oslzsvdvthqtp.pdf"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "main-board",
+   "kind": "main-board",
+   "angle_deg": 67.5,
+   "distance_ft": 482.2,
+   "width_ft": 160.0,
+   "height_ft": [
+    60.0,
+    119.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "main-board",
+   "size_estimated": true,
+   "note": "the main board over the right-field pavilion, 9,500 sq ft since 2018 (Daktronics, MLB.com: the third largest in the majors then; no width or height published; its corner wraps not drawn): the game's line score"
+  },
+  {
+   "id": "lf-board",
+   "kind": "video-board",
+   "angle_deg": 16.0,
+   "distance_ft": 528.2,
+   "width_ft": 98.0,
+   "height_ft": [
+    52.0,
+    108.0
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "lf-board",
+   "size_estimated": true,
+   "note": "the left-field board over the pavilion, 5,488 sq ft since 2018 (Daktronics, MLB.com; no width or height published)"
+  },
+  {
+   "id": "oot-board",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 56.5,
+   "angle_to_deg": 66.5,
+   "thick_ft": 7.5,
+   "led": true,
+   "content": null,
+   "content_id": "oot-board",
+   "size_estimated": true,
+   "note": "the out-of-town board in the 18 ft right-field wall (rebuilt 2018), above the 8 ft fence a foot in front of it (Clem; MLB.com 2018; the ground rules: the yellow line, then the video board beyond it), on the high wall's face (the pavilion deck's front). In 1999 to 2017 the wall itself stood 18 ft at the fence line and hides it"
+  },
+  {
+   "id": "oot-linescore",
+   "kind": "video-board",
+   "mount": "wall",
+   "angle_from_deg": 56.5,
+   "angle_to_deg": 66.5,
+   "width_ft": 96,
+   "height_ft": [
+    1.0,
+    7.4
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "oot-linescore",
+   "size_estimated": true,
+   "note": "this game's line score where the booth sees it (D115): on the fence's face under the out-of-town board, the main board standing high in right field. On the out-of-town board itself it would read backwards: a fascia slot's picture runs in the stands' outline order (right to left in fair ground), a shared matter for the setup chat"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 5.5,
+   "angle_to_deg": 22.0,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the wall in front of the bullpens"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 23.0,
+   "angle_to_deg": 42.0,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the left-centre wall (the audit's table)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 67.5,
+   "angle_to_deg": 79.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the right-field wall beside the out-of-town board (the 2007 photos)"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -128,
+   "angle_to_deg": -4,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the ribbon along the club level's fascia, third-base side: the longest of the eight (1,168 ft in all since 2018, the longest the whole fascia along each baseline: Daktronics)"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 94,
+   "angle_to_deg": 218,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the same along the first-base side"
+  },
+  {
+   "id": "ribbon-up-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -96,
+   "angle_to_deg": -40,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "a ribbon on the upper deck's fascia, third-base side"
+  },
+  {
+   "id": "ribbon-up-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 130,
+   "angle_to_deg": 186,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "a ribbon on the upper deck's fascia, first-base side"
+  },
+  {
+   "id": "aux-board-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -33,
+   "angle_to_deg": -18,
+   "thick_ft": 10,
+   "led": true,
+   "content": null,
+   "content_id": "aux-board",
+   "size_estimated": true,
+   "note": "one of the two auxiliary displays (2,500 sq ft between them, Daktronics), on the upper deck's fascia toward left field where Clem draws a board"
+  },
+  {
+   "id": "aux-board-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 108,
+   "angle_to_deg": 123,
+   "thick_ft": 10,
+   "led": true,
+   "content": null,
+   "content_id": "aux-board",
+   "size_estimated": true,
+   "note": "the other, toward right field"
+  },
+  {
+   "id": "rf-terrace-ribbon",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 52.5,
+   "angle_to_deg": 79.0,
+   "thick_ft": 5,
+   "content": null,
+   "size_estimated": true,
+   "note": "the retired numbers along the terrace level's fascia over the right-field pavilion (In the Ballparks; no wording, D80)"
+  },
+  {
+   "id": "lf-pavilion-ribbon",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 5.5,
+   "angle_to_deg": 22.0,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the band on the left-field pavilion's front over the bullpens (Clem draws a board there)"
+  },
+  {
+   "id": "backstop-led",
+   "kind": "backstop-sign",
+   "width_ft": 40,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the rotating signs on the backstop behind the plate (the audit's table; size not published)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 34,
+   "angle_to": 56,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "rock-pile-l",
+   "kind": "rocks",
+   "angle": 29.0,
+   "beyond": 58,
+   "height": 40,
+   "note": "the rock pile ('California Spectacular') behind the left-centre wall, its left half: artificial rocks with a waterfall and geysers (Wikipedia, Clem); out of play",
+   "distance": 442.6
+  },
+  {
+   "id": "rock-pile-r",
+   "kind": "rocks",
+   "angle": 37.0,
+   "beyond": 50,
+   "height": 48,
+   "note": "its right half, the higher part",
+   "distance": 437.9
+  },
+  {
+   "id": "rock-trees",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 23,
+   "angle_to": 43,
+   "beyond": 40,
+   "depth": 100,
+   "count": 7,
+   "height": 30,
+   "note": "the real trees on the mountainside and the slope round it (Wikipedia; Clem's diagram)",
+   "distance": 435.0
+  },
+  {
+   "id": "honda-center",
+   "kind": "building",
+   "angle": 36.7,
+   "distance": 3345,
+   "width": 420,
+   "height": 100,
+   "color": "#9aa2a8",
+   "note": "the arena across the freeway beyond left-centre, 'in the foreground' of the mountains (In the Ballparks; placed from its address, about 3,300 ft at a bearing of 35)"
+  },
+  {
+   "id": "chino-hills",
+   "kind": "hills",
+   "angle_from": 15,
+   "angle_to": 75,
+   "distance": 7000,
+   "depth": 1500,
+   "height": 200,
+   "count": 5,
+   "color": "#8f8a6c",
+   "note": "the Chino and Puente Hills beyond centre (about 8 miles, 1,500 ft; scaled to the camera)"
+  },
+  {
+   "id": "san-gabriels",
+   "kind": "mountains",
+   "angle_from": -25,
+   "angle_to": 35,
+   "distance": 9000,
+   "depth": 2500,
+   "height": 560,
+   "count": 10,
+   "color": "#7f8aa0",
+   "note": "the San Gabriel Mountains to the north, beyond left field (about 30 miles, 6,000 to 10,000 ft; scaled to the camera)"
+  },
+  {
+   "id": "santa-anas",
+   "kind": "mountains",
+   "angle_from": 95,
+   "angle_to": 140,
+   "distance": 8000,
+   "depth": 2000,
+   "height": 480,
+   "count": 7,
+   "color": "#8a8a96",
+   "note": "the Santa Ana Mountains to the east-southeast, beyond the right-field corner (about 15 miles; scaled to the camera)"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Angel Stadium (the Angels 1966 on) as it stands since the 2018 boards. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2014 diagram and grandstand profile, his 2007 photographs and OpenStreetMap, and are estimates unless the checklist says real.",
+  "structure": "#c3b497",
+  "seat": "#2c584e",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -100,
+    "note": "behind the plate, third-base half: the field level (with the below-ground seats between the dugouts), the club level and its suites, the upper deck under the thin roof (Clem's grandstand profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 68,
+      "depth": 24,
+      "bottom": 35,
+      "top": 44,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 72,
+      "bottom": 58,
+      "top": 102,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#7c735f"
+    },
+    "roof": {
+     "height": 124,
+     "front": 128,
+     "depth": 28,
+     "color": "#e6e3da",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -100,
+    "angle_to": -2,
+    "note": "the third-base side: the field level, the club level (the terrace sections 201 to 233 under its overhang), the upper deck under the roof that carries the lights (Clem's diagram)",
+    "decks": [
+     {
+      "front": 10,
+      "depth": 112,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 94,
+      "depth": 24,
+      "bottom": 38,
+      "top": 47,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     },
+     {
+      "front": 108,
+      "depth": 84,
+      "bottom": 58,
+      "top": 108,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#7c735f"
+    },
+    "roof": {
+     "height": 124,
+     "front": 160,
+     "depth": 32,
+     "color": "#e6e3da",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -2,
+    "angle_to": 5,
+    "note": "the left-field corner: the grandstand's end over the 5 ft corner wall, no roof here (Clem's diagram)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 75,
+      "bottom": 4,
+      "top": 26,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 80,
+      "depth": 42,
+      "bottom": 40,
+      "top": 72,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 80,
+     "color": "#7c735f"
+    }
+   },
+   {
+    "angle_from": 5,
+    "angle_to": 22.4,
+    "note": "left field: the stacked bullpens behind the wall (the visitors' against it, the Angels' raised behind), the left-field pavilion's bleachers over them (sections 257-260), the structure with the left-field board behind",
+    "decks": [
+     {
+      "front": 52,
+      "depth": 46,
+      "bottom": 13,
+      "top": 36,
+      "seat": "#2c584e",
+      "fascia": "#4e6b58",
+      "fascia_ft": 13
+     }
+    ],
+    "back": {
+     "height": 52,
+     "color": "#4e6b58"
+    }
+   },
+   {
+    "angle_from": 22.4,
+    "angle_to": 42.5,
+    "note": "left-centre: the walkway behind the wall and the landscaped slope rising to the rock pile and its trees (the 'California Spectacular'; Clem's diagram, the 2007 photos)",
+    "decks": [
+     {
+      "front": 14,
+      "depth": 90,
+      "bottom": 1,
+      "top": 30,
+      "empty": "#6c8a56"
+     }
+    ]
+   },
+   {
+    "angle_from": 42.5,
+    "angle_to": 51.5,
+    "note": "centre field: the dark green slope behind the wall (the batter's eye; Clem: 'the olive green tarp that covers the slope on either side')",
+    "decks": [
+     {
+      "front": 4,
+      "depth": 80,
+      "bottom": 1,
+      "top": 24,
+      "empty": "#3b5644"
+     }
+    ]
+   },
+   {
+    "angle_from": 51.5,
+    "angle_to": 80,
+    "note": "right field: the pavilion's seats from the top of the 18 ft wall (its face the deck's front, behind the 8 ft fence since 2018), the terrace level behind them (the retired numbers on its fascia), the structure that carries the main board",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 18.5,
+      "top": 44,
+      "seat": "#2c584e",
+      "fascia": "#2b5647",
+      "fascia_ft": 18.5
+     },
+     {
+      "front": 74,
+      "depth": 38,
+      "bottom": 52,
+      "top": 66,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 74,
+     "color": "#4e6b58"
+    }
+   },
+   {
+    "angle_from": 80,
+    "angle_to": 86,
+    "note": "the right-field corner past the gate: the field-level seats over the 5 ft wall, the concourse, the pavilion's end above (Clem's diagram)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 16,
+      "bottom": 4,
+      "top": 10,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 78,
+      "depth": 40,
+      "bottom": 28,
+      "top": 52,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#4e6b58"
+    }
+   },
+   {
+    "angle_from": 86,
+    "angle_to": 92,
+    "note": "the right-field corner: the grandstand's end over the 5 ft corner wall, no roof here",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 75,
+      "bottom": 4,
+      "top": 26,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 80,
+      "depth": 42,
+      "bottom": 40,
+      "top": 72,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 80,
+     "color": "#7c735f"
+    }
+   },
+   {
+    "angle_from": 92,
+    "angle_to": 190,
+    "note": "the first-base side: the field level, the club level, the upper deck under the roof (Clem's diagram)",
+    "decks": [
+     {
+      "front": 10,
+      "depth": 112,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 94,
+      "depth": 24,
+      "bottom": 38,
+      "top": 47,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     },
+     {
+      "front": 108,
+      "depth": 84,
+      "bottom": 58,
+      "top": 108,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#7c735f"
+    },
+    "roof": {
+     "height": 124,
+     "front": 160,
+     "depth": 32,
+     "color": "#e6e3da",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 190,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base half",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2c584e"
+     },
+     {
+      "front": 68,
+      "depth": 24,
+      "bottom": 35,
+      "top": 44,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 72,
+      "bottom": 58,
+      "top": 102,
+      "seat": "#2c584e",
+      "fascia": "#2d3236",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#7c735f"
+    },
+    "roof": {
+     "height": 124,
+     "front": 128,
+     "depth": 28,
+     "color": "#e6e3da",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 5,
+    "material": "pad",
+    "color": "#2b5647",
+    "top": "none",
+    "note": "the 5 ft corner by the left-field pole"
+   },
+   {
+    "angle_from": 5,
+    "angle_to": 51.5,
+    "material": "pad",
+    "color": "#2b5647",
+    "top": "none",
+    "note": "8 ft of dark green padding in front of the bullpens, the rocks and the centre-field slope; no yellow line but a square by the bullpen gate (the 2022 ground rules)"
+   },
+   {
+    "angle_from": 51.5,
+    "angle_to": 80,
+    "material": "pad",
+    "color": "#2b5647",
+    "top": "yellow",
+    "note": "the right-field wall: since 2018 an 8 ft fence a foot in front of the 18 ft wall, the yellow home-run line along its top from the gate to centre (MLB.com 2018); to 2017 the 18 ft wall itself"
+   },
+   {
+    "angle_from": 80,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#2b5647",
+    "top": "none",
+    "note": "the 5 ft corner from the right-field gate to the pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8b3f",
+    "#4b9a49"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 18
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#a8653f",
+   "track": {
+    "width_ft": 15,
+    "color": "#9b603f"
+   },
+   "note": "Tifway 419 Bermuda grass (Wikipedia); the clay's reddish brown and the mowing read off the 2007 photos, colours estimated"
+  },
+  "lights": [
+   {
+    "angle": 63.5,
+    "kind": "roof",
+    "height": 141.0,
+    "back": 121.7,
+    "width": 40,
+    "rows": 4
+   },
+   {
+    "angle": 71.5,
+    "kind": "roof",
+    "height": 141.0,
+    "back": 127.2,
+    "width": 40,
+    "rows": 4
+   },
+   {
+    "angle": 16.0,
+    "kind": "roof",
+    "height": 128.0,
+    "back": 159.0,
+    "width": 36,
+    "rows": 4
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 11127014,
+    "hemiSky": 15525592,
+    "sun": 1.25,
+    "sunColor": 16773334
+   },
+   "dusk": {
+    "sky": 14854013,
+    "hemiSky": 15783100
+   },
+   "night": {
+    "sky": 660000,
+    "hemiSky": 8293034
+   }
+  },
+  "eye": null,
+  "drop_landmarks": [
+   "rock-garden",
+   "cf-palms",
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "roof-lights-home-0",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -105.0,
+    "color": "#d6d3c8",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the same fixtures on the roof behind the plate (the roof's front edge and height over each angle)"
+   },
+   {
+    "id": "roof-lights-home-1",
+    "kind": "rim_lights",
+    "angle_from": 195.0,
+    "angle_to": 225,
+    "color": "#d6d3c8",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0
+   }
+  ],
+  "pieces": [
+   {
+    "id": "roof-lights-0",
+    "shape": "box",
+    "angle": -42.92,
+    "distance": 274.5,
+    "z": 124.3,
+    "w": 261.5,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 95.8,
+    "note": "the field lights mounted on the roof over the upper deck: a row of horizontal fixtures the roof's whole length, left-field corner to right-field corner, lit by night (In the Ballparks; Clem's profile); no towers or legs"
+   },
+   {
+    "id": "roof-lights-1",
+    "shape": "box",
+    "angle": -68.25,
+    "distance": 214.8,
+    "z": 124.3,
+    "w": 17.4,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 93.9
+   },
+   {
+    "id": "roof-lights-2",
+    "shape": "box",
+    "angle": -64.15,
+    "distance": 217.4,
+    "z": 124.3,
+    "w": 15.8,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 116.1
+   },
+   {
+    "id": "roof-lights-3",
+    "shape": "box",
+    "angle": -71.84,
+    "distance": 219.4,
+    "z": 124.3,
+    "w": 74.5,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 116.1
+   },
+   {
+    "id": "roof-lights-4",
+    "shape": "box",
+    "angle": -89.23,
+    "distance": 223.2,
+    "z": 124.3,
+    "w": 65.0,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 87.3
+   },
+   {
+    "id": "roof-lights-5",
+    "shape": "box",
+    "angle": -99.38,
+    "distance": 223.5,
+    "z": 124.3,
+    "w": 15.2,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 80.6
+   },
+   {
+    "id": "roof-lights-6",
+    "shape": "box",
+    "angle": -103.12,
+    "distance": 191.5,
+    "z": 124.3,
+    "w": 13.1,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 76.9
+   },
+   {
+    "id": "roof-lights-7",
+    "shape": "box",
+    "angle": 193.12,
+    "distance": 191.5,
+    "z": 124.3,
+    "w": 13.1,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 13.1
+   },
+   {
+    "id": "roof-lights-8",
+    "shape": "box",
+    "angle": 187.5,
+    "distance": 223.1,
+    "z": 124.3,
+    "w": 29.8,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 7.5
+   },
+   {
+    "id": "roof-lights-9",
+    "shape": "box",
+    "angle": 177.37,
+    "distance": 224.2,
+    "z": 124.3,
+    "w": 50.4,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": 1.9
+   },
+   {
+    "id": "roof-lights-10",
+    "shape": "box",
+    "angle": 161.84,
+    "distance": 219.4,
+    "z": 124.3,
+    "w": 74.5,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": -26.1
+   },
+   {
+    "id": "roof-lights-11",
+    "shape": "box",
+    "angle": 154.15,
+    "distance": 217.4,
+    "z": 124.3,
+    "w": 15.8,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": -26.1
+   },
+   {
+    "id": "roof-lights-12",
+    "shape": "box",
+    "angle": 158.25,
+    "distance": 214.8,
+    "z": 124.3,
+    "w": 17.4,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": -3.9
+   },
+   {
+    "id": "roof-lights-13",
+    "shape": "box",
+    "angle": 132.92,
+    "distance": 274.5,
+    "z": 124.3,
+    "w": 261.5,
+    "d": 2.4,
+    "h": 2.2,
+    "color": "#d6d3c8",
+    "glow": true,
+    "face_deg": -5.8
+   },
+   {
+    "id": "rf-board-frame",
+    "shape": "box",
+    "angle": 67.5,
+    "distance": 487.2,
+    "z": 0,
+    "w": 166.0,
+    "d": 8,
+    "h": 122.0,
+    "color": "#4d5358",
+    "note": "the steel structure behind the pavilion that carries the main board (the 2007 photos)"
+   },
+   {
+    "id": "rf-board-mast",
+    "shape": "box",
+    "angle": 67.5,
+    "distance": 490.2,
+    "z": 119.0,
+    "w": 4,
+    "d": 4,
+    "h": 22,
+    "color": "#4d5358",
+    "note": "the lattice tower between the board's top and its lights"
+   },
+   {
+    "id": "lf-board-frame",
+    "shape": "box",
+    "angle": 16.0,
+    "distance": 533.2,
+    "z": 0,
+    "w": 104.0,
+    "d": 8,
+    "h": 111.0,
+    "color": "#4d5358",
+    "note": "the structure behind the left-field pavilion that carries the left-field board"
+   },
+   {
+    "id": "big-a-leg-0",
+    "shape": "box",
+    "angle": 101.94,
+    "distance": 1182.8,
+    "z": 0,
+    "w": 14,
+    "d": 10,
+    "h": 224,
+    "color": "#b8162c",
+    "face_deg": 170.9,
+    "roll_deg": -11.2,
+    "note": "the Big A's two legs, leaning in to meet at the top (230 ft, the club; footprint from OpenStreetMap)"
+   },
+   {
+    "id": "big-a-leg-1",
+    "shape": "box",
+    "angle": 100.51,
+    "distance": 1265.4,
+    "z": 0,
+    "w": 14,
+    "d": 10,
+    "h": 224,
+    "color": "#b8162c",
+    "face_deg": 170.9,
+    "roll_deg": 11.2
+   },
+   {
+    "id": "big-a-marquee",
+    "shape": "box",
+    "angle": 101.2,
+    "distance": 1224.0,
+    "z": 70,
+    "w": 62,
+    "d": 5,
+    "h": 34,
+    "color": "#1b1d22",
+    "face_deg": 170.9,
+    "glow": true,
+    "note": "the digital marquee across the legs (2018, Daktronics): a blank dark face"
+   },
+   {
+    "id": "big-a-crossbar",
+    "shape": "box",
+    "angle": 101.2,
+    "distance": 1224.0,
+    "z": 130,
+    "w": 40,
+    "d": 8,
+    "h": 9,
+    "color": "#b8162c",
+    "face_deg": 170.9
+   },
+   {
+    "id": "big-a-halo",
+    "shape": "cylinder",
+    "angle": 101.2,
+    "distance": 1224.0,
+    "z": 214,
+    "w": 58,
+    "d": 58,
+    "h": 2.4,
+    "color": "#e9d9a6",
+    "glow": true,
+    "note": "the halo ringing the top, lit by night (brighter after a win since 2023: the cue hook cannot light one piece of a batch)"
+   },
+   {
+    "id": "gate-cap-0",
+    "shape": "cylinder",
+    "angle": 218.2,
+    "distance": 302.2,
+    "z": 0,
+    "w": 22,
+    "d": 22,
+    "h": 15,
+    "color": "#b8162c",
+    "note": "the two giant caps at the home plate gate (Wikipedia; red since 2002), about 15 ft tall (estimated)"
+   },
+   {
+    "id": "gate-cap-brim-0",
+    "shape": "box",
+    "angle": 218.2,
+    "distance": 315.2,
+    "z": 0,
+    "w": 20,
+    "d": 12,
+    "h": 2,
+    "color": "#a3132a"
+   },
+   {
+    "id": "gate-cap-1",
+    "shape": "cylinder",
+    "angle": -128.2,
+    "distance": 302.2,
+    "z": 0,
+    "w": 22,
+    "d": 22,
+    "h": 15,
+    "color": "#b8162c"
+   },
+   {
+    "id": "gate-cap-brim-1",
+    "shape": "box",
+    "angle": -128.2,
+    "distance": 315.2,
+    "z": 0,
+    "w": 20,
+    "d": 12,
+    "h": 2,
+    "color": "#a3132a"
+   }
+  ],
+  "backstop": {
+   "padding": "#2b5647",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Angel_Stadium",
+   "https://en.wikipedia.org/wiki/Big_A_Sign",
+   "http://www.andrewclem.com/Baseball/AngelStadium.html",
+   "http://www.andrewclem.com/Baseball/Diag/AnaheimStadium.gif",
+   "http://www.andrewclem.com/Baseball/Photos/California/AngelStadium_composite.jpg",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims",
+   "https://statsapi.mlb.com/api/v1/venues/1?hydrate=location,fieldInfo",
+   "https://www.openstreetmap.org/relation/11995643",
+   "https://www.openstreetmap.org/way/123157965",
+   "https://www.mlb.com/angels/news/angels-lower-home-run-boundary-in-right-field-c266776238",
+   "https://www.mlb.com/angels/news/angel-stadium-installing-massive-scoreboard/c-263775160",
+   "https://www.daktronics.com/news/Daktronics-to-Provide-Improved-Visual-Experience-for-Angel-Stadium",
+   "https://img.mlbstatic.com/mlb-images/image/upload/mlb/eadrk65oslzsvdvthqtp.pdf",
+   "https://sites.google.com/view/intheballparks/american/angel",
+   "https://www.fromthisseat.com/index.php/blog/19912-breakdown-of-the-angel-stadium-of-anaheim-seating-chart",
+   "https://www.rateyourseats.com/angel-stadium/seating/sections/110",
+   "https://commons.wikimedia.org/wiki/Category:Angel_Stadium"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "rocks",
+     "title": "The rock pile ('California Spectacular') behind the left-centre wall, its trees and the slope; the bullpens and the left-field pavilion",
+     "x": -94.6,
+     "y": 445.1,
+     "z": 30,
+     "yaw": 0.262,
+     "pitch": 0.05,
+     "distance": 330
+    },
+    {
+     "id": "pens",
+     "title": "The stacked bullpens behind the left-field wall, the left-field pavilion over them and its board",
+     "x": -206.0,
+     "y": 342.9,
+     "z": 8,
+     "yaw": 0.541,
+     "pitch": 0.45,
+     "distance": 210
+    },
+    {
+     "id": "rfwall",
+     "title": "The right-field wall: the 8 ft fence with its yellow line in front of the 18 ft wall and the out-of-town board, the pavilion over it",
+     "x": 136.2,
+     "y": 354.8,
+     "z": 20,
+     "yaw": -0.367,
+     "pitch": 0.05,
+     "distance": 250
+    },
+    {
+     "id": "rfboard",
+     "title": "The main board over the right-field pavilion, its rack of lights, the terrace and the retired numbers' band",
+     "x": 184.5,
+     "y": 445.3,
+     "z": 90,
+     "yaw": -0.393,
+     "pitch": -0.02,
+     "distance": 420
+    },
+    {
+     "id": "biga",
+     "title": "The Big A in the parking lot beyond the right-field corner, its halo and marquee",
+     "x": 1017.1,
+     "y": 680.9,
+     "z": 115,
+     "yaw": -0.981,
+     "pitch": 0.0,
+     "distance": 700
+    },
+    {
+     "id": "roof",
+     "title": "The grandstand behind the plate: three decks, the thin roof over the upper deck and the light fixtures mounted on it",
+     "x": 0.0,
+     "y": -30.0,
+     "z": 110,
+     "yaw": 3.14159,
+     "pitch": 0.08,
+     "distance": 430
+    },
+    {
+     "id": "lfboard",
+     "title": "The left-field board over the pavilion and the stacked bullpens",
+     "x": -256.0,
+     "y": 461.8,
+     "z": 70,
+     "yaw": 0.506,
+     "pitch": -0.02,
+     "distance": 420
+    },
+    {
+     "id": "beyond",
+     "title": "Beyond centre: the arena across the freeway, the hills and the mountains",
+     "x": -523.3,
+     "y": 3303.8,
+     "z": 150,
+     "yaw": 0.157,
+     "pitch": -0.03,
+     "distance": 3000
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Markers: the poles 330 (the MLB Stats API, Seamheads, Savant 329.5), the 2014 true-distance signs 347 / 390 / 396 / 370 / 350 (MLB.com 2014: the signs moved, not the wall; Wikipedia) and the shallow right-centre 365 (Wikipedia, the Stats API); the Stats API's 389 in left-centre and 348 in right as the alternates",
+     "Savant's fence model, the same 2016 to 2025: centre 398.3, the deepest point 402.5, the fair area 110,240 sq ft (the traced wall gives 398.3, 403 and 110,214); Seamheads: the same field every season since 1999 (110 thousand sq ft)",
+     "Heights: 5 ft in both corners (Clem: 'have always been 5 feet tall'; Seamheads), 8 ft, the 18 ft right-field wall (MLB.com, Ballpark Digest; Wikipedia 19) whose top was the home-run line until 2017; since 2018 an 8 ft fence about a foot in front of it, the yellow line from the right-field gate to where the wall changes angle in centre (MLB.com 2018, Clem); Savant's right-gap height 16.8 to 2017, 6.8 from 2018",
+     "The ground rules (2022): a ball striking the higher wall above the lower wall is a home run; beyond the yellow line in right field, the video board included, a home run; a yellow square by the left-field bullpen gate",
+     "The rock pile ('California Spectacular') behind the left-centre wall, with real trees, a waterfall and geysers (Wikipedia, Clem); the stacked bullpens behind the left-field wall, the visitors' nearest the field and the Angels' behind it (From This Seat), in front of the left-field pavilion",
+     "The boards since 2018: right field 9,500 sq ft, left field 5,488 sq ft, eight ribbons 1,168 ft (the longest the whole fascia along each baseline), two auxiliary displays 2,500 sq ft, the out-of-town board rebuilt, the Big A's marquee digital (Daktronics, MLB.com)",
+     "The lights: horizontal fixtures mounted on the small roof over the upper deck's last rows (In the Ballparks; Clem's profile draws them on its front edge); a bank on a tower over the right-field board (Clem's 2007 photos)",
+     "The Big A: 230 ft, 210 tons, in the parking lot by the Orange Freeway beyond the right-field stands since 1979 (Wikipedia); its footprint in OpenStreetMap (1,224 ft from the plate at a bearing of 100, its broad side north-south); two giant caps at the home plate gate (Wikipedia)",
+     "Orientation 43.6 (the Stats API's azimuth; OpenStreetMap's plate to the mound 43.7); elevation 151 ft (the Stats API; was 160); the Angels' dugout on the third-base side, sections 110-112 (Rate Your Seats; the file had first base); foul ground 21,500 sq ft (Clem, Seamheads); backstop 60.5 (Wikipedia; Seamheads 60, Clem 56)",
+     "Green seats throughout and the concrete painted green and sandstone since 1997-98 (Wikipedia); Tifway 419 Bermuda grass (Wikipedia)",
+     "Its whole life on file: Anaheim Stadium 1966 to 1997, Edison International Field of Anaheim 1998 to 2003, Angel Stadium of Anaheim since; seven configurations (1966-72, 1973, 1974-79, 1980-88, 1989-97, 1998, posted only, from Seamheads and Clem; 1999-2017 and 2018 on traced); the Rams 1980-94"
+    ],
+    "estimated": [
+     "Every angle of the wall: traced off Clem's 2014 diagram along rays from the plate every half degree and scaled to Savant's fence model (the poles 330, centre 398.3, deepest 402.5); the 390, 396, 370, 365, 347 and 350 signs pinned where the trace reads them",
+     "Where the 5 ft corners end (5 deg, the bullpen gate; 80 deg, the right-field gate) and where the high wall begins (51.5 deg): read off Clem's diagram",
+     "The decks: read off Clem's diagram and grandstand profile (down the lines the field level 10 to 122 ft back, the club level from 94, the upper deck 108 to 192 at 58 to 108 ft up, the roof over its last rows 160 to 192 ft back and 124 ft up; behind the plate club 68, upper 82, roof 128 to 156); the left-field pavilion over the pens, the right-field pavilion from the top of the 18 ft wall and its terrace, the landscaped slopes",
+     "The boards' sizes: right field taken 160 x 59 ft and left field 98 x 56 (only their areas are published), placed where Clem draws them (64-71 deg, about 482 ft; 14-18 deg, about 528 ft); the out-of-town board 96 x 7.5 ft over the fence (56.5-66.5 deg); the ribbons and the auxiliary displays by span; the lights' racks over the boards",
+     "The rock pile drawn as two clusters of rocks with its waterfall (40 and 48 ft) and seven trees round it (no size published); the Big A's legs, crossbar, marquee and halo from its 230 ft height and its footprint; the caps about 15 ft tall",
+     "The beyond: the arena across the freeway (about 3,300 ft beyond left-centre), the Chino and Puente Hills, the San Gabriel Mountains to the north and the Santa Ana Mountains east-southeast, scaled to the camera",
+     "Colours: the seats, the green and sandstone concrete, the dark green padding, the pale roof, the grass and the clay read off Clem's 2007 photos"
+    ],
+    "missing": [
+     "Wording and logos: the boards', signs' and ribbons' words, the retired numbers, the halo 'A' display on the main board, the club's marks (D80). The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The line score on the out-of-town board itself: a fascia slot's picture runs in the stands' outline order (right to left in fair ground), so it would read backwards; it is on the fence under the board for now (for the setup chat: run fascia strips left to right as seen from the field)",
+     "The Big A's halo lighting up after an Angels win and the rock pile's geysers and fireworks after a home run: the cue hook finds an object by name and a look's pieces are merged into batches, so one piece cannot be lit alone (for the setup chat); the halo is lit every night",
+     "The 2018 board's corner wraps and the boards before 2018 (the 2004 and 2009 boards): a look's pieces and slots carry no seasons, so 2015 to 2017 show the 2018 boards",
+     "The out-of-town board in 1999 to 2017: in those seasons the 18 ft wall stands at the fence line and covers the board's place on the pavilion's face (a wall slot cannot be drawn above the current configuration's 8 ft fence)",
+     "The Orange Freeway, the parking lot's lamps, the practice fields, the Honda Center's shape (a plain box), the plaza and the statues outside: behind the stands or plain at the camera's distance",
+     "The roof's struts and the upper deck's split walkway: drawn plain"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The rock pile ('California Spectacular') behind the left-centre wall (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelstadiumrockpile.jpg"
+    },
+    {
+     "what": "The rocks beyond left-centre, the right-field board on its tower with the lights over it, the high wall (must; lights; billboards)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/California/AngelStadium_composite.jpg"
+    },
+    {
+     "what": "The Big A in the parking lot (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Biga2018.png"
+    },
+    {
+     "what": "The whole park from the upper deck behind the plate, 2019: the boards, the high right-field wall, the pavilions, the rocks (must; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelstadiumpano2019.jpg"
+    },
+    {
+     "what": "The grandstand's three decks and the thin roof with the light fixtures on it (lights; should)",
+     "url": "https://sites.google.com/view/intheballparks/american/angel"
+    },
+    {
+     "what": "The aerial view, August 2025: the roof, the outfield, the parking lot and the Big A (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angel_Stadium,_home_of_the_Los_Angeles_Angels.jpg"
+    },
+    {
+     "what": "The giant caps at the home plate gate (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelstadiumfront2021.jpg"
+    },
+    {
+     "what": "The 2018 boards and ribbons (billboards; the club's and Daktronics' list)",
+     "url": "https://www.daktronics.com/news/Daktronics-to-Provide-Improved-Visual-Experience-for-Angel-Stadium"
+    },
+    {
+     "what": "The right-field wall's yellow line and the walls and corners (the 2022 ground rules' photos; must)",
+     "url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/eadrk65oslzsvdvthqtp.pdf"
+    },
+    {
+     "what": "The 2019 view of the field from the stands (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelstadiummarch2019.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons LAA 1966 on (the Rams 1980-94, the All-Star Games and the 2002 Series noted); three names (Anaheim Stadium, Edison International Field of Anaheim, Angel Stadium of Anaheim); eight configurations, six posted only (Seamheads, Clem) and 1999-2017 and 2018 on traced; park_data's 2015 start gone, nothing clipped; Quick Play 2015, 2017, 2018, 2026 and Franchise 2015 and 2026 play it in the right configuration, every Angels season 1999 to 2026 resolves to it (shots/angelstadium.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 330 / 347 / 390 / 396 / 370 / 365 / 350 / 330 in two sources each (MLB.com 2014, Wikipedia, the Stats API, Seamheads, Savant); every angle traced off Clem's 2014 diagram, scaled to Savant's fence model; heights 5 / 8 / 18 ft by stretch, the 8 ft line from 2018 (MLB.com, Clem, Seamheads, Savant); section 3's difference settled (the corners 5 ft, the high wall only from centre to the gate); poles 40 ft flagged; foul ground 21,500 (Clem, Seamheads), backstop 60.5 (Wikipedia; Seamheads 60, Clem 56); pens sourced (From This Seat); elevation 151 (the Stats API; was 160), orientation 43.6 (the Stats API, OpenStreetMap; was none); air refitted, carry 1.007, target 103.2; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the rock pile with its waterfall and trees, the Big A with its halo, the right-field wall (the 18 ft wall, the 8 ft fence and its yellow line, the out-of-town board); the shoulds: the mountains and hills beyond, green seats and green and sandstone concrete, the giant caps at the gate; lights as the real ones are: a row of fixtures on the roof's front edge from corner to corner, racks over the boards, no generic towers; the main board with the shared layout, the left-field board, ribbons, auxiliary displays, wall pads and the backstop's display as blank slots; the line score on the fence under the out-of-town board (D115); home dugout third base; the generic palms, rocks and centre board gone (audit #59)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in both configurations (91 wall rows; 1,796 and 1,750 sweep balls, 300 fouls, 154 and 150 off the wall, 40 robbed, 0 misses); the HR index 103.3 against the target 103.2 (2018 on) and 95.7 against 95.0 (1999-2017, Savant 2015-17 regressed), 6,000 games each, band 8; runs 103.9 and 101.5 (real 98.1 and 92.3: runs are not fitted); the booth dots in Screenshots/hr_wall/angel_stadium_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after another park; the look's views (the rocks, the right-field wall, the main board, the Big A, the roof behind the plate, the left-field board, the beyond); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Angel Stadium joins the look parks; the dugout list), the HR audit (both configurations), review, boards, depth, parks, features, signage, slots, the cost spec, boardpicture, the season test (angelstadium.spec), the three pinned suites (only Angel Stadium's game hash moved); the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 204 calls and 16764 triangles (budget 240 / 18,000; was 200 / 13012); inside 10 % of Yankee Stadium's share; trimmed to fit: the roof's fixtures one row, the corners' decks two, five hill domes"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P26.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem-laa",
+  "clem-laa-diag",
+  "seamheads-laa",
+  "statsapi-venue-1",
+  "savant-dims-laa",
+  "mlb-laa-2014",
+  "mlb-laa-2018",
+  "bpd-laa-2018",
+  "mlb-laa-rules"
+ ],
+ "number_sources": [
+  {
+   "key": "clem-laa",
+   "url": "http://www.andrewclem.com/Baseball/AngelStadium.html"
+  },
+  {
+   "key": "mlb-laa-2018",
+   "url": "https://www.mlb.com/angels/news/angels-lower-home-run-boundary-in-right-field-c266776238"
+  },
+  {
+   "key": "seamheads-laa",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=ANA01&tab=dims"
+  },
+  {
+   "key": "wiki-laa",
+   "url": "https://en.wikipedia.org/wiki/Angel_Stadium"
+  },
+  {
+   "key": "fts-laa",
+   "url": "https://www.fromthisseat.com/index.php/blog/19912-breakdown-of-the-angel-stadium-of-anaheim-seating-chart"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "330 at both poles, the 2014 true-distance signs 347 / 390 / 396 / 370 / 365 / 350 (MLB.com, Wikipedia, the MLB Stats API); every angle traced off Clem's 2014 diagram and scaled to Savant's fence model (centre 398.3, deepest 402.5, area 110,240 sq ft); 5 ft corners, 8 ft, the 18 ft right-field wall (its top the line to 2017, an 8 ft fence in front since 2018).",
+ "home_seasons": [
+  {
+   "club": "LAA",
+   "name": "California Angels (1966-1996), Anaheim Angels (1997-2004), Los Angeles Angels of Anaheim (2005-2015), Los Angeles Angels (2016 on)",
+   "from": 1966,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Anaheim Stadium",
+   "from": 1966,
+   "to": 1997,
+   "source": "https://en.wikipedia.org/wiki/Angel_Stadium"
+  },
+  {
+   "name": "Edison International Field of Anaheim",
+   "from": 1998,
+   "to": 2003,
+   "source": "https://en.wikipedia.org/wiki/Angel_Stadium"
+  },
+  {
+   "name": "Angel Stadium of Anaheim (Angel Stadium)",
+   "from": 2004,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Angel_Stadium"
+  }
+ ]
+}

@@ -1,0 +1,2620 @@
+{
+ "schema_version": 1,
+ "id": "target_field",
+ "name": "Target Field",
+ "generic_name": "Minneapolis 2010-",
+ "team": "MIN",
+ "city": "Minneapolis, MN",
+ "opened": 2010,
+ "years_active": [
+  2010,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (a Kentucky bluegrass blend over a heated sand root zone; the Ballpark Authority, Clem).",
+ "altitude_ft": 828,
+ "orientation": {
+  "bearing_deg": 89,
+  "estimated": false,
+  "note": "Home plate to centre field due east (89): the field's outline in OpenStreetMap (the infield and outfield ways 164945322 / 164945323 / 119539526: home plate's circle to the mound reads 89.4, the bisector of the foul lines with the poles at 339 and 328 reads 89.0) and Clem's table (E) and diagram (north to the left). The MLB Stats API's venue card gives an azimuth of 129, which would put downtown beyond right-centre; every photo puts it beyond the right-field corner, so 129 is kept only as the alternate."
+ },
+ "backstop_ft": 48,
+ "backstop": {
+  "estimated": false,
+  "source": "seamheads",
+  "alt": "Clem 45 (his estimate, in parentheses); the front row 45 ft from the plate"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 20700,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 48,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 44.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 40.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 31.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 20.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 339.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 44.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 40.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 31.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 20.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 328.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.707,
+   "area_check_sqft": 20700
+  },
+  "lf_line_side_wall_ft": 5,
+  "rf_line_side_wall_ft": 5,
+  "side_wall_estimated": true,
+  "note": "Clem 20,700; Seamheads 20,400; the Ballpark Authority's own figure is 22,042 sq ft"
+ },
+ "bullpens": {
+  "location": "home: left-centre, the pen behind and above the visitors', under the left-field stands' upper levels; visitors: left-centre, the pen closest to the field, behind the 8 ft wall's chain-link windows",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 27,
+   "angle_to_deg": 39,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "left-centre, the pen behind and above the visitors', under the left-field stands' upper levels"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 27,
+   "angle_to_deg": 39,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "left-centre, the pen closest to the field, behind the 8 ft wall's chain-link windows"
+  },
+  "spans": [
+   [
+    27,
+    39
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-min-guide",
+  "note": "the visitors use the pen closest to the field, the Twins the one behind it (the club's guide, Rate Your Seats); both tucked under the left-field stands' upper levels between the bleachers (sections 128-131) and the batter's eye (Clem); the span read off Clem's 2016 diagram"
+ },
+ "air": {
+  "temp_f": 71.7,
+  "humidity_pct": 50.2,
+  "roof_closed_share": 0.0,
+  "carry": 0.9978,
+  "carry_fit": {
+   "target_hr": 98.9,
+   "real_hr": 99.6,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 485,
+   "speed_mph": 9.1,
+   "out_mph": 1.61,
+   "out_share": 0.388,
+   "in_share": 0.245,
+   "most_common": "R To L"
+  },
+  "note": "Open air, cold in April (the climate table's 53 F) and warm in July, 828 ft up (the MLB Stats API); the wind most often across the field from right to left. Savant carry about average.",
+  "sources": [
+   "statsapi-weather",
+   "iem-MSP",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   53,
+   66,
+   76,
+   80,
+   78,
+   70
+  ],
+  "wind_mph": 9.5,
+  "exposure": 0.9,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2010,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged since opening (Seamheads: the same dimensions and heights every season 2010 to 2025; the MLB Stats API's markers 2026). The left-field wall curves out from the 339 pole to the 377 marker, runs straight past the bullpens to the 411 corner, the flat centre-field wall angles to the 403 corner, then in to 367 in right-centre and the right-field corner. The wall is 8 ft from the left-field pole to the 403 corner, 23 ft from there to the right-field pole, the out-of-town board set in it; from 71 to 84.5 deg the overlook's limestone-faced balcony juts over the warning track (Clem; the ground rules: its facing is in play, its top a home run), so the wall there is the overlook's face at the high wall's height. Every angle traced off Clem's 2016 diagram (1.67 ft a pixel, read along rays from the plate every degree; within about 2 ft of the trace), the markers the Stats API's and the Ballpark Authority's.",
+   "posted": {
+    "lf_line": 339,
+    "lcf": 377,
+    "cf": 404,
+    "rcf": 367,
+    "rf_line": 328,
+    "other": [
+     {
+      "label": "CF left corner",
+      "distance_ft": 411
+     },
+     {
+      "label": "CF right corner",
+      "distance_ft": 403
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": -239.7,
+     "y_ft": 239.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 340.8,
+     "height_ft": 8.0,
+     "x_ft": -219.1,
+     "y_ft": 261.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 347.1,
+     "height_ft": 8.0,
+     "x_ft": -199.1,
+     "y_ft": 284.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 356.7,
+     "height_ft": 8.0,
+     "x_ft": -178.3,
+     "y_ft": 308.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 19.0,
+     "distance_ft": 366.7,
+     "height_ft": 8.0,
+     "x_ft": -160.8,
+     "y_ft": 329.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 377.0,
+     "height_ft": 8.0,
+     "x_ft": -144.3,
+     "y_ft": 348.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF",
+     "note": "the posted 377; Clem's label stands at about 23 deg"
+    },
+    {
+     "angle_deg": 25.5,
+     "distance_ft": 380.8,
+     "height_ft": 8.0,
+     "x_ft": -127.1,
+     "y_ft": 359.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the wall straightens where the bullpens begin (Seamheads' left-centre 384)"
+    },
+    {
+     "angle_deg": 29.0,
+     "distance_ft": 386.0,
+     "height_ft": 8.0,
+     "x_ft": -106.4,
+     "y_ft": 371.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, in front of the bullpens"
+    },
+    {
+     "angle_deg": 33.0,
+     "distance_ft": 394.2,
+     "height_ft": 8.0,
+     "x_ft": -82.0,
+     "y_ft": 385.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, in front of the bullpens"
+    },
+    {
+     "angle_deg": 37.0,
+     "distance_ft": 404.6,
+     "height_ft": 8.0,
+     "x_ft": -56.3,
+     "y_ft": 400.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 40.3,
+     "distance_ft": 411.0,
+     "height_ft": 8.0,
+     "x_ft": -33.7,
+     "y_ft": 409.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF left corner",
+     "note": "the 411 corner where the angled centre-field wall begins; angle read off Clem's diagram (his 411 label)"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 404.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 404.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "the posted 404 (the Stats API, the Ballpark Authority); a straight wall between the corners reads 405.7 here, Clem's trace 405.4"
+    },
+    {
+     "angle_deg": 48.4,
+     "distance_ft": 402.8,
+     "height_ft": 8.0,
+     "x_ft": 23.9,
+     "y_ft": 402.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 51.8,
+     "distance_ft": 403.0,
+     "height_ft": 23.0,
+     "x_ft": 47.7,
+     "y_ft": 400.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF right corner / high wall begins",
+     "note": "the 403 corner; the 23 ft wall with the out-of-town board starts here (the 2014 and 2016 photos; Seamheads: 8 at the right-centre corner, 23 by right-centre)"
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 391.7,
+     "height_ft": 23.0,
+     "x_ft": 68.0,
+     "y_ft": 385.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 382.7,
+     "height_ft": 23.0,
+     "x_ft": 89.3,
+     "y_ft": 372.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (Seamheads' right-centre 378)"
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 375.8,
+     "height_ft": 23.0,
+     "x_ft": 113.0,
+     "y_ft": 358.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 65.5,
+     "distance_ft": 370.8,
+     "height_ft": 23.0,
+     "x_ft": 129.9,
+     "y_ft": 347.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 69.2,
+     "distance_ft": 367.0,
+     "height_ft": 23.0,
+     "x_ft": 150.4,
+     "y_ft": 334.7,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF",
+     "note": "the posted 367 where Clem's wall reads it (his label says 365)"
+    },
+    {
+     "angle_deg": 71.0,
+     "distance_ft": 363.0,
+     "height_ft": 23.0,
+     "x_ft": 159.1,
+     "y_ft": 326.3,
+     "estimated": true,
+     "height_estimated": true,
+     "label": "overlook's left end",
+     "note": "the overlook's limestone-faced balcony over the track: its face is in play and its top a home run (the ground rules); its top taken at the high wall's 23 ft, level with it in the ground-rule photos; no source gives its height"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 346.8,
+     "height_ft": 23.0,
+     "x_ft": 157.4,
+     "y_ft": 309.0,
+     "estimated": true,
+     "height_estimated": true,
+     "label": "overlook's face",
+     "note": "the overlook's limestone-faced balcony over the track: its face is in play and its top a home run (the ground rules); its top taken at the high wall's 23 ft, level with it in the ground-rule photos; no source gives its height"
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 341.2,
+     "height_ft": 23.0,
+     "x_ft": 170.6,
+     "y_ft": 295.5,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the overlook's limestone-faced balcony over the track: its face is in play and its top a home run (the ground rules); its top taken at the high wall's 23 ft, level with it in the ground-rule photos; no source gives its height"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 334.6,
+     "height_ft": 23.0,
+     "x_ft": 191.9,
+     "y_ft": 274.1,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the overlook's limestone-faced balcony over the track: its face is in play and its top a home run (the ground rules); its top taken at the high wall's 23 ft, level with it in the ground-rule photos; no source gives its height"
+    },
+    {
+     "angle_deg": 84.5,
+     "distance_ft": 331.4,
+     "height_ft": 23.0,
+     "x_ft": 210.8,
+     "y_ft": 255.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "overlook's right end",
+     "note": "the overlook's face meets the wall near the corner; Clem's diagram"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 329.4,
+     "height_ft": 23.0,
+     "x_ft": 222.5,
+     "y_ft": 242.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 328.0,
+     "height_ft": 23.0,
+     "x_ft": 231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 339.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "The 23 ft wall from the 403 corner to the right-field pole, the out-of-town board set in its face in right-centre; the overlook's limestone-faced balcony juts over the track from 71 to 84.5 deg.",
+     "angle_from_deg": 51.8,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "angled_wall",
+     "note": "The angled centre-field wall: 411 at its left corner, 403 at its right.",
+     "angle_from_deg": 40.3,
+     "angle_to_deg": 51.8
+    },
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: a black backdrop behind the 8 ft centre-field wall (14 spruce trees stood there in 2010, removed before 2011).",
+     "angle_from_deg": 40.3,
+     "angle_to_deg": 51.8
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2010,
+      null
+     ],
+     "summary": "Unchanged fences since opening (Seamheads: the same dimensions, heights, fair and foul areas every season 2010 to 2025; the MLB Stats API's markers 2026). The left-field wall curves out from the 339 pole to 377, runs straight past the stacked bullpens to the 411 corner, the angled centre-field wall runs to the 403 corner, then in to 367 and the 328 pole; 8 ft to the 403 corner, 23 ft from there to the right-field pole, the overlook's limestone-faced balcony jutting over the track in right field. Changes behind the wall only: the 14 spruces of the batter's eye removed before 2011, the right-field board and the Twins Tower added in 2011, the centre-field seats made a two-level restaurant in 2016, the boards replaced in 2023 (the main board 101 to 178 ft wide).",
+     "file_match": "matches (V11 P24: the file holds the whole configuration, 2010 on)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Target_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=MIN04",
+      "http://www.andrewclem.com/Baseball/TargetField.html",
+      "http://www.andrewclem.com/Baseball/Diag/TargetField.gif",
+      "https://ballparkauthority.com/about/target-field-facts/",
+      "https://statsapi.mlb.com/api/v1/venues/3312?hydrate=location,fieldInfo",
+      "https://www.mlb.com/twins/ballpark/ground-rules"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 26.6,
+   "distance_ft": 470.0,
+   "width_ft": 178.0,
+   "height_ft": [
+    91.0,
+    148.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the main board, 178 x 57 ft since 2023 (the club; 101 x 57 from 2010 to 2022 between static boards), atop the left-field stands: the game's line score"
+  },
+  {
+   "id": "lf-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 26.6,
+   "distance_ft": 472.0,
+   "width_ft": 80,
+   "height_ft": [
+    151.0,
+    160.0
+   ],
+   "base_ft": 150.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club's script letters over the board, in front of the light rack"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 66.0,
+   "distance_ft": 446.2,
+   "width_ft": 77,
+   "height_ft": [
+    84.0,
+    112.0
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "rf-board",
+   "note": "the right-field board atop the upper deck, 77 x 28 ft since 2023 (the club; 50 x 28 from 2011)"
+  },
+  {
+   "id": "twins-tower",
+   "kind": "video-board",
+   "angle_deg": 87.5,
+   "distance_ft": 446.0,
+   "width_ft": 33.5,
+   "height_ft": [
+    40.0,
+    114.0
+   ],
+   "base_ft": 0,
+   "led": true,
+   "content": null,
+   "content_id": "twins-tower",
+   "note": "the tower's display down the right-field line, 74 x 33 ft 6 in since 2023 (the club; about 100 ft tall in 2011)"
+  },
+  {
+   "id": "rcf-roof-sign-0",
+   "kind": "rooftop-sign",
+   "angle_deg": 56.5,
+   "distance_ft": 457.6,
+   "width_ft": 34,
+   "height_ft": [
+    82.0,
+    92.0
+   ],
+   "base_ft": 81.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "rcf-roof-sign",
+   "note": "the static signs side by side on the right-centre upper deck's top"
+  },
+  {
+   "id": "rcf-roof-sign-1",
+   "kind": "rooftop-sign",
+   "angle_deg": 60.5,
+   "distance_ft": 449.0,
+   "width_ft": 34,
+   "height_ft": [
+    82.0,
+    92.0
+   ],
+   "base_ft": 81.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "rcf-roof-sign"
+  },
+  {
+   "id": "rcf-oot-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 52.8,
+   "angle_to_deg": 67.6,
+   "height_ft": [
+    8.0,
+    20.0
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "content": "linescore",
+   "content_id": "rcf-oot-board",
+   "note": "the out-of-town board in the 23 ft right-centre wall, 109 x 12 ft since 2023 (the club): it carries this game's line score where the booth sees it, the main board standing high in left field (D115)"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 52.4,
+   "angle_to_deg": 70.9,
+   "height_ft": [
+    1.0,
+    6.5
+   ],
+   "panel_ft": 36,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads under the out-of-town board"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 1.0,
+   "angle_to_deg": 26.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 32,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the left-field wall (the 2026 photos)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 72.4,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    2.0,
+    8.5
+   ],
+   "panel_ft": 34,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the high wall under the overlook and on to the corner"
+  },
+  {
+   "id": "overlook-face",
+   "kind": "wall-band",
+   "angle_from_deg": 71.0,
+   "angle_to_deg": 84.5,
+   "height_ft": [
+    17.5,
+    23.0
+   ],
+   "default": "#c7ab80",
+   "content": null,
+   "note": "the overlook's limestone facing (in play; its top a home run, the ground rules)"
+  },
+  {
+   "id": "bullpen-board",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 27.6,
+   "angle_to_deg": 39.7,
+   "thick_ft": 8.5,
+   "led": true,
+   "content": null,
+   "note": "the bullpen display on the facade over the pens, 96 x 8 ft 6 in since 2023 (the club)"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -128,
+   "angle_to_deg": -12,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the club level's ribbon on the third-base side (one of the 11 ribbons, 1,485 ft in all since 2023: the club)"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 100,
+   "angle_to_deg": 216,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the club level's ribbon on the first-base side"
+  },
+  {
+   "id": "ribbon-up-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -126,
+   "angle_to_deg": -14,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the upper deck's ribbon on the third-base side"
+  },
+  {
+   "id": "ribbon-up-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 102,
+   "angle_to_deg": 214,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the upper deck's ribbon on the first-base side"
+  },
+  {
+   "id": "ribbon-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 26.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the left-field outfield level's fascia"
+  },
+  {
+   "id": "ribbon-lf-up",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 26.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the left-field upper level's fascia"
+  },
+  {
+   "id": "ribbon-rcf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 52.3,
+   "angle_to_deg": 71.0,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the right-centre upper deck's fascia"
+  },
+  {
+   "id": "ribbon-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 72.0,
+   "angle_to_deg": 89.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the right-field upper deck's fascia"
+  },
+  {
+   "id": "ribbon-dugout-3b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -70,
+   "angle_to_deg": -22,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the LED ribbon along the front of the seats over the third-base dugout (the 2026 photos)"
+  },
+  {
+   "id": "ribbon-dugout-1b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 112,
+   "angle_to_deg": 160,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the same over the first-base dugout"
+  },
+  {
+   "id": "lf-corner-numbers",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -9.5,
+   "angle_to_deg": -0.5,
+   "thick_ft": 5,
+   "content": null,
+   "size_estimated": true,
+   "note": "the retired numbers along the left-field corner's terrace fascia (no wording, D80)"
+  },
+  {
+   "id": "lf-corner-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": -5.5,
+   "distance_ft": 430,
+   "width_ft": 50,
+   "height_ft": [
+    92.0,
+    106.0
+   ],
+   "base_ft": 90.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big lit script sign on top of the left-field corner's roof deck"
+  },
+  {
+   "id": "cf-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 46.4,
+   "distance_ft": 427.8,
+   "width_ft": 66,
+   "height_ft": [
+    42.0,
+    50.0
+   ],
+   "base_ft": 41.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's lit letters on the restaurant's front, under the handshake sign"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": 84,
+   "angle_to": 112,
+   "distance": 2700,
+   "depth": 700,
+   "heights": [
+    320,
+    790
+   ],
+   "count": 8,
+   "seed": 61,
+   "palette": [
+    "#7f9bb5",
+    "#a9b4bd",
+    "#c9c4b8",
+    "#5f7a94"
+   ],
+   "note": "downtown Minneapolis beyond the right-field corner (its towers 700 to 790 ft tall, half a mile away)"
+  },
+  {
+   "id": "downtown-near",
+   "kind": "skyline",
+   "angle_from": 64,
+   "angle_to": 126,
+   "distance": 1500,
+   "depth": 700,
+   "heights": [
+    90,
+    300
+   ],
+   "count": 12,
+   "seed": 23,
+   "palette": [
+    "#9b8f80",
+    "#8a95a0",
+    "#b8ad9a",
+    "#7d6a5c"
+   ],
+   "note": "the nearer downtown blocks and the warehouse district's edge beyond right field"
+  },
+  {
+   "id": "abc-ramp",
+   "kind": "building",
+   "angle": 61.0,
+   "distance": 640,
+   "width": 300,
+   "height": 72,
+   "color": "#9c9a93",
+   "note": "the parking ramp that abuts the park beyond right-centre (Clem)"
+  },
+  {
+   "id": "arena",
+   "kind": "building",
+   "angle": 107.0,
+   "distance": 980,
+   "width": 300,
+   "height": 110,
+   "color": "#6f6964",
+   "note": "the arena beyond the right-field corner, across the street"
+  },
+  {
+   "id": "ford-center",
+   "kind": "building",
+   "angle": -27.0,
+   "distance": 720,
+   "width": 150,
+   "height": 150,
+   "color": "#8a4a34",
+   "style": "warehouse",
+   "note": "the eleven-storey brick warehouse behind the left-field corner, its water tank on the roof (pieces)"
+  },
+  {
+   "id": "herc-stacks",
+   "kind": "tower",
+   "angle": -80.0,
+   "distance": 650,
+   "height": 210,
+   "color": "#d6d4ce",
+   "note": "the energy plant's stacks behind the third-base side"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Target Field (the Twins 2010 on) as it stands in 2023 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2016 diagram and profiles and from photographs, and are estimates unless the checklist says real.",
+  "structure": "#8d9093",
+  "seat": "#1f4a3d",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -18,
+    "note": "behind the plate and the third-base side: the lower deck of 42 rows, the club level of 12 with the suites behind it, the upper deck (Clem's 7 and 14 rows drawn as one) under the canopy (Clem's grandstand profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 119,
+      "bottom": 3,
+      "top": 29,
+      "seat": "#1f4a3d"
+     },
+     {
+      "front": 82,
+      "depth": 37,
+      "bottom": 39,
+      "top": 51,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     },
+     {
+      "front": 99,
+      "depth": 58,
+      "bottom": 71,
+      "top": 118,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#6e6457"
+    },
+    "roof": {
+     "height": 143,
+     "front": 110,
+     "depth": 62,
+     "color": "#dfe2e1",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -18,
+    "angle_to": -10,
+    "note": "the third-base line's last stretch before the corner: the canopy stops short of it here",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 119,
+      "bottom": 3,
+      "top": 29,
+      "seat": "#1f4a3d"
+     },
+     {
+      "front": 82,
+      "depth": 37,
+      "bottom": 39,
+      "top": 51,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     },
+     {
+      "front": 99,
+      "depth": 58,
+      "bottom": 71,
+      "top": 118,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": -10,
+    "angle_to": 0,
+    "note": "the left-field corner: seats over the limestone wall that rises in foul ground by the pole, the corner's terrace and its roof deck with the bar (the retired numbers on the terrace's fascia, the big script sign on top)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 16,
+      "top": 30,
+      "seat": "#1f4a3d",
+      "fascia": "#c7ab80"
+     },
+     {
+      "front": 34,
+      "depth": 26,
+      "bottom": 40,
+      "top": 50,
+      "seat": "#1f4a3d",
+      "fascia": "#c7ab80",
+      "fascia_ft": 6
+     },
+     {
+      "front": 52,
+      "depth": 30,
+      "bottom": 66,
+      "top": 76,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 90,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 27,
+    "note": "left field from the pole to the bullpens: the bleachers behind the 8 ft wall (sections 128 to 131, 16 rows), the outfield level stacked straight over them and the upper level under the main board (Clem's outfield profile)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 33,
+      "bottom": 5,
+      "top": 23,
+      "seat": "#1f4a3d"
+     },
+     {
+      "front": 0,
+      "depth": 18,
+      "bottom": 41,
+      "top": 49,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     },
+     {
+      "front": 15,
+      "depth": 42,
+      "bottom": 60,
+      "top": 87,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 27,
+    "angle_to": 40.3,
+    "note": "left-centre over the two bullpens (the visitors' at field level against the wall, the Twins' behind it and raised): the outfield level and the upper level set back over them, the bullpen display on the facade",
+    "decks": [
+     {
+      "front": 48,
+      "depth": 18,
+      "bottom": 41,
+      "top": 49,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 10
+     },
+     {
+      "front": 52,
+      "depth": 34,
+      "bottom": 62,
+      "top": 86,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 90,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 40.3,
+    "angle_to": 51.8,
+    "note": "centre field: the black batter's eye behind the 8 ft wall, the two-level restaurant and its seats above it (2016), the park's letters on its front and the handshake sign over it",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 18,
+      "bottom": 34,
+      "top": 42,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 0,
+     "color": "#8d9093"
+    }
+   },
+   {
+    "angle_from": 51.8,
+    "angle_to": 71.0,
+    "note": "right-centre: the few rows of fold-down seats along the top of the 23 ft wall, the trapezoidal upper deck rising steeply between the parking ramp and the wall (Clem), the right-field board on top",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 14,
+      "bottom": 24,
+      "top": 29,
+      "seat": "#1f4a3d",
+      "fascia": "#24423a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 22,
+      "depth": 46,
+      "bottom": 40,
+      "top": 80,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 86,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 71.0,
+    "angle_to": 72.0,
+    "note": "the overlook's side, where it juts out from the high wall: no seats on the jog itself",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#8d9093"
+    }
+   },
+   {
+    "angle_from": 72.0,
+    "angle_to": 90,
+    "note": "right field: the overlook's seats on its limestone-faced balcony over the track, the sloped seating deck rising behind it to the glass-enclosed club in the corner",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 44,
+      "bottom": 24,
+      "top": 44,
+      "seat": "#1f4a3d",
+      "fascia": "#c7ab80",
+      "fascia_ft": 1
+     },
+     {
+      "front": 40,
+      "depth": 36,
+      "bottom": 54,
+      "top": 82,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 90,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 106,
+    "note": "the right-field corner on the foul side: the decks run on to the corner, the canopy stopping short of it",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 119,
+      "bottom": 3,
+      "top": 29,
+      "seat": "#1f4a3d"
+     },
+     {
+      "front": 82,
+      "depth": 37,
+      "bottom": 39,
+      "top": 51,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     },
+     {
+      "front": 99,
+      "depth": 58,
+      "bottom": 71,
+      "top": 118,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#6e6457"
+    }
+   },
+   {
+    "angle_from": 106,
+    "angle_to": 225.01,
+    "note": "the first-base side and behind the plate: the lower deck, the club level, the upper deck under the canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 119,
+      "bottom": 3,
+      "top": 29,
+      "seat": "#1f4a3d"
+     },
+     {
+      "front": 82,
+      "depth": 37,
+      "bottom": 39,
+      "top": 51,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     },
+     {
+      "front": 99,
+      "depth": 58,
+      "bottom": 71,
+      "top": 118,
+      "seat": "#1f4a3d",
+      "fascia": "#1c2227",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#6e6457"
+    },
+    "roof": {
+     "height": 143,
+     "front": 110,
+     "depth": 62,
+     "color": "#dfe2e1",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 51.8,
+    "material": "pad",
+    "color": "#24423a",
+    "top": "none",
+    "note": "dark green padding, no yellow line on top (the yellow only on the poles), 8 ft from the left-field pole to the 403 corner, the flower boxes behind it in left field"
+   },
+   {
+    "angle_from": 51.8,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#24423a",
+    "top": "none",
+    "note": "the 23 ft wall, dark green, the out-of-town board set in it in right-centre; under the overlook (its face is the wall here) the high wall's padding in its shadow, the limestone facing on top (a wall band)"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8a3e",
+    "#4a9848"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 16,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 10,
+    "angle_deg": 0
+   },
+   "dirt": "#a8724a",
+   "track": {
+    "width_ft": 16,
+    "color": "#9a6a46"
+   },
+   "note": "Kentucky bluegrass over a heated root zone (the Ballpark Authority), cut in straight stripes (the photos); colours estimated"
+  },
+  "lights": [
+   {
+    "angle": 17.9,
+    "kind": "roof",
+    "height": 176.0,
+    "back": 117.8,
+    "width": 34,
+    "rows": 4
+   },
+   {
+    "angle": 22.2,
+    "kind": "roof",
+    "height": 176.0,
+    "back": 101.3,
+    "width": 34,
+    "rows": 4
+   },
+   {
+    "angle": 26.6,
+    "kind": "roof",
+    "height": 176.0,
+    "back": 93.7,
+    "width": 34,
+    "rows": 4
+   },
+   {
+    "angle": 31.0,
+    "kind": "roof",
+    "height": 176.0,
+    "back": 87.6,
+    "width": 34,
+    "rows": 4
+   },
+   {
+    "angle": 35.3,
+    "kind": "roof",
+    "height": 176.0,
+    "back": 81.6,
+    "width": 34,
+    "rows": 4
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10273250,
+    "hemiSky": 15133680,
+    "sun": 1.2,
+    "sunColor": 16773852
+   },
+   "dusk": {
+    "sky": 14264710,
+    "hemiSky": 15653064
+   },
+   "night": {
+    "sky": 528671,
+    "hemiSky": 8030378
+   }
+  },
+  "eye": {
+   "angle_from": 40.4,
+   "angle_to": 51.7,
+   "height": 30,
+   "depth": 22,
+   "color": "#141917"
+  },
+  "drop_landmarks": [
+   "minneapolis",
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "canopy-lights-3b-0",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -18,
+    "height": 135.1,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the field lights built into the canopy's front edge, the third-base half: two rows of fixtures the canopy's whole length, no towers or legs (Clem; the night photos)"
+   },
+   {
+    "id": "canopy-lights-3b-1",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -18,
+    "height": 132.4,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0
+   },
+   {
+    "id": "canopy-lights-1b-0",
+    "kind": "rim_lights",
+    "angle_from": 106,
+    "angle_to": 225,
+    "height": 135.1,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the field lights built into the canopy's front edge, the first-base half: two rows of fixtures the canopy's whole length, no towers or legs (Clem; the night photos)"
+   },
+   {
+    "id": "canopy-lights-1b-1",
+    "kind": "rim_lights",
+    "angle_from": 106,
+    "angle_to": 225,
+    "height": 132.4,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 5.0
+   }
+  ],
+  "pieces": [
+   {
+    "id": "lf-rack-chord-0",
+    "shape": "box",
+    "angle": 26.6,
+    "distance": 476.0,
+    "z": 149.0,
+    "w": 174.0,
+    "d": 2,
+    "h": 2.0,
+    "color": "#55595f",
+    "note": "the steel frame's chords over the board"
+   },
+   {
+    "id": "lf-rack-chord-1",
+    "shape": "box",
+    "angle": 26.6,
+    "distance": 476.0,
+    "z": 164.0,
+    "w": 174.0,
+    "d": 2,
+    "h": 1.6,
+    "color": "#55595f"
+   },
+   {
+    "id": "cf-restaurant",
+    "shape": "box",
+    "angle": 46.4,
+    "beyond": 42,
+    "z": 30,
+    "w": 92,
+    "d": 30,
+    "h": 20,
+    "color": "#56636d",
+    "finish": "windows",
+    "note": "the two-level restaurant over the batter's eye (2016; the centre-field seats before it), its glass front on the field"
+   },
+   {
+    "id": "cf-restaurant-roof",
+    "shape": "box",
+    "angle": 46.4,
+    "beyond": 40,
+    "z": 50,
+    "w": 96,
+    "d": 34,
+    "h": 2,
+    "color": "#d9d6cf",
+    "note": "its roof, the frame of the handshake sign on it"
+   },
+   {
+    "id": "cf-lime-l",
+    "shape": "box",
+    "angle": 41.2,
+    "beyond": 44,
+    "z": 0,
+    "w": 10,
+    "d": 30,
+    "h": 52,
+    "color": "#c7ab80",
+    "note": "the limestone piers either side of it"
+   },
+   {
+    "id": "cf-lime-r",
+    "shape": "box",
+    "angle": 51.4,
+    "beyond": 44,
+    "z": 0,
+    "w": 10,
+    "d": 30,
+    "h": 52,
+    "color": "#c7ab80"
+   },
+   {
+    "id": "mp-post-0",
+    "shape": "box",
+    "angle": 44.5,
+    "distance": 451.3,
+    "z": 52,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 6.0,
+    "color": "#5a5e64",
+    "note": "the steel frame carrying the sign over the restaurant's roof"
+   },
+   {
+    "id": "mp-post-1",
+    "shape": "box",
+    "angle": 48.3,
+    "distance": 451.3,
+    "z": 52,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 6.0,
+    "color": "#5a5e64"
+   },
+   {
+    "id": "mp-state",
+    "shape": "face",
+    "angle": 46.4,
+    "distance": 449.3,
+    "z": 58.0,
+    "w": 30,
+    "d": 0.2,
+    "h": 40,
+    "color": "#dfe5ea",
+    "note": "the state's outline: a cream lattice panel 30 ft wide below the arrowhead (the sign 46 x 39 ft, the club)"
+   },
+   {
+    "id": "mp-arrowhead",
+    "shape": "face",
+    "angle": 48.4,
+    "distance": 449.3,
+    "z": 89.0,
+    "w": 13,
+    "d": 0.2,
+    "h": 8,
+    "color": "#dfe5ea",
+    "note": "the arrowhead reaching out to the north-east"
+   },
+   {
+    "id": "mp-angle",
+    "shape": "face",
+    "angle": 44.7,
+    "distance": 449.3,
+    "z": 98.0,
+    "w": 4,
+    "d": 0.2,
+    "h": 6,
+    "color": "#dfe5ea",
+    "note": "the north-west angle on top"
+   },
+   {
+    "id": "mp-edge-0",
+    "shape": "box",
+    "angle": 44.5,
+    "distance": 448.7,
+    "z": 58.0,
+    "w": 0.9,
+    "d": 0.6,
+    "h": 40,
+    "color": "#f4f1e8",
+    "glow": true,
+    "note": "the outline's light, lit by night"
+   },
+   {
+    "id": "mp-edge-1",
+    "shape": "box",
+    "angle": 46.4,
+    "distance": 448.7,
+    "z": 58.0,
+    "w": 30,
+    "d": 0.6,
+    "h": 0.9,
+    "color": "#f4f1e8",
+    "glow": true
+   },
+   {
+    "id": "mp-edge-2",
+    "shape": "box",
+    "angle": 48.3,
+    "distance": 448.7,
+    "z": 58.0,
+    "w": 0.9,
+    "d": 0.6,
+    "h": 30,
+    "color": "#f4f1e8",
+    "glow": true
+   },
+   {
+    "id": "mp-edge-3",
+    "shape": "box",
+    "angle": 46.4,
+    "distance": 448.7,
+    "z": 97.2,
+    "w": 30,
+    "d": 0.6,
+    "h": 0.9,
+    "color": "#f4f1e8",
+    "glow": true
+   },
+   {
+    "id": "mp-edge-4",
+    "shape": "box",
+    "angle": 49.1,
+    "distance": 448.7,
+    "z": 88.0,
+    "w": 0.9,
+    "d": 0.6,
+    "h": 9,
+    "color": "#f4f1e8",
+    "glow": true
+   },
+   {
+    "id": "mp-player-0",
+    "shape": "box",
+    "angle": 45.6,
+    "distance": 448.3,
+    "z": 70.0,
+    "w": 8,
+    "d": 0.8,
+    "h": 12,
+    "color": "#f3efe4",
+    "glow": true,
+    "note": "the ball player on the left (Minneapolis): a plain uniform, the club colour on his cap, belt and socks"
+   },
+   {
+    "id": "mp-legs-0",
+    "shape": "box",
+    "angle": 45.6,
+    "distance": 448.3,
+    "z": 64.0,
+    "w": 6,
+    "d": 0.8,
+    "h": 6,
+    "color": "#22305a"
+   },
+   {
+    "id": "mp-belt-0",
+    "shape": "box",
+    "angle": 45.6,
+    "distance": 447.8,
+    "z": 70.0,
+    "w": 8.2,
+    "d": 0.4,
+    "h": 1.4,
+    "color": "#22305a"
+   },
+   {
+    "id": "mp-head-0",
+    "shape": "box",
+    "angle": 45.6,
+    "distance": 448.3,
+    "z": 82.5,
+    "w": 5,
+    "d": 0.8,
+    "h": 5,
+    "color": "#e8c9a8",
+    "glow": true
+   },
+   {
+    "id": "mp-cap-0",
+    "shape": "box",
+    "angle": 45.6,
+    "distance": 447.8,
+    "z": 86.6,
+    "w": 5.6,
+    "d": 0.6,
+    "h": 2.2,
+    "color": "#22305a"
+   },
+   {
+    "id": "mp-player-1",
+    "shape": "box",
+    "angle": 47.2,
+    "distance": 448.3,
+    "z": 70.0,
+    "w": 8,
+    "d": 0.8,
+    "h": 12,
+    "color": "#f3efe4",
+    "glow": true,
+    "note": "the ball player on the right (St. Paul): a plain uniform, the club colour on his cap, belt and socks"
+   },
+   {
+    "id": "mp-legs-1",
+    "shape": "box",
+    "angle": 47.2,
+    "distance": 448.3,
+    "z": 64.0,
+    "w": 6,
+    "d": 0.8,
+    "h": 6,
+    "color": "#b52532"
+   },
+   {
+    "id": "mp-belt-1",
+    "shape": "box",
+    "angle": 47.2,
+    "distance": 447.8,
+    "z": 70.0,
+    "w": 8.2,
+    "d": 0.4,
+    "h": 1.4,
+    "color": "#b52532"
+   },
+   {
+    "id": "mp-head-1",
+    "shape": "box",
+    "angle": 47.2,
+    "distance": 448.3,
+    "z": 82.5,
+    "w": 5,
+    "d": 0.8,
+    "h": 5,
+    "color": "#e8c9a8",
+    "glow": true
+   },
+   {
+    "id": "mp-cap-1",
+    "shape": "box",
+    "angle": 47.2,
+    "distance": 447.8,
+    "z": 86.6,
+    "w": 5.6,
+    "d": 0.6,
+    "h": 2.2,
+    "color": "#b52532"
+   },
+   {
+    "id": "mp-hands",
+    "shape": "box",
+    "angle": 46.4,
+    "distance": 448.1,
+    "z": 77.0,
+    "w": 6,
+    "d": 0.6,
+    "h": 2.2,
+    "color": "#e8c9a8",
+    "glow": true,
+    "note": "the handshake across the river (mechanical since 2023)"
+   },
+   {
+    "id": "mp-river",
+    "shape": "face",
+    "angle": 46.4,
+    "distance": 448.5,
+    "z": 59.5,
+    "w": 27,
+    "d": 0.2,
+    "h": 4.5,
+    "color": "#3d79c9",
+    "glow": true,
+    "note": "the river between them"
+   },
+   {
+    "id": "mp-ball",
+    "shape": "cylinder",
+    "angle": 46.4,
+    "distance": 448.3,
+    "z": 91.0,
+    "w": 6,
+    "d": 6,
+    "h": 0.6,
+    "color": "#f6f4ee",
+    "glow": true,
+    "pitch_deg": 90,
+    "note": "the ball over the handshake"
+   },
+   {
+    "id": "tower-mast",
+    "shape": "box",
+    "angle": 87.5,
+    "distance": 450.0,
+    "z": 0,
+    "w": 22,
+    "d": 12,
+    "h": 116,
+    "color": "#55595f",
+    "note": "the tower down the right-field line that carries the 74 ft display (2011; rebuilt 2023)"
+   },
+   {
+    "id": "medallion-drum",
+    "shape": "cylinder",
+    "angle": 87.5,
+    "distance": 446.0,
+    "z": 119,
+    "w": 12,
+    "d": 12,
+    "h": 6,
+    "color": "#e9e6df",
+    "glow": true,
+    "note": "the revolving lit baseball medallion on top, about 12 ft across (2023; the club): a drum and two cones"
+   },
+   {
+    "id": "medallion-top",
+    "shape": "cone",
+    "angle": 87.5,
+    "distance": 446.0,
+    "z": 125,
+    "w": 12,
+    "d": 12,
+    "h": 3.5,
+    "color": "#e9e6df",
+    "glow": true
+   },
+   {
+    "id": "medallion-bottom",
+    "shape": "cone",
+    "angle": 87.5,
+    "distance": 446.0,
+    "z": 119,
+    "w": 12,
+    "d": 12,
+    "h": 3.5,
+    "color": "#e9e6df",
+    "glow": true,
+    "pitch_deg": 180
+   },
+   {
+    "id": "medallion-post",
+    "shape": "box",
+    "angle": 87.5,
+    "distance": 446.0,
+    "z": 116,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 4,
+    "color": "#55595f"
+   },
+   {
+    "id": "lf-corner-limestone",
+    "shape": "box",
+    "angle": -2.2,
+    "distance": 341,
+    "z": 0,
+    "w": 20,
+    "d": 3,
+    "h": 26,
+    "color": "#c7ab80",
+    "note": "the limestone wall that rises in foul ground beside the left-field pole, the pole a couple of feet from its corner (Clem; the ground rules' photos)"
+   },
+   {
+    "id": "lf-flagpole-0",
+    "shape": "box",
+    "angle": 2.5,
+    "distance": 397.6,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0",
+    "note": "the flag poles along the left-field stands' rim (the title pennants; plain colours, the years are wording: D80)"
+   },
+   {
+    "id": "lf-flag-0",
+    "shape": "face",
+    "angle": 2.8,
+    "distance": 397.6,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-1",
+    "shape": "box",
+    "angle": 4.5,
+    "distance": 398.5,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-1",
+    "shape": "face",
+    "angle": 4.8,
+    "distance": 398.5,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "lf-flagpole-2",
+    "shape": "box",
+    "angle": 6.5,
+    "distance": 400.4,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-2",
+    "shape": "face",
+    "angle": 6.8,
+    "distance": 400.4,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-3",
+    "shape": "box",
+    "angle": 8.5,
+    "distance": 402.9,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-3",
+    "shape": "face",
+    "angle": 8.8,
+    "distance": 402.9,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "lf-flagpole-4",
+    "shape": "box",
+    "angle": 10.5,
+    "distance": 405.9,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-4",
+    "shape": "face",
+    "angle": 10.8,
+    "distance": 405.9,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-5",
+    "shape": "box",
+    "angle": 12.5,
+    "distance": 409.5,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-5",
+    "shape": "face",
+    "angle": 12.8,
+    "distance": 409.5,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "lf-flagpole-6",
+    "shape": "box",
+    "angle": 14.5,
+    "distance": 413.6,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-6",
+    "shape": "face",
+    "angle": 14.8,
+    "distance": 413.6,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-7",
+    "shape": "box",
+    "angle": 16.5,
+    "distance": 418.2,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-7",
+    "shape": "face",
+    "angle": 16.8,
+    "distance": 418.2,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "lf-flagpole-8",
+    "shape": "box",
+    "angle": 18.5,
+    "distance": 423.3,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-8",
+    "shape": "face",
+    "angle": 18.8,
+    "distance": 423.3,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-9",
+    "shape": "box",
+    "angle": 20.5,
+    "distance": 428.9,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-9",
+    "shape": "face",
+    "angle": 20.8,
+    "distance": 428.9,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "lf-flagpole-10",
+    "shape": "box",
+    "angle": 22.5,
+    "distance": 435.0,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-10",
+    "shape": "face",
+    "angle": 22.8,
+    "distance": 435.0,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "lf-flagpole-11",
+    "shape": "box",
+    "angle": 24.5,
+    "distance": 437.4,
+    "z": 87,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 16,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "lf-flag-11",
+    "shape": "face",
+    "angle": 24.8,
+    "distance": 437.4,
+    "z": 97,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "rcf-flagpole-0",
+    "shape": "box",
+    "angle": 53.5,
+    "distance": 462.8,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0",
+    "note": "the flag poles along the right-centre upper deck's rim (the division flags; plain colours)"
+   },
+   {
+    "id": "rcf-flag-0",
+    "shape": "face",
+    "angle": 53.7,
+    "distance": 462.8,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "rcf-flagpole-1",
+    "shape": "box",
+    "angle": 56.5,
+    "distance": 453.6,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "rcf-flag-1",
+    "shape": "face",
+    "angle": 56.8,
+    "distance": 453.6,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "rcf-flagpole-2",
+    "shape": "box",
+    "angle": 59.5,
+    "distance": 446.8,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "rcf-flag-2",
+    "shape": "face",
+    "angle": 59.8,
+    "distance": 446.8,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "rcf-flagpole-3",
+    "shape": "box",
+    "angle": 62.5,
+    "distance": 441.8,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "rcf-flag-3",
+    "shape": "face",
+    "angle": 62.8,
+    "distance": 441.8,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "rcf-flagpole-4",
+    "shape": "box",
+    "angle": 65.5,
+    "distance": 436.8,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "rcf-flag-4",
+    "shape": "face",
+    "angle": 65.8,
+    "distance": 436.8,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#b8213a"
+   },
+   {
+    "id": "rcf-flagpole-5",
+    "shape": "box",
+    "angle": 68.5,
+    "distance": 433.6,
+    "z": 80,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 18,
+    "color": "#c9ccd0"
+   },
+   {
+    "id": "rcf-flag-5",
+    "shape": "face",
+    "angle": 68.8,
+    "distance": 433.6,
+    "z": 92,
+    "w": 3.6,
+    "d": 0.2,
+    "h": 5.5,
+    "color": "#1f2b52"
+   },
+   {
+    "id": "ford-tank",
+    "shape": "cylinder",
+    "angle": -27.0,
+    "distance": 720,
+    "z": 150,
+    "w": 20,
+    "d": 20,
+    "h": 16,
+    "color": "#8c5f4a",
+    "note": "the old water tank on the brick warehouse's roof behind the left-field corner"
+   },
+   {
+    "id": "ford-tank-roof",
+    "shape": "cone",
+    "angle": -27.0,
+    "distance": 720,
+    "z": 166,
+    "w": 21,
+    "d": 21,
+    "h": 5,
+    "color": "#6d4a3a"
+   }
+  ],
+  "backstop": {
+   "padding": "#24423a",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Target_Field",
+   "http://www.andrewclem.com/Baseball/TargetField.html",
+   "http://www.andrewclem.com/Baseball/Diag/TargetField.gif",
+   "https://www.ballparksofbaseball.com/ballparks/target-field/",
+   "https://ballparkauthority.com/about/target-field-facts/",
+   "https://mlb.com/press-release/press-release-twins-officially-unveil-target-field-s-new-scoreboard-2-0-project-",
+   "https://www.mlb.com/press-release/press-release-twins-unveil-designs-for-new-target-field-celebration-sign",
+   "https://www.sportsvideo.org/2023/01/12/daktronics-upgrades-experience-at-target-field-for-minnesota-twins-with-75-larger-hdr-capable-main-video-display/",
+   "https://www.mprnews.org/story/2023/03/28/minnesota-twins-unveil-new-madeinminnesota-scoreboard",
+   "https://www.mlb.com/twins/ballpark/ground-rules",
+   "https://img.mlbstatic.com/mlb-images/image/upload/mlb/mrzjdshhnjm8efsnlkxb.pdf",
+   "https://www.retrosheet.org/ballparks/TargetFeatures.htm",
+   "https://sites.google.com/view/intheballparks/american/target",
+   "https://www.mlb.com/twins/ballpark/information/guide/",
+   "https://commons.wikimedia.org/wiki/Category:Target_Field"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "cf",
+     "title": "Centre field: the handshake sign over the restaurant, the park's letters, the black batter's eye",
+     "x": 11.5,
+     "y": 469.9,
+     "z": 70,
+     "yaw": 0.0,
+     "pitch": 0.05,
+     "distance": 330
+    },
+    {
+     "id": "lfboard",
+     "title": "The main board atop the left-field stands, its rack of lights (the park's only towers) and the script letters",
+     "x": -148.4,
+     "y": 446.0,
+     "z": 140,
+     "yaw": 0.35,
+     "pitch": -0.02,
+     "distance": 420
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the overlook's limestone balcony over the 23 ft wall, the out-of-town board, the right-field board and the tower",
+     "x": 177.7,
+     "y": 295.7,
+     "z": 40,
+     "yaw": -0.5,
+     "pitch": 0.06,
+     "distance": 300
+    },
+    {
+     "id": "canopy",
+     "title": "The canopy over the upper deck behind the plate and the lights built into its front edge",
+     "x": 0.0,
+     "y": -30.0,
+     "z": 120,
+     "yaw": 3.14159,
+     "pitch": 0.08,
+     "distance": 430
+    },
+    {
+     "id": "lfcorner",
+     "title": "The left-field corner: the limestone wall by the pole, the terrace with the retired numbers, the roof deck and its sign",
+     "x": -275.8,
+     "y": 231.4,
+     "z": 50,
+     "yaw": 0.9,
+     "pitch": 0.04,
+     "distance": 300
+    },
+    {
+     "id": "skyline",
+     "title": "Downtown beyond the right-field corner, the arena and the parking ramp",
+     "x": 1149.1,
+     "y": 964.2,
+     "z": 220,
+     "yaw": -0.9,
+     "pitch": -0.08,
+     "distance": 1500
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 339 / 377 / 404 / 367 / 328 (the MLB Stats API's venue card, the Ballpark Authority), the 411 and 403 corners of the angled centre-field wall (Clem, Seamheads, Wikipedia); unchanged every season 2010 to 2025 (Seamheads) and 2026 (the Stats API)",
+     "The wall 8 ft from the left-field pole to right-centre and 23 ft from right-centre to the right-field pole, the Metrodome's height (the Ballpark Authority, Seamheads, Clem); dark green padding, the yellow only on the poles (the 2025 ground rules' photos)",
+     "The overlook: a section of seats juts out from the right-field wall over the track, its limestone facing in play and its top a home run (the ground rules, Retrosheet, Clem); the out-of-town board in the right-centre wall, its top under the higher wall (the ground rules)",
+     "The lights built into the canopy's front edge; the only light towers on top of the main board (Clem); the canopy over the upper deck, the largest of any recent open park (Clem, the photos)",
+     "The main board 178 x 57 ft since 2023 atop the left-field stands, on the north side (the club, MPR, Sports Video Group; 101 x 57 from 2010); the right-field board 77 x 28 ft (the club; 50 x 28 from 2011, Ballparks of Baseball); the tower's display 74 x 33 ft 6 in down the right-field line and the revolving medallion about 12 ft across on top (the club, 2023)",
+     "The out-of-town board 109 x 12 ft, the bullpen display 96 x 8 ft 6 in, eleven ribbons 1,485 ft in all (the club, 2023)",
+     "The handshake sign over the centre-field batter's eye, 46 ft high and 39 ft wide (the club, 2023: the same size as in 2010), lit by night",
+     "The bullpens stacked in left-centre: the visitors' at field level against the wall, the Twins' behind it (the club's guide, Rate Your Seats, From This Seat); the lower wall in front of them with chain-link openings (the ground rules)",
+     "The limestone wall in foul ground at the left-field pole, the pole a couple of feet from its corner (Clem, the ground rules' photos); the retired numbers on the left-field corner's facade (Commons 2013)",
+     "The home dugout on the first-base side (Rate Your Seats: sections 4 to 6 behind the Twins' dugout; Shama Sports); the file had third base",
+     "Orientation due east (89): the field's outline in OpenStreetMap and Clem's table and diagram; the Stats API's 129 kept as the alternate. Elevation 828 ft (the Stats API; was 840)",
+     "Foul ground 20,700 sq ft (Clem; Seamheads 20,400, the Ballpark Authority 22,042), backstop 48 ft (Seamheads; Clem 45 estimated); green seats throughout (ballparkreviews, the photos)",
+     "The parking ramp abutting the park beyond right-centre and the light-rail line behind left field (Clem); downtown beyond the right-field corner (OpenStreetMap: about 2,600 ft away, its towers 700 to 790 ft tall)",
+     "The 14 spruces of the batter's eye removed before 2011 (CBS, Clem): the eye is a black backdrop since; the centre-field seats over it a two-level restaurant since 2016 (Clem)"
+    ],
+    "estimated": [
+     "Every angle of the wall: traced off Clem's 2016 diagram at 1.67 ft a pixel (his 411, 403, 365 labels and both poles agree with the posted numbers within 2 ft); the 23 ft wall starting at the 403 corner (the 2014 and 2016 photos)",
+     "The overlook's face: Clem's diagram puts it about 15 ft out over the track from 71 to 84.5 deg (OpenStreetMap's wall agrees); its top taken at the high wall's 23 ft (level with it in the ground-rule photos)",
+     "The decks: read off Clem's grandstand profile (the lower deck 0 to 119 ft back rising to 29 ft, the club level 82 to 119 ft at 39 to 51, the upper deck 99 to 157 ft at 71 to 118) and his outfield profile (the left-field bleachers, the outfield level stacked over them, the upper level under the board); the canopy 143 ft up, 110 to 172 ft back",
+     "The main board's place: on the line Clem's diagram draws (about 17 to 36.5 deg, 450 to 485 ft), its bottom at 91 ft on the stands' top; the light rack five banks across it at 176 ft; the script letters over it 9 ft tall (the schema's 160 ft ceiling)",
+     "The handshake sign's place (46.4 deg, about 46 ft past the wall, from 58 ft up) and its parts (the state's outline with the arrowhead, two ball players, the river, the ball) drawn as plain shapes; the restaurant 30 to 50 ft over the eye",
+     "The right-field board over the right-centre upper deck (66 deg), the tower at 87.5 deg about 446 ft from the plate, the three static signs and the flags on the decks' rims (photos 2011 to 2016)",
+     "The out-of-town board's span (52.8 to 67.6 deg) and height (8 to 20 ft) read off the 2016 photo; wall pads and ribbons by span from the photos, their sizes estimated",
+     "The beyond: the downtown skyline, the arena, the ramp, the brick warehouse with its water tank behind the left-field corner and the energy plant's stacks behind third base, placed from OpenStreetMap; heights and colours estimated",
+     "Colours: the seats, the dark green padding, the limestone, the canopy, the grass and the clay read off the photos"
+    ],
+    "missing": [
+     "Wording and logos: the boards', signs' and letters' words, the retired numbers, the flags' years, the handshake sign's script and the club's marks (D80). The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The handshake sign lighting up and shaking hands after a Twins home run, and the medallion revolving: the cue hook finds an object by its name, and a look's pieces are merged into batches, so one piece cannot be lit or spun alone (for the setup chat); the sign's outline and figures are lit every night",
+     "The 2010 to 2022 boards (the main board 101 ft wide between static boards, the right-field board 50 ft, the 2011 tower about 100 ft): a look's pieces and slots carry no seasons, so every season shows the 2023 boards",
+     "The canopy's back edge, its struts and tension bars and the limestone exterior: outside the bowl, seen only from the overview (the back walls are the concourses' shaded colour, not limestone, so the gaps between the decks read dark from the field)",
+     "The flower boxes along the top of the left-field wall and the overlook (out of play): a ball bouncing out of the seats would pass through them (the landing's bounce does not meet set pieces), and they are too small to see from the game's cameras",
+     "The canopy's end over the left-field corner and over the right-field corner: stopped at -18 and 106 deg (the shared stands draw a roof that reaches the corners as a slab hanging over the corner's lower levels)",
+     "The light-rail station and trains behind left field, the plaza beyond right field, the 2016 centre-field restaurant's interior: behind the stands, out of every game camera",
+     "The Kasota limestone's texture: plain colour"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The handshake sign over the batter's eye and the park's letters (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minnie_and_Paul.jpg"
+    },
+    {
+     "what": "The batter's eye under the sign, 2009, the spruces since removed (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_-_Batter%27s_eye.jpg"
+    },
+    {
+     "what": "The 23 ft right-field wall, the overlook over the track and the out-of-town board (must)",
+     "url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/mrzjdshhnjm8efsnlkxb.pdf"
+    },
+    {
+     "what": "The main board atop the left-field stands with its light rack, from behind the plate (must; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Target_Field_2010.jpg"
+    },
+    {
+     "what": "The light rack and the club's letters over the main board, close (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Rain_Storm_-_Target_Field_-_Minneapolis_(28012286442).jpg"
+    },
+    {
+     "what": "The canopy over the upper deck and the lights in its front edge, by night (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_-_panoramio_(3).jpg"
+    },
+    {
+     "what": "The canopy from the air, the board's back and its light rack, the centre-field structure (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_Aerial.jpg"
+    },
+    {
+     "what": "The whole park from the first-base upper deck by night: the corner's sign, the board, the ribbons, the right-field board and the tower (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_2016.jpg"
+    },
+    {
+     "what": "Downtown over right field, the right-centre upper deck with its static signs and board, the out-of-town board (should; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_and_skyline_2014-05-14.jpg"
+    },
+    {
+     "what": "The right-field board, the right-centre deck and downtown, 2011 (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:New_2nd_scoreboard.jpg"
+    },
+    {
+     "what": "The left-field corner: the retired numbers, the roof deck, the limestone by the pole (should; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Target_Field_retired_numbers.JPG"
+    },
+    {
+     "what": "The left-field wall's pads and the wall pads from the infield, 2026 (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:TwinsvsRedSox_41526038.jpg"
+    },
+    {
+     "what": "The broadcast angle toward the plate from the outfield: the grandstand under the canopy (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Center_field_at_Target_Field.jpg"
+    },
+    {
+     "what": "The 2023 boards: the main board, the right-field board and the tower (the club's list; no Commons photo yet)",
+     "url": "https://mlb.com/press-release/press-release-twins-officially-unveil-target-field-s-new-scoreboard-2-0-project-"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons MIN 2010 on (the Gophers 2010-12, the 2014 All-Star Game and the 2022 Winter Classic noted); one name, Target Field 2010 on (a 25-year deal from 2008, no renaming announced); one configuration 2010 on, researched (Seamheads: the same every season); park_data's 2015 start gone, nothing clipped; Quick Play 2015, 2019, 2023, 2026 and Franchise 2015 and 2026 play it, every season 2010 to 2026 resolves to it (shots/targetfield.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 339 / 377 / 404 / 367 / 328 in two sources each (the Stats API, the Ballpark Authority, Clem, Seamheads) and the 411 / 403 corners (Clem, Seamheads); every angle traced off Clem's 2016 diagram; heights 8 / 23 ft by stretch (the Ballpark Authority, Seamheads), the change at the 403 corner (photos; was 67.5); the overlook's face as the wall (the ground rules); no section 3 difference for the park; poles 40 ft flagged; foul ground 20,700 (Clem) and backstop 48 (Seamheads); pens sourced (the club's guide, Rate Your Seats); elevation 828 (the Stats API; was 840); orientation 89 due east (OpenStreetMap, Clem; the Stats API's 129 as alt; was 90 estimated); air refitted, carry 0.998, target 98.9; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the handshake sign over the black batter's eye, the 23 ft right-field wall with the overlook over the track, the 178 x 57 ft main board atop the left-field stands with the shared layout; the shoulds: the canopy over the upper deck with the lights in its front edge, downtown beyond the right-field corner, the limestone (the left-field corner's wall, the overlook's facing, the piers); the nice: the tower with its medallion (the light rail is behind the stands, missing); lights as the real ones are: the canopy's front edge and the rack on top of the main board, no other towers; the right-field board, the out-of-town board (with the line score, D115), the bullpen display, ribbons, wall pads and roof signs as blank slots; dark green padding, green seats; home dugout first base; the generic towers, skyline and the spruces gone (audit #59)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,728 sweep balls, 300 fouls, 169 off the wall, 29 robbed, 0 misses); the HR index 98.9 against the target 98.9 (6,000 games, band 8), runs 102.7 (real 102); the booth dots in Screenshots/hr_wall/target_field_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the look's views (the handshake sign, the main board and its rack, right field, the canopy, the left-field corner, downtown); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Target Field joins the look parks), the HR audit, review, boards, depth, parks, features, signage, slots, the cost spec, boardpicture, the season test (targetfield.spec), the three pinned suites (only Target Field's game hash moved, same score and length); the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 201 calls and 16,128 triangles (budget 240 / 18,000; was 202 / 12,452); the canopy's lights two rows of housings at 5 deg a piece; the upper deck one deck; inside 10 % of Yankee Stadium's share"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P24.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "seamheads",
+  "mba-min",
+  "statsapi-venue-3312",
+  "mlb-min-rules"
+ ],
+ "number_sources": [
+  {
+   "key": "mba-min",
+   "url": "https://ballparkauthority.com/about/target-field-facts/"
+  },
+  {
+   "key": "seamheads",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php (parkID per park)"
+  },
+  {
+   "key": "mlb-min-guide",
+   "url": "https://www.mlb.com/twins/ballpark/information/guide/"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "339 / 377 / 404 / 367 / 328 (the MLB Stats API, the Ballpark Authority), the 411 and 403 corners of the centre-field wall (Clem, Seamheads); 8 ft from the LF pole to the 403 corner and 23 ft from there to the RF pole (the Ballpark Authority, Seamheads); every angle traced off Clem's 2016 diagram; the overlook juts over the track from 71 to 84.5 deg (Clem, the ground rules).",
+ "home_seasons": [
+  {
+   "club": "MIN",
+   "name": "Minnesota Twins",
+   "from": 2010,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Target Field",
+   "from": 2010,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Target_Field"
+  }
+ ]
+}

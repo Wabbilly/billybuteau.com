@@ -1,0 +1,2278 @@
+{
+ "schema_version": 1,
+ "id": "chase_field",
+ "name": "Chase Field",
+ "generic_name": "Phoenix 1998-",
+ "team": "AZ",
+ "city": "Phoenix, AZ",
+ "opened": 1998,
+ "years_active": [
+  1998,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "turf",
+ "surface_note": "Shaw Sports B1K synthetic turf since 2019 (the club); natural grass 1998-2018 under the roof. The dirt path from the plate to the mound (the 'keyhole') was there 1998 to 2018 and did not make the switch to turf (SportsTurf 2019; the club had planned to keep it).",
+ "altitude_ft": 1086,
+ "orientation": {
+  "bearing_deg": 0,
+  "estimated": false,
+  "note": "Home plate to centre field 0, due north: the MLB Stats API's venue card (azimuthAngle 0, elevation 1,086) and Clem's diagrams (centre field straight up under his compass's north, the roof's track parallel to the street grid). The building is the downtown block's rectangle between Jefferson and Jackson streets."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 55 every season"
+ },
+ "foul_territory": {
+  "size": "large",
+  "area_sqft": 25500,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 27.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 27.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.622,
+   "area_check_sqft": 25500
+  },
+  "lf_line_side_wall_ft": 14.0,
+  "rf_line_side_wall_ft": 14.0,
+  "side_wall_estimated": true,
+  "note": "Seamheads 25,500 every season (the same figure)"
+ },
+ "bullpens": {
+  "location": "home: in the left-field corner just past the pole, in front of sections 136-138, behind a low fence beside the stands; its far end reaches past the pole behind the wall; visitors: in the right-field corner just past the pole, in front of sections 106-108, behind a low fence beside the stands",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF corner",
+   "angle_from_deg": -8,
+   "angle_to_deg": -2,
+   "behind_wall": true,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in the left-field corner just past the pole, in front of sections 136-138, behind a low fence beside the stands; its far end reaches past the pole behind the wall"
+  },
+  "visitor": {
+   "side": "RF corner",
+   "angle_from_deg": 92,
+   "angle_to_deg": 98,
+   "behind_wall": true,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in the right-field corner just past the pole, in front of sections 106-108, behind a low fence beside the stands"
+  },
+  "spans": [
+   [
+    -8,
+    -2
+   ],
+   [
+    92,
+    98
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "fts-az",
+  "note": "From This Seat and Rate Your Seats: the Diamondbacks' pen in front of sections 136-138 (the left-field corner seats, the bleachers begin at 139), the visitors' in front of 106-108 (the right-field corner seats); Clem's diagram draws both BP boxes about 74 ft long in the corners, running out from beside the poles past the stretch of wall that leaves each pole; the game's pens cannot straddle a pole, so each is drawn in the corner just past it (as at Steinbrenner Field)"
+ },
+ "air": {
+  "temp_f": 79.7,
+  "humidity_pct": 40.9,
+  "roof_closed_share": 0.756,
+  "carry": 0.9847,
+  "carry_fit": {
+   "target_hr": 88.4,
+   "real_hr": 87.2,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 484,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 118,
+   "speed_mph": 6.5,
+   "out_mph": 0.42,
+   "out_share": 0.169,
+   "in_share": 0.11,
+   "most_common": "L To R"
+  },
+  "note": "Retractable roof, closed for 76 % of games and air-conditioned to about 77 F; open-roof games are desert air (88 F, 13 % humidity). 1,086 ft up. Balls have been stored in a humidor since 2018, which took carry out: Savant's extra distance fell from +14 ft (2021) to +4 ft (2026).",
+  "sources": [
+   "statsapi-weather",
+   "iem-PHX",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   82,
+   91,
+   101,
+   103,
+   101,
+   96
+  ],
+  "wind_mph": 6,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_above": 88,
+  "rain": 0.02
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1998,
+    2018
+   ],
+   "status": "researched",
+   "note": "The wall as built in 1998, never moved: 330 at the left-field pole, out straight beside the Diamondbacks' bullpen, a jog in, then a straight run to the 413 corner, the 25 ft centre-field wall straight across (407), the mirror on the right to the 335 pole; 7.5 ft walls. Natural grass and the dirt path from the plate to the mound. The posted figures were re-measured, not the wall: 1998 330 / 374 / 413 / 407 / 413 / 374 / 334, 1999 376 in the alleys, 2001 328 at the left-field line, 2005 412 / 414 / 335 (Seamheads, the MLB Stats API; Clem: 'changed slightly, the reason unknown'). Traced off Clem's 1998 and 2019 diagrams (the same field), 1.655 ft a pixel.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 376,
+    "cf": 407,
+    "rcf": 376,
+    "rf_line": 335,
+    "other": [
+     {
+      "label": "LC deep corner",
+      "distance_ft": 413
+     },
+     {
+      "label": "RC deep corner",
+      "distance_ft": 413
+     },
+     {
+      "label": "pool (behind the right-centre wall)",
+      "distance_ft": 415
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 7.5,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "330: the club, Clem's diagrams, Wikipedia; the MLB Stats API and Seamheads post 328 (from 2001; 330 in 1998-2000)"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 345.0,
+     "height_ft": 7.5,
+     "x_ft": -233.1,
+     "y_ft": 254.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 4.84,
+     "distance_ft": 361.8,
+     "height_ft": 7.5,
+     "x_ft": -233.3,
+     "y_ft": 276.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the bullpen's corner",
+     "note": "the wall runs straight out from the pole beside the Diamondbacks' bullpen, then jogs in (Clem's diagrams: the 'irregular corners next to the bullpens')"
+    },
+    {
+     "angle_deg": 6.58,
+     "distance_ft": 353.2,
+     "height_ft": 7.5,
+     "x_ft": -219.5,
+     "y_ft": 276.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's end"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 355.0,
+     "height_ft": 7.5,
+     "x_ft": -203.6,
+     "y_ft": 290.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 359.9,
+     "height_ft": 7.5,
+     "x_ft": -179.9,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 367.9,
+     "height_ft": 7.5,
+     "x_ft": -155.5,
+     "y_ft": 333.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.5,
+     "x_ft": -143.9,
+     "y_ft": 347.4,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF",
+     "note": "376: the club, the MLB Stats API, Seamheads (from 1999) and Clem's diagrams; Wikipedia 374 (the 1998 figure). Clem's straight wall reads 373 here"
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 386.1,
+     "height_ft": 7.5,
+     "x_ft": -116.1,
+     "y_ft": 368.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 403.3,
+     "height_ft": 7.5,
+     "x_ft": -87.3,
+     "y_ft": 393.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 413.0,
+     "height_ft": 25.0,
+     "x_ft": -71.7,
+     "y_ft": 406.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LC deep corner",
+     "note": "413 at the corner where the straight 25 ft centre-field wall begins (Clem's diagrams 1998 and 2019, Wikipedia); the MLB Stats API and Seamheads post 412 since 2005"
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 408.6,
+     "height_ft": 25.0,
+     "x_ft": -35.6,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 407.0,
+     "height_ft": 25.0,
+     "x_ft": 0.0,
+     "y_ft": 407.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "407 in every source"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 408.6,
+     "height_ft": 25.0,
+     "x_ft": 35.6,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 413.0,
+     "height_ft": 7.5,
+     "x_ft": 71.7,
+     "y_ft": 406.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RC deep corner",
+     "note": "413 (Clem's diagrams, Wikipedia); the MLB Stats API and Seamheads post 414 since 2005"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 403.6,
+     "height_ft": 7.5,
+     "x_ft": 87.4,
+     "y_ft": 394.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 386.9,
+     "height_ft": 7.5,
+     "x_ft": 116.3,
+     "y_ft": 369.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the pool's stretch of wall in right-centre (about 57 to 64 deg on Clem's diagrams), 415 ft to the pool"
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.5,
+     "x_ft": 143.9,
+     "y_ft": 347.4,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF",
+     "note": "376: the club, the MLB Stats API, Seamheads (from 1999), Clem; Wikipedia 374. Clem's wall reads 374 here"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 369.2,
+     "height_ft": 7.5,
+     "x_ft": 156.0,
+     "y_ft": 334.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 361.6,
+     "height_ft": 7.5,
+     "x_ft": 180.8,
+     "y_ft": 313.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 357.0,
+     "height_ft": 7.5,
+     "x_ft": 204.8,
+     "y_ft": 292.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.87,
+     "distance_ft": 355.4,
+     "height_ft": 7.5,
+     "x_ft": 223.0,
+     "y_ft": 276.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's end"
+    },
+    {
+     "angle_deg": 85.59,
+     "distance_ft": 364.1,
+     "height_ft": 7.5,
+     "x_ft": 236.9,
+     "y_ft": 276.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the bullpen's corner",
+     "note": "the jog in front of the visitors' bullpen, the mirror of left (Clem)"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 349.0,
+     "height_ft": 7.5,
+     "x_ft": 235.8,
+     "y_ft": 257.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 7.5,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "335: the club, the MLB Stats API, Seamheads (from 2005), Clem; Wikipedia 334 (the figure to 2004)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "The 25 ft centre-field wall across the straight face between the two 413 corners; the batter's eye 66 x 27.5 ft in it (the club).",
+     "angle_from_deg": 35,
+     "angle_to_deg": 55
+    },
+    {
+     "type": "pool",
+     "note": "The pool and spa behind the right-centre wall, 415 ft from the plate (the club)."
+    },
+    {
+     "type": "dirt_path",
+     "note": "The dirt path from the plate to the mound (the 'keyhole'), 1998 to 2018."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1998,
+      2018
+     ],
+     "summary": "The wall as built, never moved: 330 at the left-field pole, straight out beside the Diamondbacks' bullpen and a jog in (the 'irregular corners next to the bullpens'), a straight run to the 413 corner, the 25 ft centre-field wall straight across at 407, the mirror to the 335 pole. Natural grass under the roof, the dirt path from the plate to the mound. Posted figures re-measured over the years, the wall unchanged: 1998 330 / 374 / 413 / 407 / 413 / 374 / 334; 1999 376 in the alleys; 2001 328 at the left-field line; 2005 412 / 414 / 335 (Seamheads, the MLB Stats API; Clem: 'changed slightly, the reason unknown'; the club and Clem's diagrams post 330 / 376 / 413 / 407 / 413 / 376 / 335).",
+     "file_match": "matches (V11 P27: the wall traced off Clem's 1998 and 2019 diagrams, the same field; the file had five points on a guessed curve at 330 / 374 / 407 / 374 / 334 from 2015 only)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/Diag/ChaseField1998.gif",
+      "http://www.andrewclem.com/Baseball/Diag/ChaseField.gif",
+      "http://www.andrewclem.com/Baseball/ChaseField.html",
+      "https://www.mlb.com/dbacks/ballpark/information/facts-figures",
+      "https://statsapi.mlb.com/api/v1/venues/15?hydrate=location,fieldInfo",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=PHO01&tab=dims",
+      "https://en.wikipedia.org/wiki/Chase_Field"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2019,
+    null
+   ],
+   "status": "researched",
+   "note": "2019: synthetic turf (Shaw B1K) and the dirt path from the plate to the mound gone; the wall unchanged since 1998 (the same trace). Posted 330 / 376 / 413 / 407 / 413 / 376 / 335 (the club, Clem's 2019 diagram); the MLB Stats API and Seamheads 328 / 376 / 412 / 407 / 414 / 376 / 335.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 376,
+    "cf": 407,
+    "rcf": 376,
+    "rf_line": 335,
+    "other": [
+     {
+      "label": "LC deep corner",
+      "distance_ft": 413
+     },
+     {
+      "label": "RC deep corner",
+      "distance_ft": 413
+     },
+     {
+      "label": "pool (behind the right-centre wall)",
+      "distance_ft": 415
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 7.5,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "330: the club, Clem's diagrams, Wikipedia; the MLB Stats API and Seamheads post 328 (from 2001; 330 in 1998-2000)"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 345.0,
+     "height_ft": 7.5,
+     "x_ft": -233.1,
+     "y_ft": 254.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 4.84,
+     "distance_ft": 361.8,
+     "height_ft": 7.5,
+     "x_ft": -233.3,
+     "y_ft": 276.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the bullpen's corner",
+     "note": "the wall runs straight out from the pole beside the Diamondbacks' bullpen, then jogs in (Clem's diagrams: the 'irregular corners next to the bullpens')"
+    },
+    {
+     "angle_deg": 6.58,
+     "distance_ft": 353.2,
+     "height_ft": 7.5,
+     "x_ft": -219.5,
+     "y_ft": 276.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's end"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 355.0,
+     "height_ft": 7.5,
+     "x_ft": -203.6,
+     "y_ft": 290.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 359.9,
+     "height_ft": 7.5,
+     "x_ft": -179.9,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 367.9,
+     "height_ft": 7.5,
+     "x_ft": -155.5,
+     "y_ft": 333.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.5,
+     "x_ft": -143.9,
+     "y_ft": 347.4,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF",
+     "note": "376: the club, the MLB Stats API, Seamheads (from 1999) and Clem's diagrams; Wikipedia 374 (the 1998 figure). Clem's straight wall reads 373 here"
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 386.1,
+     "height_ft": 7.5,
+     "x_ft": -116.1,
+     "y_ft": 368.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 403.3,
+     "height_ft": 7.5,
+     "x_ft": -87.3,
+     "y_ft": 393.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 413.0,
+     "height_ft": 25.0,
+     "x_ft": -71.7,
+     "y_ft": 406.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LC deep corner",
+     "note": "413 at the corner where the straight 25 ft centre-field wall begins (Clem's diagrams 1998 and 2019, Wikipedia); the MLB Stats API and Seamheads post 412 since 2005"
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 408.6,
+     "height_ft": 25.0,
+     "x_ft": -35.6,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 407.0,
+     "height_ft": 25.0,
+     "x_ft": 0.0,
+     "y_ft": 407.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "407 in every source"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 408.6,
+     "height_ft": 25.0,
+     "x_ft": 35.6,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 413.0,
+     "height_ft": 7.5,
+     "x_ft": 71.7,
+     "y_ft": 406.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RC deep corner",
+     "note": "413 (Clem's diagrams, Wikipedia); the MLB Stats API and Seamheads post 414 since 2005"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 403.6,
+     "height_ft": 7.5,
+     "x_ft": 87.4,
+     "y_ft": 394.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 386.9,
+     "height_ft": 7.5,
+     "x_ft": 116.3,
+     "y_ft": 369.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the pool's stretch of wall in right-centre (about 57 to 64 deg on Clem's diagrams), 415 ft to the pool"
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.5,
+     "x_ft": 143.9,
+     "y_ft": 347.4,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF",
+     "note": "376: the club, the MLB Stats API, Seamheads (from 1999), Clem; Wikipedia 374. Clem's wall reads 374 here"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 369.2,
+     "height_ft": 7.5,
+     "x_ft": 156.0,
+     "y_ft": 334.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 361.6,
+     "height_ft": 7.5,
+     "x_ft": 180.8,
+     "y_ft": 313.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 357.0,
+     "height_ft": 7.5,
+     "x_ft": 204.8,
+     "y_ft": 292.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.87,
+     "distance_ft": 355.4,
+     "height_ft": 7.5,
+     "x_ft": 223.0,
+     "y_ft": 276.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's end"
+    },
+    {
+     "angle_deg": 85.59,
+     "distance_ft": 364.1,
+     "height_ft": 7.5,
+     "x_ft": 236.9,
+     "y_ft": 276.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the bullpen's corner",
+     "note": "the jog in front of the visitors' bullpen, the mirror of left (Clem)"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 349.0,
+     "height_ft": 7.5,
+     "x_ft": 235.8,
+     "y_ft": 257.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 7.5,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "335: the club, the MLB Stats API, Seamheads (from 2005), Clem; Wikipedia 334 (the figure to 2004)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "The 25 ft centre-field wall across the straight face between the two 413 corners; the batter's eye 66 x 27.5 ft in it (the club).",
+     "angle_from_deg": 35,
+     "angle_to_deg": 55
+    },
+    {
+     "type": "pool",
+     "note": "The pool and spa behind the right-centre wall, 415 ft from the plate (the club)."
+    },
+    {
+     "type": "turf",
+     "note": "Synthetic turf (Shaw B1K) since 2019."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2019,
+      null
+     ],
+     "summary": "Synthetic turf (Shaw B1K) from 2019; the dirt path from the plate to the mound did not make the switch (SportsTurf). The wall the same as 1998.",
+     "file_match": "matches (V11 P27: the same trace as 1998-2018)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/Diag/ChaseField1998.gif",
+      "http://www.andrewclem.com/Baseball/Diag/ChaseField.gif",
+      "http://www.andrewclem.com/Baseball/ChaseField.html",
+      "https://www.mlb.com/dbacks/ballpark/information/facts-figures",
+      "https://statsapi.mlb.com/api/v1/venues/15?hydrate=location,fieldInfo",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=PHO01&tab=dims",
+      "https://en.wikipedia.org/wiki/Chase_Field",
+      "https://sportsfieldmanagementonline.com/?p=10678",
+      "https://www.mlb.com/news/chase-field-will-have-synthetic-grass-in-2019-c297686946"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "main-board",
+   "kind": "main-board",
+   "angle_deg": 45.0,
+   "distance_ft": 456.0,
+   "width_ft": 152.0,
+   "height_ft": [
+    26.0,
+    89.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "main-board",
+   "note": "the main board, 152 x 63 ft from 2026 (Daktronics, Sports Video Group; 136 x 46 2008 to 2025), on the north end over the picnic pavilion behind the 25 ft wall and its batter's eye (the photos); its bottom drawn at 26 ft so the booth sees the whole face (the real one stands higher; its height is not published): the game's line score"
+  },
+  {
+   "id": "lineup-board-lf",
+   "kind": "video-board",
+   "angle_deg": 31.0,
+   "distance_ft": 475.4,
+   "width_ft": 18,
+   "height_ft": [
+    60.0,
+    128.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lineup-board",
+   "note": "the two tall lineup boards in the north end beside the windows (the club lists two; Clem's 2008 photos); their size is not published"
+  },
+  {
+   "id": "lineup-board-rf",
+   "kind": "video-board",
+   "angle_deg": 59.0,
+   "distance_ft": 475.4,
+   "width_ft": 18,
+   "height_ft": [
+    60.0,
+    128.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lineup-board"
+  },
+  {
+   "id": "north-sign-0",
+   "kind": "rooftop-sign",
+   "angle_deg": 20.0,
+   "distance_ft": 509.6,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign",
+   "note": "the big signs in a row along the top of the north end under the roof's truss (the 2008 to 2023 photos); sizes estimated"
+  },
+  {
+   "id": "north-sign-1",
+   "kind": "rooftop-sign",
+   "angle_deg": 27.0,
+   "distance_ft": 485.2,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign"
+  },
+  {
+   "id": "north-sign-2",
+   "kind": "rooftop-sign",
+   "angle_deg": 36.0,
+   "distance_ft": 466.9,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign"
+  },
+  {
+   "id": "north-sign-3",
+   "kind": "rooftop-sign",
+   "angle_deg": 54.0,
+   "distance_ft": 466.9,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign"
+  },
+  {
+   "id": "north-sign-4",
+   "kind": "rooftop-sign",
+   "angle_deg": 63.0,
+   "distance_ft": 485.2,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign"
+  },
+  {
+   "id": "north-sign-5",
+   "kind": "rooftop-sign",
+   "angle_deg": 70.0,
+   "distance_ft": 509.6,
+   "width_ft": 46,
+   "height_ft": [
+    126.0,
+    150.0
+   ],
+   "base_ft": 124.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "north-sign"
+  },
+  {
+   "id": "pool-sign",
+   "kind": "static-billboard",
+   "angle_deg": 61.0,
+   "distance_ft": 420.5,
+   "width_ft": 34,
+   "height_ft": [
+    8.0,
+    15.0
+   ],
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the pool's stone wall (Clem's photo)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.4,
+   "angle_to_deg": 34.6,
+   "height_ft": [
+    0.6,
+    6.8
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "wall-pad",
+   "note": "the ad panels on the 7.5 ft left-field padding (the audit's table, Clem's photos); 26 ft panels estimated"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 55.4,
+   "angle_to_deg": 89.6,
+   "height_ft": [
+    0.6,
+    6.8
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "wall-pad",
+   "note": "the ad panels on the right-field padding, the one under the pool included"
+  },
+  {
+   "id": "ribbon-main-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -132,
+   "angle_to_deg": -1,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-main",
+   "note": "the main ribbon on the second deck's fascia, 1,141 ft from the right-field pole to past the left-field pole (2026, Sports Video Group; 1,119 ft 2007 to 2025): the third-base half"
+  },
+  {
+   "id": "ribbon-main-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 96,
+   "angle_to_deg": 222,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-main",
+   "note": "the main ribbon, the first-base half"
+  },
+  {
+   "id": "ribbon-main-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 1,
+   "angle_to_deg": 33,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-main",
+   "note": "the main ribbon past the left-field pole along the second level over the bleachers"
+  },
+  {
+   "id": "ribbon-rf-second",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 57,
+   "angle_to_deg": 89,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the second level's front over the right-field bleachers (the photos)"
+  },
+  {
+   "id": "lf-ribbon-score",
+   "kind": "board",
+   "angle_deg": 17.0,
+   "beyond_ft": 54,
+   "on_deck": true,
+   "width_ft": 90,
+   "height_ft": [
+    0.0,
+    4.0
+   ],
+   "default": "#1c2230",
+   "palette": [
+    "#1c2230",
+    "#1c2230"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 26,
+   "size_estimated": true,
+   "note": "a stretch of the ribbon on the second level's front over the left-field bleachers: it carries this game's line score, since the main board's top is above the booth's picture (D115)"
+  },
+  {
+   "id": "rf-ribbon-score",
+   "kind": "board",
+   "angle_deg": 73.0,
+   "beyond_ft": 54,
+   "on_deck": true,
+   "width_ft": 90,
+   "height_ft": [
+    0.0,
+    4.0
+   ],
+   "default": "#1c2230",
+   "palette": [
+    "#1c2230",
+    "#1c2230"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 26,
+   "size_estimated": true,
+   "note": "the same over the right-field bleachers (D115)"
+  },
+  {
+   "id": "ribbon-upper-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -132,
+   "angle_to_deg": -8,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the upper ribbon on the upper deck's fascia, about 984 ft round the bowl (2026, Sports Video Group): the third-base half"
+  },
+  {
+   "id": "ribbon-upper-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 98,
+   "angle_to_deg": 222,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the upper ribbon, the first-base half"
+  },
+  {
+   "id": "pressbox-ribbon",
+   "kind": "video-board",
+   "angle_deg": -135.0,
+   "distance_ft": 150.0,
+   "width_ft": 116,
+   "height_ft": [
+    61.0,
+    64.5
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the press box's ribbon behind the plate, 232 ft long (2026, Sports Video Group): its middle 116 ft drawn flat (a ribbon slot follows a deck's fascia; this one runs along the press box's glass)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 58,
+   "angle_to": 67,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "pool",
+   "kind": "pool",
+   "angle": 61.5,
+   "beyond": 18,
+   "width": 40,
+   "note": "the pool and spa behind the right-centre wall, 415 ft from the plate (the club); its place read off Clem's diagrams",
+   "distance": 408.2
+  }
+ ],
+ "roof_display": {
+  "state": "closed",
+  "shut": "shape"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Chase Field (the Diamondbacks 1998 on) as it stands in 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's diagrams and profile and from photographs, and are estimates unless the checklist says real. The roof is shut in about three games of four (2021-26): shut, the game draws the look's own eight panels over the whole building (roof_display.shut 'shape'), not the builders' dome.",
+  "structure": "#66706b",
+  "seat": "#2b5244",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -62,
+    "note": "behind the plate and down the third-base side: the small lower deck, the mezzanine with the suites under it, the steep upper deck (Clem's profile); the building's wall rises behind them to the roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 2,
+      "top": 22,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 76,
+      "depth": 26,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 92,
+      "depth": 104,
+      "bottom": 68,
+      "top": 136,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": -62,
+    "angle_to": -28,
+    "note": "the third-base side past the bag: the lower deck deeper toward the rectangle's corner (Clem's plan), the mezzanine, the upper deck at its biggest",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 112,
+      "bottom": 2,
+      "top": 24,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 98,
+      "depth": 26,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 112,
+      "depth": 124,
+      "bottom": 68,
+      "top": 148,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": -28,
+    "angle_to": -9,
+    "note": "the left-field corner on the foul side: the lower deck 130 ft deep to the corner of the building, the mezzanine and the upper deck shortening toward the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 134,
+      "bottom": 2,
+      "top": 27,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 136,
+      "depth": 20,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 156,
+      "depth": 60,
+      "bottom": 72,
+      "top": 110,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": -9,
+    "angle_to": 0,
+    "note": "the Diamondbacks' bullpen in the left-field corner beside the pole (sections 136-138 over it): the seats begin behind the pen",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 104,
+      "bottom": 6,
+      "top": 27,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 136,
+      "depth": 20,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 156,
+      "depth": 60,
+      "bottom": 72,
+      "top": 110,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 33.5,
+    "note": "left field: the bleachers behind the wall (sections 139-144, about 40 rows on benches with backs), the Diamondbacks' bullpen in the corner by the pole (136-138), the second level over the bleachers with the sports grill's terraced tables (Clem)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 52,
+      "bottom": 4,
+      "top": 26,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 52,
+      "depth": 24,
+      "bottom": 32,
+      "top": 42,
+      "seat": "#2c3a36",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 170,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 33.5,
+    "angle_to": 56.5,
+    "note": "centre field: no seats; the 25 ft wall with the batter's eye, the two balconies over its corners, the picnic area behind, the tall north end with the main board and the picture windows (pieces)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#66706b"
+    }
+   },
+   {
+    "angle_from": 56.5,
+    "angle_to": 90,
+    "note": "right field: the pool behind the right-centre wall, the bleachers (sections 101-105), the visitors' bullpen in the corner by the pole (106-108), the second level over them",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 50,
+      "bottom": 5,
+      "top": 26,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 52,
+      "depth": 24,
+      "bottom": 32,
+      "top": 42,
+      "seat": "#2c3a36",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 170,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 99,
+    "note": "the visitors' bullpen in the right-field corner beside the pole (sections 106-108 over it): the seats begin behind the pen",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 104,
+      "bottom": 6,
+      "top": 27,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 136,
+      "depth": 20,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 156,
+      "depth": 60,
+      "bottom": 72,
+      "top": 110,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 99,
+    "angle_to": 118,
+    "note": "the right-field corner on the foul side: the lower deck to the building's corner, the mezzanine and the upper deck shortening toward the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 134,
+      "bottom": 2,
+      "top": 27,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 136,
+      "depth": 20,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 156,
+      "depth": 60,
+      "bottom": 72,
+      "top": 110,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 118,
+    "angle_to": 152,
+    "note": "the first-base side past the bag: the lower deck deeper toward the rectangle's corner, the mezzanine, the upper deck at its biggest",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 112,
+      "bottom": 2,
+      "top": 24,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 98,
+      "depth": 26,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 112,
+      "depth": 124,
+      "bottom": 68,
+      "top": 148,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   },
+   {
+    "angle_from": 152,
+    "angle_to": 225.01,
+    "note": "the first-base side and behind the plate: the lower deck, the mezzanine, the upper deck",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 2,
+      "top": 22,
+      "seat": "#2b5244"
+     },
+     {
+      "front": 76,
+      "depth": 26,
+      "bottom": 36,
+      "top": 47,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 4
+     },
+     {
+      "front": 92,
+      "depth": 104,
+      "bottom": 68,
+      "top": 136,
+      "seat": "#2b5244",
+      "fascia": "#20262a",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 172,
+     "color": "#646b67"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 35,
+    "material": "pad",
+    "color": "#1f3a2e",
+    "top": "none",
+    "note": "dark green padding, 7.5 ft, its ad panels slots; a yellow rail along the top in the outfield (Clem's photos)"
+   },
+   {
+    "angle_from": 35,
+    "angle_to": 55,
+    "material": "pad",
+    "color": "#1c2b25",
+    "top": "none",
+    "note": "the 25 ft centre-field wall, dark, the batter's eye in it"
+   },
+   {
+    "angle_from": 55,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1f3a2e",
+    "top": "none"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d9a45",
+    "#47a64f"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 15,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#b47a4f",
+   "track": {
+    "width_ft": 16,
+    "color": "#a86d45"
+   },
+   "note": "Shaw B1K synthetic turf since 2019 with mowed-in stripes (the club); natural grass 1998-2018. The dirt path from the plate to the mound 1998-2018 is the configuration's (`dirt_path`), drawn in those seasons only"
+  },
+  "lights": [],
+  "lighting": {
+   "day": {
+    "sky": 10274540,
+    "hemiSky": 15331059,
+    "sun": 1.1,
+    "sunColor": 16773592
+   },
+   "dusk": {
+    "sky": 15245940,
+    "hemiSky": 15783618
+   },
+   "night": {
+    "sky": 660000,
+    "hemiSky": 9082026
+   }
+  },
+  "eye": {
+   "angle_from": 40.4,
+   "angle_to": 49.6,
+   "height": 27.5,
+   "depth": 4,
+   "color": "#17221d"
+  },
+  "drop_landmarks": [
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "roof",
+    "kind": "retractable_roof",
+    "axis_deg": 135,
+    "panels": 8,
+    "split": true,
+    "nest_ft": 9,
+    "radius": 341.0,
+    "span_ft": 551.0,
+    "center_ft": 158.5,
+    "height": 255,
+    "rise": 70,
+    "color": "#4c524f",
+    "track_color": "#3e4541",
+    "state": "parked",
+    "note": "the eight panels (the club: 255 ft at the crown, 185 at the tracks; Clem: eight sections, six telescoping from the sides): shut over the field and the stands (the game draws them in place of the builders' dome: roof_display.shut 'shape'), open nested over the upper decks beyond first and third base, the strip from the plate to centre field open to the sky"
+   },
+   {
+    "id": "lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -128,
+    "angle_to": -12,
+    "back": 150,
+    "height": 176,
+    "color": "#8e9590",
+    "lamp_color": "#fff6e2",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the truss over the third-base upper deck and behind the plate: a row of fixtures under the roof's steel (Clem's photos), no towers or legs"
+   },
+   {
+    "id": "lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 102,
+    "angle_to": 218,
+    "back": 150,
+    "height": 176,
+    "color": "#8e9590",
+    "lamp_color": "#fff6e2",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the truss over the first-base upper deck and behind the plate: a row of fixtures under the roof's steel (Clem's photos), no towers or legs"
+   },
+   {
+    "id": "lights-cf",
+    "kind": "rim_lights",
+    "angle_from": 8,
+    "angle_to": 82,
+    "back": 70,
+    "height": 178,
+    "color": "#8e9590",
+    "lamp_color": "#fff6e2",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the north truss over the outfield, from the left-field corner to the right: a row of fixtures under the roof's steel (Clem's photos), no towers or legs"
+   }
+  ],
+  "pieces": [
+   {
+    "id": "north-end-0",
+    "shape": "box",
+    "angle": 14.7,
+    "distance": 544.5,
+    "z": 0,
+    "w": 142,
+    "d": 14,
+    "h": 188,
+    "color": "#2b302e",
+    "face_deg": 45,
+    "note": "the building's north end behind centre field, dark steel and glass up to the roof's north truss, across the building's whole width (Clem's plan; his photographs, the 2023 World Series frames)"
+   },
+   {
+    "id": "north-end-1",
+    "shape": "box",
+    "angle": 28.4,
+    "distance": 490.4,
+    "z": 0,
+    "w": 132,
+    "d": 14,
+    "h": 188,
+    "color": "#2b302e",
+    "face_deg": 45
+   },
+   {
+    "id": "north-end-2",
+    "shape": "box",
+    "angle": 45.0,
+    "distance": 470.0,
+    "z": 0,
+    "w": 152,
+    "d": 14,
+    "h": 188,
+    "color": "#2b302e",
+    "face_deg": 45
+   },
+   {
+    "id": "north-end-3",
+    "shape": "box",
+    "angle": 61.6,
+    "distance": 490.4,
+    "z": 0,
+    "w": 132,
+    "d": 14,
+    "h": 188,
+    "color": "#2b302e",
+    "face_deg": 45
+   },
+   {
+    "id": "north-end-4",
+    "shape": "box",
+    "angle": 75.5,
+    "distance": 545.6,
+    "z": 0,
+    "w": 146,
+    "d": 14,
+    "h": 188,
+    "color": "#2b302e",
+    "face_deg": 45
+   },
+   {
+    "id": "picture-window-0",
+    "shape": "box",
+    "angle": 30.7,
+    "distance": 476.8,
+    "z": 64,
+    "w": 96,
+    "d": 3,
+    "h": 100,
+    "color": "#c9d3d6",
+    "finish": "grid",
+    "face_deg": 45,
+    "note": "the picture windows high in the north end either side of the board, pale with the daylight behind them (the club, Wikipedia: windows let the sun in with the roof shut); glass in a grid of mullions"
+   },
+   {
+    "id": "picture-window-1",
+    "shape": "box",
+    "angle": 59.3,
+    "distance": 476.8,
+    "z": 64,
+    "w": 96,
+    "d": 3,
+    "h": 100,
+    "color": "#c9d3d6",
+    "finish": "grid",
+    "face_deg": 45
+   },
+   {
+    "id": "board-structure",
+    "shape": "box",
+    "angle": 45.0,
+    "distance": 460.0,
+    "z": 0,
+    "w": 176,
+    "d": 5,
+    "h": 100,
+    "color": "#1c201f",
+    "note": "the black frame round the main board on the north end, over the picnic pavilion behind the 25 ft wall (the photos)"
+   },
+   {
+    "id": "picnic-deck",
+    "shape": "box",
+    "angle": 45.0,
+    "distance": 445.0,
+    "z": 0,
+    "w": 150,
+    "d": 26,
+    "h": 26,
+    "color": "#2c3a36",
+    "note": "the picnic pavilion behind the centre-field wall, under the board (Clem: about 600 fans; estimated size)"
+   },
+   {
+    "id": "balcony-0-0",
+    "shape": "box",
+    "angle": 34.0,
+    "distance": 418.0,
+    "z": 10.0,
+    "w": 30,
+    "d": 16,
+    "h": 9.0,
+    "color": "#2f4a3e",
+    "finish": "windows",
+    "note": "the two-level balconies with table seats over the deep corners beside centre field (Clem: the 'T' table seats on his diagram, his 2008 photo)"
+   },
+   {
+    "id": "balcony-0-1",
+    "shape": "box",
+    "angle": 34.0,
+    "distance": 422.0,
+    "z": 22.0,
+    "w": 30,
+    "d": 16,
+    "h": 9.0,
+    "color": "#2f4a3e",
+    "finish": "windows"
+   },
+   {
+    "id": "balcony-1-0",
+    "shape": "box",
+    "angle": 56.0,
+    "distance": 418.1,
+    "z": 10.0,
+    "w": 30,
+    "d": 16,
+    "h": 9.0,
+    "color": "#2f4a3e",
+    "finish": "windows"
+   },
+   {
+    "id": "balcony-1-1",
+    "shape": "box",
+    "angle": 56.0,
+    "distance": 422.1,
+    "z": 22.0,
+    "w": 30,
+    "d": 16,
+    "h": 9.0,
+    "color": "#2f4a3e",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-0-0",
+    "shape": "box",
+    "angle": 2.8,
+    "distance": 426.7,
+    "z": 46,
+    "w": 49.1,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows",
+    "note": "the sports grill's window band behind and over the left-field bleachers (Clem; his 2008 photos)"
+   },
+   {
+    "id": "of-glass-0-1",
+    "shape": "box",
+    "angle": 8.2,
+    "distance": 433.9,
+    "z": 46,
+    "w": 49.9,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-0-2",
+    "shape": "box",
+    "angle": 13.8,
+    "distance": 438.4,
+    "z": 46,
+    "w": 50.4,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-0-3",
+    "shape": "box",
+    "angle": 19.2,
+    "distance": 446.5,
+    "z": 46,
+    "w": 51.3,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-0-4",
+    "shape": "box",
+    "angle": 24.8,
+    "distance": 460.1,
+    "z": 46,
+    "w": 52.8,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-0-5",
+    "shape": "box",
+    "angle": 30.2,
+    "distance": 475.0,
+    "z": 46,
+    "w": 54.5,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-1-0",
+    "shape": "box",
+    "angle": 59.8,
+    "distance": 475.5,
+    "z": 46,
+    "w": 54.5,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows",
+    "note": "the party suites' window band over the right-field bleachers (the photos)"
+   },
+   {
+    "id": "of-glass-1-1",
+    "shape": "box",
+    "angle": 65.2,
+    "distance": 460.5,
+    "z": 46,
+    "w": 52.9,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-1-2",
+    "shape": "box",
+    "angle": 70.8,
+    "distance": 447.9,
+    "z": 46,
+    "w": 51.5,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-1-3",
+    "shape": "box",
+    "angle": 76.2,
+    "distance": 440.2,
+    "z": 46,
+    "w": 50.6,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-1-4",
+    "shape": "box",
+    "angle": 81.8,
+    "distance": 436.1,
+    "z": 46,
+    "w": 50.2,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "of-glass-1-5",
+    "shape": "box",
+    "angle": 87.2,
+    "distance": 430.9,
+    "z": 46,
+    "w": 49.6,
+    "d": 6,
+    "h": 18,
+    "color": "#4f5d63",
+    "finish": "windows"
+   },
+   {
+    "id": "pool-stone",
+    "shape": "box",
+    "angle": 61.0,
+    "distance": 425.5,
+    "z": 0,
+    "w": 64,
+    "d": 8,
+    "h": 16,
+    "color": "#8b7a63",
+    "note": "the stone wall behind the pool and spa, the bleachers over it (Clem's photo); the pool's deck 1,288 sq ft, the pool 460 (the club)"
+   },
+   {
+    "id": "pool-deck",
+    "shape": "box",
+    "angle": 61.0,
+    "distance": 405.5,
+    "z": 0,
+    "w": 60,
+    "d": 30,
+    "h": 2,
+    "color": "#b9ab92"
+   }
+  ],
+  "backstop": {
+   "padding": "#1f3329",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chase_Field",
+   "http://www.andrewclem.com/Baseball/ChaseField.html",
+   "http://www.andrewclem.com/Baseball/Diag/ChaseField.gif",
+   "http://www.andrewclem.com/Baseball/Diag/ChaseField1998.gif",
+   "http://www.andrewclem.com/Baseball/Diag/ChaseField_closed.gif",
+   "http://www.andrewclem.com/Baseball/Diag/ChaseField_exposed.gif",
+   "http://www.andrewclem.com/Baseball/Diag/ChaseField_FB.gif",
+   "https://www.mlb.com/dbacks/ballpark/information/facts-figures",
+   "https://www.sportsvideo.org/2026/03/24/daktronics-installs-new-video-display-and-ribbon-boards-at-chase-field/",
+   "https://statsapi.mlb.com/api/v1/venues/15?hydrate=location,fieldInfo",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=PHO01&tab=dims",
+   "https://www.fromthisseat.com/blog/19902-breakdown-of-the-chase-field-seating-chart.html",
+   "https://www.rateyourseats.com/chase-field/seating/sections/108",
+   "https://stadiumjourney.com/stadiums/chase-field-s2",
+   "https://www.ballparksofbaseball.com/ballparks/chase-field/",
+   "https://commons.wikimedia.org/wiki/Category:Chase_Field"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "cf",
+     "title": "Centre field: the 25 ft wall and its batter's eye, the balconies over the 413 corners, the main board on the north end, the picture windows and lineup boards, the signs under the roof's truss",
+     "x": 0.0,
+     "y": 440.0,
+     "z": 60,
+     "yaw": 0.0,
+     "pitch": 0.05,
+     "distance": 330
+    },
+    {
+     "id": "pool",
+     "title": "Right-centre: the pool and spa behind the wall, its stone wall and sign, the bleachers over it",
+     "x": 110.3,
+     "y": 384.5,
+     "z": 20,
+     "yaw": -0.25,
+     "pitch": 0.05,
+     "distance": 170
+    },
+    {
+     "id": "roof",
+     "title": "The roof from behind the plate: the eight panels' undersides (shut) or the strip open to the sky with the panels nested over the sides (open), the light rows on the trusses, the north end",
+     "x": 0.0,
+     "y": 330.0,
+     "z": 190,
+     "yaw": 0.0,
+     "pitch": -0.4,
+     "distance": 300
+    },
+    {
+     "id": "grandstand",
+     "title": "The grandstand from centre field: the small lower deck, the mezzanine, the steep upper deck, the ribbons",
+     "x": -0.0,
+     "y": -60.0,
+     "z": 80,
+     "yaw": 3.14159,
+     "pitch": 0.03,
+     "distance": 400
+    },
+    {
+     "id": "lfcorner",
+     "title": "The left-field corner: the Diamondbacks' bullpen beside the pole, the jog in the wall, the bleachers and their second level",
+     "x": -230.9,
+     "y": 256.4,
+     "z": 30,
+     "yaw": 0.75,
+     "pitch": 0.05,
+     "distance": 230
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the bleachers, the visitors' bullpen in the corner, the second level and its ribbon",
+     "x": 201.5,
+     "y": 310.3,
+     "z": 40,
+     "yaw": -0.7,
+     "pitch": 0.05,
+     "distance": 260
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 330 / 376 / 413 / 407 / 413 / 376 / 335 (the club, Clem's 1998 and 2019 diagrams); the MLB Stats API and Seamheads 328 / 376 / 412 / 407 / 414 / 376 / 335; Wikipedia 330 / 374 / 413 / 407 / 413 / 374 / 334 (the 1998 figures). The wall never moved: the posted figures were re-measured in 1999, 2001 and 2005 (Seamheads; Clem: 'changed slightly')",
+     "Heights: 7 ft 6 in from the poles to the two deep corners, 25 ft across the straight centre-field face (the club; Seamheads 8 / 25); the batter's eye 66 x 27.5 ft (the club)",
+     "The roof: 255 ft at its highest, 185 at its lowest, nine million pounds of steel, opens from the middle in two segments in 4.5 minutes (the club); eight sections, six telescoping from the sides, parked over the upper decks beyond first and third base (Clem); shut over the field and the stands, the strip from the plate to centre field open (Clem's roof diagrams)",
+     "The pool and spa behind the right-centre wall, 415 ft from the plate, 460 sq ft on a 1,288 sq ft deck (the club); the first pool in a big-league park",
+     "The main board 152 x 63 ft from 2026 (Daktronics, Sports Video Group; 136 x 46 2008 to 2025, the club); the main ribbon 1,141 ft from the right-field pole to past the left-field pole on the second deck's fascia, the upper ribbon about 984 ft, the press box's 232 ft (2026, Sports Video Group); two lineup boards (the club)",
+     "The Diamondbacks' bullpen in the left-field corner in front of sections 136-138, the visitors' in the right-field corner in front of 106-108 (From This Seat, Rate Your Seats; Clem's BP boxes); the home dugout on the third-base side, sections N-Q (Rate Your Seats, From This Seat)",
+     "Orientation 0, centre field due north (the MLB Stats API's azimuth, Clem's compass on every diagram); elevation 1,086 (the Stats API); backstop 55 and foul ground 25,500 (Clem, Seamheads)",
+     "Synthetic turf (Shaw B1K) since 2019, grass 1998-2018; the dirt path from the plate to the mound 1998 to 2018, gone with the turf (SportsTurf 2019; the club had planned to keep it): the game draws it in those seasons only",
+     "Bleachers behind both corner fences (sections 101-105 in right, 139-144 in left); the upper deck almost all in foul ground; dark green seats (Rate Your Seats, Stadium Journey, Clem)"
+    ],
+    "estimated": [
+     "The wall's corners: traced off Clem's 1998 and 2019 diagrams (the same field; 1.655 ft a pixel from both poles and centre): straight out from each pole beside its bullpen to about 362 ft, a jog in, a straight run to the 413 corner at 35 and 55 deg, the straight centre-field face; pinned to the posted 330 / 376 / 413 / 407 / 413 / 376 / 335 (his straight run reads 373 at the alley)",
+     "The decks: read off Clem's grandstand profile at the plan's scale (the lower deck about 105 ft deep rising to 22 ft, the mezzanine 76 ft back at 36 to 47, the upper deck 91 ft back from 68 to 136 ft), deeper toward the building's corners on his plan; the bleachers' second level and the building's walls up to the roof from the photos",
+     "The roof's panels: the closed outline from Clem's roof diagrams (339 west to 343 east, 117 behind the plate to 434 toward centre), eight panels arched from 185 ft at the end trusses to 255 in the middle; open, four nested at each side 9 ft apart",
+     "The light rows: along the roof's trusses over the upper decks, behind the plate and along the north truss (Clem's 2008 photographs), as rim lights",
+     "The main board's place: on the north end over the picnic pavilion, 458 ft out, its bottom at 30 ft so the booth sees its whole face (the real one higher; unpublished); the lineup boards' and north-end signs' sizes; the picture windows' size and place",
+     "The pool's place (61.5 deg, read off Clem's diagram), the stone wall behind it, the two-level balconies over the deep corners, the picnic pavilion",
+     "Colours: the seats, the padding, the steel and the turf read off the photos"
+    ],
+    "missing": [
+     "The roof's real shape: the panels are drawn as straight arches between two end trusses; the real ones are trussed steel with skylights, telescoping one inside the next (no shape for nested telescoping panels or truss lattices); the sky shows through the open strip only",
+     "The 2008 to 2025 main board (136 x 46): a look's slots carry no seasons, so every season shows the 2026 board; the 1998 to 2007 board and the 2007 ribbon likewise",
+     "The grass (1998 to 2018): the turf's colour shows in every season (a look's surface carries no seasons); the dirt path, which is the configuration's, does change by season",
+     "Downtown Phoenix through the north windows and the roof's opening: the windows are drawn as lit glass, not see-through (a piece has no transparency)",
+     "The solar pavilion, the warehouse brick, the plazas: outside the building, out of view from the bowl",
+     "Wording and logos: the boards', signs' and ribbons' words, the club's marks (D80). The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "Foul poles: 40 ft flagged (no height published; the photos show them rising past the second deck)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "Clem's photographs (2008): centre field with the board, the windows and the balconies; the left- and right-field corners with the poles and pens; the upper deck from third; the pool (must: roof, pool, CF wall and board; lights; billboards)",
+     "url": "http://www.andrewclem.com/Baseball/ChaseField.html"
+    },
+    {
+     "what": "Clem's diagrams: 1998, 2019, the roof shut, a third, two thirds and open, the profile (must: roof; the walls)",
+     "url": "http://www.andrewclem.com/Baseball/Diag/ChaseField_closed.gif"
+    },
+    {
+     "what": "The 2021 bowl from the upper deck, the old 136 x 46 board, the roof (must: CF wall and board; roof; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Chase_Field,_July_3,_2021.jpg"
+    },
+    {
+     "what": "The Commons category: the roof open and shut, the light rows on the trusses, the pool, the north end's windows (must: roof, pool; lights)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Chase_Field"
+    },
+    {
+     "what": "The 2026 board and ribbons (must: the board; billboards)",
+     "url": "https://www.sportsvideo.org/2026/03/24/daktronics-installs-new-video-display-and-ribbon-boards-at-chase-field/"
+    },
+    {
+     "what": "The club's facts: dimensions, heights, the roof, the pool, the boards (must: roof, pool, CF wall)",
+     "url": "https://www.mlb.com/dbacks/ballpark/information/facts-figures"
+    },
+    {
+     "what": "The pens and the dugouts by section (bullpens; dugout)",
+     "url": "https://www.fromthisseat.com/blog/19902-breakdown-of-the-chase-field-seating-chart.html"
+    },
+    {
+     "what": "The turf and the dirt path (nice: the keyhole)",
+     "url": "https://sportsfieldmanagementonline.com/?p=10678"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons AZ 1998 on (the 2001 and 2023 World Series, the 2011 All-Star Game, the WBC 2006, 2013 and 2026, the bowls noted); two names, Bank One Ballpark 1998-2005 and Chase Field from September 2005; two configurations, both researched (1998-2018 grass and the dirt path, 2019 on turf; one wall); park_data's 2015 start gone, nothing clipped; Quick Play 2015, 2018, 2019, 2026 and Franchise 2015 and 2026 play the season's configuration, every season 1998 to 2026 resolves here under its name (shots/chasefield.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in two sources each (the club, Clem; the Stats API and Seamheads within 2 ft, kept in the notes), the audit's section 3 difference settled (376 / 335, not 374 / 334); the wall's corners traced off Clem's diagrams; heights by stretch (the club, Seamheads); poles 40 ft flagged; foul ground 25,500 and backstop 55 (Clem, Seamheads); pens sourced (From This Seat, Rate Your Seats) at the corners; elevation 1,086; orientation 0 (the Stats API, Clem; was none); air refitted, carry 0.985, target 88.4; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "the musts: the retractable roof (shut: its own eight panels over the whole building, no dome; open: the strip from the plate to centre open, the panels nested over the sides), the pool behind the right-centre wall with its stone wall, the 25 ft centre-field wall with its batter's eye and the main board above it on the north end; the shoulds: the north end's picture windows, the steep foul-ground upper deck, the bleachers behind both corner fences; nice: the dirt path (by season), the deep corners and their balconies; lights as rows on the roof's trusses (rim lights), lit under the shut roof as well; boards and blank slots where the real ones are (the D214 finish); the backstop dark green; the home dugout third base"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL=1 hr-audit clean at every degree in both configurations; HR index 87.9 against 88.4 (2019 on, 6,000 games; real 87.2) and 88.7 (1998-2018, 3,000 games, the same wall); runs 100.4 and 100.0 (real 100.6); before 89.0 / 96.6; the booth dots picture"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game (AZ v BOS, held at the first pitch of the bottom of the 7th, pens staffed), the board frame after another park, the photo links, the checklist and these boxes; the roof shut and open frames in Screenshots/v11p27/after/; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build_parks and validate_parks --strict; look.test, the HR audit, review, boards, depth, parks, features, signage, cost, the board-picture test, the season test (shots/chasefield.spec.ts); the pinned suites move only Chase Field's line; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share from the booth at the bottom of the 7th, pens staffed: 209 calls, 14,204 triangles with the roof shut (the eight panels), 209 / 14,204 open; before 202 / 10,972; budget 240 / 18,000"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision at the merge (rule 9), STATE, LOG, the build log plan/V11_BUILD_LOG_P27.md, the report with the sheet's path"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "mlb-az-facts",
+  "statsapi-venue-15",
+  "seamheads-az",
+  "clem-az-diag"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-az-facts",
+   "url": "https://www.mlb.com/dbacks/ballpark/information/facts-figures"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "fts-az",
+   "url": "https://www.fromthisseat.com/blog/19902-breakdown-of-the-chase-field-seating-chart.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "One wall since 1998 traced off Clem's diagrams and pinned to the posted 330 / 376 / 413 / 407 / 413 / 376 / 335 (the club, Clem; the MLB Stats API and Seamheads 328 / 412 / 414 within 2 ft); 7.5 ft and 25 ft across the straight centre-field face (the club, Seamheads 8 / 25).",
+ "home_seasons": [
+  {
+   "club": "AZ",
+   "name": "Arizona Diamondbacks",
+   "from": 1998,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Bank One Ballpark",
+   "from": 1998,
+   "to": 2005,
+   "source": "https://en.wikipedia.org/wiki/Chase_Field"
+  },
+  {
+   "name": "Chase Field",
+   "from": 2005,
+   "to": null,
+   "source": "https://www.ballparksofbaseball.com/ballparks/chase-field/"
+  }
+ ]
+}

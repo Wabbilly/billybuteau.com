@@ -1,0 +1,2358 @@
+{
+ "schema_version": 1,
+ "id": "petco_park",
+ "name": "Petco Park",
+ "generic_name": "San Diego 2004-",
+ "team": "SD",
+ "city": "San Diego, CA",
+ "opened": 2004,
+ "years_active": [
+  2004,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Bermuda).",
+ "altitude_ft": 20,
+ "orientation": {
+  "bearing_deg": 0,
+  "estimated": true,
+  "note": "Wikipedia: the batter faces due north; Clem's stadium table gives centre field as N. 0 is that compass point, not a measured bearing. Downtown San Diego stands beyond left and centre, the bay behind the third-base stands."
+ },
+ "backstop_ft": 45,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-sd",
+  "alt": ""
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23900,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 45,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 54.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 49.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 336.0,
+     "off_ft": 0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 59.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 54.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 42.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 26.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 322.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.98,
+   "area_check_sqft": 23900
+  },
+  "lf_line_side_wall_ft": 0,
+  "rf_line_side_wall_ft": 5,
+  "side_wall_estimated": true,
+  "note": "the LF pole is the corner of the brick building"
+ },
+ "bullpens": {
+  "location": "home: behind the LCF wall, the front pen; visitors: behind and above the home pen",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 28,
+   "angle_to_deg": 42,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the LCF wall, the front pen"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 28,
+   "angle_to_deg": 42,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "behind and above the home pen"
+  },
+  "spans": [
+   [
+    28,
+    42
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "sosg-sd-2013",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 69.9,
+  "humidity_pct": 69.2,
+  "roof_closed_share": 0.0,
+  "carry": 0.9968,
+  "carry_fit": {
+   "target_hr": 97.4,
+   "real_hr": 97.8,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 484,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 484,
+   "speed_mph": 8.5,
+   "out_mph": 0.33,
+   "out_share": 0.054,
+   "in_share": 0.017,
+   "most_common": "L To R"
+  },
+  "note": "Open air a mile from the Pacific: mild (70 F), the most humid evenings in the majors (69 %), a steady cross wind from left to right in 90 % of games. Savant carry -5 ft, which is the mild temperature and sea level; its environment term is only -1 ft, so the famous marine layer is mostly just cool air.",
+  "sources": [
+   "statsapi-weather",
+   "iem-SAN",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   65,
+   66,
+   69,
+   73,
+   75,
+   75
+  ],
+  "wind_mph": 7,
+  "exposure": 0.8,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2004,
+    2005
+   ],
+   "status": "posted_only",
+   "note": "Original, very deep pitcher's park. 334 down the left-field line (Clem's table), 402 in left-centre, 396 in centre, 411 at the deep right-centre corner, 322 down the right-field line; the right-field wall 11 ft. The Western Metal Supply building's corner is the LF pole. The visitors' bullpen in foul ground down the right-field line.",
+   "posted": {
+    "lf_line": 334,
+    "lcf": 402,
+    "cf": 396,
+    "rcf": 411,
+    "rf_line": 322
+   },
+   "wall_heights": "RF wall 11 ft (Wikipedia); the rest not confirmed",
+   "sources": [
+    "http://www.andrewclem.com/Baseball/PETCOPark.html",
+    "https://en.wikipedia.org/wiki/Petco_Park",
+    "https://www.mlb.com/news/with-subtle-changes-to-dimensions-padres-hope-petco-park-plays-fair/c-45755012"
+   ]
+  },
+  {
+   "seasons": [
+    2006,
+    2012
+   ],
+   "status": "posted_only",
+   "note": "The deep right-centre corner moved in from 411 to 402 (MLB.com 2014: 'in 2005'; Clem: 'in 2006 ... to 400'). LF line posted 336 from here on (Clem's 334 is the 2004 figure). Same wall otherwise.",
+   "posted": {
+    "lf_line": 336,
+    "lcf": 402,
+    "cf": 396,
+    "rcf": 402,
+    "rf_line": 322
+   },
+   "wall_heights": "RF 11 ft",
+   "sources": [
+    "http://www.andrewclem.com/Baseball/PETCOPark.html",
+    "https://www.mlb.com/news/with-subtle-changes-to-dimensions-padres-hope-petco-park-plays-fair/c-45755012"
+   ]
+  },
+  {
+   "seasons": [
+    2013,
+    2014
+   ],
+   "status": "posted_only",
+   "note": "Fences in for 2013 (MLB.com): left-centre's deepest point 402 to 390, right-centre 402 to 391, the right-field stretch from the porch to the right-centre gap moved in 11 ft (360 to 349 at the porch corner, Wikipedia) and lowered to the sub-eight-foot height of left and centre. The visitors' bullpen moved off the field to behind the Padres' pen in left-centre; the out-of-town board moved off the right-field wall to above right field.",
+   "posted": {
+    "lf_line": 336,
+    "lcf": 390,
+    "cf": 396,
+    "rcf": 391,
+    "rf_line": 322
+   },
+   "wall_heights": "LF and CF just under 8 ft; RF lowered from 11 ft to match (MLB.com 2013; Wikipedia: 8 ft)",
+   "sources": [
+    "https://www.mlb.com/news/with-subtle-changes-to-dimensions-padres-hope-petco-park-plays-fair/c-45755012",
+    "https://en.wikipedia.org/wiki/Petco_Park",
+    "https://www.nbcsandiego.com/news/sports/adjustments-made-to-petco-park/2054682/"
+   ]
+  },
+  {
+   "seasons": [
+    2015,
+    null
+   ],
+   "status": "researched",
+   "note": "The 2015 field: the 2013 fences (LC 402 to 390, RC 402 to 391, the right-field stretch from the porch to the right-centre gap moved in 11 ft and lowered) with the left-field fence brought in 34 inches for two added rows of seats and lowered from 8 to 7 ft (MLB.com 2014); the posted marks since are 336 / 386 / 396 / 391 / 322 (MLB.com's guide, Wikipedia), with 342 on the left-field wall (2024 photo) and 349 at the right-field porch's corner. The Western Metal Supply building's corner is the LF pole.",
+   "posted": {
+    "lf_line": 336,
+    "lcf": 386,
+    "cf": 396,
+    "rcf": 391,
+    "rf_line": 322,
+    "other": [
+     {
+      "label": "LF",
+      "distance_ft": 342
+     },
+     {
+      "label": "RF porch corner",
+      "distance_ft": 349
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 336.0,
+     "height_ft": 4.0,
+     "x_ft": -237.6,
+     "y_ft": 237.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / Western Metal corner"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 342.0,
+     "height_ft": 7.0,
+     "x_ft": -219.8,
+     "y_ft": 262.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF 342",
+     "note": "the marker on the wall (2024 photo); 343 before the 2015 move-in"
+    },
+    {
+     "angle_deg": 9.76,
+     "distance_ft": 349.7,
+     "height_ft": 7.0,
+     "x_ft": -201.8,
+     "y_ft": 285.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.28,
+     "distance_ft": 359.8,
+     "height_ft": 7.0,
+     "x_ft": -183.8,
+     "y_ft": 309.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.54,
+     "distance_ft": 371.9,
+     "height_ft": 7.0,
+     "x_ft": -165.7,
+     "y_ft": 333.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 386.0,
+     "height_ft": 7.0,
+     "x_ft": -147.7,
+     "y_ft": 356.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 386",
+     "note": "390 in the club's 2013 release; 386 since the 2015 move-in (MLB.com guide, Wikipedia)"
+    },
+    {
+     "angle_deg": 26.36,
+     "distance_ft": 383.4,
+     "height_ft": 7.0,
+     "x_ft": -122.6,
+     "y_ft": 363.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.25,
+     "distance_ft": 382.6,
+     "height_ft": 7.0,
+     "x_ft": -97.4,
+     "y_ft": 370.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.15,
+     "distance_ft": 383.6,
+     "height_ft": 7.0,
+     "x_ft": -72.2,
+     "y_ft": 376.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 386.3,
+     "height_ft": 7.0,
+     "x_ft": -47.1,
+     "y_ft": 383.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 41.54,
+     "distance_ft": 390.4,
+     "height_ft": 7.0,
+     "x_ft": -23.5,
+     "y_ft": 389.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 396.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 396.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.27,
+     "distance_ft": 391.4,
+     "height_ft": 7.0,
+     "x_ft": 22.4,
+     "y_ft": 390.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 51.62,
+     "distance_ft": 388.2,
+     "height_ft": 7.0,
+     "x_ft": 44.7,
+     "y_ft": 385.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 386.3,
+     "height_ft": 8.0,
+     "x_ft": 67.1,
+     "y_ft": 380.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 59.19,
+     "distance_ft": 385.8,
+     "height_ft": 8.0,
+     "x_ft": 94.6,
+     "y_ft": 374.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.37,
+     "distance_ft": 387.4,
+     "height_ft": 8.0,
+     "x_ft": 122.1,
+     "y_ft": 367.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 391.0,
+     "height_ft": 8.0,
+     "x_ft": 149.6,
+     "y_ft": 361.2,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF"
+    },
+    {
+     "angle_deg": 71.35,
+     "distance_ft": 375.1,
+     "height_ft": 8.0,
+     "x_ft": 166.5,
+     "y_ft": 336.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.52,
+     "distance_ft": 361.0,
+     "height_ft": 8.0,
+     "x_ft": 183.3,
+     "y_ft": 311.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 349.0,
+     "height_ft": 10.0,
+     "x_ft": 200.2,
+     "y_ft": 285.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF porch corner 349"
+    },
+    {
+     "angle_deg": 83.15,
+     "distance_ft": 338.9,
+     "height_ft": 10.0,
+     "x_ft": 209.3,
+     "y_ft": 266.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.49,
+     "distance_ft": 329.9,
+     "height_ft": 10.0,
+     "x_ft": 218.5,
+     "y_ft": 247.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 322.0,
+     "height_ft": 10.0,
+     "x_ft": 227.7,
+     "y_ft": 227.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 336.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 322.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "Western Metal Supply building corner at the LF pole (brick, cosmetic).",
+     "angle_from_deg": 0,
+     "angle_to_deg": 2
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2015,
+      null
+     ],
+     "summary": "The 2015 renovation (MLB.com 2014): the left-field fence brought in 34 inches for two added rows of seats and lowered from 8 to 7 ft; the posted left-centre mark 386 since (MLB.com's guide, Wikipedia; 390 before), 342 on the left-field wall. The 61.5 x 124 ft board above the left-field seats. No fence change since (2016 All-Star Game; Gallagher Square rebuilt after 2023, outside the field).",
+     "file_match": "matches (V11 P12: LCF 386 and the 2015 heights settled; 390 and the 10 ft right-centre kept as alternates)",
+     "sources": [
+      "https://www.mlb.com/news/padres-poised-to-begin-renovation-plan-at-petco/c-100668432",
+      "https://www.mlb.com/news/featured/petco-park-guide-capacity-seating-chart-parking-and-more",
+      "https://en.wikipedia.org/wiki/Petco_Park",
+      "https://baseballdatahub.com/ballparks/san02",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "https://www.mlb.com/news/padres-announce-changes-to-petco-park-dimensions-for-2013/c-39981076"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 16,
+   "beyond_ft": 96,
+   "width_ft": 123.6,
+   "height_ft": [
+    62.0,
+    123.2
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the board above the left-field seats, 61.2 x 123.6 ft since 2015 (Daktronics; Wikipedia): the game's line score"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 56,
+   "beyond_ft": 40,
+   "on_deck": true,
+   "width_ft": 72,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the right-centre fascia (the big board is above the booth's picture)"
+  },
+  {
+   "id": "lf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 16,
+   "beyond_ft": 96,
+   "width_ft": 54,
+   "height_ft": [
+    125.0,
+    133.0
+   ],
+   "base_ft": 123.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in lit letters on top of the board"
+  },
+  {
+   "id": "rf-video-board",
+   "kind": "video-board",
+   "angle_deg": 76,
+   "beyond_ft": 88,
+   "width_ft": 56,
+   "height_ft": [
+    66.0,
+    96.0
+   ],
+   "base_ft": 65,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the video board in the middle of the right-field scoreboard, over the right-field upper deck (read off the 2019 photo against the left-field board)"
+  },
+  {
+   "id": "rf-static-l",
+   "kind": "static-billboard",
+   "angle_deg": 69.6,
+   "beyond_ft": 88,
+   "width_ft": 38,
+   "height_ft": [
+    66.0,
+    96.0
+   ],
+   "base_ft": 65,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static billboard left of the right-field video board"
+  },
+  {
+   "id": "rf-static-r",
+   "kind": "static-billboard",
+   "angle_deg": 82.2,
+   "beyond_ft": 88,
+   "width_ft": 38,
+   "height_ft": [
+    66.0,
+    96.0
+   ],
+   "base_ft": 65,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static billboard right of the right-field video board"
+  },
+  {
+   "id": "rf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 76,
+   "beyond_ft": 88,
+   "width_ft": 40,
+   "height_ft": [
+    104.0,
+    111.0
+   ],
+   "base_ft": 100,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "lit letters on the mast over the right-field scoreboard"
+  },
+  {
+   "id": "eye-rooftop-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 45,
+   "distance_ft": 412,
+   "width_ft": 48,
+   "height_ft": [
+    35.0,
+    43.0
+   ],
+   "base_ft": 34,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the batter's eye's roof"
+  },
+  {
+   "id": "lcf-rooftop-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 36.5,
+   "distance_ft": 422,
+   "width_ft": 36,
+   "height_ft": [
+    33.0,
+    40.0
+   ],
+   "base_ft": 32,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign on the roof beyond left-centre, left of the batter's eye (2024 photo)"
+  },
+  {
+   "id": "wm-rooftop-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": -1.5,
+   "distance_ft": 392,
+   "width_ft": 40,
+   "height_ft": [
+    73.0,
+    83.0
+   ],
+   "base_ft": 72,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the brick warehouse's roof (2017 photo)"
+  },
+  {
+   "id": "wm-balcony-2",
+   "kind": "static-billboard",
+   "angle_deg": -6.2,
+   "distance_ft": 366,
+   "width_ft": 70,
+   "height_ft": [
+    21.0,
+    26.0
+   ],
+   "base_ft": 20.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "signs on the building's balcony fronts facing the infield, second floor"
+  },
+  {
+   "id": "wm-balcony-3",
+   "kind": "static-billboard",
+   "angle_deg": -6.2,
+   "distance_ft": 366,
+   "width_ft": 70,
+   "height_ft": [
+    38.5,
+    43.5
+   ],
+   "base_ft": 38,
+   "size_estimated": true,
+   "content": null,
+   "note": "signs on the balcony fronts, third floor"
+  },
+  {
+   "id": "tower-display-3b",
+   "kind": "video-board",
+   "angle_deg": -75,
+   "distance_ft": 179,
+   "width_ft": 22.5,
+   "height_ft": [
+    128.0,
+    153.0
+   ],
+   "base_ft": 127,
+   "led": true,
+   "content": null,
+   "note": "the 22.5 x 25 ft display on the third-base tower (2026, Daktronics)"
+  },
+  {
+   "id": "tower-display-1b",
+   "kind": "video-board",
+   "angle_deg": 165,
+   "distance_ft": 179,
+   "width_ft": 22.5,
+   "height_ft": [
+    128.0,
+    153.0
+   ],
+   "base_ft": 127,
+   "led": true,
+   "content": null,
+   "note": "the 22.5 x 25 ft display on the first-base tower (2026, Daktronics)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 41,
+   "height_ft": [
+    0.6,
+    6.4
+   ],
+   "panel_ft": 36,
+   "size_estimated": true,
+   "content": null,
+   "note": "static ad pads along the left-field and left-centre wall (the 342 and 386 marks among them)"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 49,
+   "angle_to_deg": 63,
+   "height_ft": [
+    0.6,
+    6.4
+   ],
+   "panel_ft": 36,
+   "size_estimated": true,
+   "content": null,
+   "note": "static ad pads in right-centre"
+  },
+  {
+   "id": "wall-led-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 63,
+   "angle_to_deg": 80,
+   "height_ft": [
+    0.6,
+    7.4
+   ],
+   "panel_ft": 105,
+   "led": true,
+   "content": null,
+   "note": "the 105 x 7 ft LED display in the right-field wall (2013, Daktronics)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 80,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    0.6,
+    9.4
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads on the porch's wall by the pole"
+  },
+  {
+   "id": "ribbon-terrace-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -14,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-terrace",
+   "note": "the LED ribbon on the terrace level's fascia, behind the plate and down the third-base line (255 ft, 2015)"
+  },
+  {
+   "id": "ribbon-terrace-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 104,
+   "angle_to_deg": 225,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-terrace",
+   "note": "the terrace level's ribbon, first-base side (238 ft, 2015)"
+  },
+  {
+   "id": "ribbon-lf-grandstand",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 6,
+   "angle_to_deg": 26.5,
+   "thick_ft": 5,
+   "led": true,
+   "content": null,
+   "note": "the 130 x 7 ft ribbon on the left-field grandstand's fascia under the board (2015; Clem's six-foot message board)"
+  },
+  {
+   "id": "ribbon-rf-upper",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 67.5,
+   "angle_to_deg": 89.5,
+   "thick_ft": 5,
+   "led": true,
+   "content": null,
+   "note": "the 192 x 6 ft ribbon round the right-field upper deck's fascia (2013)"
+  },
+  {
+   "id": "backstop-led-3b",
+   "kind": "backstop-sign",
+   "width_ft": 26,
+   "height_ft": [
+    0.8,
+    4.2
+   ],
+   "offset_ft": -22,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "an LED display in the backstop's padding, third-base side of the plate (2025, Daktronics; size not published)"
+  },
+  {
+   "id": "backstop-led-1b",
+   "kind": "backstop-sign",
+   "width_ft": 26,
+   "height_ft": [
+    0.8,
+    4.2
+   ],
+   "offset_ft": 22,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the backstop's LED display, first-base side"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 38,
+   "angle_to": 60,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 30,
+   "angle_to": 70,
+   "beyond": 110,
+   "count": 9,
+   "distance": 504.6
+  },
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": -15,
+   "angle_to": 40,
+   "beyond": 500,
+   "depth": 450,
+   "heights": [
+    100,
+    420
+   ],
+   "count": 16,
+   "seed": 12,
+   "distance": 888.6
+  },
+  {
+   "id": "park-lawn",
+   "kind": "berm",
+   "angle_from": 42,
+   "angle_to": 72,
+   "beyond": 46,
+   "depth": 120,
+   "height": 18,
+   "note": "the Park at the Park (the public square): the public lawn and its slope beyond right-centre; open sky above it",
+   "distance": 442.0
+  },
+  {
+   "id": "east-village",
+   "kind": "skyline",
+   "angle_from": 40,
+   "angle_to": 105,
+   "beyond": 620,
+   "depth": 400,
+   "heights": [
+    90,
+    330
+   ],
+   "count": 12,
+   "seed": 21,
+   "note": "the East Village towers beyond centre and right (2016 to 2024 photos)",
+   "distance": 1016.0
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "The downtown park in San Diego, 2015 on (the fences since the 2015 move-in, the 2015 board). Sizes with a source are in `sources`; every angle, deck depth and height is read from photographs (Commons, listed in review.photos) and is an estimate unless the checklist says real. V11 P12 rewrote the lights, the boards, the billboard slots, the towers, the wall and the batter's eye; the decks are V5 P7's.",
+  "structure": "#E9E9E4",
+  "seat": "#1B2A4A",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: lower bowl, the terrace level hung far over it, the upper deck over that, the white steel canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 62,
+      "bottom": 3,
+      "top": 25.32,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 40,
+      "depth": 40,
+      "bottom": 30,
+      "top": 48.0,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     },
+     {
+      "front": 56,
+      "depth": 66,
+      "bottom": 60,
+      "top": 100.92,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 116,
+     "front": 102,
+     "depth": 24,
+     "color": "#F2F2EE",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 108,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 62,
+      "bottom": 3,
+      "top": 25.32,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 40,
+      "depth": 40,
+      "bottom": 30,
+      "top": 48.0,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     },
+     {
+      "front": 56,
+      "depth": 66,
+      "bottom": 60,
+      "top": 100.92,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 116,
+     "front": 102,
+     "depth": 24,
+     "color": "#F2F2EE",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 108,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -12,
+    "note": "third-base line: three tiers",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 34,
+      "depth": 36,
+      "bottom": 30,
+      "top": 46.2,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     },
+     {
+      "front": 50,
+      "depth": 56,
+      "bottom": 60,
+      "top": 94.72,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 108,
+     "front": 86,
+     "depth": 24,
+     "color": "#F2F2EE",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 100,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": -12,
+    "angle_to": -2.5,
+    "note": "the two-tier end of the third-base stands, stopping at the brick building",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 50,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 34,
+      "depth": 40,
+      "bottom": 30,
+      "top": 50,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": 5.5,
+    "angle_to": 27,
+    "note": "left field: lower seats behind the low wall, an upper left-field deck above; the big board stands over it",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 44,
+      "bottom": 8,
+      "top": 26,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 30,
+      "depth": 44,
+      "bottom": 34,
+      "top": 58,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 60,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": 27,
+    "angle_to": 40,
+    "note": "left-centre: seats set back behind the two stacked bullpens",
+    "decks": [
+     {
+      "front": 34,
+      "depth": 36,
+      "bottom": 14,
+      "top": 30,
+      "seat": "#1B2A4A"
+     }
+    ],
+    "back": {
+     "height": 32,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": 51,
+    "angle_to": 67,
+    "note": "right-centre: the two-level deck where the sand area was (decking, no fixed seats)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 16,
+      "bottom": 8.5,
+      "top": 9.5,
+      "empty": "#8a7460"
+     },
+     {
+      "front": 18,
+      "depth": 16,
+      "bottom": 19,
+      "top": 20.5,
+      "empty": "#7c6856",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 24,
+     "color": "#E9E9E4"
+    }
+   },
+   {
+    "angle_from": 67,
+    "angle_to": 90,
+    "note": "right field: lower seats and the upper right-field deck",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 46,
+      "bottom": 9,
+      "top": 28,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 28,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 100,
+    "note": "the right-field corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 50,
+      "bottom": 3,
+      "top": 21,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 34,
+      "depth": 40,
+      "bottom": 30,
+      "top": 50,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#C9A56B"
+    }
+   },
+   {
+    "angle_from": 100,
+    "angle_to": 150,
+    "note": "first-base line: three tiers",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1B2A4A"
+     },
+     {
+      "front": 34,
+      "depth": 36,
+      "bottom": 30,
+      "top": 46.2,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 5
+     },
+     {
+      "front": 50,
+      "depth": 56,
+      "bottom": 60,
+      "top": 94.72,
+      "seat": "#1B2A4A",
+      "fascia": "#E9E9E4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 108,
+     "front": 86,
+     "depth": 24,
+     "color": "#F2F2EE",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 100,
+     "color": "#C9A56B"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 5,
+    "material": "pad",
+    "color": "#1c2a46",
+    "top": "none",
+    "note": "the low 4 ft wall in the left-field corner beside the brick building"
+   },
+   {
+    "angle_from": 5,
+    "angle_to": 41,
+    "material": "pad",
+    "color": "#1c2a46",
+    "top": "none",
+    "note": "left field and left-centre, 7 ft since 2015, padded navy with ad pads (the bullpens are behind it)"
+   },
+   {
+    "angle_from": 41,
+    "angle_to": 49,
+    "material": "pad",
+    "color": "#1c2a46",
+    "top": "none",
+    "note": "centre, under the batter's eye"
+   },
+   {
+    "angle_from": 49,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1c2a46",
+    "top": "none",
+    "note": "right-centre to the porch by the pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8f3c",
+    "#48994a"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#b0794e",
+   "track": {
+    "width_ft": 16,
+    "color": "#96573c"
+   },
+   "note": "Bermuda grass (sourced), which stripes faintly; dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -75,
+    "kind": "tower",
+    "height": 200,
+    "back": 144,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 165,
+    "kind": "tower",
+    "height": 200,
+    "back": 144,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": -105,
+    "kind": "roof",
+    "height": 148,
+    "width": 34,
+    "rows": 3
+   },
+   {
+    "angle": 195,
+    "kind": "roof",
+    "height": 148,
+    "width": 34,
+    "rows": 3
+   },
+   {
+    "angle": -45,
+    "kind": "roof",
+    "height": 140,
+    "width": 60,
+    "rows": 3
+   },
+   {
+    "angle": 115,
+    "kind": "roof",
+    "height": 140,
+    "width": 60,
+    "rows": 3
+   },
+   {
+    "angle": 10,
+    "kind": "tower",
+    "height": 172,
+    "back": 118,
+    "width": 40,
+    "rows": 4
+   },
+   {
+    "angle": 76,
+    "kind": "tower",
+    "height": 146,
+    "back": 93,
+    "width": 36,
+    "rows": 3
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 9422062
+   },
+   "dusk": {
+    "sky": 15245424
+   }
+  },
+  "eye": {
+   "angle_from": 41.5,
+   "angle_to": 48.5,
+   "height": 34,
+   "depth": 30,
+   "color": "#2b2f36"
+  },
+  "pieces": [
+   {
+    "id": "brick-building",
+    "shape": "box",
+    "angle": 0.0,
+    "distance": 406.7,
+    "z": 0,
+    "w": 100,
+    "d": 100,
+    "h": 70,
+    "color": "#8A4B38",
+    "finish": "brick",
+    "face_deg": 45,
+    "note": "the four-storey brick building in the left-field corner; its corner is the foul pole"
+   },
+   {
+    "id": "balcony-east-1",
+    "shape": "box",
+    "angle": 5.92,
+    "distance": 370.5,
+    "z": 17.5,
+    "w": 8,
+    "d": 90.0,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward left field"
+   },
+   {
+    "id": "balcony-south-1",
+    "shape": "box",
+    "angle": -5.92,
+    "distance": 370.5,
+    "z": 17.5,
+    "w": 90.0,
+    "d": 8,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward the infield"
+   },
+   {
+    "id": "balcony-east-rail-1",
+    "shape": "box",
+    "angle": 6.4,
+    "distance": 368.0,
+    "z": 18.7,
+    "w": 0.6,
+    "d": 90.0,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "balcony-south-rail-1",
+    "shape": "box",
+    "angle": -6.4,
+    "distance": 368.0,
+    "z": 18.7,
+    "w": 90.0,
+    "d": 0.6,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "balcony-east-2",
+    "shape": "box",
+    "angle": 5.92,
+    "distance": 370.5,
+    "z": 35.0,
+    "w": 8,
+    "d": 90.0,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward left field"
+   },
+   {
+    "id": "balcony-south-2",
+    "shape": "box",
+    "angle": -5.92,
+    "distance": 370.5,
+    "z": 35.0,
+    "w": 90.0,
+    "d": 8,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward the infield"
+   },
+   {
+    "id": "balcony-east-rail-2",
+    "shape": "box",
+    "angle": 6.4,
+    "distance": 368.0,
+    "z": 36.2,
+    "w": 0.6,
+    "d": 90.0,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "balcony-south-rail-2",
+    "shape": "box",
+    "angle": -6.4,
+    "distance": 368.0,
+    "z": 36.2,
+    "w": 90.0,
+    "d": 0.6,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "balcony-east-3",
+    "shape": "box",
+    "angle": 5.92,
+    "distance": 370.5,
+    "z": 52.5,
+    "w": 8,
+    "d": 90.0,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward left field"
+   },
+   {
+    "id": "balcony-south-3",
+    "shape": "box",
+    "angle": -5.92,
+    "distance": 370.5,
+    "z": 52.5,
+    "w": 90.0,
+    "d": 8,
+    "h": 1.2,
+    "color": "#2a2a30",
+    "face_deg": 45,
+    "note": "a balcony on the face toward the infield"
+   },
+   {
+    "id": "balcony-east-rail-3",
+    "shape": "box",
+    "angle": 6.4,
+    "distance": 368.0,
+    "z": 53.7,
+    "w": 0.6,
+    "d": 90.0,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "balcony-south-rail-3",
+    "shape": "box",
+    "angle": -6.4,
+    "distance": 368.0,
+    "z": 53.7,
+    "w": 90.0,
+    "d": 0.6,
+    "h": 3.2,
+    "color": "#F2F2EE",
+    "face_deg": 45
+   },
+   {
+    "id": "building-windows-east",
+    "shape": "box",
+    "angle": 5.49,
+    "distance": 372.8,
+    "z": 5,
+    "w": 1,
+    "d": 84.0,
+    "h": 58,
+    "color": "#9a5a44",
+    "finish": "windows",
+    "face_deg": 45,
+    "note": "the window bays on the face toward left field"
+   },
+   {
+    "id": "building-windows-south",
+    "shape": "box",
+    "angle": -5.49,
+    "distance": 372.8,
+    "z": 5,
+    "w": 84.0,
+    "d": 1,
+    "h": 58,
+    "color": "#9a5a44",
+    "finish": "windows",
+    "face_deg": 45
+   },
+   {
+    "id": "building-corner-stripe",
+    "shape": "box",
+    "angle": 0.0,
+    "distance": 335.2,
+    "z": 0,
+    "w": 2.4,
+    "d": 2.4,
+    "h": 70,
+    "color": "#F2C230",
+    "face_deg": 45,
+    "note": "the building's corner painted as the foul pole"
+   },
+   {
+    "id": "building-roof-seats",
+    "shape": "box",
+    "angle": 0.0,
+    "distance": 392.6,
+    "z": 70,
+    "w": 70,
+    "d": 44,
+    "h": 2,
+    "color": "#1B2A4A",
+    "face_deg": 45,
+    "pitch_deg": 0,
+    "note": "the seats on the building's roof"
+   },
+   {
+    "id": "building-roof-parapet",
+    "shape": "box",
+    "angle": 0.0,
+    "distance": 406.7,
+    "z": 70,
+    "w": 100,
+    "d": 100,
+    "h": 1.2,
+    "color": "#6f3c2d",
+    "face_deg": 45
+   },
+   {
+    "id": "pen-wall",
+    "shape": "box",
+    "angle": 34.5,
+    "beyond": 17,
+    "z": 0,
+    "w": 92,
+    "d": 1.2,
+    "h": 10,
+    "color": "#1c2a46",
+    "note": "the wall between the front bullpen and the raised one behind it"
+   },
+   {
+    "id": "pen-raised",
+    "shape": "box",
+    "angle": 34.5,
+    "beyond": 25,
+    "z": 0,
+    "w": 92,
+    "d": 14,
+    "h": 5,
+    "color": "#3f7f3a",
+    "note": "the raised rear bullpen"
+   },
+   {
+    "id": "lawn-stage",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 175,
+    "z": 14,
+    "w": 60,
+    "d": 24,
+    "h": 18,
+    "color": "#d8d2c4",
+    "note": "the stage at the back of the park beyond centre"
+   },
+   {
+    "id": "tower-third",
+    "shape": "box",
+    "angle": -75,
+    "distance": 196,
+    "z": 0,
+    "w": 34,
+    "d": 30,
+    "h": 180,
+    "color": "#c9a56b",
+    "note": "the pale sandstone tower at the end of the central grandstand; its light bank on top (200 ft with the lights)"
+   },
+   {
+    "id": "tower-third-cap",
+    "shape": "box",
+    "angle": -75,
+    "distance": 196,
+    "z": 180,
+    "w": 37,
+    "d": 33,
+    "h": 3,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "tower-first",
+    "shape": "box",
+    "angle": 165,
+    "distance": 196,
+    "z": 0,
+    "w": 34,
+    "d": 30,
+    "h": 180,
+    "color": "#c9a56b",
+    "note": "the pale sandstone tower at the end of the central grandstand; its light bank on top (200 ft with the lights)"
+   },
+   {
+    "id": "tower-first-cap",
+    "shape": "box",
+    "angle": 165,
+    "distance": 196,
+    "z": 180,
+    "w": 37,
+    "d": 33,
+    "h": 3,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "big-board-column-0",
+    "shape": "box",
+    "angle": 8.61,
+    "beyond": 99,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 62,
+    "color": "#eeeee8",
+    "note": "the white steel under the left-field board"
+   },
+   {
+    "id": "big-board-column-1",
+    "shape": "box",
+    "angle": 23.39,
+    "beyond": 99,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 62,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "big-board-beam",
+    "shape": "box",
+    "angle": 16,
+    "beyond": 99,
+    "z": 59,
+    "w": 126,
+    "d": 3,
+    "h": 3,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-leg-0",
+    "shape": "box",
+    "angle": 9.38,
+    "beyond": 113.0,
+    "z": 64,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 102,
+    "color": "#eeeee8",
+    "note": "the white lattice mast carrying the left-field light bank, over the board's left end"
+   },
+   {
+    "id": "lf-mast-leg-1",
+    "shape": "box",
+    "angle": 10.62,
+    "beyond": 113.0,
+    "z": 64,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 102,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-leg-2",
+    "shape": "box",
+    "angle": 9.39,
+    "beyond": 123.0,
+    "z": 64,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 102,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-leg-3",
+    "shape": "box",
+    "angle": 10.61,
+    "beyond": 123.0,
+    "z": 64,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 102,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-0a",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 113.0,
+    "z": 84,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-0b",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 123.0,
+    "z": 84,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-1a",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 113.0,
+    "z": 104,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-1b",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 123.0,
+    "z": 104,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-2a",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 113.0,
+    "z": 124,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-2b",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 123.0,
+    "z": 124,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-3a",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 113.0,
+    "z": 144,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "lf-mast-ring-3b",
+    "shape": "box",
+    "angle": 10,
+    "beyond": 123.0,
+    "z": 144,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-board-column-0",
+    "shape": "box",
+    "angle": 67.34,
+    "beyond": 91,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 70,
+    "color": "#eeeee8",
+    "note": "the white steel of the right-field scoreboard"
+   },
+   {
+    "id": "rf-board-column-1",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 91,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 70,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-board-column-2",
+    "shape": "box",
+    "angle": 84.66,
+    "beyond": 91,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 70,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-board-beam",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 91,
+    "z": 64,
+    "w": 146,
+    "d": 3,
+    "h": 3,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-mast-leg-0",
+    "shape": "box",
+    "angle": 75.38,
+    "beyond": 88.0,
+    "z": 96,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 44,
+    "color": "#eeeee8",
+    "note": "the white lattice mast carrying the right-field light bank, over the scoreboard"
+   },
+   {
+    "id": "rf-mast-leg-1",
+    "shape": "box",
+    "angle": 76.62,
+    "beyond": 88.0,
+    "z": 96,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 44,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-mast-leg-2",
+    "shape": "box",
+    "angle": 75.39,
+    "beyond": 98.0,
+    "z": 96,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 44,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-mast-leg-3",
+    "shape": "box",
+    "angle": 76.61,
+    "beyond": 98.0,
+    "z": 96,
+    "w": 1.4,
+    "d": 1.4,
+    "h": 44,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-mast-ring-0a",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 88.0,
+    "z": 116,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "rf-mast-ring-0b",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 98.0,
+    "z": 116,
+    "w": 10,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#eeeee8"
+   },
+   {
+    "id": "eye-hedge-0",
+    "shape": "box",
+    "angle": 39.6,
+    "beyond": 6,
+    "z": 0,
+    "w": 18,
+    "d": 6,
+    "h": 16,
+    "color": "#2f5a2c",
+    "note": "the hedge beside the batter's eye"
+   },
+   {
+    "id": "eye-hedge-1",
+    "shape": "box",
+    "angle": 50.4,
+    "beyond": 6,
+    "z": 0,
+    "w": 18,
+    "d": 6,
+    "h": 16,
+    "color": "#2f5a2c"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "brick",
+     "title": "The brick warehouse at the left-field pole",
+     "x": -237.6,
+     "y": 237.6,
+     "z": 30,
+     "yaw": 0.6,
+     "pitch": 0.1,
+     "distance": 230
+    },
+    {
+     "id": "board",
+     "title": "The board over the left-field seats, its letters and the mast over its left end",
+     "x": -207.1,
+     "y": 373.6,
+     "z": 70,
+     "yaw": 0.3,
+     "pitch": 0.05,
+     "distance": 330
+    },
+    {
+     "id": "rfboard",
+     "title": "The right-field scoreboard (two statics and the video board) and its mast",
+     "x": 237.0,
+     "y": 394.0,
+     "z": 85,
+     "yaw": -0.35,
+     "pitch": 0.05,
+     "distance": 330
+    },
+    {
+     "id": "lawn",
+     "title": "The batter's eye, the Park at the Park beyond centre and the right-centre deck",
+     "x": 60.0,
+     "y": 420.0,
+     "z": 15,
+     "yaw": -0.1,
+     "pitch": 0.15,
+     "distance": 300
+    },
+    {
+     "id": "towers",
+     "title": "The sandstone towers and the canopy's light banks behind the plate",
+     "x": 0,
+     "y": -10,
+     "z": 80,
+     "yaw": 3.14159,
+     "pitch": 0.1,
+     "distance": 470
+    }
+   ],
+   "checklist": {
+    "real": [
+     "The brick warehouse (1909, four storeys) in the left-field corner: its corner is the LF foul pole, painted yellow; a balcony on each floor hanging toward the field, seats on its roof (Wikipedia, Clem)",
+     "The board above the left-field seats: 61.2 x 123.6 ft since 2015 (Daktronics via Sports Video Group, Wikipedia; MLB.com 61.5 x 124), the shared board layout on its face",
+     "Distances 336 / 386 / 396 / 391 / 322 since 2015, 342 on the left-field wall, 349 at the right-field porch's corner (MLB.com's guide, Wikipedia, the 2024 photo; 390 in left-centre before the 2015 move-in)",
+     "The wall by stretch: 4 ft in the LF corner, 7 ft from there to centre (lowered from 8 for 2015, MLB.com), 8 ft in right-centre to the porch (Wikipedia, MLB.com 2013), 10 ft at the porch by the pole (Clem, Baseball Data Hub)",
+     "The wall padded navy with ad pads, no yellow line on top (2019, 2024 and 2025 photos)",
+     "Both bullpens behind the left-centre wall since 2013, the visitors' behind and above the Padres' (MLB.com 2013, Clem)",
+     "Backstop 45 ft (Clem); foul ground 23,900 sq ft (Clem); home dugout on the first-base side (SeatGeek, RateYourSeats)",
+     "Dark blue seats, white exposed steel, sandstone (Wikipedia)",
+     "The lights (photos 2015 to 2024): a bank on each of the two sandstone towers either side of the plate, a bank on a frame on the canopy between each tower and the plate, a double bank on the canopy beyond each tower, a white lattice mast over the left-field board's left end and one over the right-field scoreboard",
+     "The right-field scoreboard over the right-field upper deck: a video board between two static billboards, lit letters and the light mast above (2019 and 2024 photos)",
+     "The batter's eye: a dark block with hedges either side and a sign on its roof (2019 photo); the Park at the Park's lawn beyond it",
+     "Ribbons (Ballpark Digest 2014, Daktronics 2013): the terrace level's ribbons along both lines and behind the plate (255 and 238 ft), 130 x 7 ft on the left-field grandstand, 192 x 6 ft round the right-field upper deck; the 105 x 7 ft LED display in the right-field wall",
+     "The two 22.5 x 25 ft displays on the towers (2026) and LED displays in the backstop (2025) (Daktronics)",
+     "Bermuda grass; open air; the batter faces north (Wikipedia), downtown San Diego beyond left and centre"
+    ],
+    "estimated": [
+     "Every angle: where each stand starts and stops, the towers (30 deg either side of the plate's axis), the canopy banks, the masts, the boards, the ribbons' ends",
+     "Deck depths, rakes and heights (none published; V5 P7's decks kept: the canopy at about 110 to 116 ft)",
+     "The sandstone towers' footprint (34 x 30 ft) and height (180 ft, the lights to 200: the audit's 200 ft towers)",
+     "The masts' heights (about 170 ft over the left-field board, 145 ft over the right-field scoreboard) and their lattice (four legs and rings)",
+     "The right-field scoreboard's sizes (video 56 x 30, statics 38 x 30) read off the 2019 photo against the left-field board; the letters' sizes",
+     "The batter's eye's height (34 ft) and the hedges; the signs on its roof and on the roof beyond left-centre",
+     "The brick warehouse's footprint (100 x 100 ft), height (70 ft), its roof sign and the balcony-front signs",
+     "The wall's ad-pad layout and pad widths; the backstop displays' sizes and places (not published)",
+     "Where the 342 marker sits (about 5 deg) and where the porch's 10 ft wall starts (the 349 corner, about 80 deg)",
+     "The skylines' towers (downtown beyond left and centre, the East Village beyond right), the palms, the lawn's reach",
+     "Dirt and warning-track colours; the mowing stripes"
+    ],
+    "missing": [
+     "Wording: the warehouse's name painted on it, the letters on the boards, the retired numbers (D80); every billboard slot blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "The 2025 rooftop and elevator-shaft displays: no source says where they are",
+     "The tower displays (2026) and backstop displays (2025) are drawn in every season: slots carry pictures by season, not shapes",
+     "The canopy's white steel sunshade trusses and the canopy banks' white lattice frames (a plain slab; the roof bank's two dark legs): no truss shape for a canopy (setup chat)",
+     "Diagonal bracing on the masts (four legs and rings only)",
+     "The gaps between the separate blocks of the seating bowl (drawn as one continuous bowl)",
+     "The Park at the Park's small diamond, playground and paths, the Tony Gwynn statue and terrace (the lawn and the stage drawn)",
+     "The four torches on the centre-field wall that light up for Padres home runs (2011): look.cues has no fire picture (setup chat)",
+     "San Diego Bay and the Coronado Bridge: behind the third-base stands, out of every game camera's picture",
+     "The fences before 2015 (2004, 2006 and 2013 configurations): posted distances only; the game's seasons start in 2015"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The brick warehouse at the left-field pole (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_(35721209543).jpg"
+    },
+    {
+     "what": "The board over the left-field seats, its letters, the building beside it (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_Padres_Game.jpg"
+    },
+    {
+     "what": "Downtown over left and centre, the palms (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Petco_Park_looking_over_Downtown_San_Diego_on_August_12,_2024.jpg"
+    },
+    {
+     "what": "The Park at the Park and the batter's eye beyond centre (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_Padres_Game.jpg"
+    },
+    {
+     "what": "The sandstone towers and the canopy's banks behind the plate (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_(19466987055).jpg"
+    },
+    {
+     "what": "The double bank on the canopy beyond the third-base tower (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_(35721209543).jpg"
+    },
+    {
+     "what": "The masts over the left-field board and the right-field scoreboard, lit at dusk (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Petco_Park_looking_over_Downtown_San_Diego_on_August_12,_2024.jpg"
+    },
+    {
+     "what": "The lights by night from behind the plate (lights; the board before 2015)",
+     "url": "https://commons.wikimedia.org/wiki/File:PetcoParkNight.jpg"
+    },
+    {
+     "what": "Billboards: the left-field board, its letters and the left-field grandstand's ribbon, the wall pads, the right-field scoreboard",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_Padres_Game.jpg"
+    },
+    {
+     "what": "Billboards: the right-field scoreboard's statics, video board and letters, the right-field ribbons",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Petco_Park_looking_over_Downtown_San_Diego_on_August_12,_2024.jpg"
+    },
+    {
+     "what": "Billboards: the brick warehouse's balcony signs, the wall pads by the 342 mark",
+     "url": "https://commons.wikimedia.org/wiki/File:Military_Salute_to_the_Marine_Corps_(240714-M-EF648-1068).jpg"
+    },
+    {
+     "what": "Billboards: the wall pads in centre (the 396 mark)",
+     "url": "https://commons.wikimedia.org/wiki/File:San_Diego_Padres_flyover_and_Salute_to_Service_(250914-M-RY841-1343).jpg"
+    },
+    {
+     "what": "Billboards: the terrace level's ribbons along the lines",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_Park_(35721209543).jpg"
+    },
+    {
+     "what": "Billboards: the backstop's LED displays (2025; release, no photo)",
+     "url": "https://www.daktronics.com/news/san-diego-padres-daktronics-build-on-game-day-experience-at-petco-park"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons SD 2004 on; one name (Petco Park, styled PETCO Park until 2021); configurations 2004-2005, 2006-2012, 2013-2014 (posted only) and 2015 on (researched); nothing clipped to 2015; Quick Play 2015, 2021, 2026 and Franchise 2015 and 2026 play Petco Park in its 2015 configuration (shots/petcopark.spec.ts); 2004 and 2014 resolve to it"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 336 / 386 / 396 / 391 / 322 in two sources each (MLB.com's guide, Wikipedia; 390 in the 2013 release kept as the alternate, 34 inches in since 2015); heights by stretch sourced (4 / 7 / 7 / 8 / 10: MLB.com 2013 and 2015, Wikipedia, Clem, Baseball Data Hub) with the 10 ft right-centre listing kept as the alternate (section 3 settled); poles: the LF pole is the building's corner, the RF pole 40 ft flagged; foul ground 23,900 and backstop 45 (Clem); pens sourced; elevation 20 ft; orientation N (Wikipedia, Clem, flagged); air refitted: carry 0.997, HR target 97.4; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the brick warehouse at the pole with its balconies and roof seats, the 123.6 x 61.2 ft board over the left-field seats with the shared layout, downtown over left and centre with the palms); the shoulds (the Park at the Park's lawn and stage, dark blue seats, the sandstone towers with their lights; the ribbons); lights as the real ones are: a bank on each tower, two on the canopy between, a double bank on the canopy beyond each tower, white lattice masts over the left-field board and the right-field scoreboard; the wall navy with no yellow line; the batter's eye a dark block with hedges; billboard slots blank where the real ones are; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,711 sweep balls, 300 fouls, 145 off the wall, 34 robbed, 0 misses); HR index 97.4 against the target 97.4 (6,000 games; 98.5 before the chat), runs 99.3 (real 91.8, home / road 89.4); booth dots Screenshots/hr_wall/petco_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views (the warehouse, the board, the right-field scoreboard, centre, the towers); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, hr-audit, the three pinned suites (Petco Park's game only); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, look, review, cost, parkseason, parkpicker, homeparks, the season spec (petcopark.spec.ts); then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 185 calls, 16,276 triangles from the booth (budget 240 / 18,000; before the chat 194 / 14,320); the whole frame 257 / 16,620"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, plan/V11_BUILD_LOG_P12.md, DECISIONS, STATE, LOG"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Petco_Park",
+   "https://www.andrewclem.com/Baseball/PETCOPark.html",
+   "https://www.ballparksofbaseball.com/ballparks/petco-park/",
+   "https://www.mlb.com/news/padres-poised-to-begin-renovation-plan-at-petco/c-100668432",
+   "https://www.mlb.com/news/padres-announce-changes-to-petco-park-dimensions-for-2013/c-39981076",
+   "https://www.mlb.com/news/featured/petco-park-guide-capacity-seating-chart-parking-and-more",
+   "https://baseballdatahub.com/ballparks/san02",
+   "https://www.sportsvideo.org/2015/01/22/san-diego-padres-set-mlb-record-with-new-videoboard-at-petco-park/",
+   "https://ballparkdigest.com/2014/12/19/san-diego-padres-unveil-left-field-upgrades/",
+   "https://www.ledsmagazine.com/company-newsfeed/article/16680938/daktronics-displays-added-to-san-diegos-petco-park-as-part-of-uutfield-renovation",
+   "https://www.sportsvideo.org/2026/03/25/san-diego-padres-partners-with-daktronics-to-enhance-petco-park/",
+   "https://www.daktronics.com/news/san-diego-padres-daktronics-build-on-game-day-experience-at-petco-park",
+   "https://seatgeek.com/blog/where-to-sit-at-petco-park-best-seats-for-padres-games-by-fan-type",
+   "https://commons.wikimedia.org/wiki/Category:Petco_Park"
+  ],
+  "backstop": {
+   "padding": "#1c2a46",
+   "height": 6
+  },
+  "drop_landmarks": [
+   "brick-warehouse",
+   "park-berm"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "mlb-sd-2013",
+  "mlb-sd-2015",
+  "mlb-sd-guide",
+  "petcoinsider"
+ ],
+ "number_sources": [
+  {
+   "key": "seamheads",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php (parkID per park)"
+  },
+  {
+   "key": "mlb-sd-2015",
+   "url": "https://www.mlb.com/news/padres-poised-to-begin-renovation-plan-at-petco/c-100668432"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "wiki-sd",
+   "url": "https://en.wikipedia.org/wiki/Petco_Park"
+  },
+  {
+   "key": "bdh-sd",
+   "url": "https://baseballdatahub.com/ballparks/san02"
+  },
+  {
+   "key": "clem-sd",
+   "url": "https://www.andrewclem.com/Baseball/PETCOPark.html"
+  },
+  {
+   "key": "sosg-sd-2013",
+   "url": "http://www.sonsofstevegarvey.com/2013/04/petco-parks-new-dimensions.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "The 2015 field: 336 / 386 / 396 / 391 / 322 (MLB.com's guide; left-centre 390 in the 2013 release, 34 inches in since 2015); 4 ft in the LF corner, 7 ft to centre, 8 ft from right-centre to the porch, 10 ft at the porch by the pole.",
+ "home_seasons": [
+  {
+   "club": "SD",
+   "name": "San Diego Padres",
+   "from": 2004,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Petco Park",
+   "from": 2004,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Petco_Park"
+  }
+ ]
+}

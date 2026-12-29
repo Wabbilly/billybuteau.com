@@ -1,0 +1,2087 @@
+{
+ "schema_version": 1,
+ "id": "fenway_park",
+ "name": "Fenway Park",
+ "generic_name": "Boston 1912-",
+ "team": "BOS",
+ "city": "Boston, MA",
+ "opened": 1912,
+ "years_active": [
+  1912,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Kentucky bluegrass.",
+ "altitude_ft": 20,
+ "orientation": {
+  "bearing_deg": 45,
+  "estimated": true,
+  "note": "Clem's stadium table gives the home-to-centre direction as NE; 45 is that compass point. The map agrees: the Monster runs along Lansdowne Street (about 70 deg), which puts the left-field line near due north, and the Back Bay towers stand east, beyond right field."
+ },
+ "backstop_ft": 60,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-bos",
+  "alt": "Clem and Seamheads 54"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 18100,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 60,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 60,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 38.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 34.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 26.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 16.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 310.0,
+     "off_ft": 3,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 60,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 35.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 31.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 23.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 13.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 302.0,
+     "off_ft": 0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.627,
+   "area_check_sqft": 18100
+  },
+  "lf_line_side_wall_ft": 3,
+  "rf_line_side_wall_ft": 0,
+  "side_wall_estimated": true,
+  "note": "the smallest; the stands meet the RF line well short of the pole"
+ },
+ "bullpens": {
+  "location": "home: in front of the bleachers behind the 5 ft fence, the pen nearer centre; visitors: the same strip, the pen nearer the RF line",
+  "in_play": false,
+  "visible": true,
+  "layout": "side-by-side",
+  "orientation": "parallel",
+  "assignment": "inferred",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 50,
+   "angle_to_deg": 63,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "in front of the bleachers behind the 5 ft fence, the pen nearer centre"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 63,
+   "angle_to_deg": 78,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "the same strip, the pen nearer the RF line"
+  },
+  "spans": [
+   [
+    50,
+    63
+   ],
+   [
+    63,
+    78
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "rys-bos",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 69.6,
+  "humidity_pct": 62.9,
+  "roof_closed_share": 0.0,
+  "carry": 0.9992,
+  "carry_fit": {
+   "target_hr": 92.7,
+   "real_hr": 92.3,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 7.8,
+   "out_mph": 1.7,
+   "out_share": 0.451,
+   "in_share": 0.284,
+   "most_common": "Out To RF"
+  },
+  "note": "Open air, cool (70 F) and humid, swirling wind. Savant carry -4 ft, nearly all of it temperature.",
+  "sources": [
+   "statsapi-weather",
+   "iem-BOS",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   54,
+   64,
+   73,
+   79,
+   77,
+   70
+  ],
+  "wind_mph": 10.5,
+  "exposure": 0.9,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1912,
+    1925
+   ],
+   "status": "not_researched",
+   "note": "The original park: Duffy's Cliff, a 10 ft incline in front of a 25 ft wall in left (Clem: 31 ft including 6 ft of slope), a very deep centre field, wooden left-field bleachers. Numbers conflict: Seamheads 1912 LF 324 / CF 458 / RF 314; Ballparks of Baseball 321 / 488 / 314.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+    "https://www.ballparksofbaseball.com/ballparks/fenway-park/",
+    "http://www.andrewclem.com/Baseball/FenwayPark.html"
+   ]
+  },
+  {
+   "seasons": [
+    1926,
+    1933
+   ],
+   "status": "not_researched",
+   "note": "After the 1926 fire took the left-field bleachers: centre field shrank and right field grew (Clem; he gives centre 426, estimates 436). Wikipedia's pre-1934 figures 320 / 468 / 358 (Seamheads gives the same for 1930 and 1933).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+    "http://www.andrewclem.com/Baseball/FenwayPark.html"
+   ]
+  },
+  {
+   "seasons": [
+    1934,
+    1935
+   ],
+   "status": "posted_only",
+   "note": "The 1934 rebuild: Duffy's Cliff and the old left-field wall replaced by the 37 ft wall (covered in ads until it was painted green in 1947), concrete stands in the corners and centre. Wikipedia: LF 320 to 312, CF 468 to 420, RF 358 to 334; backstop 68 to 60.",
+   "posted": {
+    "lf_line": 312,
+    "lcf": null,
+    "cf": 420,
+    "rcf": null,
+    "rf_line": 334
+   },
+   "wall_heights": "LF 37 ft (no net yet: the 23 ft net on top came in 1936, Ballparks of Baseball).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+    "http://www.andrewclem.com/Baseball/FenwayPark.html",
+    "https://www.ballparksofbaseball.com/ballparks/fenway-park/"
+   ]
+  },
+  {
+   "seasons": [
+    1936,
+    1939
+   ],
+   "status": "posted_only",
+   "note": "The same field; left field posted 315 from 1936 (Clem), the 23 ft net on top of the wall from 1936 (Ballparks of Baseball).",
+   "posted": {
+    "lf_line": 315,
+    "lcf": null,
+    "cf": 420,
+    "rcf": null,
+    "rf_line": 334
+   },
+   "wall_heights": "LF 37 ft with a 23 ft net above it.",
+   "sources": [
+    "http://www.andrewclem.com/Baseball/FenwayPark.html",
+    "https://www.ballparksofbaseball.com/ballparks/fenway-park/",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07"
+   ]
+  },
+  {
+   "seasons": [
+    1940,
+    1941
+   ],
+   "status": "posted_only",
+   "note": "1940: the bullpens built in front of the right-field bleachers ('Williamsburg'), bringing right field in about 23 ft (Wikipedia; about 20, Ballparks of Baseball). Seamheads: RF 304 in 1940 and 1941.",
+   "posted": {
+    "lf_line": 315,
+    "lcf": 379,
+    "cf": null,
+    "rcf": 380,
+    "rf_line": 304
+   },
+   "wall_heights": "Monster 37 ft with its net; a low fence in front of the new bullpens.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+    "http://www.andrewclem.com/Baseball/FenwayPark.html",
+    "https://www.ballparksofbaseball.com/ballparks/fenway-park/"
+   ]
+  },
+  {
+   "seasons": [
+    1942,
+    1994
+   ],
+   "status": "posted_only",
+   "note": "The field as it is today (Seamheads: RF 302 from 1942); left field still posted 315. The Monster painted green in 1947, faced with hard plastic in 1976; the net on top until 2002.",
+   "posted": {
+    "lf_line": 315,
+    "lcf": 379,
+    "cf": null,
+    "rcf": 380,
+    "rf_line": 302
+   },
+   "wall_heights": "Monster 37 ft with the 23 ft net; CF and RF as today (no height source for these years).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+    "http://www.andrewclem.com/Baseball/FenwayPark.html",
+    "https://www.ballparksofbaseball.com/ballparks/fenway-park/"
+   ]
+  },
+  {
+   "seasons": [
+    1995,
+    null
+   ],
+   "status": "researched",
+   "note": "The field as it has been since 1942 (Seamheads: RF 302 from 1942); left field restated 310 in 1995 (posted 315 before). No change 2015-2026.",
+   "posted": {
+    "lf_line": 310,
+    "lcf": 379,
+    "cf": 390,
+    "rcf": 380,
+    "rf_line": 302,
+    "other": [
+     {
+      "label": "Triangle (deepest)",
+      "distance_ft": 420
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 310.0,
+     "height_ft": 37.17,
+     "x_ft": -219.2,
+     "y_ft": 219.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / Green Monster"
+    },
+    {
+     "angle_deg": 4.03,
+     "distance_ft": 311.7,
+     "height_ft": 37.17,
+     "x_ft": -204.4,
+     "y_ft": 235.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 315.0,
+     "height_ft": 37.17,
+     "x_ft": -189.6,
+     "y_ft": 251.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "Monster",
+     "note": "Monster runs nearly straight"
+    },
+    {
+     "angle_deg": 12.13,
+     "distance_ft": 334.9,
+     "height_ft": 37.17,
+     "x_ft": -181.8,
+     "y_ft": 281.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.78,
+     "distance_ft": 356.3,
+     "height_ft": 37.17,
+     "x_ft": -174.0,
+     "y_ft": 311.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.0,
+     "distance_ft": 379.0,
+     "height_ft": 37.17,
+     "x_ft": -166.1,
+     "y_ft": 340.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 379 / end of Monster",
+     "note": "379 marker at the Monster's CF end; angle inferred"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 380.0,
+     "height_ft": 17.0,
+     "x_ft": -160.6,
+     "y_ft": 344.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall begins",
+     "note": "17 ft bleacher wall"
+    },
+    {
+     "angle_deg": 24.56,
+     "distance_ft": 378.9,
+     "height_ft": 17.0,
+     "x_ft": -132.3,
+     "y_ft": 355.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 29.12,
+     "distance_ft": 380.3,
+     "height_ft": 17.0,
+     "x_ft": -104.1,
+     "y_ft": 365.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 33.62,
+     "distance_ft": 384.0,
+     "height_ft": 17.0,
+     "x_ft": -75.8,
+     "y_ft": 376.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 390.0,
+     "height_ft": 17.0,
+     "x_ft": -47.5,
+     "y_ft": 387.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF (389.75)"
+    },
+    {
+     "angle_deg": 42.67,
+     "distance_ft": 403.8,
+     "height_ft": 17.0,
+     "x_ft": -16.4,
+     "y_ft": 403.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 47.0,
+     "distance_ft": 420.0,
+     "height_ft": 17.0,
+     "x_ft": 14.7,
+     "y_ft": 419.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "Triangle",
+     "note": "deepest point 420; angle inferred"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 400.0,
+     "height_ft": 5.0,
+     "x_ft": 34.9,
+     "y_ft": 398.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpen fence begins"
+    },
+    {
+     "angle_deg": 53.86,
+     "distance_ft": 391.5,
+     "height_ft": 5.0,
+     "x_ft": 60.3,
+     "y_ft": 386.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 57.87,
+     "distance_ft": 384.8,
+     "height_ft": 5.0,
+     "x_ft": 85.7,
+     "y_ft": 375.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.0,
+     "distance_ft": 380.0,
+     "height_ft": 5.0,
+     "x_ft": 111.1,
+     "y_ft": 363.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 380 / bullpen corner"
+    },
+    {
+     "angle_deg": 65.27,
+     "distance_ft": 375.4,
+     "height_ft": 5.0,
+     "x_ft": 130.1,
+     "y_ft": 352.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.61,
+     "distance_ft": 372.1,
+     "height_ft": 5.0,
+     "x_ft": 149.0,
+     "y_ft": 340.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 370.0,
+     "height_ft": 5.0,
+     "x_ft": 168.0,
+     "y_ft": 329.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpen fence"
+    },
+    {
+     "angle_deg": 76.0,
+     "distance_ft": 360.0,
+     "height_ft": 5.0,
+     "x_ft": 185.4,
+     "y_ft": 308.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 350.0,
+     "height_ft": 3.42,
+     "x_ft": 200.8,
+     "y_ft": 286.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpen fence ends"
+    },
+    {
+     "angle_deg": 83.0,
+     "distance_ft": 336.0,
+     "height_ft": 3.42,
+     "x_ft": 206.9,
+     "y_ft": 264.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.0,
+     "distance_ft": 322.0,
+     "height_ft": 5.0,
+     "x_ft": 211.3,
+     "y_ft": 243.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "low RF wall"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 302.0,
+     "height_ft": 5.0,
+     "x_ft": 213.5,
+     "y_ft": 213.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / Pesky's Pole"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 310.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 302.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "Green Monster, 37 ft 2 in, with a manual scoreboard; balls off the wall play as doubles/singles.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 19
+    },
+    {
+     "type": "triangle",
+     "note": "The Triangle in deep center-right, 420 ft.",
+     "angle_from_deg": 38,
+     "angle_to_deg": 50
+    },
+    {
+     "type": "short_porch",
+     "note": "Pesky's Pole, 302 ft, 3 ft wall near the pole.",
+     "angle_from_deg": 84,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "In the Monster; cosmetic."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1995,
+      null
+     ],
+     "summary": "Same field as 1942 on. Only the left-field sign changed: the club remeasured left field in 1995 and restated it 310 (it had been posted 315; the metric sign was corrected in 1998). The Monster seats (2003, where the net was), the roof decks and the right-field roof seats added since are out of play.",
+     "file_match": "matches (the file's CF 390 is the unmarked true centre, not a posted sign)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Fenway_Park",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=BOS07",
+      "http://www.andrewclem.com/Baseball/FenwayPark.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "board",
+   "angle_deg": 45.3,
+   "distance_ft": 440,
+   "width_ft": 100,
+   "height_ft": [
+    37.0,
+    54.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the 100 x 17 ft centre-field board beside the main board (2011; whether the 2025 package replaced it is not published): the line score, where the booth sees it"
+  },
+  {
+   "id": "monster-board",
+   "kind": "wall-band",
+   "angle_from_deg": 4,
+   "angle_to_deg": 20,
+   "height_ft": [
+    2.5,
+    14.0
+   ],
+   "default": "#123524",
+   "palette": [
+    "#123524"
+   ],
+   "content": "monster",
+   "note": "the Monster's manual scoreboard: the app draws the inning-by-inning line score on it"
+  },
+  {
+   "id": "main-board",
+   "kind": "main-board",
+   "angle_deg": 57,
+   "beyond_ft": 128,
+   "width_ft": 100,
+   "height_ft": [
+    58.0,
+    96.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "note": "the main board over the bleachers, 100 x 38 ft (LG 2025, 30.5 x 11.5 m; a 38 x 100 board from 2011 before it): the game's line score"
+  },
+  {
+   "id": "main-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 57,
+   "beyond_ft": 128,
+   "width_ft": 80,
+   "height_ft": [
+    99.0,
+    109.0
+   ],
+   "base_ft": 96,
+   "led": true,
+   "content": null,
+   "note": "the lit letters over the main board, about 80 x 10 ft (letters that change colour)"
+  },
+  {
+   "id": "rf-video-board",
+   "kind": "video-board",
+   "angle_deg": 75,
+   "beyond_ft": 120,
+   "width_ft": 30,
+   "height_ft": [
+    48.0,
+    64.0
+   ],
+   "led": true,
+   "content": null,
+   "note": "the 30 x 16 ft board in right field (2011), over the right-field bleachers"
+  },
+  {
+   "id": "monster-top-1",
+   "kind": "static-billboard",
+   "angle_deg": 5.5,
+   "beyond_ft": 17,
+   "width_ft": 30,
+   "height_ft": [
+    47.0,
+    57.0
+   ],
+   "base_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "a board on top of the Monster, above the Monster seats (three purpose-built, 2003 on)"
+  },
+  {
+   "id": "monster-top-2",
+   "kind": "static-billboard",
+   "angle_deg": 10.5,
+   "beyond_ft": 17,
+   "width_ft": 30,
+   "height_ft": [
+    47.0,
+    57.0
+   ],
+   "base_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "a board on top of the Monster, above the Monster seats (three purpose-built, 2003 on)"
+  },
+  {
+   "id": "monster-top-3",
+   "kind": "static-billboard",
+   "angle_deg": 15.5,
+   "beyond_ft": 17,
+   "width_ft": 30,
+   "height_ft": [
+    47.0,
+    57.0
+   ],
+   "base_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "a board on top of the Monster, above the Monster seats (three purpose-built, 2003 on)"
+  },
+  {
+   "id": "monster-pads-top",
+   "kind": "wall-pad",
+   "angle_from_deg": 4.5,
+   "angle_to_deg": 18.5,
+   "height_ft": [
+    21.0,
+    31.0
+   ],
+   "panel_ft": 34,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad panels above the manual scoreboard (since about 1999)"
+  },
+  {
+   "id": "monster-pads-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.4,
+   "angle_to_deg": 4.05,
+   "height_ft": [
+    3.0,
+    31.0
+   ],
+   "panel_ft": 14,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad panels beside the manual scoreboard, at the Monster's left end"
+  },
+  {
+   "id": "rf-roof-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 110.6,
+   "distance_ft": 267,
+   "width_ft": 46.2,
+   "height_ft": [
+    70.0,
+    84.3
+   ],
+   "base_ft": 48,
+   "led": true,
+   "content": null,
+   "note": "the lit sign over the right-field roof deck: an LED face of 46.19 x 14.28 ft since 2017 (a neon sign from 2004)"
+  },
+  {
+   "id": "lf-corner-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": -20.7,
+   "distance_ft": 283,
+   "width_ft": 40,
+   "height_ft": [
+    70.0,
+    80.0
+   ],
+   "base_ft": 48,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED sign over the left-field corner deck (before 2008)"
+  },
+  {
+   "id": "ribbon-roof-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -100,
+   "angle_to_deg": -22,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-roof",
+   "note": "the LED ribbon on the roof's front, third-base side (ribbons added about 2012 to 2017)"
+  },
+  {
+   "id": "ribbon-roof-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 112,
+   "angle_to_deg": 190,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-roof",
+   "note": "the LED ribbon on the roof's front, first-base side"
+  },
+  {
+   "id": "backstop-pad",
+   "kind": "backstop-sign",
+   "width_ft": 16,
+   "height_ft": [
+    1.5,
+    4.5
+   ],
+   "offset_ft": 0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the centre pad behind home plate"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 19,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lansdowne-1",
+   "kind": "building",
+   "angle": 0.5,
+   "distance": 405,
+   "width": 80,
+   "height": 46,
+   "color": "#8a5a46",
+   "note": "a building across Lansdowne Street behind the Monster"
+  },
+  {
+   "id": "lansdowne-2",
+   "kind": "building",
+   "angle": 5.5,
+   "distance": 408,
+   "width": 95,
+   "height": 58,
+   "color": "#9b8a78",
+   "note": "a building across Lansdowne Street behind the Monster"
+  },
+  {
+   "id": "lansdowne-3",
+   "kind": "building",
+   "angle": 11,
+   "distance": 424,
+   "width": 90,
+   "height": 40,
+   "color": "#6f6a66",
+   "note": "a building across Lansdowne Street behind the Monster"
+  },
+  {
+   "id": "lansdowne-4",
+   "kind": "building",
+   "angle": 16,
+   "distance": 453,
+   "width": 85,
+   "height": 64,
+   "color": "#a17a62",
+   "note": "a building across Lansdowne Street behind the Monster"
+  },
+  {
+   "id": "kenmore",
+   "kind": "skyline",
+   "angle_from": 4,
+   "angle_to": 40,
+   "beyond": 650,
+   "depth": 600,
+   "heights": [
+    55,
+    150
+   ],
+   "count": 12,
+   "seed": 62,
+   "palette": [
+    "#9a8f84",
+    "#a89c8a",
+    "#8a7f78",
+    "#b0a493"
+   ],
+   "note": "Kenmore Square and Commonwealth Avenue beyond left and left-centre",
+   "distance": 1045.9
+  },
+  {
+   "id": "fenway-blocks",
+   "kind": "skyline",
+   "angle_from": 38,
+   "angle_to": 68,
+   "beyond": 200,
+   "depth": 500,
+   "heights": [
+    45,
+    120
+   ],
+   "count": 10,
+   "seed": 63,
+   "palette": [
+    "#9b8a78",
+    "#8a5a46",
+    "#a8adb8",
+    "#7a8294"
+   ],
+   "note": "the Fenway blocks beyond centre and right-centre (Ipswich and Boylston Streets)",
+   "distance": 620.0
+  },
+  {
+   "id": "back-bay-blocks",
+   "kind": "skyline",
+   "angle_from": 66,
+   "angle_to": 108,
+   "beyond": 2400,
+   "depth": 2600,
+   "heights": [
+    110,
+    460
+   ],
+   "count": 14,
+   "seed": 64,
+   "note": "the Back Bay beyond right field and the first-base roof: offices and hotels to the two towers",
+   "distance": 2774.7
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Fenway Park as the Red Sox have it, 2025-26 (V11 P6). Sizes with a source are in `sources` and the checklist; angles, deck depths and heights are read from descriptions and photographs and are estimates unless the checklist says real.",
+  "structure": "#2a4d3a",
+  "seat": "#b5232b",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: box seats, the roofed grandstand, the roof seats, the roof boxes' glass and the press level stacked on the roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 46,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 46,
+      "depth": 54,
+      "bottom": 19,
+      "top": 40,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 54,
+      "depth": 30,
+      "bottom": 56,
+      "top": 68,
+      "seat": "#2e5e3e",
+      "fascia": "#2a4d3a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 84,
+      "depth": 12,
+      "bottom": 84,
+      "top": 84,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 14
+     },
+     {
+      "front": 92,
+      "depth": 10,
+      "bottom": 96,
+      "top": 96,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 52,
+     "front": 50,
+     "depth": 56,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 98,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side: the same levels as the first-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 46,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 46,
+      "depth": 54,
+      "bottom": 19,
+      "top": 40,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 54,
+      "depth": 30,
+      "bottom": 56,
+      "top": 68,
+      "seat": "#2e5e3e",
+      "fascia": "#2a4d3a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 84,
+      "depth": 12,
+      "bottom": 84,
+      "top": 84,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 14
+     },
+     {
+      "front": 92,
+      "depth": 10,
+      "bottom": 96,
+      "top": 96,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 52,
+     "front": 50,
+     "depth": 56,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 98,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -6,
+    "note": "third-base line: boxes, the grandstand under the roof, the roof seats and the roof boxes behind them",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 42,
+      "bottom": 3,
+      "top": 18,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 18,
+      "top": 38,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 58,
+      "depth": 28,
+      "bottom": 55,
+      "top": 66,
+      "seat": "#2e5e3e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 10,
+      "bottom": 76,
+      "top": 76,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 50,
+     "front": 46,
+     "depth": 50,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": -6,
+    "angle_to": -1.2,
+    "note": "the left-field corner: the grandstand under the roof runs on to the Monster, and on the roof the corner deck (seats since 2008) under its lit sign",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 42,
+      "bottom": 3,
+      "top": 18,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 18,
+      "top": 38,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 50,
+      "depth": 34,
+      "bottom": 54,
+      "top": 66,
+      "seat": "#2e5e3e",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 50,
+     "front": 46,
+     "depth": 50,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 70,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": -1.2,
+    "angle_to": 0,
+    "note": "the left-field corner where the stands meet the Monster",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 55,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#b5232b"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#2a4d3a"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 20,
+    "note": "the seats on top of the Monster",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 14,
+      "bottom": 38,
+      "top": 44,
+      "seat": "#2f5b42",
+      "fascia": "#2f5b42",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 47,
+     "color": "#2a4d3a"
+    }
+   },
+   {
+    "angle_from": 20,
+    "angle_to": 42,
+    "note": "the centre-field bleachers behind the 17 ft wall",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 105,
+      "bottom": 17.5,
+      "top": 60,
+      "seat": "#2e5e3e",
+      "fascia": "#2f5b42",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#2a4d3a"
+    }
+   },
+   {
+    "angle_from": 42,
+    "angle_to": 49,
+    "note": "the bleacher section under the black tarp: the batter's eye",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 105,
+      "bottom": 17.5,
+      "top": 60,
+      "empty": "#111614",
+      "fascia": "#2f5b42",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#2a4d3a"
+    }
+   },
+   {
+    "angle_from": 49,
+    "angle_to": 80,
+    "note": "the right-field bleachers behind the bullpens",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 96,
+      "bottom": 7,
+      "top": 54,
+      "seat": "#2e5e3e"
+     }
+    ],
+    "back": {
+     "height": 60,
+     "color": "#2a4d3a"
+    }
+   },
+   {
+    "angle_from": 80,
+    "angle_to": 96,
+    "note": "right-field boxes and the curving grandstand to the pole, the roof deck's tables on its roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 40,
+      "bottom": 4,
+      "top": 17,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 17,
+      "top": 36,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 44,
+      "depth": 34,
+      "bottom": 52,
+      "top": 60,
+      "seat": "#2e5e3e",
+      "fascia": "#2a4d3a",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 48,
+     "front": 44,
+     "depth": 44,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 62,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 110,
+    "note": "the right-field roof deck (2004, 575 seats since 2011) on the grandstand roof past first base",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 42,
+      "bottom": 3,
+      "top": 18,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 18,
+      "top": 38,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 48,
+      "depth": 38,
+      "bottom": 54,
+      "top": 64,
+      "seat": "#2e5e3e",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 50,
+     "front": 46,
+     "depth": 50,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 72,
+     "color": "#8a4b3a"
+    }
+   },
+   {
+    "angle_from": 110,
+    "angle_to": 150,
+    "note": "first-base line: boxes, the grandstand under the roof, the roof seats and the roof boxes behind them",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 42,
+      "bottom": 3,
+      "top": 18,
+      "seat": "#b5232b"
+     },
+     {
+      "front": 42,
+      "depth": 50,
+      "bottom": 18,
+      "top": 38,
+      "seat": "#1f3a6e"
+     },
+     {
+      "front": 54,
+      "depth": 36,
+      "bottom": 55,
+      "top": 66,
+      "seat": "#2e5e3e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 10,
+      "bottom": 76,
+      "top": 76,
+      "empty": "#3b4a44",
+      "fascia": "#5d7a84",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 50,
+     "front": 46,
+     "depth": 50,
+     "color": "#3b4a44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#8a4b3a"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 20,
+    "material": "panel",
+    "color": "#2f5b42",
+    "top": "none",
+    "note": "the Green Monster: hard plastic facing over tin and concrete"
+   },
+   {
+    "angle_from": 20,
+    "angle_to": 50,
+    "material": "pad",
+    "color": "#2f5b42",
+    "top": "none"
+   },
+   {
+    "angle_from": 50,
+    "angle_to": 80,
+    "material": "pad",
+    "color": "#2f5b42",
+    "top": "none",
+    "note": "the 5 ft bullpen fence"
+   },
+   {
+    "angle_from": 80,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#2f5b42",
+    "top": "none",
+    "note": "the low wall to Pesky's Pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3b8a39",
+    "#4a9c44"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 22,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#a9683f",
+   "track": {
+    "width_ft": 16,
+    "color": "#8f5038"
+   },
+   "note": "Kentucky bluegrass cut in changing patterns; a checkerboard is one of the regular ones. Track and dirt colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": 2.5,
+    "kind": "tower",
+    "height": 142,
+    "back": 22,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 17.5,
+    "kind": "tower",
+    "height": 142,
+    "back": 22,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 33,
+    "kind": "tower",
+    "height": 146,
+    "back": 112,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 71,
+    "kind": "tower",
+    "height": 146,
+    "back": 126,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": -105,
+    "kind": "roof",
+    "height": 132,
+    "back": 100,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": -42,
+    "kind": "roof",
+    "height": 124,
+    "back": 86,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 132,
+    "kind": "roof",
+    "height": 124,
+    "back": 86,
+    "width": 40,
+    "rows": 5
+   },
+   {
+    "angle": 195,
+    "kind": "roof",
+    "height": 132,
+    "back": 100,
+    "width": 40,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "dusk": {
+    "sky": 15246952
+   }
+  },
+  "eye": null,
+  "pole_color": "#f2c230",
+  "backstop": {
+   "padding": "#1f3b2c",
+   "height": 6
+  },
+  "drop_landmarks": [
+   "monster-seats",
+   "back-bay",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "light-tower-1",
+    "shape": "box",
+    "angle": 2.5,
+    "beyond": 22,
+    "z": 0,
+    "w": 9,
+    "d": 9,
+    "h": 44,
+    "color": "#5c636b",
+    "note": "the tower's foot (open steel, drawn solid)"
+   },
+   {
+    "id": "light-tower-1-mast",
+    "shape": "box",
+    "angle": 2.5,
+    "beyond": 22,
+    "z": 44,
+    "w": 5.5,
+    "d": 5.5,
+    "h": 84,
+    "color": "#5c636b",
+    "note": "the tower's mast"
+   },
+   {
+    "id": "light-tower-2",
+    "shape": "box",
+    "angle": 17.5,
+    "beyond": 22,
+    "z": 0,
+    "w": 9,
+    "d": 9,
+    "h": 44,
+    "color": "#5c636b",
+    "note": "the tower's foot (open steel, drawn solid)"
+   },
+   {
+    "id": "light-tower-2-mast",
+    "shape": "box",
+    "angle": 17.5,
+    "beyond": 22,
+    "z": 44,
+    "w": 5.5,
+    "d": 5.5,
+    "h": 84,
+    "color": "#5c636b",
+    "note": "the tower's mast"
+   },
+   {
+    "id": "light-tower-3",
+    "shape": "box",
+    "angle": 33,
+    "beyond": 112,
+    "z": 0,
+    "w": 9,
+    "d": 9,
+    "h": 44,
+    "color": "#5c636b",
+    "note": "the tower's foot (open steel, drawn solid)"
+   },
+   {
+    "id": "light-tower-3-mast",
+    "shape": "box",
+    "angle": 33,
+    "beyond": 112,
+    "z": 44,
+    "w": 5.5,
+    "d": 5.5,
+    "h": 88,
+    "color": "#5c636b",
+    "note": "the tower's mast"
+   },
+   {
+    "id": "light-tower-4",
+    "shape": "box",
+    "angle": 71,
+    "beyond": 126,
+    "z": 0,
+    "w": 9,
+    "d": 9,
+    "h": 44,
+    "color": "#5c636b",
+    "note": "the tower's foot (open steel, drawn solid)"
+   },
+   {
+    "id": "light-tower-4-mast",
+    "shape": "box",
+    "angle": 71,
+    "beyond": 126,
+    "z": 44,
+    "w": 5.5,
+    "d": 5.5,
+    "h": 88,
+    "color": "#5c636b",
+    "note": "the tower's mast"
+   },
+   {
+    "id": "monster-ladder",
+    "shape": "box",
+    "angle": 13,
+    "beyond": -0.7,
+    "z": 13,
+    "w": 1.6,
+    "d": 0.5,
+    "h": 24,
+    "color": "#52806a",
+    "note": "the ladder on the wall, starting 13 ft up (real)"
+   },
+   {
+    "id": "monster-hr-line",
+    "shape": "box",
+    "angle": 18.9,
+    "beyond": -0.6,
+    "z": 0,
+    "w": 0.9,
+    "d": 0.3,
+    "h": 37.1,
+    "color": "#f2c230",
+    "note": "the yellow line at the Monster's centre-field end: past it is a home run (real)"
+   },
+   {
+    "id": "cf-flagpole",
+    "shape": "cylinder",
+    "angle": 19.6,
+    "beyond": 6,
+    "z": 0,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 92,
+    "color": "#d8d8d4",
+    "note": "the flag pole behind the wall where the Monster ends (height estimated)"
+   },
+   {
+    "id": "cf-flag",
+    "shape": "box",
+    "angle": 19.6,
+    "beyond": 6,
+    "z": 76,
+    "w": 14,
+    "d": 0.4,
+    "h": 9,
+    "color": "#b5232b",
+    "note": "the flag (plain)"
+   },
+   {
+    "id": "board-structure",
+    "shape": "box",
+    "angle": 57,
+    "beyond": 131,
+    "z": 0,
+    "w": 104,
+    "d": 3,
+    "h": 58,
+    "color": "#2a4d3a",
+    "note": "the structure under the main board, behind the bleachers"
+   },
+   {
+    "id": "red-seat",
+    "shape": "box",
+    "angle": 72,
+    "beyond": 104,
+    "z": 45.5,
+    "w": 3.2,
+    "d": 3.2,
+    "h": 2.2,
+    "color": "#d0202c",
+    "note": "the lone red seat in the right-field bleachers (real: section 42, row 37, seat 21)"
+   },
+   {
+    "id": "club-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 118,
+    "z": 41,
+    "w": 150,
+    "d": 6,
+    "h": 14,
+    "color": "#4a6a5c",
+    "finish": "windows",
+    "note": "the glass-fronted club behind the plate, under the roof seats"
+   },
+   {
+    "id": "sign-building",
+    "shape": "box",
+    "angle": 24,
+    "distance": 1190,
+    "z": 0,
+    "w": 120,
+    "d": 70,
+    "h": 86,
+    "color": "#9a8f84",
+    "finish": "windows",
+    "note": "the building in Kenmore Square that carries the big sign"
+   },
+   {
+    "id": "big-sign-legs",
+    "shape": "box",
+    "angle": 24,
+    "distance": 1162,
+    "z": 86,
+    "w": 3,
+    "d": 3,
+    "h": 22,
+    "color": "#3a3a40",
+    "count": 3,
+    "step": 26
+   },
+   {
+    "id": "big-sign",
+    "shape": "box",
+    "angle": 24,
+    "distance": 1160,
+    "z": 106,
+    "w": 60,
+    "d": 3,
+    "h": 60,
+    "color": "#f4f4f0",
+    "glow": true,
+    "note": "the 60 x 60 ft sign: a white square, a red block on it (no wording)"
+   },
+   {
+    "id": "big-sign-mark",
+    "shape": "box",
+    "angle": 24,
+    "distance": 1157,
+    "z": 123,
+    "w": 34,
+    "d": 2,
+    "h": 28,
+    "color": "#c8202c",
+    "glow": true
+   },
+   {
+    "id": "back-bay-tower-1",
+    "shape": "box",
+    "angle": 84,
+    "distance": 4070,
+    "z": 0,
+    "w": 160,
+    "d": 160,
+    "h": 749,
+    "color": "#8c94a0",
+    "finish": "windows",
+    "note": "the tallest Back Bay tower, 749 ft, about 4,070 ft east (from the map)"
+   },
+   {
+    "id": "back-bay-tower-1-mast",
+    "shape": "box",
+    "angle": 84,
+    "distance": 4070,
+    "z": 749,
+    "w": 6,
+    "d": 6,
+    "h": 160,
+    "color": "#c9ccd2"
+   },
+   {
+    "id": "back-bay-tower-2",
+    "shape": "box",
+    "angle": 77.5,
+    "distance": 6240,
+    "z": 0,
+    "w": 300,
+    "d": 105,
+    "h": 790,
+    "color": "#7f97b3",
+    "finish": "windows",
+    "note": "the glass tower, 790 ft, about 6,240 ft east-north-east (from the map)"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "monster",
+     "title": "The Green Monster: the manual board, its pads and ladder, the seats and boards on top, the two towers, Lansdowne Street and the big sign",
+     "x": -150,
+     "y": 215,
+     "z": 25,
+     "yaw": 0.62,
+     "pitch": 0.08,
+     "distance": 260
+    },
+    {
+     "id": "boards",
+     "title": "The boards over the bleachers: the 100 x 38 main board, the lit letters, the 100 x 17 centre board, the towers",
+     "x": 40,
+     "y": 360,
+     "z": 55,
+     "yaw": -0.12,
+     "pitch": 0.02,
+     "distance": 300
+    },
+    {
+     "id": "triangle",
+     "title": "The Triangle, the bullpens, the right-field bleachers and their board",
+     "x": 60,
+     "y": 330,
+     "z": 10,
+     "yaw": -0.25,
+     "pitch": 0.2,
+     "distance": 300
+    },
+    {
+     "id": "pesky",
+     "title": "Pesky's Pole, the low wall, the right-field roof deck and its sign",
+     "x": 185,
+     "y": 190,
+     "z": 20,
+     "yaw": -0.95,
+     "pitch": 0.06,
+     "distance": 260
+    },
+    {
+     "id": "roof",
+     "title": "The roof boxes: the roof seats, the boxes' glass and the press level stacked on the grandstand roof, the roof towers",
+     "x": 0,
+     "y": 40,
+     "z": 70,
+     "yaw": 3.14159,
+     "pitch": -0.05,
+     "distance": 230
+    },
+    {
+     "id": "lf_corner",
+     "title": "The left-field corner deck and its sign, the third-base roof",
+     "x": -140,
+     "y": 120,
+     "z": 50,
+     "yaw": 2.3,
+     "pitch": -0.02,
+     "distance": 230
+    }
+   ],
+   "checklist": {
+    "real": [
+     "The Red Sox' home from 1912 on, one name, Fenway Park (wiki-bos; park_history.json); the Boston Braves' home games of August 1914 to August 1915 are in the history's notes",
+     "Distances 310 / 379 / 389.75 (unmarked true centre) / 420 (the Triangle) / 380 / 302, the same field since 1942; left field posted 315 until 1995 (wiki-bos, Seamheads, Clem)",
+     "The Green Monster 37 ft 2 in, 231 ft long, with the manual scoreboard in its lower half and the ladder from 13 ft up (wiki-bos, Wikipedia's Green Monster)",
+     "The yellow line at the Monster's centre-field end and the flag pole behind it: past the line is a home run (Wikipedia's Green Monster)",
+     "Ad panels above and beside the manual scoreboard (since about 1999) and three boards on top above the Monster seats (Wikipedia's Green Monster; ryanferguson.co.uk)",
+     "The Monster seats on top (274 seats, 2003, three rows: Clem)",
+     "Wall heights: centre field 17 ft (Clem 18), bullpen fence 5 ft, 3 ft 5 in by Pesky's Pole rising to about 5 ft at the pole (mlb-bos-facts, ballparks-bos)",
+     "Pesky's Pole at 302 ft and the Fisk Pole on the Monster, Fenway yellow (Boston Globe 2016)",
+     "Both bullpens in right field in front of the bleachers behind the 5 ft fence, since 1940 (wiki-bos)",
+     "The roof boxes: luxury boxes on the roof since 1983, the club behind the plate 1988 (open air since 2006, 406 seats) with the pavilion level above it (2006) and the press level on top; roof seats along both lines (wiki-bos, Ballparks of Baseball)",
+     "The right-field roof deck (2004, 575 seats since 2011) and the left-field corner deck (2008) with an LED sign over it (wiki-bos, Wikipedia's Green Monster)",
+     "The main board over the bleachers 100 x 38 ft (LG 2025, 30.5 x 11.5 m; a 38 x 100 board from 2011); the 100 x 17 ft centre board and the 30 x 16 ft right-field board (2011); the lit letters over the main board about 80 x 10 ft (LG; wiki-bos; Facilities Management Advisor 2023)",
+     "The lit sign over the right-field roof deck: an LED face of 46.19 x 14.28 ft since 2017 (SignShop)",
+     "A sign on the centre pad of the backstop behind home plate (Facilities Management Advisor 2023)",
+     "Light towers since 1947, LED since 2023 (Boston Globe 2023, MLB.com); a light tower above the Monster (Wikipedia: Ramirez's 2001 home run hit it) and one in centre field (Facilities Management Advisor 2023)",
+     "The lone red seat in the right-field bleachers, section 42, row 37, seat 21 (wiki-bos)",
+     "The black tarp over section 35 in centre field as the batter's eye (day games: wiki-bos)",
+     "The big sign in Kenmore Square, 60 x 60 ft, seen over the Monster (MLB.com); the Back Bay's towers east of the park (749 and 790 ft)",
+     "Home dugout on the first-base side (Ballparks of Baseball)",
+     "Backstop 60 ft (wiki-bos; Clem and Seamheads 54 kept in alt); foul ground 18,100 sq ft, the smallest in the majors (clem-stats)",
+     "Kentucky bluegrass; no yellow line along the top of the wall"
+    ],
+    "estimated": [
+     "Every angle: where the Monster ends (19), the Triangle (47), the bullpen corner (62) and every slot's place (read from diagrams and descriptions)",
+     "Orientation NE, drawn as 45 degrees (Clem's compass point; the map agrees: the Monster runs along Lansdowne Street)",
+     "The eight light towers: two on the Monster (2.5 and 17.5), one behind the centre-field bleachers (33), one behind the right-field bleachers (71), four on the back of the grandstand roof (-105, -42, 132, 195); the count and places are read from photos, no source gives them; banks 40 ft wide, lamps about 125 to 146 ft up",
+     "The towers' steel drawn as a solid shaft (the real ones are open steel)",
+     "Deck depths and heights; the roof at about 50 ft, the roof seats to 68, the boxes' glass to 84, the press level to 96 behind the plate (no published figures)",
+     "Where the left-field corner deck and the right-field roof deck end; the roofed grandstand drawn on to the Monster",
+     "The slots' sizes where none is published: the Monster's boards (30 x 10), its pads, the corner deck's sign (40 x 10), the roof ribbons (3 ft), the backstop sign (16 x 3)",
+     "The 100 x 17 and 30 x 16 ft boards kept as the 2011 boards: whether the 2025 package replaced them is not published",
+     "Foul poles 40 ft (no published height)",
+     "Foul outline: the area and the backstop are real, the shape between them is fitted",
+     "Which bullpen is the Red Sox' (the one nearer centre, inferred)",
+     "Lansdowne Street's buildings, Kenmore Square and the Fenway blocks: sizes and distances from the map; the big sign about 1,160 ft out at 24 degrees",
+     "Dirt and warning-track colours; the mowing pattern (the grounds crew changes it); seat colours from the V5 P7 look"
+    ],
+    "missing": [
+     "The billboards' art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6, settle pass 21)",
+     "The 71 x 26 ft board of the 2025 package and its nine other LED signs: their places are not published, so no slot",
+     "The retired numbers on the right-field roof's facade: no wording (D80)",
+     "The manual scoreboard's AL / NL scores, the Morse code and the standings board: the board draws the game's line score (D117)",
+     "The camera well and garage door in centre field; the Bleacher Overlook behind the right-field bleachers: small, not seen from the game's cameras",
+     "The light towers' open steel and the net that stood on the Monster until 2002: no lattice shape, and looks carry no seasons (for the setup chat)",
+     "The Boston Braves' 1914-15 seasons as a home_seasons row: the park files key a park to one club and the game has no Boston Braves club (kept in the history's notes)",
+     "The big sign's 2026 move to a building further east: the look carries no seasons; it stands where it stood 1965 to 2025"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The Green Monster, its manual board, the pads above it and the boards on top (must)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Green_Monster"
+    },
+    {
+     "what": "The short odd-angled outfield: Pesky's Pole, the Triangle, the low right-field wall and the bullpens (must)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Fenway_Park_by_year"
+    },
+    {
+     "what": "The low grandstand with the roof boxes and the press level on its roof (must)",
+     "url": "https://en.wikipedia.org/wiki/Fenway_Park"
+    },
+    {
+     "what": "The light towers: the two on the Monster, centre field, right field and the roof (lights)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Green_Monster"
+    },
+    {
+     "what": "The light towers on the grandstand roof (lights; LED since 2023)",
+     "url": "https://www.bostonglobe.com/2023/02/06/metro/red-sox-use-helicopter-to-install-new-led-lights-at-fenway"
+    },
+    {
+     "what": "Billboards: the boards over the bleachers before 2011 (the layout the 2011 boards replaced)",
+     "url": "https://commons.wikimedia.org/wiki/File:Center_Field_Displays_Fenway_Park_Boston_Red_Sox_August_24,_2009.jpg"
+    },
+    {
+     "what": "Billboards: the 2025 main board",
+     "url": "https://www.lg.com/global/business/insights/commercial-display/case-study/boston-red-sox-ballpark/"
+    },
+    {
+     "what": "Billboards: the Monster's ads",
+     "url": "https://ryanferguson.co.uk/blogs/blog/fenway-park-green-monster-advertising"
+    },
+    {
+     "what": "Billboards: the right-field roof sign and the ribbons",
+     "url": "https://www.signshop.com/news/anc-partners-with-red-sox-on-ballpark-renovation-project-at-fenway-park/"
+    },
+    {
+     "what": "The big sign over the Monster (should)",
+     "url": "https://en.wikipedia.org/wiki/Kenmore_Square"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons BOS 1912 on (the Braves' 1914-15 games in the history's notes); one name; seven configurations: 1912-25 and 1926-33 not_researched, 1934-35, 1936-39, 1940-41 and 1942-94 posted fences, 1995 on researched (the field since 1942; only the left-field sign moved); nothing clipped to 2015; Quick Play 2015, 2021, 2026 and Franchise 2015 and 2026 play Fenway Park (1995 on): shots/fenwaypark.spec.ts"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in two sources each; heights by span sourced (Monster 37.17, CF 17, pen fence 5, 3.42 by the pole); no section 3 difference; backstop 60 (54 in alt); foul ground 18,100; pens inferred; poles 40 ft flagged (none published); elevation 20 ft; orientation NE drawn 45 (flagged); air fitted (target 92.7); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the Monster with its board, seats, pads and boards on top; the outfield with the Triangle, the low wall, the pens, Pesky's Pole; the grandstand with the roof boxes and press level); the shoulds (the big sign, the main board, yellow poles); lights as eight towers; the boards at their real sizes with the line score; billboard slots blank where the real ones are; the backstop's pad; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,636 landings, 300 fouls, 141 off the wall, 34 robbed); Lansdowne Street's buildings are buildings the landing knows; HR index and runs from parkair measure (6,000 games) in the build log; booth dots Screenshots/hr_wall/fenway_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views; the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; fenwayPark.test, parkHistory, homePark, look.test, hr-audit; fenwaypark, review, boards, boardpicture, signage, slots, depth, parks, features, look, v8parks, cost; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 212 calls, 15,093 triangles from the booth (budget 240 / 18,000; Yankee Stadium's cap 220); before 212 / 11,985; the whole frame 284 / 15,437"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, plan/V11_BUILD_LOG_P6.md, DECISIONS, STATE, LOG"
+    }
+   }
+  },
+  "sources": [
+   "https://www.mlb.com/redsox/ballpark/facts-figures",
+   "https://ballparks.com/baseball/american/fenway.htm",
+   "https://en.wikipedia.org/wiki/Fenway_Park"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob"
+ ],
+ "number_sources": [
+  {
+   "key": "ballparks-bos",
+   "url": "https://ballparks.com/baseball/american/fenway.htm"
+  },
+  {
+   "key": "mlb-bos-facts",
+   "url": "https://www.mlb.com/redsox/ballpark/facts-figures"
+  },
+  {
+   "key": "wiki-bos",
+   "url": "https://en.wikipedia.org/wiki/Fenway_Park"
+  },
+  {
+   "key": "rys-bos",
+   "url": "https://www.rateyourseats.com/fenway-park/seating/sections/B43"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Posted numbers are long established; the exact angles of the Monster's end and the Triangle are inferred from diagrams.",
+ "home_seasons": [
+  {
+   "club": "BOS",
+   "name": "Boston Red Sox",
+   "from": 1912,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Fenway Park",
+   "from": 1912,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Fenway_Park"
+  }
+ ]
+}

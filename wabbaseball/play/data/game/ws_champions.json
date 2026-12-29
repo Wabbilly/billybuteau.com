@@ -1,0 +1,2294 @@
+{
+ "schema_version": "1.0",
+ "kind": "ws_champions",
+ "generated": "2026-11-28",
+ "source": "MLB Stats API (statsapi.mlb.com), ratings/export_honors.py",
+ "seasons": [
+  {
+   "season": 2015,
+   "status": "final",
+   "champion": {
+    "team_id": 118,
+    "abbr": "KC",
+    "name": "Kansas City Royals"
+   },
+   "runner_up": {
+    "team_id": 121,
+    "abbr": "NYM",
+    "name": "New York Mets"
+   },
+   "series": "4-1",
+   "postseason_games": 16,
+   "roster": [
+    {
+     "id": 425492,
+     "name": "Ryan Madson",
+     "games_listed": 16,
+     "games_played": 9
+    },
+    {
+     "id": 425567,
+     "name": "Alex Rios",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 432934,
+     "name": "Chris Young",
+     "games_listed": 16,
+     "games_played": 4
+    },
+    {
+     "id": 434778,
+     "name": "Kendrys Morales",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 444876,
+     "name": "Alcides Escobar",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 449181,
+     "name": "Paulo Orlando",
+     "games_listed": 16,
+     "games_played": 12
+    },
+    {
+     "id": 450172,
+     "name": "Edinson Volquez",
+     "games_listed": 16,
+     "games_played": 5
+    },
+    {
+     "id": 450314,
+     "name": "Ben Zobrist",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 450665,
+     "name": "Kris Medlen",
+     "games_listed": 16,
+     "games_played": 2
+    },
+    {
+     "id": 451584,
+     "name": "Wade Davis",
+     "games_listed": 16,
+     "games_played": 8
+    },
+    {
+     "id": 456501,
+     "name": "Johnny Cueto",
+     "games_listed": 16,
+     "games_played": 4
+    },
+    {
+     "id": 456715,
+     "name": "Lorenzo Cain",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 460024,
+     "name": "Luke Hochevar",
+     "games_listed": 16,
+     "games_played": 9
+    },
+    {
+     "id": 460077,
+     "name": "Drew Butera",
+     "games_listed": 16,
+     "games_played": 3
+    },
+    {
+     "id": 460086,
+     "name": "Alex Gordon",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 462985,
+     "name": "Franklin Morales",
+     "games_listed": 16,
+     "games_played": 3
+    },
+    {
+     "id": 502481,
+     "name": "Jarrod Dyson",
+     "games_listed": 16,
+     "games_played": 6
+    },
+    {
+     "id": 516969,
+     "name": "Kelvin Herrera",
+     "games_listed": 16,
+     "games_played": 11
+    },
+    {
+     "id": 518568,
+     "name": "Christian Col\u00f3n",
+     "games_listed": 16,
+     "games_played": 1
+    },
+    {
+     "id": 518633,
+     "name": "Danny Duffy",
+     "games_listed": 16,
+     "games_played": 6
+    },
+    {
+     "id": 519058,
+     "name": "Mike Moustakas",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 521692,
+     "name": "Salvador Perez",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 543333,
+     "name": "Eric Hosmer",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 570649,
+     "name": "Yordano Ventura",
+     "games_listed": 16,
+     "games_played": 5
+    },
+    {
+     "id": 605253,
+     "name": "Terrance Gore",
+     "games_listed": 11,
+     "games_played": 2
+    },
+    {
+     "id": 609275,
+     "name": "Adalberto Mondesi",
+     "games_listed": 5,
+     "games_played": 1
+    }
+   ]
+  },
+  {
+   "season": 2016,
+   "status": "final",
+   "champion": {
+    "team_id": 112,
+    "abbr": "CHC",
+    "name": "Chicago Cubs"
+   },
+   "runner_up": {
+    "team_id": 114,
+    "abbr": "CLE",
+    "name": "Cleveland Indians"
+   },
+   "series": "4-3",
+   "postseason_games": 17,
+   "roster": [
+    {
+     "id": 407793,
+     "name": "John Lackey",
+     "games_listed": 17,
+     "games_played": 3
+    },
+    {
+     "id": 424325,
+     "name": "David Ross",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 444468,
+     "name": "H\u00e9ctor Rond\u00f3n",
+     "games_listed": 17,
+     "games_played": 7
+    },
+    {
+     "id": 450314,
+     "name": "Ben Zobrist",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 451594,
+     "name": "Dexter Fowler",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 452657,
+     "name": "Jon Lester",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 453562,
+     "name": "Jake Arrieta",
+     "games_listed": 17,
+     "games_played": 4
+    },
+    {
+     "id": 458085,
+     "name": "Chris Coghlan",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 467008,
+     "name": "Pedro Strop",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 471083,
+     "name": "Miguel Montero",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 475243,
+     "name": "Travis Wood",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 518748,
+     "name": "Justin Grimm",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 518792,
+     "name": "Jason Heyward",
+     "games_listed": 17,
+     "games_played": 16
+    },
+    {
+     "id": 519203,
+     "name": "Anthony Rizzo",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 543294,
+     "name": "Kyle Hendricks",
+     "games_listed": 17,
+     "games_played": 5
+    },
+    {
+     "id": 543557,
+     "name": "Mike Montgomery",
+     "games_listed": 17,
+     "games_played": 11
+    },
+    {
+     "id": 546991,
+     "name": "Albert Almora Jr.",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 547973,
+     "name": "Aroldis Chapman",
+     "games_listed": 17,
+     "games_played": 13
+    },
+    {
+     "id": 575929,
+     "name": "Willson Contreras",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 592178,
+     "name": "Kris Bryant",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 595879,
+     "name": "Javier B\u00e1ez",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 600303,
+     "name": "Tommy La Stella",
+     "games_listed": 4,
+     "games_played": 1
+    },
+    {
+     "id": 605218,
+     "name": "Carl Edwards Jr.",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 608365,
+     "name": "Addison Russell",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 624585,
+     "name": "Jorge Soler",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 642239,
+     "name": "Rob Zastryzny",
+     "games_listed": 6,
+     "games_played": 0
+    },
+    {
+     "id": 656941,
+     "name": "Kyle Schwarber",
+     "games_listed": 7,
+     "games_played": 5
+    }
+   ]
+  },
+  {
+   "season": 2017,
+   "status": "final",
+   "champion": {
+    "team_id": 117,
+    "abbr": "HOU",
+    "name": "Houston Astros"
+   },
+   "runner_up": {
+    "team_id": 119,
+    "abbr": "LAD",
+    "name": "Los Angeles Dodgers"
+   },
+   "series": "4-3",
+   "postseason_games": 18,
+   "roster": [
+    {
+     "id": 136860,
+     "name": "Carlos Beltr\u00e1n",
+     "games_listed": 18,
+     "games_played": 10
+    },
+    {
+     "id": 434378,
+     "name": "Justin Verlander",
+     "games_listed": 18,
+     "games_played": 6
+    },
+    {
+     "id": 434538,
+     "name": "Francisco Liriano",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 435263,
+     "name": "Brian McCann",
+     "games_listed": 18,
+     "games_played": 17
+    },
+    {
+     "id": 450203,
+     "name": "Charlie Morton",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 457727,
+     "name": "Cameron Maybin",
+     "games_listed": 18,
+     "games_played": 6
+    },
+    {
+     "id": 493329,
+     "name": "Yuli Gurriel",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 501789,
+     "name": "Will Harris",
+     "games_listed": 18,
+     "games_played": 6
+    },
+    {
+     "id": 502210,
+     "name": "Josh Reddick",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 502381,
+     "name": "Luke Gregerson",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 502748,
+     "name": "Brad Peacock",
+     "games_listed": 18,
+     "games_played": 7
+    },
+    {
+     "id": 503556,
+     "name": "Marwin Gonzalez",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 514888,
+     "name": "Jose Altuve",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 518542,
+     "name": "Juan Centeno",
+     "games_listed": 18,
+     "games_played": 1
+    },
+    {
+     "id": 543521,
+     "name": "Collin McHugh",
+     "games_listed": 14,
+     "games_played": 2
+    },
+    {
+     "id": 543807,
+     "name": "George Springer",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 571704,
+     "name": "Ken Giles",
+     "games_listed": 18,
+     "games_played": 7
+    },
+    {
+     "id": 572971,
+     "name": "Dallas Keuchel",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 594828,
+     "name": "Evan Gattis",
+     "games_listed": 18,
+     "games_played": 13
+    },
+    {
+     "id": 605233,
+     "name": "Derek Fisher",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 605397,
+     "name": "Joe Musgrove",
+     "games_listed": 18,
+     "games_played": 7
+    },
+    {
+     "id": 606965,
+     "name": "Chris Devenski",
+     "games_listed": 18,
+     "games_played": 10
+    },
+    {
+     "id": 608324,
+     "name": "Alex Bregman",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 621043,
+     "name": "Carlos Correa",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 621121,
+     "name": "Lance McCullers Jr.",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 643603,
+     "name": "Tyler White",
+     "games_listed": 4,
+     "games_played": 0
+    }
+   ]
+  },
+  {
+   "season": 2018,
+   "status": "final",
+   "champion": {
+    "team_id": 111,
+    "abbr": "BOS",
+    "name": "Boston Red Sox"
+   },
+   "runner_up": {
+    "team_id": 119,
+    "abbr": "LAD",
+    "name": "Los Angeles Dodgers"
+   },
+   "series": "4-1",
+   "postseason_games": 14,
+   "roster": [
+    {
+     "id": 435079,
+     "name": "Ian Kinsler",
+     "games_listed": 14,
+     "games_played": 11
+    },
+    {
+     "id": 453214,
+     "name": "Steven Wright",
+     "games_listed": 1,
+     "games_played": 0
+    },
+    {
+     "id": 456034,
+     "name": "David Price",
+     "games_listed": 14,
+     "games_played": 6
+    },
+    {
+     "id": 456488,
+     "name": "Eduardo N\u00fa\u00f1ez",
+     "games_listed": 14,
+     "games_played": 8
+    },
+    {
+     "id": 456665,
+     "name": "Steve Pearce",
+     "games_listed": 14,
+     "games_played": 13
+    },
+    {
+     "id": 502110,
+     "name": "J.D. Martinez",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 506702,
+     "name": "Sandy Le\u00f3n",
+     "games_listed": 14,
+     "games_played": 10
+    },
+    {
+     "id": 518489,
+     "name": "Ryan Brasier",
+     "games_listed": 14,
+     "games_played": 9
+    },
+    {
+     "id": 518886,
+     "name": "Craig Kimbrel",
+     "games_listed": 14,
+     "games_played": 9
+    },
+    {
+     "id": 519048,
+     "name": "Mitch Moreland",
+     "games_listed": 14,
+     "games_played": 11
+    },
+    {
+     "id": 519141,
+     "name": "Drew Pomeranz",
+     "games_listed": 5,
+     "games_played": 0
+    },
+    {
+     "id": 519144,
+     "name": "Rick Porcello",
+     "games_listed": 14,
+     "games_played": 5
+    },
+    {
+     "id": 519242,
+     "name": "Chris Sale",
+     "games_listed": 14,
+     "games_played": 5
+    },
+    {
+     "id": 519443,
+     "name": "Brandon Workman",
+     "games_listed": 9,
+     "games_played": 3
+    },
+    {
+     "id": 523260,
+     "name": "Joe Kelly",
+     "games_listed": 14,
+     "games_played": 9
+    },
+    {
+     "id": 543135,
+     "name": "Nathan Eovaldi",
+     "games_listed": 14,
+     "games_played": 6
+    },
+    {
+     "id": 543877,
+     "name": "Christian V\u00e1zquez",
+     "games_listed": 14,
+     "games_played": 12
+    },
+    {
+     "id": 571788,
+     "name": "Brock Holt",
+     "games_listed": 14,
+     "games_played": 8
+    },
+    {
+     "id": 592390,
+     "name": "Heath Hembree",
+     "games_listed": 13,
+     "games_played": 4
+    },
+    {
+     "id": 593428,
+     "name": "Xander Bogaerts",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 593958,
+     "name": "Eduardo Rodriguez",
+     "games_listed": 14,
+     "games_played": 7
+    },
+    {
+     "id": 596119,
+     "name": "Blake Swihart",
+     "games_listed": 14,
+     "games_played": 3
+    },
+    {
+     "id": 598264,
+     "name": "Matt Barnes",
+     "games_listed": 14,
+     "games_played": 10
+    },
+    {
+     "id": 598265,
+     "name": "Jackie Bradley Jr.",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 605141,
+     "name": "Mookie Betts",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 643217,
+     "name": "Andrew Benintendi",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 646240,
+     "name": "Rafael Devers",
+     "games_listed": 14,
+     "games_played": 11
+    }
+   ]
+  },
+  {
+   "season": 2019,
+   "status": "final",
+   "champion": {
+    "team_id": 120,
+    "abbr": "WSH",
+    "name": "Washington Nationals"
+   },
+   "runner_up": {
+    "team_id": 117,
+    "abbr": "HOU",
+    "name": "Houston Astros"
+   },
+   "series": "4-3",
+   "postseason_games": 17,
+   "roster": [
+    {
+     "id": 407845,
+     "name": "Fernando Rodney",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 434671,
+     "name": "An\u00edbal S\u00e1nchez",
+     "games_listed": 17,
+     "games_played": 3
+    },
+    {
+     "id": 435062,
+     "name": "Howie Kendrick",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 435559,
+     "name": "Kurt Suzuki",
+     "games_listed": 17,
+     "games_played": 10
+    },
+    {
+     "id": 448281,
+     "name": "Sean Doolittle",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 452678,
+     "name": "Asdr\u00fabal Cabrera",
+     "games_listed": 17,
+     "games_played": 12
+    },
+    {
+     "id": 453286,
+     "name": "Max Scherzer",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 457915,
+     "name": "Javy Guerra",
+     "games_listed": 11,
+     "games_played": 2
+    },
+    {
+     "id": 467827,
+     "name": "Gerardo Parra",
+     "games_listed": 17,
+     "games_played": 7
+    },
+    {
+     "id": 475582,
+     "name": "Ryan Zimmerman",
+     "games_listed": 17,
+     "games_played": 16
+    },
+    {
+     "id": 519326,
+     "name": "Hunter Strickland",
+     "games_listed": 6,
+     "games_played": 2
+    },
+    {
+     "id": 543228,
+     "name": "Yan Gomes",
+     "games_listed": 17,
+     "games_played": 11
+    },
+    {
+     "id": 543339,
+     "name": "Daniel Hudson",
+     "games_listed": 16,
+     "games_played": 9
+    },
+    {
+     "id": 543685,
+     "name": "Anthony Rendon",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 544931,
+     "name": "Stephen Strasburg",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 571431,
+     "name": "Matt Adams",
+     "games_listed": 17,
+     "games_played": 4
+    },
+    {
+     "id": 571578,
+     "name": "Patrick Corbin",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 572191,
+     "name": "Michael A. Taylor",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 572821,
+     "name": "Brian Dozier",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 593833,
+     "name": "Wander Suero",
+     "games_listed": 13,
+     "games_played": 4
+    },
+    {
+     "id": 594809,
+     "name": "Adam Eaton",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 600466,
+     "name": "Raudy Read",
+     "games_listed": 1,
+     "games_played": 0
+    },
+    {
+     "id": 605452,
+     "name": "Joe Ross",
+     "games_listed": 7,
+     "games_played": 2
+    },
+    {
+     "id": 606273,
+     "name": "Roenis El\u00edas",
+     "games_listed": 4,
+     "games_played": 0
+    },
+    {
+     "id": 607208,
+     "name": "Trea Turner",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 608723,
+     "name": "Austin Voth",
+     "games_listed": 9,
+     "games_played": 0
+    },
+    {
+     "id": 645302,
+     "name": "Victor Robles",
+     "games_listed": 17,
+     "games_played": 12
+    },
+    {
+     "id": 663432,
+     "name": "Tanner Rainey",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 664057,
+     "name": "Andrew Stevenson",
+     "games_listed": 1,
+     "games_played": 1
+    },
+    {
+     "id": 665742,
+     "name": "Juan Soto",
+     "games_listed": 17,
+     "games_played": 17
+    }
+   ]
+  },
+  {
+   "season": 2020,
+   "status": "final",
+   "champion": {
+    "team_id": 119,
+    "abbr": "LAD",
+    "name": "Los Angeles Dodgers"
+   },
+   "runner_up": {
+    "team_id": 139,
+    "abbr": "TB",
+    "name": "Tampa Bay Rays"
+   },
+   "series": "4-2",
+   "postseason_games": 18,
+   "roster": [
+    {
+     "id": 445276,
+     "name": "Kenley Jansen",
+     "games_listed": 18,
+     "games_played": 8
+    },
+    {
+     "id": 457759,
+     "name": "Justin Turner",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 459429,
+     "name": "Jake McGee",
+     "games_listed": 18,
+     "games_played": 4
+    },
+    {
+     "id": 477132,
+     "name": "Clayton Kershaw",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 520980,
+     "name": "Pedro B\u00e1ez",
+     "games_listed": 18,
+     "games_played": 8
+    },
+    {
+     "id": 523260,
+     "name": "Joe Kelly",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 571670,
+     "name": "Dylan Floro",
+     "games_listed": 16,
+     "games_played": 6
+    },
+    {
+     "id": 571771,
+     "name": "Enrique Hern\u00e1ndez",
+     "games_listed": 18,
+     "games_played": 17
+    },
+    {
+     "id": 571970,
+     "name": "Max Muncy",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 572041,
+     "name": "AJ Pollock",
+     "games_listed": 18,
+     "games_played": 14
+    },
+    {
+     "id": 592473,
+     "name": "Adam Kolarek",
+     "games_listed": 18,
+     "games_played": 4
+    },
+    {
+     "id": 592626,
+     "name": "Joc Pederson",
+     "games_listed": 18,
+     "games_played": 16
+    },
+    {
+     "id": 595014,
+     "name": "Blake Treinen",
+     "games_listed": 18,
+     "games_played": 11
+    },
+    {
+     "id": 605131,
+     "name": "Austin Barnes",
+     "games_listed": 18,
+     "games_played": 10
+    },
+    {
+     "id": 605141,
+     "name": "Mookie Betts",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 605253,
+     "name": "Terrance Gore",
+     "games_listed": 5,
+     "games_played": 0
+    },
+    {
+     "id": 607461,
+     "name": "Matt Beaty",
+     "games_listed": 18,
+     "games_played": 2
+    },
+    {
+     "id": 608369,
+     "name": "Corey Seager",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 621035,
+     "name": "Chris Taylor",
+     "games_listed": 18,
+     "games_played": 16
+    },
+    {
+     "id": 621111,
+     "name": "Walker Buehler",
+     "games_listed": 18,
+     "games_played": 5
+    },
+    {
+     "id": 621458,
+     "name": "Edwin Rios",
+     "games_listed": 15,
+     "games_played": 7
+    },
+    {
+     "id": 622072,
+     "name": "Alex Wood",
+     "games_listed": 13,
+     "games_played": 4
+    },
+    {
+     "id": 624647,
+     "name": "Victor Gonz\u00e1lez",
+     "games_listed": 18,
+     "games_played": 8
+    },
+    {
+     "id": 628711,
+     "name": "Julio Ur\u00edas",
+     "games_listed": 18,
+     "games_played": 6
+    },
+    {
+     "id": 641355,
+     "name": "Cody Bellinger",
+     "games_listed": 18,
+     "games_played": 18
+    },
+    {
+     "id": 660688,
+     "name": "Keibert Ruiz",
+     "games_listed": 2,
+     "games_played": 0
+    },
+    {
+     "id": 660813,
+     "name": "Brusdar Graterol",
+     "games_listed": 18,
+     "games_played": 9
+    },
+    {
+     "id": 664062,
+     "name": "Tony Gonsolin",
+     "games_listed": 18,
+     "games_played": 4
+    },
+    {
+     "id": 666158,
+     "name": "Gavin Lux",
+     "games_listed": 3,
+     "games_played": 1
+    },
+    {
+     "id": 669160,
+     "name": "Dustin May",
+     "games_listed": 18,
+     "games_played": 7
+    },
+    {
+     "id": 669257,
+     "name": "Will Smith",
+     "games_listed": 18,
+     "games_played": 18
+    }
+   ]
+  },
+  {
+   "season": 2021,
+   "status": "final",
+   "champion": {
+    "team_id": 144,
+    "abbr": "ATL",
+    "name": "Atlanta Braves"
+   },
+   "runner_up": {
+    "team_id": 117,
+    "abbr": "HOU",
+    "name": "Houston Astros"
+   },
+   "series": "4-2",
+   "postseason_games": 16,
+   "roster": [
+    {
+     "id": 445926,
+     "name": "Jesse Chavez",
+     "games_listed": 16,
+     "games_played": 7
+    },
+    {
+     "id": 450203,
+     "name": "Charlie Morton",
+     "games_listed": 11,
+     "games_played": 4
+    },
+    {
+     "id": 455119,
+     "name": "Chris Martin",
+     "games_listed": 12,
+     "games_played": 5
+    },
+    {
+     "id": 501303,
+     "name": "Ehire Adrianza",
+     "games_listed": 15,
+     "games_played": 10
+    },
+    {
+     "id": 518595,
+     "name": "Travis d'Arnaud",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 518692,
+     "name": "Freddie Freeman",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 519293,
+     "name": "Will Smith",
+     "games_listed": 16,
+     "games_played": 11
+    },
+    {
+     "id": 554431,
+     "name": "Tyler Matzek",
+     "games_listed": 16,
+     "games_played": 13
+    },
+    {
+     "id": 592426,
+     "name": "Luke Jackson",
+     "games_listed": 16,
+     "games_played": 11
+    },
+    {
+     "id": 592626,
+     "name": "Joc Pederson",
+     "games_listed": 16,
+     "games_played": 15
+    },
+    {
+     "id": 592696,
+     "name": "Eddie Rosario",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 592767,
+     "name": "Drew Smyly",
+     "games_listed": 16,
+     "games_played": 3
+    },
+    {
+     "id": 594807,
+     "name": "Adam Duvall",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 605253,
+     "name": "Terrance Gore",
+     "games_listed": 10,
+     "games_played": 1
+    },
+    {
+     "id": 606115,
+     "name": "Orlando Arcia",
+     "games_listed": 16,
+     "games_played": 6
+    },
+    {
+     "id": 608331,
+     "name": "Max Fried",
+     "games_listed": 16,
+     "games_played": 5
+    },
+    {
+     "id": 621020,
+     "name": "Dansby Swanson",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 621345,
+     "name": "A.J. Minter",
+     "games_listed": 16,
+     "games_played": 8
+    },
+    {
+     "id": 622666,
+     "name": "Johan Camargo",
+     "games_listed": 7,
+     "games_played": 4
+    },
+    {
+     "id": 624585,
+     "name": "Jorge Soler",
+     "games_listed": 11,
+     "games_played": 11
+    },
+    {
+     "id": 628338,
+     "name": "Guillermo Heredia",
+     "games_listed": 16,
+     "games_played": 10
+    },
+    {
+     "id": 644433,
+     "name": "Chadwick Tromp",
+     "games_listed": 16,
+     "games_played": 0
+    },
+    {
+     "id": 645277,
+     "name": "Ozzie Albies",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 656353,
+     "name": "Tucker Davidson",
+     "games_listed": 5,
+     "games_played": 1
+    },
+    {
+     "id": 657097,
+     "name": "Jacob Webb",
+     "games_listed": 10,
+     "games_played": 2
+    },
+    {
+     "id": 657140,
+     "name": "Kyle Wright",
+     "games_listed": 6,
+     "games_played": 2
+    },
+    {
+     "id": 660623,
+     "name": "Huascar Ynoa",
+     "games_listed": 7,
+     "games_played": 1
+    },
+    {
+     "id": 661388,
+     "name": "William Contreras",
+     "games_listed": 16,
+     "games_played": 1
+    },
+    {
+     "id": 663586,
+     "name": "Austin Riley",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 665506,
+     "name": "Cristian Pache",
+     "games_listed": 5,
+     "games_played": 2
+    },
+    {
+     "id": 666120,
+     "name": "Ian Anderson",
+     "games_listed": 16,
+     "games_played": 4
+    },
+    {
+     "id": 669276,
+     "name": "Dylan Lee",
+     "games_listed": 13,
+     "games_played": 3
+    }
+   ]
+  },
+  {
+   "season": 2022,
+   "status": "final",
+   "champion": {
+    "team_id": 117,
+    "abbr": "HOU",
+    "name": "Houston Astros"
+   },
+   "runner_up": {
+    "team_id": 143,
+    "abbr": "PHI",
+    "name": "Philadelphia Phillies"
+   },
+   "series": "4-2",
+   "postseason_games": 14,
+   "roster": [
+    {
+     "id": 434378,
+     "name": "Justin Verlander",
+     "games_listed": 14,
+     "games_played": 4
+    },
+    {
+     "id": 455117,
+     "name": "Mart\u00edn Maldonado",
+     "games_listed": 14,
+     "games_played": 12
+    },
+    {
+     "id": 493329,
+     "name": "Yuli Gurriel",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 514888,
+     "name": "Jose Altuve",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 519151,
+     "name": "Ryan Pressly",
+     "games_listed": 14,
+     "games_played": 10
+    },
+    {
+     "id": 519293,
+     "name": "Will Smith",
+     "games_listed": 7,
+     "games_played": 0
+    },
+    {
+     "id": 543877,
+     "name": "Christian V\u00e1zquez",
+     "games_listed": 14,
+     "games_played": 6
+    },
+    {
+     "id": 592773,
+     "name": "Ryne Stanek",
+     "games_listed": 14,
+     "games_played": 5
+    },
+    {
+     "id": 593576,
+     "name": "H\u00e9ctor Neris",
+     "games_listed": 14,
+     "games_played": 8
+    },
+    {
+     "id": 606160,
+     "name": "Rafael Montero",
+     "games_listed": 14,
+     "games_played": 10
+    },
+    {
+     "id": 608324,
+     "name": "Alex Bregman",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 621121,
+     "name": "Lance McCullers Jr.",
+     "games_listed": 14,
+     "games_played": 4
+    },
+    {
+     "id": 641820,
+     "name": "Trey Mancini",
+     "games_listed": 9,
+     "games_played": 9
+    },
+    {
+     "id": 643289,
+     "name": "Mauricio Dub\u00f3n",
+     "games_listed": 14,
+     "games_played": 6
+    },
+    {
+     "id": 649557,
+     "name": "Aledmys D\u00edaz",
+     "games_listed": 14,
+     "games_played": 8
+    },
+    {
+     "id": 650556,
+     "name": "Bryan Abreu",
+     "games_listed": 14,
+     "games_played": 10
+    },
+    {
+     "id": 661527,
+     "name": "Seth Martinez",
+     "games_listed": 4,
+     "games_played": 0
+    },
+    {
+     "id": 663656,
+     "name": "Kyle Tucker",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 664285,
+     "name": "Framber Valdez",
+     "games_listed": 4,
+     "games_played": 4
+    },
+    {
+     "id": 664299,
+     "name": "Cristian Javier",
+     "games_listed": 14,
+     "games_played": 3
+    },
+    {
+     "id": 664353,
+     "name": "Jos\u00e9 Urquidy",
+     "games_listed": 14,
+     "games_played": 2
+    },
+    {
+     "id": 665161,
+     "name": "Jeremy Pe\u00f1a",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 670541,
+     "name": "Yordan Alvarez",
+     "games_listed": 14,
+     "games_played": 14
+    },
+    {
+     "id": 676694,
+     "name": "Jake Meyers",
+     "games_listed": 3,
+     "games_played": 2
+    },
+    {
+     "id": 676801,
+     "name": "Chas McCormick",
+     "games_listed": 14,
+     "games_played": 13
+    },
+    {
+     "id": 677651,
+     "name": "Luis Garcia",
+     "games_listed": 14,
+     "games_played": 2
+    },
+    {
+     "id": 682073,
+     "name": "David Hensley",
+     "games_listed": 14,
+     "games_played": 5
+    },
+    {
+     "id": 686613,
+     "name": "Hunter Brown",
+     "games_listed": 14,
+     "games_played": 3
+    },
+    {
+     "id": 686676,
+     "name": "Korey Lee",
+     "games_listed": 1,
+     "games_played": 0
+    }
+   ]
+  },
+  {
+   "season": 2023,
+   "status": "final",
+   "champion": {
+    "team_id": 140,
+    "abbr": "TEX",
+    "name": "Texas Rangers"
+   },
+   "runner_up": {
+    "team_id": 109,
+    "abbr": "AZ",
+    "name": "Arizona Diamondbacks"
+   },
+   "series": "4-1",
+   "postseason_games": 17,
+   "roster": [
+    {
+     "id": 453286,
+     "name": "Max Scherzer",
+     "games_listed": 10,
+     "games_played": 3
+    },
+    {
+     "id": 456713,
+     "name": "Matt Bush",
+     "games_listed": 5,
+     "games_played": 0
+    },
+    {
+     "id": 519293,
+     "name": "Will Smith",
+     "games_listed": 17,
+     "games_played": 5
+    },
+    {
+     "id": 527048,
+     "name": "Mart\u00edn P\u00e9rez",
+     "games_listed": 17,
+     "games_played": 3
+    },
+    {
+     "id": 543135,
+     "name": "Nathan Eovaldi",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 543257,
+     "name": "Robbie Grossman",
+     "games_listed": 17,
+     "games_played": 7
+    },
+    {
+     "id": 543760,
+     "name": "Marcus Semien",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 547973,
+     "name": "Aroldis Chapman",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 571760,
+     "name": "Andrew Heaney",
+     "games_listed": 17,
+     "games_played": 5
+    },
+    {
+     "id": 592351,
+     "name": "Jon Gray",
+     "games_listed": 12,
+     "games_played": 3
+    },
+    {
+     "id": 595978,
+     "name": "Austin Hedges",
+     "games_listed": 17,
+     "games_played": 1
+    },
+    {
+     "id": 600917,
+     "name": "Jos\u00e9 Leclerc",
+     "games_listed": 17,
+     "games_played": 13
+    },
+    {
+     "id": 608369,
+     "name": "Corey Seager",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 608671,
+     "name": "Travis Jankowski",
+     "games_listed": 17,
+     "games_played": 7
+    },
+    {
+     "id": 608717,
+     "name": "Chris Stratton",
+     "games_listed": 17,
+     "games_played": 4
+    },
+    {
+     "id": 622250,
+     "name": "Josh Sborz",
+     "games_listed": 17,
+     "games_played": 10
+    },
+    {
+     "id": 641540,
+     "name": "Dane Dunning",
+     "games_listed": 17,
+     "games_played": 5
+    },
+    {
+     "id": 641598,
+     "name": "Mitch Garver",
+     "games_listed": 17,
+     "games_played": 14
+    },
+    {
+     "id": 641680,
+     "name": "Jonah Heim",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 656271,
+     "name": "Brock Burke",
+     "games_listed": 7,
+     "games_played": 2
+    },
+    {
+     "id": 656756,
+     "name": "Jordan Montgomery",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 663993,
+     "name": "Nathaniel Lowe",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 665750,
+     "name": "Leody Taveras",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 666969,
+     "name": "Adolis Garc\u00eda",
+     "games_listed": 15,
+     "games_played": 15
+    },
+    {
+     "id": 669701,
+     "name": "Josh Smith",
+     "games_listed": 17,
+     "games_played": 3
+    },
+    {
+     "id": 673962,
+     "name": "Josh Jung",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 674003,
+     "name": "Cody Bradford",
+     "games_listed": 15,
+     "games_played": 5
+    },
+    {
+     "id": 677649,
+     "name": "Ezequiel Duran",
+     "games_listed": 2,
+     "games_played": 0
+    },
+    {
+     "id": 681982,
+     "name": "Grant Anderson",
+     "games_listed": 2,
+     "games_played": 0
+    },
+    {
+     "id": 694497,
+     "name": "Evan Carter",
+     "games_listed": 17,
+     "games_played": 17
+    }
+   ]
+  },
+  {
+   "season": 2024,
+   "status": "final",
+   "champion": {
+    "team_id": 119,
+    "abbr": "LAD",
+    "name": "Los Angeles Dodgers"
+   },
+   "runner_up": {
+    "team_id": 147,
+    "abbr": "NYY",
+    "name": "New York Yankees"
+   },
+   "series": "4-1",
+   "postseason_games": 16,
+   "roster": [
+    {
+     "id": 500743,
+     "name": "Miguel Rojas",
+     "games_listed": 10,
+     "games_played": 4
+    },
+    {
+     "id": 518489,
+     "name": "Ryan Brasier",
+     "games_listed": 16,
+     "games_played": 8
+    },
+    {
+     "id": 518692,
+     "name": "Freddie Freeman",
+     "games_listed": 16,
+     "games_played": 13
+    },
+    {
+     "id": 543339,
+     "name": "Daniel Hudson",
+     "games_listed": 16,
+     "games_played": 7
+    },
+    {
+     "id": 571771,
+     "name": "Enrique Hern\u00e1ndez",
+     "games_listed": 16,
+     "games_played": 14
+    },
+    {
+     "id": 571970,
+     "name": "Max Muncy",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 595014,
+     "name": "Blake Treinen",
+     "games_listed": 16,
+     "games_played": 9
+    },
+    {
+     "id": 595281,
+     "name": "Kevin Kiermaier",
+     "games_listed": 6,
+     "games_played": 4
+    },
+    {
+     "id": 605131,
+     "name": "Austin Barnes",
+     "games_listed": 16,
+     "games_played": 1
+    },
+    {
+     "id": 605141,
+     "name": "Mookie Betts",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 606192,
+     "name": "Teoscar Hern\u00e1ndez",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 607455,
+     "name": "Anthony Banda",
+     "games_listed": 16,
+     "games_played": 10
+    },
+    {
+     "id": 621035,
+     "name": "Chris Taylor",
+     "games_listed": 16,
+     "games_played": 13
+    },
+    {
+     "id": 621111,
+     "name": "Walker Buehler",
+     "games_listed": 16,
+     "games_played": 4
+    },
+    {
+     "id": 623465,
+     "name": "Evan Phillips",
+     "games_listed": 11,
+     "games_played": 5
+    },
+    {
+     "id": 641703,
+     "name": "Brent Honeywell",
+     "games_listed": 11,
+     "games_played": 3
+    },
+    {
+     "id": 656427,
+     "name": "Jack Flaherty",
+     "games_listed": 16,
+     "games_played": 5
+    },
+    {
+     "id": 656629,
+     "name": "Michael Kopech",
+     "games_listed": 16,
+     "games_played": 10
+    },
+    {
+     "id": 660271,
+     "name": "Shohei Ohtani",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 660813,
+     "name": "Brusdar Graterol",
+     "games_listed": 5,
+     "games_played": 3
+    },
+    {
+     "id": 666158,
+     "name": "Gavin Lux",
+     "games_listed": 16,
+     "games_played": 12
+    },
+    {
+     "id": 669242,
+     "name": "Tommy Edman",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 669257,
+     "name": "Will Smith",
+     "games_listed": 16,
+     "games_played": 16
+    },
+    {
+     "id": 675627,
+     "name": "Michael Grove",
+     "games_listed": 2,
+     "games_played": 1
+    },
+    {
+     "id": 676508,
+     "name": "Ben Casparius",
+     "games_listed": 14,
+     "games_played": 4
+    },
+    {
+     "id": 681624,
+     "name": "Andy Pages",
+     "games_listed": 16,
+     "games_played": 8
+    },
+    {
+     "id": 681911,
+     "name": "Alex Vesia",
+     "games_listed": 10,
+     "games_played": 7
+    },
+    {
+     "id": 683618,
+     "name": "Edgardo Henriquez",
+     "games_listed": 11,
+     "games_played": 3
+    },
+    {
+     "id": 689017,
+     "name": "Landon Knack",
+     "games_listed": 16,
+     "games_played": 3
+    },
+    {
+     "id": 808967,
+     "name": "Yoshinobu Yamamoto",
+     "games_listed": 16,
+     "games_played": 4
+    }
+   ]
+  },
+  {
+   "season": 2025,
+   "status": "final",
+   "champion": {
+    "team_id": 119,
+    "abbr": "LAD",
+    "name": "Los Angeles Dodgers"
+   },
+   "runner_up": {
+    "team_id": 141,
+    "abbr": "TOR",
+    "name": "Toronto Blue Jays"
+   },
+   "series": "4-3",
+   "postseason_games": 17,
+   "roster": [
+    {
+     "id": 477132,
+     "name": "Clayton Kershaw",
+     "games_listed": 15,
+     "games_played": 2
+    },
+    {
+     "id": 500743,
+     "name": "Miguel Rojas",
+     "games_listed": 17,
+     "games_played": 8
+    },
+    {
+     "id": 518692,
+     "name": "Freddie Freeman",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 571771,
+     "name": "Enrique Hern\u00e1ndez",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 571970,
+     "name": "Max Muncy",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 595014,
+     "name": "Blake Treinen",
+     "games_listed": 17,
+     "games_played": 10
+    },
+    {
+     "id": 605141,
+     "name": "Mookie Betts",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 605483,
+     "name": "Blake Snell",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 606192,
+     "name": "Teoscar Hern\u00e1ndez",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 607192,
+     "name": "Tyler Glasnow",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 607455,
+     "name": "Anthony Banda",
+     "games_listed": 15,
+     "games_played": 7
+    },
+    {
+     "id": 656945,
+     "name": "Tanner Scott",
+     "games_listed": 5,
+     "games_played": 0
+    },
+    {
+     "id": 660271,
+     "name": "Shohei Ohtani",
+     "games_listed": 17,
+     "games_played": 17
+    },
+    {
+     "id": 666163,
+     "name": "Ben Rortvedt",
+     "games_listed": 17,
+     "games_played": 4
+    },
+    {
+     "id": 669242,
+     "name": "Tommy Edman",
+     "games_listed": 17,
+     "games_played": 16
+    },
+    {
+     "id": 669257,
+     "name": "Will Smith",
+     "games_listed": 17,
+     "games_played": 15
+    },
+    {
+     "id": 669743,
+     "name": "Alex Call",
+     "games_listed": 17,
+     "games_played": 7
+    },
+    {
+     "id": 676263,
+     "name": "Jack Dreyer",
+     "games_listed": 17,
+     "games_played": 4
+    },
+    {
+     "id": 676508,
+     "name": "Ben Casparius",
+     "games_listed": 4,
+     "games_played": 0
+    },
+    {
+     "id": 680736,
+     "name": "Justin Wrobleski",
+     "games_listed": 14,
+     "games_played": 4
+    },
+    {
+     "id": 681624,
+     "name": "Andy Pages",
+     "games_listed": 17,
+     "games_played": 16
+    },
+    {
+     "id": 681909,
+     "name": "Justin Dean",
+     "games_listed": 17,
+     "games_played": 13
+    },
+    {
+     "id": 681911,
+     "name": "Alex Vesia",
+     "games_listed": 10,
+     "games_played": 7
+    },
+    {
+     "id": 683618,
+     "name": "Edgardo Henriquez",
+     "games_listed": 9,
+     "games_played": 3
+    },
+    {
+     "id": 686218,
+     "name": "Emmet Sheehan",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 687221,
+     "name": "Dalton Rushing",
+     "games_listed": 1,
+     "games_played": 1
+    },
+    {
+     "id": 694361,
+     "name": "Will Klein",
+     "games_listed": 7,
+     "games_played": 2
+    },
+    {
+     "id": 808963,
+     "name": "Roki Sasaki",
+     "games_listed": 17,
+     "games_played": 9
+    },
+    {
+     "id": 808967,
+     "name": "Yoshinobu Yamamoto",
+     "games_listed": 17,
+     "games_played": 6
+    },
+    {
+     "id": 808975,
+     "name": "Hyeseong Kim",
+     "games_listed": 17,
+     "games_played": 2
+    }
+   ]
+  },
+  {
+   "season": 2026,
+   "status": "final",
+   "champion": {
+    "team_id": 158,
+    "abbr": "MIL",
+    "name": "Milwaukee Brewers"
+   },
+   "runner_up": {
+    "team_id": 139,
+    "abbr": "TB",
+    "name": "Tampa Bay Rays"
+   },
+   "series": "4-1",
+   "postseason_games": 13,
+   "roster": [
+    {
+     "id": 592885,
+     "name": "Christian Yelich",
+     "games_listed": 13,
+     "games_played": 12
+    },
+    {
+     "id": 596142,
+     "name": "Gary S\u00e1nchez",
+     "games_listed": 13,
+     "games_played": 3
+    },
+    {
+     "id": 605540,
+     "name": "Brandon Woodruff",
+     "games_listed": 5,
+     "games_played": 1
+    },
+    {
+     "id": 622608,
+     "name": "Antonio Senzatela",
+     "games_listed": 13,
+     "games_played": 4
+    },
+    {
+     "id": 641343,
+     "name": "Jake Bauers",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 656730,
+     "name": "Trevor Megill",
+     "games_listed": 13,
+     "games_played": 8
+    },
+    {
+     "id": 661388,
+     "name": "William Contreras",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 666152,
+     "name": "David Hamilton",
+     "games_listed": 13,
+     "games_played": 9
+    },
+    {
+     "id": 668930,
+     "name": "Brice Turang",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 668941,
+     "name": "JoJo Romero",
+     "games_listed": 13,
+     "games_played": 7
+    },
+    {
+     "id": 669003,
+     "name": "Garrett Mitchell",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 669084,
+     "name": "DL Hall",
+     "games_listed": 13,
+     "games_played": 6
+    },
+    {
+     "id": 669160,
+     "name": "Dustin May",
+     "games_listed": 13,
+     "games_played": 5
+    },
+    {
+     "id": 675660,
+     "name": "Shane Drohan",
+     "games_listed": 13,
+     "games_played": 2
+    },
+    {
+     "id": 676879,
+     "name": "Aaron Ashby",
+     "games_listed": 13,
+     "games_played": 9
+    },
+    {
+     "id": 682842,
+     "name": "Abner Uribe",
+     "games_listed": 13,
+     "games_played": 11
+    },
+    {
+     "id": 683734,
+     "name": "Andrew Vaughn",
+     "games_listed": 13,
+     "games_played": 6
+    },
+    {
+     "id": 686217,
+     "name": "Sal Frelick",
+     "games_listed": 13,
+     "games_played": 10
+    },
+    {
+     "id": 687401,
+     "name": "Joey Ortiz",
+     "games_listed": 13,
+     "games_played": 9
+    },
+    {
+     "id": 688107,
+     "name": "Robert Gasser",
+     "games_listed": 13,
+     "games_played": 3
+    },
+    {
+     "id": 690986,
+     "name": "Kyle Harrison",
+     "games_listed": 13,
+     "games_played": 0
+    },
+    {
+     "id": 694192,
+     "name": "Jackson Chourio",
+     "games_listed": 13,
+     "games_played": 13
+    },
+    {
+     "id": 694477,
+     "name": "Chad Patrick",
+     "games_listed": 8,
+     "games_played": 0
+    },
+    {
+     "id": 694819,
+     "name": "Jacob Misiorowski",
+     "games_listed": 13,
+     "games_played": 4
+    },
+    {
+     "id": 701656,
+     "name": "Logan Henderson",
+     "games_listed": 13,
+     "games_played": 3
+    },
+    {
+     "id": 800325,
+     "name": "Luis Lara",
+     "games_listed": 13,
+     "games_played": 7
+    },
+    {
+     "id": 806198,
+     "name": "Cooper Pratt",
+     "games_listed": 13,
+     "games_played": 13
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1784 @@
+{
+ "schema_version": 1,
+ "id": "pnc_park",
+ "name": "PNC Park",
+ "generic_name": "Pittsburgh 2001-",
+ "team": "PIT",
+ "city": "Pittsburgh, PA",
+ "opened": 2001,
+ "years_active": [
+  2001,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Kentucky bluegrass; an 18 ft warning track of crushed lava rock (Wikipedia).",
+ "altitude_ft": 780,
+ "orientation": {
+  "bearing_deg": 116,
+  "estimated": false,
+  "note": "MLB Stats API venue 31: azimuthAngle 116, elevation 780 (Clem's stadium table: ESE). Home plate faces downtown across the Allegheny; the home dugout is on the third-base side for the view."
+ },
+ "backstop_ft": 51,
+ "backstop": {
+  "estimated": false,
+  "source": "mlb-pit-facts",
+  "alt": ""
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 22200,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 51,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 51,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.0,
+     "estimated": false
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 34.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 22.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 325.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 51,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.0,
+     "estimated": false
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 34.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 22.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 320.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.774,
+   "area_check_sqft": 22200
+  },
+  "lf_line_side_wall_ft": 5,
+  "rf_line_side_wall_ft": 5,
+  "side_wall_estimated": true,
+  "note": "Nearly as tight as Wrigley/Fenway."
+ },
+ "bullpens": {
+  "location": "home: beyond the LCF wall in the nook, the rear pen; visitors: beyond the LCF wall in the nook, the front pen",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 30,
+   "angle_to_deg": 42,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "beyond the LCF wall in the nook, the rear pen"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 30,
+   "angle_to_deg": 42,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "beyond the LCF wall in the nook, the front pen"
+  },
+  "spans": [
+   [
+    30,
+    42
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-pit-facts",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 73.6,
+  "humidity_pct": 55.9,
+  "roof_closed_share": 0.0,
+  "carry": 0.9703,
+  "carry_fit": {
+   "target_hr": 83.4,
+   "real_hr": 81.4,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 8.0,
+   "out_mph": 4.36,
+   "out_share": 0.656,
+   "in_share": 0.185,
+   "most_common": "Out To LF"
+  },
+  "note": "Open air on the Allegheny, mild; the wind blows out to left or centre in two games of three. Savant carry -1 ft.",
+  "sources": [
+   "statsapi-weather",
+   "iem-AGC",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   59,
+   69,
+   77,
+   81,
+   79,
+   72
+  ],
+  "wind_mph": 7,
+  "exposure": 0.9,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2001,
+    null
+   ],
+   "status": "researched",
+   "note": "One field since 2001. 6 ft LF wall, 10 ft from the left-centre bullpens through centre, the 21 ft Clemente wall in RF from the 375 mark (a vertical yellow line marks where it starts). Only the left-centre marker moved: 389 at opening, re-painted 378 after a billboard took its place in 2005, 383 since (the wall did not move).",
+   "posted": {
+    "lf_line": 325,
+    "lcf": 389,
+    "cf": 399,
+    "rcf": 375,
+    "rf_line": 320,
+    "other": [
+     {
+      "label": "LC deep (nook)",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 325.0,
+     "height_ft": 6.0,
+     "x_ft": -229.8,
+     "y_ft": 229.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.29,
+     "distance_ft": 331.7,
+     "height_ft": 6.0,
+     "x_ft": -216.3,
+     "y_ft": 251.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.39,
+     "distance_ft": 340.1,
+     "height_ft": 6.0,
+     "x_ft": -202.8,
+     "y_ft": 273.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.27,
+     "distance_ft": 350.2,
+     "height_ft": 6.0,
+     "x_ft": -189.3,
+     "y_ft": 294.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.92,
+     "distance_ft": 361.8,
+     "height_ft": 6.0,
+     "x_ft": -175.8,
+     "y_ft": 316.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.33,
+     "distance_ft": 374.8,
+     "height_ft": 6.0,
+     "x_ft": -162.4,
+     "y_ft": 337.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 389.0,
+     "height_ft": 6.0,
+     "x_ft": -148.9,
+     "y_ft": 359.4,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF",
+     "note": "389: the club's ground rules and the MLB Stats API (venue 31, 2026); the painted marker reads 383 (Wikipedia, MLB.com's guide) since it was moved for a billboard (Clem: 378 in 2005, then 383); the wall point is the same"
+    },
+    {
+     "angle_deg": 26.12,
+     "distance_ft": 394.5,
+     "height_ft": 6.0,
+     "x_ft": -127.7,
+     "y_ft": 373.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 29.63,
+     "distance_ft": 401.5,
+     "height_ft": 6.0,
+     "x_ft": -106.5,
+     "y_ft": 387.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 33.0,
+     "distance_ft": 410.0,
+     "height_ft": 10.0,
+     "x_ft": -85.2,
+     "y_ft": 401.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep / bullpen nook"
+    },
+    {
+     "angle_deg": 36.92,
+     "distance_ft": 404.4,
+     "height_ft": 10.0,
+     "x_ft": -56.8,
+     "y_ft": 400.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.93,
+     "distance_ft": 400.7,
+     "height_ft": 10.0,
+     "x_ft": -28.4,
+     "y_ft": 399.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 399.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 399.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 394.3,
+     "height_ft": 10.0,
+     "x_ft": 34.4,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 389.7,
+     "height_ft": 10.0,
+     "x_ft": 67.7,
+     "y_ft": 383.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 385.0,
+     "height_ft": 10.0,
+     "x_ft": 99.6,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.7,
+     "distance_ft": 379.2,
+     "height_ft": 10.0,
+     "x_ft": 121.6,
+     "y_ft": 359.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 375.0,
+     "height_ft": 21.0,
+     "x_ft": 143.5,
+     "y_ft": 346.5,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF / Clemente wall begins"
+    },
+    {
+     "angle_deg": 70.73,
+     "distance_ft": 362.3,
+     "height_ft": 21.0,
+     "x_ft": 157.3,
+     "y_ft": 326.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 74.18,
+     "distance_ft": 350.9,
+     "height_ft": 21.0,
+     "x_ft": 171.1,
+     "y_ft": 306.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.85,
+     "distance_ft": 340.9,
+     "height_ft": 21.0,
+     "x_ft": 184.9,
+     "y_ft": 286.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.72,
+     "distance_ft": 332.3,
+     "height_ft": 21.0,
+     "x_ft": 198.7,
+     "y_ft": 266.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.78,
+     "distance_ft": 325.3,
+     "height_ft": 21.0,
+     "x_ft": 212.5,
+     "y_ft": 246.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 320.0,
+     "height_ft": 21.0,
+     "x_ft": 226.3,
+     "y_ft": 226.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 325.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 320.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "21 ft Clemente wall in RF with the out-of-town scoreboard.",
+     "angle_from_deg": 67.5,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "notch",
+     "note": "LCF nook housing the bullpens, 410 ft.",
+     "angle_from_deg": 28,
+     "angle_to_deg": 38
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2001,
+      null
+     ],
+     "summary": "One field since 2001: no fence has moved. Only the left-centre marker moved: 389 at opening, moved for a billboard before 2005 and re-painted 378, reading 383 since (Clem; Wikipedia, MLB.com's guide). The club's ground rules and the MLB Stats API still give 389, the wall point the game uses. 6 ft in left, 10 ft from the left-centre bullpens through centre, the 21 ft Clemente wall from the 375 mark to the right-field pole. Off the field: the out-of-town board in the Clemente wall (manual 2001 to 2016, LED 136 x 11 ft from 2017, advertising in 2022, back in 2023); the left-field board 42 x 24 ft (2001), a 35 x 82 ft video display and a 960 ft upper-deck ribbon (2007), the 142 x 44 ft board and new ribbons (2023).",
+     "file_match": "matches: the file's wall point at 22.5 deg is 389 (the club's ground rules, the Stats API); the painted 383 is kept as the alternate (V11 P16)",
+     "sources": [
+      "https://www.mlb.com/pirates/ballpark/ground-rules",
+      "https://statsapi.mlb.com/api/v1/venues/31?hydrate=fieldInfo,location",
+      "https://en.wikipedia.org/wiki/PNC_Park",
+      "http://www.andrewclem.com/Baseball/PNCPark.html",
+      "https://www.ballparksofbaseball.com/ballparks/pnc-park/",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "https://www.mlb.com/news/pirates-show-ballpark-changes-new-food-items-c221802832",
+      "https://www.dkpittsburghsports.com/2023/02/22/pirates-pnc-park-scoreboard-news-upgrades-ballpark-mlb-ajs"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 17,
+   "beyond_ft": 70,
+   "width_ft": 142,
+   "height_ft": [
+    46.0,
+    90.0
+   ],
+   "base_ft": 42,
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the left-field board, 142 x 44 ft since 2023 (the club; DK Pittsburgh Sports): the game's line score"
+  },
+  {
+   "id": "lf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 14.5,
+   "beyond_ft": 70,
+   "width_ft": 68,
+   "height_ft": [
+    91.0,
+    101.0
+   ],
+   "base_ft": 90,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in lit letters on the board's top (2025 photos)"
+  },
+  {
+   "id": "lf-board-side-l",
+   "kind": "static-billboard",
+   "angle_deg": 6.95,
+   "beyond_ft": 70,
+   "width_ft": 9,
+   "height_ft": [
+    46.0,
+    90.0
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "the tall narrow sign at the board's left end (2025 photo)"
+  },
+  {
+   "id": "lf-board-side-r",
+   "kind": "static-billboard",
+   "angle_deg": 27.05,
+   "beyond_ft": 70,
+   "width_ft": 9,
+   "height_ft": [
+    46.0,
+    90.0
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "the tall narrow sign at the board's right end"
+  },
+  {
+   "id": "lf-board-ribbon",
+   "kind": "video-board",
+   "angle_deg": 15.5,
+   "beyond_ft": 66,
+   "width_ft": 124,
+   "height_ft": [
+    37.0,
+    41.5
+   ],
+   "base_ft": 34,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED ribbon along the building's face under the board (2025 photo)"
+  },
+  {
+   "id": "lf-clock",
+   "kind": "video-board",
+   "angle_deg": 26,
+   "beyond_ft": 66,
+   "width_ft": 13,
+   "height_ft": [
+    36.5,
+    42.0
+   ],
+   "base_ft": 34,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the clock display right of the ribbon"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 29.5,
+   "height_ft": [
+    0.5,
+    5.5
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad pads along the 6 ft left-field wall, pole to the bullpens (2025 photos)"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 50.5,
+   "angle_to_deg": 67.0,
+   "height_ft": [
+    0.5,
+    9.5
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad pads on the 10 ft wall from centre to the 375 mark (2025 photos)"
+  },
+  {
+   "id": "rf-wall-pad",
+   "kind": "wall-pad",
+   "angle_from_deg": 67.5,
+   "angle_to_deg": 69.5,
+   "height_ft": [
+    0.5,
+    11.5
+   ],
+   "panel_ft": 12,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panel on the Clemente wall left of the out-of-town board"
+  },
+  {
+   "id": "rf-oot-board",
+   "kind": "video-board",
+   "mount": "wall",
+   "angle_from_deg": 69.5,
+   "angle_to_deg": 89.6,
+   "width_ft": 136,
+   "height_ft": [
+    0.5,
+    11.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "rf-oot-board",
+   "note": "the out-of-town board at the base of the Clemente wall, 136 x 11 ft (LED since 2017; the club): it carries this game's line score where the booth sees it, the left-field board being under the score bug (D115)"
+  },
+  {
+   "id": "ribbon-rf-seats",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 67.5,
+   "angle_to_deg": 88,
+   "thick_ft": 2.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED ribbon on the front of the seats on top of the Clemente wall (2025 photos)"
+  },
+  {
+   "id": "ribbon-upper-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -8,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the LED ribbon round the upper deck's fascia, third-base side (2007: 960 ft pole to pole, 3 ft; new ribbons 2023)"
+  },
+  {
+   "id": "ribbon-upper-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 96,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the upper deck's ribbon, first-base side"
+  },
+  {
+   "id": "field-sign-lf",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -8,
+   "angle_to_deg": -1,
+   "thick_ft": 3,
+   "size_estimated": true,
+   "content": null,
+   "note": "the field-level sign on the stands' front in the left-field corner (2025 photo)"
+  },
+  {
+   "id": "field-sign-rf",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 91,
+   "angle_to_deg": 96,
+   "thick_ft": 3,
+   "size_estimated": true,
+   "content": null,
+   "note": "the field-level sign on the stands' front in the right-field corner (2025 photo)"
+  },
+  {
+   "id": "rcf-rooftop-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 57,
+   "beyond_ft": 46,
+   "width_ft": 36,
+   "height_ft": [
+    30.0,
+    38.0
+   ],
+   "base_ft": 28,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign over the right-centre seats (the old bottle display, converted 2014; Wikipedia, 2022 and 2025 photos)"
+  },
+  {
+   "id": "backstop-led-3b",
+   "kind": "backstop-sign",
+   "width_ft": 24,
+   "height_ft": [
+    0.8,
+    4.2
+   ],
+   "offset_ft": -20,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the home plate LED display (2023, the club; size not published), third-base side"
+  },
+  {
+   "id": "backstop-led-1b",
+   "kind": "backstop-sign",
+   "width_ft": 24,
+   "height_ft": [
+    0.8,
+    4.2
+   ],
+   "offset_ft": 20,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the home plate LED display, first-base side"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 1
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 1
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "allegheny",
+   "kind": "water",
+   "style": "river",
+   "distance": 443,
+   "face_deg": 95,
+   "depth": 850,
+   "width": 9000,
+   "color": "#2e5a7e",
+   "note": "the Allegheny River: its near bank 443 ft from the plate at its closest, beyond right field (real); 850 ft across"
+  },
+  {
+   "id": "clemente-bridge",
+   "kind": "bridge",
+   "style": "suspension",
+   "angle_from": 51,
+   "distance": 540,
+   "angle_to": 76.5,
+   "distance_to": 1350,
+   "heights": [
+    32,
+    100
+   ],
+   "width": 56,
+   "color": "#f0b323",
+   "note": "the Roberto Clemente Bridge: a self-anchored suspension bridge, 884 ft from the north shore to downtown, painted gold"
+  },
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": 50,
+   "angle_to": 100,
+   "distance": 1900,
+   "depth": 1400,
+   "heights": [
+    110,
+    700
+   ],
+   "width": 80,
+   "count": 18,
+   "seed": 21,
+   "palette": [
+    "#8a92a4",
+    "#9aa2b2",
+    "#6f7a8e",
+    "#a8adb8",
+    "#b8ae9a",
+    "#3e4a5e"
+   ],
+   "note": "downtown across the river (the real tallest is about 840 ft; drawn to 700 at most)"
+  },
+  {
+   "id": "downtown-west",
+   "kind": "skyline",
+   "angle_from": 100,
+   "angle_to": 126,
+   "distance": 1500,
+   "depth": 900,
+   "heights": [
+    70,
+    340
+   ],
+   "width": 70,
+   "count": 7,
+   "seed": 22,
+   "palette": [
+    "#9aa2b2",
+    "#a8adb8",
+    "#b8ae9a",
+    "#7a8294"
+   ],
+   "note": "the west end of downtown toward the Point"
+  },
+  {
+   "id": "river-boats",
+   "kind": "boat",
+   "angle_from": 48.9,
+   "distance": 1250,
+   "angle_to": 141,
+   "distance_to": 1251,
+   "seed": 7,
+   "note": "a riverboat or a towboat with its barges now and then, down the middle of the river"
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "PNC Park (2001) as of 2025. Sizes with a source are in `sources`; angles, deck depths and heights are read from descriptions and photographs (Wikimedia Commons, 2024 and 2025) and are estimates unless the checklist says real.",
+  "structure": "#22304a",
+  "seat": "#1b3a6b",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the big lower bowl (about 26,000 of the seats), the suites tucked under the upper deck, the upper deck to the highest seat 88 ft up, a light canopy over its back rows",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "stripe": {
+       "at": 0.62,
+       "depth": 4,
+       "color": "#9aa3ae"
+      }
+     },
+     {
+      "front": 70,
+      "depth": 60,
+      "bottom": 50,
+      "top": 88,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 98,
+     "front": 118,
+     "depth": 20,
+     "color": "#1d2533",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 96,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "stripe": {
+       "at": 0.62,
+       "depth": 4,
+       "color": "#9aa3ae"
+      }
+     },
+     {
+      "front": 70,
+      "depth": 60,
+      "bottom": 50,
+      "top": 88,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 98,
+     "front": 118,
+     "depth": 20,
+     "color": "#1d2533",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 96,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -8,
+    "note": "the third-base line (the home dugout's side): lower bowl and upper deck, which ends before the left-field corner; the roof runs on over the upper deck to its end",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 80,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "stripe": {
+       "at": 0.62,
+       "depth": 4,
+       "color": "#9aa3ae"
+      }
+     },
+     {
+      "front": 60,
+      "depth": 54,
+      "bottom": 46,
+      "top": 84,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 88,
+     "color": "#3a4558"
+    },
+    "roof": {
+     "height": 96,
+     "front": 80,
+     "depth": 38,
+     "color": "#1d2533",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -8,
+    "angle_to": 0,
+    "note": "the left-field corner: the lower seats only, the rotunda behind them",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52"
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#c7b994"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 6,
+    "note": "left field: seats right behind the 6 ft wall",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 46,
+      "bottom": 7,
+      "top": 24,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#c7b994"
+    }
+   },
+   {
+    "angle_from": 6,
+    "angle_to": 24,
+    "note": "the left-field bleachers (benches) behind the low wall, the big board standing on the structure behind them",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 52,
+      "bottom": 7,
+      "top": 28,
+      "seat": "#6f7f96",
+      "fascia": "#1a2f52",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": 24,
+    "angle_to": 42,
+    "note": "left-centre: the terrace set back behind the two stacked bullpens",
+    "decks": [
+     {
+      "front": 52,
+      "depth": 30,
+      "bottom": 13,
+      "top": 24,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": 52,
+    "angle_to": 67.5,
+    "note": "right-centre: a low section set back behind the 10 ft wall",
+    "decks": [
+     {
+      "front": 8,
+      "depth": 34,
+      "bottom": 12,
+      "top": 24,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 28,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": 67.5,
+    "angle_to": 88,
+    "note": "right field: the seats on top of the 21 ft Clemente wall, the standing room along their back, the riverwalk underneath and behind",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 42,
+      "bottom": 22,
+      "top": 40,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#3a4558"
+    }
+   },
+   {
+    "angle_from": 88,
+    "angle_to": 96,
+    "note": "the right-field corner: the lower seats only, the upper deck starts just past it",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 70,
+      "bottom": 3,
+      "top": 26,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52"
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#c7b994"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 150,
+    "note": "the first-base line: lower bowl and upper deck; the roof runs on over the upper deck to its end",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 80,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "stripe": {
+       "at": 0.62,
+       "depth": 4,
+       "color": "#9aa3ae"
+      }
+     },
+     {
+      "front": 60,
+      "depth": 54,
+      "bottom": 46,
+      "top": 84,
+      "seat": "#1b3a6b",
+      "fascia": "#1a2f52",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 88,
+     "color": "#3a4558"
+    },
+    "roof": {
+     "height": 96,
+     "front": 80,
+     "depth": 38,
+     "color": "#1d2533",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 33,
+    "material": "pad",
+    "color": "#183326",
+    "top": "none",
+    "note": "6 ft in left field, padded dark green with ad pads"
+   },
+   {
+    "angle_from": 33,
+    "angle_to": 67.5,
+    "material": "pad",
+    "color": "#183326",
+    "top": "none",
+    "note": "10 ft from the left-centre bullpens through centre"
+   },
+   {
+    "angle_from": 67.5,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#14261d",
+    "top": "rail",
+    "note": "the 21 ft Clemente wall: the 136 x 11 ft out-of-town board at its base (LED since 2017), the seats' rail on top"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8a3c",
+    "#47984a"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 24,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#a2683f",
+   "track": {
+    "width_ft": 18,
+    "color": "#6e3b2e"
+   },
+   "note": "Kentucky bluegrass; the 18 ft track is crushed lava rock (real); the mowing pattern and the colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": 101,
+    "kind": "tower",
+    "height": 158,
+    "width": 18,
+    "rows": 5
+   },
+   {
+    "angle": 124,
+    "kind": "tower",
+    "height": 158,
+    "width": 18,
+    "rows": 5
+   },
+   {
+    "angle": 152,
+    "kind": "tower",
+    "height": 158,
+    "width": 18,
+    "rows": 5
+   },
+   {
+    "angle": -82,
+    "kind": "tower",
+    "height": 152,
+    "width": 18,
+    "rows": 5
+   },
+   {
+    "angle": -48,
+    "kind": "tower",
+    "height": 152,
+    "width": 18,
+    "rows": 5
+   },
+   {
+    "angle": 6.5,
+    "kind": "tower",
+    "height": 165,
+    "width": 24,
+    "rows": 6,
+    "back": 88
+   },
+   {
+    "angle": 27.5,
+    "kind": "tower",
+    "height": 165,
+    "width": 24,
+    "rows": 6,
+    "back": 88
+   }
+  ],
+  "eye": {
+   "angle_from": 42.5,
+   "angle_to": 50,
+   "height": 28,
+   "depth": 10,
+   "color": "#2f6b3e"
+  },
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "rotunda",
+    "shape": "cylinder",
+    "angle": -5,
+    "distance": 420,
+    "z": 0,
+    "w": 74,
+    "d": 74,
+    "h": 70,
+    "color": "#2c364a",
+    "note": "the four-level steel rotunda in the left-field corner (its spiral ramp inside an open dark-blue steel frame), drawn as a drum"
+   },
+   {
+    "id": "rotunda-floor-1",
+    "shape": "cylinder",
+    "angle": -5,
+    "distance": 420,
+    "z": 17,
+    "w": 77,
+    "d": 77,
+    "h": 2.5,
+    "color": "#1a2130",
+    "note": "its floors, as dark bands"
+   },
+   {
+    "id": "rotunda-floor-2",
+    "shape": "cylinder",
+    "angle": -5,
+    "distance": 420,
+    "z": 35,
+    "w": 77,
+    "d": 77,
+    "h": 2.5,
+    "color": "#1a2130"
+   },
+   {
+    "id": "rotunda-floor-3",
+    "shape": "cylinder",
+    "angle": -5,
+    "distance": 420,
+    "z": 53,
+    "w": 77,
+    "d": 77,
+    "h": 2.5,
+    "color": "#1a2130"
+   },
+   {
+    "id": "rotunda-roof",
+    "shape": "cone",
+    "angle": -5,
+    "distance": 420,
+    "z": 70,
+    "w": 80,
+    "d": 80,
+    "h": 12,
+    "color": "#2c364a",
+    "note": "the cap"
+   },
+   {
+    "id": "pen-front",
+    "shape": "box",
+    "angle": 33,
+    "beyond": 3,
+    "z": 0,
+    "w": 110,
+    "d": 22,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the front (visitors') pen at field level"
+   },
+   {
+    "id": "pen-step",
+    "shape": "box",
+    "angle": 33,
+    "beyond": 26,
+    "z": 0,
+    "w": 110,
+    "d": 3,
+    "h": 6,
+    "color": "#2b3a52",
+    "note": "the wall the rear pen stands on"
+   },
+   {
+    "id": "pen-rear",
+    "shape": "box",
+    "angle": 33,
+    "beyond": 28,
+    "z": 5.5,
+    "w": 110,
+    "d": 22,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the rear (home) pen, raised behind it"
+   },
+   {
+    "id": "cf-bar",
+    "shape": "box",
+    "angle": 51.6,
+    "beyond": 18,
+    "z": 0,
+    "w": 34,
+    "d": 26,
+    "h": 14,
+    "color": "#3c4a5a",
+    "finish": "windows",
+    "note": "an open-air bar beside the batter's eye (2022; the one on its left is where the pens' terrace ends here)"
+   },
+   {
+    "id": "cf-porch",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 44,
+    "z": 14,
+    "w": 120,
+    "d": 26,
+    "h": 2,
+    "color": "#8f99a6",
+    "note": "the porch over centre field, behind the eye"
+   },
+   {
+    "id": "riverwalk",
+    "shape": "box",
+    "angle": 95,
+    "distance": 418,
+    "z": 0,
+    "w": 520,
+    "d": 26,
+    "h": 0.6,
+    "color": "#b8b2a4",
+    "note": "the riverwalk along the bank, under and behind the right-field stands"
+   },
+   {
+    "id": "riverwalk-rail",
+    "shape": "box",
+    "angle": 95,
+    "distance": 431,
+    "z": 0,
+    "w": 520,
+    "d": 0.8,
+    "h": 3.6,
+    "color": "#2b3a52",
+    "note": "its railing at the water"
+   },
+   {
+    "id": "riverwalk-lamps",
+    "shape": "box",
+    "angle": 95,
+    "distance": 428,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 13,
+    "color": "#2b3a52",
+    "count": 6,
+    "step": 90,
+    "note": "its lamp posts"
+   },
+   {
+    "id": "suite-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 148,
+    "z": 36,
+    "w": 190,
+    "d": 4,
+    "h": 11,
+    "color": "#3c4a5e",
+    "finish": "windows",
+    "note": "the suites tucked under the upper deck behind the plate"
+   },
+   {
+    "id": "lf-building",
+    "shape": "box",
+    "angle": 17,
+    "beyond": 82,
+    "z": 0,
+    "w": 150,
+    "d": 30,
+    "h": 42,
+    "color": "#c7b994",
+    "note": "the limestone building with arched windows under the board, behind the left-field bleachers (2025 photos)"
+   },
+   {
+    "id": "lf-board-frame",
+    "shape": "box",
+    "angle": 17,
+    "beyond": 74,
+    "z": 42,
+    "w": 152,
+    "d": 6,
+    "h": 52,
+    "color": "#22304a",
+    "note": "the board's dark steel frame on the building's roof"
+   },
+   {
+    "id": "lf-board-cap",
+    "shape": "box",
+    "angle": 17,
+    "beyond": 73,
+    "z": 94,
+    "w": 154,
+    "d": 8,
+    "h": 2.5,
+    "color": "#22304a"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "river",
+     "title": "The view out: the river, the Clemente Bridge and downtown",
+     "x": 120,
+     "y": 700,
+     "z": 40,
+     "yaw": -0.25,
+     "pitch": 0.16,
+     "distance": 1500
+    },
+    {
+     "id": "bridge",
+     "title": "The Roberto Clemente Bridge close up",
+     "x": 420,
+     "y": 850,
+     "z": 50,
+     "yaw": -0.2,
+     "pitch": 0.12,
+     "distance": 520
+    },
+    {
+     "id": "rotunda",
+     "title": "The rotunda in the left-field corner",
+     "x": -318,
+     "y": 258,
+     "z": 35,
+     "yaw": 1.2,
+     "pitch": 0.08,
+     "distance": 300
+    },
+    {
+     "id": "clemente",
+     "title": "The 21 ft Clemente wall, its out-of-town board and the seats above it",
+     "x": 180,
+     "y": 277,
+     "z": 14,
+     "yaw": -0.9,
+     "pitch": 0.05,
+     "distance": 230
+    },
+    {
+     "id": "pens",
+     "title": "The stacked bullpens in left-centre",
+     "x": -94,
+     "y": 409,
+     "z": 4,
+     "yaw": 0.22,
+     "pitch": 0.32,
+     "distance": 170
+    },
+    {
+     "id": "riverwalk",
+     "title": "The riverwalk behind the right-field stands, from over the river",
+     "x": 330,
+     "y": 300,
+     "z": 8,
+     "yaw": 2.31,
+     "pitch": 0.22,
+     "distance": 280
+    },
+    {
+     "id": "board",
+     "title": "The left-field board (142 x 44 ft) with its letters and side signs, the limestone building under it, the two light towers at its ends, the rotunda",
+     "x": -120,
+     "y": 260,
+     "z": 40,
+     "yaw": 1.9,
+     "pitch": 0.05,
+     "distance": 300
+    },
+    {
+     "id": "lights_1b",
+     "title": "The three light towers behind the first-base upper deck and its roof",
+     "x": 60,
+     "y": 60,
+     "z": 60,
+     "yaw": -2.33,
+     "pitch": 0.02,
+     "distance": 360
+    },
+    {
+     "id": "lights_3b",
+     "title": "The two light towers behind the third-base upper deck and its roof",
+     "x": -40,
+     "y": 40,
+     "z": 60,
+     "yaw": 2.56,
+     "pitch": 0.02,
+     "distance": 360
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 325 / 389 / 410 (the nook) / 399 / 375 / 320, one field since 2001 (the club's ground rules, the MLB Stats API venue 31; the painted left-centre marker reads 383 since it was moved for a billboard: Wikipedia, MLB.com's guide, Clem)",
+     "The wall: 6 ft in left, 10 ft from the left-centre bullpens through centre, 21 ft from the 375 mark to the right-field pole, the Clemente wall (the club; Wikipedia; Clem); padded dark green (2024 and 2025 photos)",
+     "The out-of-town board at the base of the Clemente wall, 136 x 11 ft, LED since 2017 (the club; MLB.com 2017); off for ads in 2022, back in 2023 (Wikipedia)",
+     "The left-field board 142 x 44 ft since 2023 (the club, DK Pittsburgh Sports); the park's name in lit letters on its top; a tall narrow sign at each end; an LED ribbon and a clock on the building's face under it (2025 photos)",
+     "Seven light towers (the club's facts page), single masts after the Forbes Field towers (Wikipedia; Thornton Tomasetti: single-mast standards): three behind the first-base upper deck, two behind the third-base upper deck, two at the ends of the left-field board (the one planned for right-centre was moved to the board's other side: Pittsburgh Magazine)",
+     "Two decks, the highest seat 88 ft above the field (Wikipedia), the roof over the whole upper deck from the right-field corner round the plate to the left-field pole (2024 and 2025 photos)",
+     "Dark blue seats and steel after Forbes Field (the architect, WORLD; Clio); the limestone outside (Wikipedia)",
+     "The four-level rotunda in the left-field corner (Clem, Wikipedia: the left-field rotunda)",
+     "Bleachers in left field; both bullpens in the left-centre nook, one behind and above the other (Clem; the club)",
+     "The LED ribbon round the upper deck's fascia, pole to pole (2007: 960 ft, 3 ft high, Daktronics; new ribbons 2023, the club); home plate LED displays since 2023 (the club)",
+     "Home dugout on the third-base side, for the view of downtown (Wikipedia)",
+     "Backstop 51 ft (the club); foul ground 22,200 sq ft (Clem); orientation 116 deg and elevation 780 ft (MLB Stats API)",
+     "The Allegheny beyond right field, 443 ft from the plate at its closest; the riverwalk along it (Wikipedia, Clem)",
+     "The Roberto Clemente Bridge beyond centre and right: a self-anchored suspension bridge, 884 ft, painted gold",
+     "Kentucky bluegrass; an 18 ft warning track of crushed lava rock (Wikipedia)"
+    ],
+    "estimated": [
+     "Every angle: the light towers (read off the 2024 and 2025 photos against the game's own views from the same seats), where the upper deck and its roof end, the bleachers, the pens, the rotunda",
+     "The light towers' heights (about 158 ft behind the grandstand, 165 ft at the board: the photos, the 167 ft tower in the design) and their banks (18 x 27 ft, 24 x 32 ft at the board)",
+     "The board's height off the field (46 to 90 ft), the building under it, its letters, side signs, ribbon and clock",
+     "The roof's depth over the upper deck; deck depths and heights other than the 88 ft top row",
+     "Every billboard slot's size but the board and the out-of-town board (the pads, the ribbons' heights, the corner signs, the right-centre sign, the backstop displays)",
+     "The left-centre marker: the wall point stays 389 at 22.5 deg (where the painted 383 stands is not published)",
+     "The bridge's landings and tower height; the river's bearing; downtown is a seeded scatter of towers",
+     "The backstop's padding colour, the mowing pattern, the dirt and track colours"
+    ],
+    "missing": [
+     "The light towers drawn as one mast each: the real ones are lattice columns (a lattice mast is no shape the builders have; the cost too)",
+     "The second ribbon under the suite level's overhang: a fascia slot is one strip a face (only the upper deck's ribbon is placed)",
+     "The field-level and dugout LED displays (2023): no source says where they are, and there is no slot for a dugout's face",
+     "The left-centre billboard of 2005 (Clem): not seen in the 2024 and 2025 photos",
+     "The rotunda's open steel frame and spiral ramp: a drum with floor bands stands in",
+     "The real downtown towers, the other bridges and the far shore's hills; the statues and the riverfront plaza outside the gates",
+     "The big letters on the riverwalk side of the park, the flags and the championship banners on the upper deck: outside the game's cameras or wording (D80)",
+     "Billboard art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "The out-of-town scoreboard's other games: the board carries this game's line score (D115)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "Downtown over centre and right, the river, the board in left (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_panorama_of_PNC_Park%2C_Pittsburgh%2C_Pennsylvania.jpg"
+    },
+    {
+     "what": "The Roberto Clemente Bridge beyond centre and right, the river (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:PNC_Park_with_Roberto_Clemente_Bridge_May_2018.jpg"
+    },
+    {
+     "what": "The 21 ft Clemente wall, its out-of-town board and the seats on top (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_PA_02.jpg"
+    },
+    {
+     "what": "The two decks and the roof, first-base side (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_PA_01.jpg"
+    },
+    {
+     "what": "The left-field board, its letters and side signs, the building under it, the rotunda (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_Pennsylvania_05.jpg"
+    },
+    {
+     "what": "Lights: the three towers behind the first-base upper deck",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_PA_01.jpg"
+    },
+    {
+     "what": "Lights: the two towers behind the third-base upper deck",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_Pennsylvania_04.jpg"
+    },
+    {
+     "what": "Lights: all seven towers from across the river (2024)",
+     "url": "https://commons.wikimedia.org/wiki/File:PNC_Park%2C_2024-06-08.jpg"
+    },
+    {
+     "what": "Lights by night",
+     "url": "https://commons.wikimedia.org/wiki/File:PNC_Park_during_a_Pirates_night_game_%2811611606356%29.jpg"
+    },
+    {
+     "what": "Billboards: the wall pads in left and centre, the board's ribbon and clock",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_Pennsylvania_05.jpg"
+    },
+    {
+     "what": "Billboards: the upper deck's ribbons and the right-centre wall pads",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_Pennsylvania_02.jpg"
+    },
+    {
+     "what": "Billboards: the out-of-town board, the static panel beside it, the ribbon on the right-field seats' front",
+     "url": "https://commons.wikimedia.org/wiki/File:Cincinnati_Reds_at_Pittsburgh_Pirates_%28August_8%2C_2025%29%2C_PNC_Park%2C_Pittsburgh%2C_PA_02.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons PIT 2001 on; one name (PNC Park, rights through 2031); one configuration 2001 on (researched, the left-centre marker's moves recorded); years_active was clipped to 2015 in park_data and now starts 2001; Quick Play 2015, 2021, 2026 and Franchise 2015 and 2026 play PNC Park in its one configuration (shots/pncpark.spec.ts); 2001 and 2014 resolve to it exactly"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 325 / 389 / 410 / 399 / 375 / 320 from the club's ground rules and the MLB Stats API, the painted 383 kept as the alternate (section 3 settled); heights 6 / 10 / 21 ft by stretch from the ground rules with Clem and Wikipedia; poles 40 ft flagged (none published); foul ground 22,200 (Clem), backstop 51 (the club); pens sourced; orientation 116 and elevation 780 (Stats API); air refitted (carry 0.970, target 83.4); SOURCES.md row"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (downtown over the outfield, the Clemente Bridge and the river, the 21 ft Clemente wall with its out-of-town board); the shoulds (the two decks, now under one roof pole to pole; the 142 x 44 ft board with the shared layout; blue seats and dark blue steel); the nice ones (the seven Forbes-style single-mast light towers where the real ones stand, the green batter's eye, the rotunda); billboard slots blank where the real signs are; lit by night; the backstop's padding and displays; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree; HR index 83.5 against the target 83.4 (6,000 games against neutral; 85.6 before), runs 95.0; the booth dots in Screenshots/hr_wall/pnc_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th (PIT v BOS); the board-picture frame after Kauffman; the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, park, parkHistory, homePark, hr-audit (TBD_FULL), the pinned suites (PNC Park's game only re-pinned); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, review, cost, parkseason, parkpicker, homeparks, pnc, pncpark (the season test); the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 211 calls and 15,722 triangles from the booth (before 218 / 15,306; budget 240 / 18,000; Yankee Stadium's 200 + 10 % = 220)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row, the decision in DECISIONS.md, STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P16.md"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PNC_Park",
+   "https://www.mlb.com/pirates/ballpark/facts",
+   "https://baseballparks.com/indepth/newpkofyrmaj2001/",
+   "https://theclio.com/entry/23093",
+   "https://naviga.triblive.com/sports/pirates-double-up-in-size-with-new-scoreboard",
+   "https://en.wikipedia.org/wiki/Roberto_Clemente_Bridge",
+   "https://pghbridges.com/pittsburghW/0584-4477/sixth_st_br.htm",
+   "https://www.mlb.com/pirates/ballpark/ground-rules",
+   "https://statsapi.mlb.com/api/v1/venues/31?hydrate=fieldInfo,location",
+   "https://www.dkpittsburghsports.com/2023/02/22/pirates-pnc-park-scoreboard-news-upgrades-ballpark-mlb-ajs",
+   "https://www.mlb.com/news/pirates-show-ballpark-changes-new-food-items-c221802832",
+   "https://www.sportsvideo.org/2007/02/21/pirates-to-enhance-fan-experience-with-daktronics-video-displays-at-pnc-park/",
+   "https://www.pittsburghmagazine.com/getting-better-over-time-pnc-park-at-15/",
+   "https://thorntontomasetti.com/project/pnc-park"
+  ],
+  "backstop": {
+   "padding": "#1c2228",
+   "height": 6
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-pit-rules",
+   "url": "https://www.mlb.com/pirates/ballpark/ground-rules"
+  },
+  {
+   "key": "mlb-pit-facts",
+   "url": "https://www.mlb.com/pirates/ballpark/facts"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "One field since 2001: 325/389/410/399/375/320 (the club's ground rules, the MLB Stats API; the painted left-centre marker reads 383, Wikipedia and MLB.com's guide); 6 ft in left, 10 ft from the left-centre bullpens through centre, 21 ft from the 375 mark to the RF pole (the club, Clem, Wikipedia). The angle where the 6 ft wall becomes 10 is inferred from the bullpens.",
+ "home_seasons": [
+  {
+   "club": "PIT",
+   "name": "Pittsburgh Pirates",
+   "from": 2001,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "PNC Park",
+   "from": 2001,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/PNC_Park"
+  }
+ ]
+}

@@ -1,0 +1,3369 @@
+{
+ "schema_version": 1,
+ "id": "citi_field",
+ "name": "Citi Field",
+ "generic_name": "Queens 2009-",
+ "team": "NYM",
+ "city": "New York, NY",
+ "opened": 2009,
+ "years_active": [
+  2009,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 10,
+ "orientation": {
+  "bearing_deg": 22.5,
+  "estimated": true,
+  "note": "Clem (andrewclem.com/Baseball/CitiField.html, his table and diagram): centre field NNE, a compass point, not a measured bearing."
+ },
+ "backstop_ft": 46,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Clem's park page: about 46 to 48 ft, angled"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 20700,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 46,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 46,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 43.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 39.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 31.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 7,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 46,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 43.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 39.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 31.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 7,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.656,
+   "area_check_sqft": 20700
+  },
+  "lf_line_side_wall_ft": 7,
+  "rf_line_side_wall_ft": 7,
+  "side_wall_estimated": true,
+  "note": "Clem: fairly small, the backstop angled, about 46 to 48 ft."
+ },
+ "bullpens": {
+  "location": "home: behind the right-centre fence, under the Shea Bridge; visitors: behind the right-centre fence beside the other pen",
+  "in_play": false,
+  "visible": true,
+  "layout": "side-by-side",
+  "orientation": "perpendicular",
+  "assignment": "unknown",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 58.5,
+   "angle_to_deg": 71.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre fence, under the Shea Bridge"
+  },
+  "visitor": {
+   "side": "RCF",
+   "angle_from_deg": 58.5,
+   "angle_to_deg": 71.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre fence beside the other pen"
+  },
+  "spans": [
+   [
+    58.5,
+    71.5
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "clem-nym",
+  "note": "both pens between the 380 and 370 markers (Clem's diagrams); turned to face the field for 2010 (Wikipedia); which is the Mets' was not found"
+ },
+ "air": {
+  "temp_f": 72.6,
+  "humidity_pct": 51.8,
+  "roof_closed_share": 0.0,
+  "carry": 0.9938,
+  "carry_fit": {
+   "target_hr": 100.7,
+   "real_hr": 101.8,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 8.2,
+   "out_mph": 3.07,
+   "out_share": 0.541,
+   "in_share": 0.228,
+   "most_common": "Out To LF"
+  },
+  "note": "Open air by Flushing Bay; the box-score wind is more often out to left than in, yet Savant carry is -3 ft (cool nights).",
+  "sources": [
+   "statsapi-weather",
+   "iem-LGA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   58,
+   68,
+   77,
+   82,
+   81,
+   74
+  ],
+  "wind_mph": 10,
+  "exposure": 1.0,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2009,
+    2009
+   ],
+   "status": "posted_only",
+   "note": "Original. Tall black walls: 12 ft at the LF pole, 15 ft in left-centre (the 'Great Wall of Flushing'), 11 ft in centre, 8 ft in right (Clem; Wikipedia and Fox give 16 ft in left), Mo's Zone nook in right, deep right-centre. Posted 335/371/408/415/330 (Wikipedia, Fox); the MLB Stats API's 2009 card says 335/379/408/383/330 and Steve O gives both sets.",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 371,
+    "cf": 408,
+    "rcf": 415,
+    "rf_line": 330
+   },
+   "wall_heights": "LF 16 ft (Clem: 12 ft at pole, 15 ft in LF), CF 16 ft per Wikipedia or 11 ft per Clem, RF 8 ft",
+   "sources": [
+    "https://stevetheump.com/cit_field/index.html",
+    "https://www.foxnews.com/sports/mets-bring-in-citi-field-fences-eye-power-surge.amp",
+    "http://www.andrewclem.com/Baseball/CitiField.html",
+    "https://statsapi.mlb.com/api/v1/venues/3289?hydrate=fieldInfo&season=2009"
+   ]
+  },
+  {
+   "seasons": [
+    2010,
+    2011
+   ],
+   "status": "posted_only",
+   "note": "The centre-field home-run line in front of the Apple lowered from 11 ft to 8 ft (Clem; Wikipedia: from 16 ft); the bullpens turned to face the field. Distances unchanged.",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 371,
+    "cf": 408,
+    "rcf": 415,
+    "rf_line": 330
+   },
+   "wall_heights": "LF 16 ft, CF 8 ft, RF 8 ft",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Citi_Field",
+    "http://www.andrewclem.com/Baseball/CitiField.html"
+   ]
+  },
+  {
+   "seasons": [
+    2012,
+    2014
+   ],
+   "status": "posted_only",
+   "note": "A new 8 ft blue fence with an orange top in front of the old left-field wall (left 371 to 358, the party deck behind it); right-centre 415 to 390 (Wikipedia, SI/AP) with the Mo's Zone nook gone; the right-field overhang reduced (Clem). Posted 335/358/370/408/390/375/330 (MLB Stats API 2012: left 358, left-centre 370, right-centre 390, right 375); Fox (2011) gives right-centre 398, Wikipedia's deep corner.",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 370,
+    "cf": 408,
+    "rcf": 390,
+    "rf_line": 330
+   },
+   "wall_heights": "Uniform 8 ft",
+   "sources": [
+    "https://www.foxnews.com/sports/mets-bring-in-citi-field-fences-eye-power-surge.amp",
+    "https://www.baseball-reference.com/bullpen/Citi_Field",
+    "https://stevetheump.com/cit_field/index.html",
+    "https://en.wikipedia.org/wiki/Citi_Field",
+    "https://statsapi.mlb.com/api/v1/venues/3289?hydrate=fieldInfo&season=2012"
+   ]
+  },
+  {
+   "seasons": [
+    2015,
+    2022
+   ],
+   "status": "researched",
+   "note": "2015 to 2022: right-centre and right brought in 3 to 11 ft for 2015 (right-centre 390 to 380, right 375 to 370); the right-field nook under the porch, the porch hanging 8 ft over the fence there. 8 ft walls since 2012. The wall traced off Clem's 2015 diagram (each degree read to about 2 ft), the markers the MLB Stats API's.",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 370,
+    "cf": 408,
+    "rcf": 380,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "left",
+      "distance_ft": 358
+     },
+     {
+      "label": "deep left-centre",
+      "distance_ft": 385
+     },
+     {
+      "label": "deep right-centre",
+      "distance_ft": 398
+     },
+     {
+      "label": "right",
+      "distance_ft": 370
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 335.0,
+     "height_ft": 8.0,
+     "x_ft": -236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.65,
+     "distance_ft": 345.4,
+     "height_ft": 8.0,
+     "x_ft": -223.7,
+     "y_ft": 263.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 358.0,
+     "height_ft": 8.0,
+     "x_ft": -210.4,
+     "y_ft": 289.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner",
+     "note": "angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 14.0,
+     "distance_ft": 358.0,
+     "height_ft": 8.0,
+     "x_ft": -184.4,
+     "y_ft": 306.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF 358",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 16.75,
+     "distance_ft": 358.1,
+     "height_ft": 8.0,
+     "x_ft": -169.5,
+     "y_ft": 315.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.5,
+     "distance_ft": 359.0,
+     "height_ft": 8.0,
+     "x_ft": -154.6,
+     "y_ft": 324.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF wall's end",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 24.32,
+     "distance_ft": 363.2,
+     "height_ft": 8.0,
+     "x_ft": -128.3,
+     "y_ft": 339.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 29.0,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": -102.0,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 370",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 31.8,
+     "distance_ft": 377.1,
+     "height_ft": 8.0,
+     "x_ft": -86.1,
+     "y_ft": 367.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": -70.2,
+     "y_ft": 378.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "deep LC 385",
+     "note": "Wikipedia's deep left-centre; on Clem's straight wall to centre"
+    },
+    {
+     "angle_deg": 37.84,
+     "distance_ft": 395.9,
+     "height_ft": 8.0,
+     "x_ft": -49.3,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": -28.5,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, left end",
+     "note": "Clem's diagram: the flat centre-field wall"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 408.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": 28.5,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, right end",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 398.0,
+     "height_ft": 8.0,
+     "x_ft": 51.9,
+     "y_ft": 394.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "deep RC 398",
+     "note": "Wikipedia's deep right-centre; angle on Clem's diagram"
+    },
+    {
+     "angle_deg": 55.43,
+     "distance_ft": 388.5,
+     "height_ft": 8.0,
+     "x_ft": 70.3,
+     "y_ft": 382.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": 88.7,
+     "y_ft": 369.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 380",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 62.42,
+     "distance_ft": 372.1,
+     "height_ft": 8.0,
+     "x_ft": 111.4,
+     "y_ft": 355.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.5,
+     "distance_ft": 366.0,
+     "height_ft": 8.0,
+     "x_ft": 134.1,
+     "y_ft": 340.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre notch",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 71.5,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": 165.1,
+     "y_ft": 331.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF 370",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 73.5,
+     "distance_ft": 374.0,
+     "height_ft": 8.0,
+     "x_ft": 178.5,
+     "y_ft": 328.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the nook begins",
+     "note": "the fence 8 ft behind the porch's front (Steve O: the porch hangs 8 ft over fair territory; Wikipedia: the 2023 fence moved in 8 ft)"
+    },
+    {
+     "angle_deg": 76.66,
+     "distance_ft": 363.4,
+     "height_ft": 8.0,
+     "x_ft": 190.8,
+     "y_ft": 309.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 354.0,
+     "height_ft": 8.0,
+     "x_ft": 203.0,
+     "y_ft": 290.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF nook",
+     "note": "the 2023 wall plus 8 ft"
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 345.0,
+     "height_ft": 8.0,
+     "x_ft": 221.8,
+     "y_ft": 264.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the nook's end",
+     "note": "the 2023 wall plus 8 ft"
+    },
+    {
+     "angle_deg": 86.5,
+     "distance_ft": 335.0,
+     "height_ft": 8.0,
+     "x_ft": 222.0,
+     "y_ft": 250.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner",
+     "note": "the porch's corner; Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "overhang",
+     "note": "The right-field porch hangs 8 ft over the fence from about 73 to 85 degrees (the nook); cosmetic (the wall's base is the fence).",
+     "angle_from_deg": 73,
+     "angle_to_deg": 85
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2015,
+      2022
+     ],
+     "summary": "The fence from centre to right moved in 3 to 11 ft in front of the bullpens (SI/AP 2014): right-centre 390 to 380, right 375 to 370 (MLB Stats API 2015; Steve O). The right-field nook under the porch kept, the porch hanging 8 ft over the fence. Posted 335/358/370/408/380/370/330; Wikipedia's deep corners 385 and 398.",
+     "file_match": "matches",
+     "sources": [
+      "https://www.si.com/mlb/2014/11/18/ap-bbn-citi-field",
+      "https://stevetheump.com/cit_field/index.html",
+      "https://www.ballparksofbaseball.com/ballparks/citi-field/",
+      "https://statsapi.mlb.com/api/v1/venues/3289?hydrate=fieldInfo&season=2015",
+      "http://www.andrewclem.com/Baseball/Diag/CitiField2015.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2023,
+    null
+   ],
+   "status": "researched",
+   "note": "2023 on: the right-field fence moved in about 8 ft under the porch's front for the club seats behind it, the nook and the overhang gone; the rest as 2015. Traced off Clem's 2023 diagram, the markers the MLB Stats API's (Wikipedia gives right-centre 375).",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 370,
+    "cf": 408,
+    "rcf": 380,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "left",
+      "distance_ft": 358
+     },
+     {
+      "label": "deep left-centre",
+      "distance_ft": 385
+     },
+     {
+      "label": "deep right-centre",
+      "distance_ft": 398
+     },
+     {
+      "label": "right",
+      "distance_ft": 370
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 335.0,
+     "height_ft": 8.0,
+     "x_ft": -236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.65,
+     "distance_ft": 345.4,
+     "height_ft": 8.0,
+     "x_ft": -223.7,
+     "y_ft": 263.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 358.0,
+     "height_ft": 8.0,
+     "x_ft": -210.4,
+     "y_ft": 289.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner",
+     "note": "angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 14.0,
+     "distance_ft": 358.0,
+     "height_ft": 8.0,
+     "x_ft": -184.4,
+     "y_ft": 306.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF 358",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 16.75,
+     "distance_ft": 358.1,
+     "height_ft": 8.0,
+     "x_ft": -169.5,
+     "y_ft": 315.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.5,
+     "distance_ft": 359.0,
+     "height_ft": 8.0,
+     "x_ft": -154.6,
+     "y_ft": 324.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF wall's end",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 24.32,
+     "distance_ft": 363.2,
+     "height_ft": 8.0,
+     "x_ft": -128.3,
+     "y_ft": 339.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 29.0,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": -102.0,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 370",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 31.8,
+     "distance_ft": 377.1,
+     "height_ft": 8.0,
+     "x_ft": -86.1,
+     "y_ft": 367.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": -70.2,
+     "y_ft": 378.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "deep LC 385",
+     "note": "Wikipedia's deep left-centre; on Clem's straight wall to centre"
+    },
+    {
+     "angle_deg": 37.84,
+     "distance_ft": 395.9,
+     "height_ft": 8.0,
+     "x_ft": -49.3,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": -28.5,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, left end",
+     "note": "Clem's diagram: the flat centre-field wall"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 408.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.0,
+     "distance_ft": 408.0,
+     "height_ft": 8.0,
+     "x_ft": 28.5,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, right end",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 398.0,
+     "height_ft": 8.0,
+     "x_ft": 51.9,
+     "y_ft": 394.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "deep RC 398",
+     "note": "Wikipedia's deep right-centre; angle on Clem's diagram"
+    },
+    {
+     "angle_deg": 55.43,
+     "distance_ft": 388.5,
+     "height_ft": 8.0,
+     "x_ft": 70.3,
+     "y_ft": 382.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": 88.7,
+     "y_ft": 369.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 380",
+     "note": "the marker (Wikipedia: 375); angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 62.42,
+     "distance_ft": 372.1,
+     "height_ft": 8.0,
+     "x_ft": 111.4,
+     "y_ft": 355.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.5,
+     "distance_ft": 366.0,
+     "height_ft": 8.0,
+     "x_ft": 134.1,
+     "y_ft": 340.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre notch",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 71.5,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": 165.1,
+     "y_ft": 331.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF 370",
+     "note": "the marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 73.0,
+     "distance_ft": 366.0,
+     "height_ft": 8.0,
+     "x_ft": 171.8,
+     "y_ft": 323.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the fence under the porch's front",
+     "note": "Clem's 2023 diagram"
+    },
+    {
+     "angle_deg": 76.4,
+     "distance_ft": 355.3,
+     "height_ft": 8.0,
+     "x_ft": 185.1,
+     "y_ft": 303.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 346.0,
+     "height_ft": 8.0,
+     "x_ft": 198.5,
+     "y_ft": 283.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF wall",
+     "note": "Clem's 2023 diagram"
+    },
+    {
+     "angle_deg": 82.95,
+     "distance_ft": 340.0,
+     "height_ft": 8.0,
+     "x_ft": 209.1,
+     "y_ft": 268.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.0,
+     "distance_ft": 335.0,
+     "height_ft": 8.0,
+     "x_ft": 219.8,
+     "y_ft": 252.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner",
+     "note": "Clem's 2023 diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "angled_wall",
+     "note": "The 2023 fence runs straight under the porch's front: no nook, no overhang (Clem).",
+     "angle_from_deg": 73,
+     "angle_to_deg": 86
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2023,
+      null
+     ],
+     "summary": "The right-field fence moved in about 8 ft under the porch's front for a club behind it (Wikipedia; Metsmerized 2023), the nook and the overhang gone (Clem). Markers unchanged on the MLB Stats API (335/358/370/408/380/370/330); Wikipedia lists right-centre 375.",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Citi_Field",
+      "http://www.andrewclem.com/Baseball/CitiField.html",
+      "https://sny.tv/articles/mets-moving-right-field-fence-citi-field",
+      "https://metsmerizedonline.com/?p=196458",
+      "http://www.andrewclem.com/Baseball/Diag/CitiField.gif"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 50,
+   "distance_ft": 470.0,
+   "width_ft": 182,
+   "height_ft": [
+    52.0,
+    147.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "size_estimated": true,
+   "note": "the centre-field board since 2023: 17,400 sq ft (published), drawn 182 x 95 ft (its width read off Clem's 2023 diagram); the game's line score"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 56,
+   "beyond_ft": 40,
+   "on_deck": true,
+   "width_ft": 72,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the right-centre fascia (the big board is above the booth's picture)"
+  },
+  {
+   "id": "cf-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 50,
+   "distance_ft": 470.0,
+   "width_ft": 84,
+   "height_ft": [
+    148.5,
+    160.0
+   ],
+   "base_ft": 147.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in lit letters on top of the board"
+  },
+  {
+   "id": "lf-tower-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 19.7,
+   "distance_ft": 465.0,
+   "width_ft": 30,
+   "height_ft": [
+    134.0,
+    158.0
+   ],
+   "base_ft": 132.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the left-field tower, left"
+  },
+  {
+   "id": "lf-tower-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 23.6,
+   "distance_ft": 465.0,
+   "width_ft": 30,
+   "height_ft": [
+    134.0,
+    158.0
+   ],
+   "base_ft": 132.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the left-field tower, right"
+  },
+  {
+   "id": "lf-led-board",
+   "kind": "video-board",
+   "angle_deg": 17.5,
+   "distance_ft": 466.0,
+   "width_ft": 234,
+   "height_ft": [
+    100.0,
+    108.0
+   ],
+   "base_ft": 98.0,
+   "led": true,
+   "content": null,
+   "note": "the left-field LED board, 234 ft long (2015, SVG); its height is an estimate"
+  },
+  {
+   "id": "rf-tower-static-11",
+   "kind": "static-billboard",
+   "angle_deg": 65.9,
+   "distance_ft": 505.0,
+   "width_ft": 50,
+   "height_ft": [
+    128.0,
+    150.0
+   ],
+   "base_ft": 126.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the right-field tower, top row"
+  },
+  {
+   "id": "rf-tower-static-12",
+   "kind": "static-billboard",
+   "angle_deg": 70.2,
+   "distance_ft": 505.0,
+   "width_ft": 22,
+   "height_ft": [
+    128.0,
+    150.0
+   ],
+   "base_ft": 126.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the right-field tower, top row"
+  },
+  {
+   "id": "rf-tower-static-13",
+   "kind": "static-billboard",
+   "angle_deg": 74.5,
+   "distance_ft": 505.0,
+   "width_ft": 50,
+   "height_ft": [
+    128.0,
+    150.0
+   ],
+   "base_ft": 126.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the right-field tower, top row"
+  },
+  {
+   "id": "rf-tower-static-21",
+   "kind": "static-billboard",
+   "angle_deg": 65.3,
+   "distance_ft": 505.0,
+   "width_ft": 42,
+   "height_ft": [
+    100.0,
+    126.0
+   ],
+   "base_ft": 98.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "billboard on the right-field tower, second row, left"
+  },
+  {
+   "id": "rf-video-board",
+   "kind": "video-board",
+   "angle_deg": 71.45,
+   "distance_ft": 505.0,
+   "width_ft": 62,
+   "height_ft": [
+    100.0,
+    126.0
+   ],
+   "base_ft": 98.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the second video board (the out-of-town and stats board) on the right-field tower"
+  },
+  {
+   "id": "rf-tower-static-22",
+   "kind": "static-billboard",
+   "angle_deg": 76.3,
+   "distance_ft": 505.0,
+   "width_ft": 20,
+   "height_ft": [
+    100.0,
+    126.0
+   ],
+   "base_ft": 98.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the narrow upright billboard at the tower's right end"
+  },
+  {
+   "id": "rf-corner-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 83.5,
+   "distance_ft": 432.0,
+   "width_ft": 60,
+   "height_ft": [
+    99.0,
+    119.0
+   ],
+   "base_ft": 98.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big soda sign on the roof of the right-field porch (since 2009; LED since 2025): 60 x 20 is an estimate"
+  },
+  {
+   "id": "rc-sign",
+   "kind": "static-billboard",
+   "angle_deg": 59.5,
+   "beyond_ft": 64.0,
+   "width_ft": 40,
+   "height_ft": [
+    30.0,
+    42.0
+   ],
+   "base_ft": 29.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the back of the right-centre seats over the pens"
+  },
+  {
+   "id": "pen-sign",
+   "kind": "static-billboard",
+   "angle_deg": 61.5,
+   "beyond_ft": 24.0,
+   "width_ft": 22,
+   "height_ft": [
+    11.0,
+    15.0
+   ],
+   "base_ft": 10.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the near bullpen bench's roof"
+  },
+  {
+   "id": "rf-porch-sign",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 74,
+   "angle_to_deg": 88,
+   "thick_ft": 5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign along the right-field porch's fascia"
+  },
+  {
+   "id": "k-board",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -8.5,
+   "angle_to_deg": -0.5,
+   "thick_ft": 4,
+   "led": true,
+   "content": null,
+   "note": "the strikeout board, 49 x about 5 ft (2015), in the left-field corner (MLB.com; SVG puts it behind the plate)"
+  },
+  {
+   "id": "ribbon-excelsior-1",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -60,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-excelsior",
+   "note": "the LED ribbon along the club level's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-excelsior-2",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -60,
+   "angle_to_deg": -9,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-excelsior",
+   "note": "the LED ribbon along the club level's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-excelsior-3",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 31,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-excelsior",
+   "note": "the LED ribbon along the club level's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-excelsior-4",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 90.5,
+   "angle_to_deg": 150,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-excelsior",
+   "note": "the LED ribbon along the club level's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-excelsior-5",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 150,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-excelsior",
+   "note": "the LED ribbon along the club level's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-1",
+   "kind": "ribbon",
+   "tier": 3,
+   "angle_from_deg": -135,
+   "angle_to_deg": -60,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-2",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -60,
+   "angle_to_deg": -0.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-3",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 31,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-4",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 72,
+   "angle_to_deg": 89.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-5",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 90.5,
+   "angle_to_deg": 150,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "ribbon-promenade-6",
+   "kind": "ribbon",
+   "tier": 3,
+   "angle_from_deg": 150,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-promenade",
+   "note": "the LED ribbon along the upper deck's fascia (lengths not published)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 42,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "ad pads along the left and left-centre wall"
+  },
+  {
+   "id": "wall-pad-rc",
+   "kind": "wall-pad",
+   "angle_from_deg": 48,
+   "angle_to_deg": 58.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "ad pads in right-centre (the centre field's eye stays dark)"
+  },
+  {
+   "id": "wall-pad-pens",
+   "kind": "wall-pad",
+   "angle_from_deg": 58.5,
+   "angle_to_deg": 71.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads on the bullpens' fence between its windows"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 71.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "ad pads along the right-field wall"
+  },
+  {
+   "id": "backstop-sign",
+   "kind": "backstop-sign",
+   "width_ft": 60,
+   "height_ft": [
+    0.5,
+    3.5
+   ],
+   "offset_ft": 0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the rotating LED sign on the low wall behind the plate (about 60 x 3 ft, an estimate)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "apple",
+   "kind": "apple",
+   "angle": 45,
+   "beyond": 24,
+   "note": "rises out of its hat on a home homer",
+   "distance": 432.0
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Citi Field, the Mets' home since 2009, as of 2026 (the right-field fence moved in for 2023; the 2023 board). Sizes with a source are in `sources`; every angle, deck depth and height is an estimate unless the checklist says real.",
+  "structure": "#3A3D40",
+  "seat": "#1E4D3B",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: field level, a suite level, the club level, the split upper deck under its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 24.599999999999998,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 40,
+      "depth": 18,
+      "bottom": 28,
+      "top": 34,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 4
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 42,
+      "top": 55.5,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 58,
+      "depth": 76,
+      "bottom": 66,
+      "top": 111.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 124,
+     "depth": 16,
+     "color": "#4a4e54",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 116,
+     "color": "#4a2e26"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 24.599999999999998,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 40,
+      "depth": 18,
+      "bottom": 28,
+      "top": 34,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 4
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 42,
+      "top": 55.5,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 58,
+      "depth": 76,
+      "bottom": 66,
+      "top": 111.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 124,
+     "depth": 16,
+     "color": "#4a4e54",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 116,
+     "color": "#4a2e26"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 0,
+    "note": "third-base line to the left-field pole: three decks",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 42,
+      "depth": 28,
+      "bottom": 42,
+      "top": 54.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 54,
+      "depth": 66,
+      "bottom": 66,
+      "top": 105.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 118,
+     "front": 110,
+     "depth": 16,
+     "color": "#4a4e54",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#4a2e26"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 31,
+    "note": "left field into left-centre: the three decks carry on past the pole; the lower seats stand behind the party deck at the 8 ft wall",
+    "decks": [
+     {
+      "front": 14,
+      "depth": 43,
+      "bottom": 10,
+      "top": 28,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 40,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 56,
+      "depth": 52,
+      "bottom": 64,
+      "top": 95,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 99,
+     "color": "#3A3D40"
+    }
+   },
+   {
+    "angle_from": 31,
+    "angle_to": 37,
+    "note": "left-centre: the end of the lower seats beside the batter's eye",
+    "decks": [
+     {
+      "front": 17,
+      "depth": 40,
+      "bottom": 11,
+      "top": 28,
+      "seat": "#1E4D3B"
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#3A3D40"
+    }
+   },
+   {
+    "angle_from": 37,
+    "angle_to": 53,
+    "note": "centre field: the black slope of the batter's eye that the apple rises from",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 58,
+      "bottom": 8.5,
+      "top": 13,
+      "empty": "#0c0e0f"
+     }
+    ],
+    "back": {
+     "height": 13,
+     "color": "#0c0e0f"
+    }
+   },
+   {
+    "angle_from": 53,
+    "angle_to": 72,
+    "note": "right-centre: the terrace seats set back above the two bullpens, in front of the bridge",
+    "decks": [
+     {
+      "front": 36,
+      "depth": 26,
+      "bottom": 16,
+      "top": 28,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#3A3D40"
+    }
+   },
+   {
+    "angle_from": 72,
+    "angle_to": 90,
+    "note": "right field: lower seats with the club-level deck hung over them to the wall",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 40,
+      "bottom": 9,
+      "top": 25,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 0,
+      "depth": 46,
+      "bottom": 32,
+      "top": 52,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     },
+     {
+      "front": 40,
+      "depth": 50,
+      "bottom": 64,
+      "top": 94,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 98,
+     "color": "#3A3D40"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 150,
+    "note": "first-base line: three decks",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1E4D3B"
+     },
+     {
+      "front": 42,
+      "depth": 28,
+      "bottom": 42,
+      "top": 54.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 54,
+      "depth": 66,
+      "bottom": 66,
+      "top": 105.6,
+      "seat": "#1E4D3B",
+      "fascia": "#3A3D40",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 118,
+     "front": 110,
+     "depth": 16,
+     "color": "#4a4e54",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#4a2e26"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 58.5,
+    "material": "pad",
+    "color": "#002D72",
+    "top": "yellow",
+    "note": "blue padding",
+    "top_color": "#FF5910"
+   },
+   {
+    "angle_from": 58.5,
+    "angle_to": 71.5,
+    "material": "chainlink",
+    "color": "#002D72",
+    "top": "yellow",
+    "note": "the bullpen fence with see-through sections",
+    "top_color": "#FF5910"
+   },
+   {
+    "angle_from": 71.5,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#002D72",
+    "top": "yellow",
+    "top_color": "#FF5910"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3a8a3a",
+    "#479a45"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 20,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#a8643e",
+   "track": {
+    "width_ft": 16,
+    "color": "#8f4f38"
+   },
+   "note": "Kentucky bluegrass (sourced); stripes, dirt and track colours are estimates."
+  },
+  "lights": [],
+  "eye": null,
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "eye-wall",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 64,
+    "z": 0,
+    "w": 132,
+    "d": 6,
+    "h": 34,
+    "color": "#0c0e0f",
+    "note": "the black batter's eye behind the apple"
+   },
+   {
+    "id": "bench-roof-a",
+    "shape": "box",
+    "angle": 61.5,
+    "beyond": 24,
+    "z": 10,
+    "w": 52,
+    "d": 14,
+    "h": 1,
+    "color": "#23272b",
+    "pitch_deg": 6,
+    "note": "the roof over a bullpen's bench (not a pen piece: the landing treats it as a roof)"
+   },
+   {
+    "id": "bench-roof-b",
+    "shape": "box",
+    "angle": 68,
+    "beyond": 24,
+    "z": 10,
+    "w": 52,
+    "d": 14,
+    "h": 1,
+    "color": "#23272b",
+    "pitch_deg": 6
+   },
+   {
+    "id": "pen-divider",
+    "shape": "box",
+    "angle": 65,
+    "beyond": 18,
+    "z": 0,
+    "w": 1.2,
+    "d": 30,
+    "h": 8,
+    "color": "#002D72",
+    "note": "the fence between the two bullpens"
+   },
+   {
+    "id": "rotunda",
+    "shape": "cylinder",
+    "angle": 225,
+    "distance": 285,
+    "z": 0,
+    "w": 150,
+    "d": 150,
+    "h": 78,
+    "color": "#8C4A3A",
+    "note": "the brick entry rotunda outside behind the plate"
+   },
+   {
+    "id": "rotunda-cap",
+    "shape": "cylinder",
+    "angle": 225,
+    "distance": 285,
+    "z": 78,
+    "w": 156,
+    "d": 156,
+    "h": 4,
+    "color": "#d8d2c4"
+   },
+   {
+    "id": "brick-front",
+    "shape": "box",
+    "angle": 225,
+    "distance": 222,
+    "z": 0,
+    "w": 320,
+    "d": 30,
+    "h": 70,
+    "color": "#8C4A3A",
+    "finish": "brick",
+    "note": "the brick front either side of the rotunda"
+   },
+   {
+    "id": "apple-housing",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 24,
+    "z": 0,
+    "w": 36,
+    "d": 36,
+    "h": 15,
+    "color": "#141618",
+    "note": "the apple's square black housing in the batter's eye (the apple landmark's round hat inside it)"
+   },
+   {
+    "id": "shea-bridge-deck",
+    "shape": "box",
+    "angle": 69.234,
+    "distance": 451.58,
+    "turn_deg": -19.93,
+    "z": 24.5,
+    "w": 111.27,
+    "d": 16,
+    "h": 3,
+    "color": "#2c3036",
+    "note": "the Shea Bridge's deck, the walk between the centre-field and right-field concourses"
+   },
+   {
+    "id": "shea-bridge-pier-a",
+    "shape": "box",
+    "angle": 63.0,
+    "distance": 473.0,
+    "turn_deg": -26.16,
+    "z": 0.0,
+    "w": 8,
+    "d": 18,
+    "h": 24.5,
+    "color": "#3a3d40"
+   },
+   {
+    "id": "shea-bridge-pier-b",
+    "shape": "box",
+    "angle": 76.0,
+    "distance": 436.0,
+    "turn_deg": -13.16,
+    "z": 0.0,
+    "w": 8,
+    "d": 18,
+    "h": 24.5,
+    "color": "#3a3d40"
+   },
+   {
+    "id": "shea-bridge-arch-near-0",
+    "shape": "box",
+    "angle": 63.376,
+    "distance": 463.72,
+    "turn_deg": -25.78,
+    "z": 29.87,
+    "w": 17.5,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 36.07,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-1",
+    "shape": "box",
+    "angle": 64.915,
+    "distance": 457.94,
+    "turn_deg": -24.24,
+    "z": 39.07,
+    "w": 16.65,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 31.7,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-2",
+    "shape": "box",
+    "angle": 66.492,
+    "distance": 452.5,
+    "turn_deg": -22.67,
+    "z": 46.1,
+    "w": 15.38,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 22.42,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-3",
+    "shape": "box",
+    "angle": 68.106,
+    "distance": 447.42,
+    "turn_deg": -21.05,
+    "z": 49.91,
+    "w": 14.4,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 8.24,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-4",
+    "shape": "box",
+    "angle": 69.757,
+    "distance": 442.69,
+    "turn_deg": -19.4,
+    "z": 49.91,
+    "w": 14.4,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -8.24,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-5",
+    "shape": "box",
+    "angle": 71.441,
+    "distance": 438.34,
+    "turn_deg": -17.72,
+    "z": 46.1,
+    "w": 15.38,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -22.42,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-6",
+    "shape": "box",
+    "angle": 73.157,
+    "distance": 434.38,
+    "turn_deg": -16.0,
+    "z": 39.07,
+    "w": 16.65,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -31.7,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-near-7",
+    "shape": "box",
+    "angle": 74.904,
+    "distance": 430.82,
+    "turn_deg": -14.26,
+    "z": 29.87,
+    "w": 17.5,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -36.07,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-1",
+    "shape": "box",
+    "angle": 64.141,
+    "distance": 460.79,
+    "turn_deg": -25.02,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 9.95,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-2",
+    "shape": "box",
+    "angle": 65.699,
+    "distance": 455.18,
+    "turn_deg": -23.46,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 18.38,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-3",
+    "shape": "box",
+    "angle": 67.295,
+    "distance": 449.91,
+    "turn_deg": -21.86,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 24.02,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-4",
+    "shape": "box",
+    "angle": 68.927,
+    "distance": 445.01,
+    "turn_deg": -20.23,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 26.0,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-5",
+    "shape": "box",
+    "angle": 70.594,
+    "distance": 440.47,
+    "turn_deg": -18.57,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 24.02,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-6",
+    "shape": "box",
+    "angle": 72.295,
+    "distance": 436.31,
+    "turn_deg": -16.86,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 18.38,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-near-7",
+    "shape": "box",
+    "angle": 74.027,
+    "distance": 432.55,
+    "turn_deg": -15.13,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 9.95,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-0",
+    "shape": "box",
+    "angle": 64.109,
+    "distance": 476.36,
+    "turn_deg": -25.05,
+    "z": 29.87,
+    "w": 17.5,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 36.07,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-1",
+    "shape": "box",
+    "angle": 65.615,
+    "distance": 470.74,
+    "turn_deg": -23.54,
+    "z": 39.07,
+    "w": 16.65,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 31.7,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-2",
+    "shape": "box",
+    "angle": 67.156,
+    "distance": 465.45,
+    "turn_deg": -22.0,
+    "z": 46.1,
+    "w": 15.38,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 22.42,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-3",
+    "shape": "box",
+    "angle": 68.732,
+    "distance": 460.51,
+    "turn_deg": -20.43,
+    "z": 49.91,
+    "w": 14.4,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": 8.24,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-4",
+    "shape": "box",
+    "angle": 70.341,
+    "distance": 455.92,
+    "turn_deg": -18.82,
+    "z": 49.91,
+    "w": 14.4,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -8.24,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-5",
+    "shape": "box",
+    "angle": 71.981,
+    "distance": 451.7,
+    "turn_deg": -17.18,
+    "z": 46.1,
+    "w": 15.38,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -22.42,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-6",
+    "shape": "box",
+    "angle": 73.651,
+    "distance": 447.86,
+    "turn_deg": -15.51,
+    "z": 39.07,
+    "w": 16.65,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -31.7,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-arch-far-7",
+    "shape": "box",
+    "angle": 75.348,
+    "distance": 444.4,
+    "turn_deg": -13.81,
+    "z": 29.87,
+    "w": 17.5,
+    "d": 1.8,
+    "h": 2.2,
+    "roll_deg": -36.07,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-1",
+    "shape": "box",
+    "angle": 64.857,
+    "distance": 473.51,
+    "turn_deg": -24.3,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 9.95,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-2",
+    "shape": "box",
+    "angle": 66.381,
+    "distance": 468.05,
+    "turn_deg": -22.78,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 18.38,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-3",
+    "shape": "box",
+    "angle": 67.94,
+    "distance": 462.94,
+    "turn_deg": -21.22,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 24.02,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-4",
+    "shape": "box",
+    "angle": 69.533,
+    "distance": 458.17,
+    "turn_deg": -19.63,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 26.0,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-5",
+    "shape": "box",
+    "angle": 71.157,
+    "distance": 453.76,
+    "turn_deg": -18.0,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 24.02,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-6",
+    "shape": "box",
+    "angle": 72.812,
+    "distance": 449.73,
+    "turn_deg": -16.35,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 18.38,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-hanger-far-7",
+    "shape": "box",
+    "angle": 74.496,
+    "distance": 446.08,
+    "turn_deg": -14.66,
+    "z": 26.0,
+    "w": 1.0,
+    "d": 1.0,
+    "h": 9.95,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-brace-2",
+    "shape": "box",
+    "angle": 66.045,
+    "distance": 461.61,
+    "turn_deg": 66.89,
+    "z": 43.38,
+    "w": 15,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-brace-4",
+    "shape": "box",
+    "angle": 69.234,
+    "distance": 451.58,
+    "turn_deg": 70.07,
+    "z": 51.0,
+    "w": 15,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#33373c"
+   },
+   {
+    "id": "shea-bridge-brace-6",
+    "shape": "box",
+    "angle": 72.558,
+    "distance": 443.02,
+    "turn_deg": 73.4,
+    "z": 43.38,
+    "w": 15,
+    "d": 1.0,
+    "h": 1.0,
+    "color": "#33373c",
+    "note": "lateral braces between the two arch ribs"
+   },
+   {
+    "id": "rotunda-arch-0",
+    "shape": "face",
+    "angle": 213.482,
+    "distance": 329.64,
+    "turn_deg": 48.48,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c",
+    "note": "the rotunda's tall arched windows (seven, round the outer face) and the doorways under them; the real ones number more"
+   },
+   {
+    "id": "rotunda-arch-top-0",
+    "shape": "face",
+    "angle": 213.482,
+    "distance": 329.64,
+    "turn_deg": 48.48,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-0",
+    "shape": "face",
+    "angle": 213.482,
+    "distance": 329.64,
+    "turn_deg": 48.48,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-0",
+    "shape": "face",
+    "angle": 213.482,
+    "distance": 329.64,
+    "turn_deg": 48.48,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-1",
+    "shape": "face",
+    "angle": 216.899,
+    "distance": 346.68,
+    "turn_deg": 31.9,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-1",
+    "shape": "face",
+    "angle": 216.899,
+    "distance": 346.68,
+    "turn_deg": 31.9,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-1",
+    "shape": "face",
+    "angle": 216.899,
+    "distance": 346.68,
+    "turn_deg": 31.9,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-1",
+    "shape": "face",
+    "angle": 216.899,
+    "distance": 346.68,
+    "turn_deg": 31.9,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-2",
+    "shape": "face",
+    "angle": 220.829,
+    "distance": 357.36,
+    "turn_deg": 15.83,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-2",
+    "shape": "face",
+    "angle": 220.829,
+    "distance": 357.36,
+    "turn_deg": 15.83,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-2",
+    "shape": "face",
+    "angle": 220.829,
+    "distance": 357.36,
+    "turn_deg": 15.83,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-2",
+    "shape": "face",
+    "angle": 220.829,
+    "distance": 357.36,
+    "turn_deg": 15.83,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-3",
+    "shape": "face",
+    "angle": 225.0,
+    "distance": 361.0,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-3",
+    "shape": "face",
+    "angle": 225.0,
+    "distance": 361.0,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-3",
+    "shape": "face",
+    "angle": 225.0,
+    "distance": 361.0,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-3",
+    "shape": "face",
+    "angle": 225.0,
+    "distance": 361.0,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-4",
+    "shape": "face",
+    "angle": -130.829,
+    "distance": 357.36,
+    "turn_deg": -15.83,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-4",
+    "shape": "face",
+    "angle": -130.829,
+    "distance": 357.36,
+    "turn_deg": -15.83,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-4",
+    "shape": "face",
+    "angle": -130.829,
+    "distance": 357.36,
+    "turn_deg": -15.83,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-4",
+    "shape": "face",
+    "angle": -130.829,
+    "distance": 357.36,
+    "turn_deg": -15.83,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-5",
+    "shape": "face",
+    "angle": -126.899,
+    "distance": 346.68,
+    "turn_deg": -31.9,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-5",
+    "shape": "face",
+    "angle": -126.899,
+    "distance": 346.68,
+    "turn_deg": -31.9,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-5",
+    "shape": "face",
+    "angle": -126.899,
+    "distance": 346.68,
+    "turn_deg": -31.9,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-5",
+    "shape": "face",
+    "angle": -126.899,
+    "distance": 346.68,
+    "turn_deg": -31.9,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "rotunda-arch-6",
+    "shape": "face",
+    "angle": -123.482,
+    "distance": 329.64,
+    "turn_deg": -48.48,
+    "z": 24.0,
+    "w": 18,
+    "d": 0.1,
+    "h": 34,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-top-6",
+    "shape": "face",
+    "angle": -123.482,
+    "distance": 329.64,
+    "turn_deg": -48.48,
+    "z": 58.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-arch-crown-6",
+    "shape": "face",
+    "angle": -123.482,
+    "distance": 329.64,
+    "turn_deg": -48.48,
+    "z": 62.0,
+    "w": 7,
+    "d": 0.1,
+    "h": 2,
+    "color": "#25303c"
+   },
+   {
+    "id": "rotunda-door-6",
+    "shape": "face",
+    "angle": -123.482,
+    "distance": 329.64,
+    "turn_deg": -48.48,
+    "z": 2.0,
+    "w": 13,
+    "d": 0.1,
+    "h": 15,
+    "color": "#1d242c"
+   },
+   {
+    "id": "brick-front-arches",
+    "shape": "face",
+    "angle": 225,
+    "distance": 237.2,
+    "z": 24,
+    "w": 14,
+    "d": 0.1,
+    "h": 32,
+    "color": "#25303c",
+    "count": 10,
+    "step": 30,
+    "note": "the arched windows along the brick front (the middle ones are inside the rotunda)"
+   },
+   {
+    "id": "brick-front-arch-tops",
+    "shape": "face",
+    "angle": 225,
+    "distance": 237.2,
+    "z": 56,
+    "w": 9,
+    "d": 0.1,
+    "h": 4,
+    "color": "#25303c",
+    "count": 10,
+    "step": 30
+   },
+   {
+    "id": "roof-frame-3b-leg-0",
+    "shape": "box",
+    "angle": -71.5,
+    "distance": 174.7,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid",
+    "note": "its steel legs (a lattice drawn as a panelled post)"
+   },
+   {
+    "id": "roof-frame-3b-leg-1",
+    "shape": "box",
+    "angle": -61.667,
+    "distance": 177.83,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "roof-frame-3b-leg-2",
+    "shape": "box",
+    "angle": -51.833,
+    "distance": 183.22,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "roof-frame-3b-leg-3",
+    "shape": "box",
+    "angle": -42.0,
+    "distance": 191.9,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "roof-frame-1b-leg-0",
+    "shape": "box",
+    "angle": 132.0,
+    "distance": 191.9,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid",
+    "note": "its steel legs (a lattice drawn as a panelled post)"
+   },
+   {
+    "id": "roof-frame-1b-leg-1",
+    "shape": "box",
+    "angle": 141.833,
+    "distance": 183.22,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "roof-frame-1b-leg-2",
+    "shape": "box",
+    "angle": 151.667,
+    "distance": 177.83,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "roof-frame-1b-leg-3",
+    "shape": "box",
+    "angle": 161.5,
+    "distance": 174.7,
+    "z": 118.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 45.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "lf-tower-leg-0",
+    "shape": "box",
+    "angle": 16.0,
+    "distance": 465.1,
+    "z": 95.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 54.0,
+    "color": "#2f3338",
+    "finish": "grid",
+    "note": "its steel legs (a lattice drawn as a panelled post)"
+   },
+   {
+    "id": "lf-tower-leg-1",
+    "shape": "box",
+    "angle": 27.4,
+    "distance": 474.6,
+    "z": 95.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 54.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   },
+   {
+    "id": "rf-tower-leg-0",
+    "shape": "box",
+    "angle": 65.7,
+    "distance": 508.15,
+    "z": 30.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 113.0,
+    "color": "#2f3338",
+    "finish": "grid",
+    "note": "its steel legs (a lattice drawn as a panelled post)"
+   },
+   {
+    "id": "rf-tower-leg-1",
+    "shape": "box",
+    "angle": 74.7,
+    "distance": 501.59,
+    "z": 30.0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 113.0,
+    "color": "#2f3338",
+    "finish": "grid"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "apple",
+     "title": "The apple, the black batter's eye and the big board",
+     "x": 0,
+     "y": 330,
+     "z": 40,
+     "yaw": 0,
+     "pitch": 0.02,
+     "distance": 300
+    },
+    {
+     "id": "bridge",
+     "title": "The bridge above the bullpens in right-centre",
+     "x": 117.7,
+     "y": 362.2,
+     "z": 18,
+     "yaw": -0.32,
+     "pitch": 0.12,
+     "distance": 230
+    },
+    {
+     "id": "porch",
+     "title": "The deck hung over right field",
+     "x": 212.1,
+     "y": 261.9,
+     "z": 25,
+     "yaw": -0.95,
+     "pitch": 0.1,
+     "distance": 230
+    },
+    {
+     "id": "leftfield",
+     "title": "The three decks past the left-field pole",
+     "x": -183.1,
+     "y": 304.8,
+     "z": 30,
+     "yaw": 0.6,
+     "pitch": 0.1,
+     "distance": 280
+    },
+    {
+     "id": "grandstand",
+     "title": "The decks behind the plate",
+     "x": 0,
+     "y": -10,
+     "z": 50,
+     "yaw": 3.14159,
+     "pitch": 0.12,
+     "distance": 440
+    },
+    {
+     "id": "board",
+     "title": "The 2023 board (182 x 95 ft) with its letters, the line score on it",
+     "x": 41.0,
+     "y": 468.2,
+     "z": 100,
+     "yaw": -0.087,
+     "pitch": 0.04,
+     "distance": 330
+    },
+    {
+     "id": "lftower",
+     "title": "The left-field light tower, its billboards and the long LED board",
+     "x": -183.9,
+     "y": 427.1,
+     "z": 135,
+     "yaw": 0.41,
+     "pitch": 0.03,
+     "distance": 300
+    },
+    {
+     "id": "rftower",
+     "title": "The right-field light tower: billboards, the second board, the lamps",
+     "x": 215.0,
+     "y": 456.9,
+     "z": 120,
+     "yaw": -0.44,
+     "pitch": 0.03,
+     "distance": 330
+    },
+    {
+     "id": "frames",
+     "title": "The light frame on the third-base roof and the canopy's lights",
+     "x": -179.0,
+     "y": -38.0,
+     "z": 150,
+     "yaw": 2.64,
+     "pitch": 0.12,
+     "distance": 380
+    },
+    {
+     "id": "rotunda",
+     "title": "The rotunda's arches and the brick front, from the plaza",
+     "x": 0.0,
+     "y": -362.0,
+     "z": 40,
+     "yaw": 0.0,
+     "pitch": 0.12,
+     "distance": 300
+    }
+   ],
+   "checklist": {
+    "real": [
+     "History: the Mets' home from 2009 (Wikipedia), one name, Citi Field, all its life; five configurations: 2009, 2010-11, 2012-14, 2015-22, 2023 on (wiki-nym, clem-nym, statsapi-venue-3289, si-nym-2014, metsmerized-nym-2023)",
+     "Posted markers since 2015: 335 / 358 / 370 / 408 / 380 / 370 / 330 (MLB Stats API), deep left-centre 385 and deep right-centre 398 (Wikipedia); 2012-14 right-centre 390 and right 375; 2009 right-centre 415",
+     "The 2023 move: the right-field fence about 8 ft in under the porch's front, the nook and the overhang gone (Wikipedia, Metsmerized, Clem); the 2015 move: 3 to 11 ft in front of the pens (SI/AP)",
+     "Walls 8 ft all round since 2012 (Clem, Wikipedia, Fox); Mets blue padding with the orange line along the top; orange foul poles, the only ones in the majors (Wikipedia)",
+     "Backstop about 46 ft (Clem); foul ground 20,700 sq ft (Clem); home dugout on the first-base side (Clem's diagram, RateYourSeats)",
+     "Both bullpens behind the right-centre fence between the 380 and 370 markers, turned to face the field in 2010 (Clem's diagrams, Wikipedia)",
+     "The centre-field board since 2023: 17,400 sq ft, the largest in the majors (Samsung, SVG); 2015-22 board 105 x 54 ft (MLB.com, SVG)",
+     "The Home Run Apple in the centre-field batter's eye, rising on a Mets home run (Wikipedia)",
+     "The Shea Bridge in right-centre, an arched steel truss modelled on the Hell Gate Bridge (Wikipedia), behind the pens (Clem's diagram)",
+     "The light structures: two outfield towers (left field, right field) and two arched frames on the grandstand roof (Clem's diagram, photos); LED fixtures along the canopy's front (2024 photos)",
+     "The left-field LED board, 234 ft long (2015, SVG); the strikeout board, 49 ft (2015, MLB.com); the soda sign on the right-field porch's roof (since 2009, LED 2025: Samsung)",
+     "Most seats green (Wikipedia); the Jackie Robinson Rotunda behind the plate, 160 ft across, on Ebbets Field's arched front (Wikipedia)",
+     "Air: the Mets' home games 2021-26 (box scores, LGA), Savant's HR index 101.8 (2023-26) and 99.8 (2015-22, read 2026-10-28)"
+    ],
+    "estimated": [
+     "Every angle of the wall: traced off Clem's 2015 and 2023 diagrams at 1.7 ft a pixel (the markers set where his labels stand); the 2015-22 nook drawn as the 2023 wall plus the published 8 ft",
+     "Orientation NNE (22.5), Clem's compass point; foul poles 40 ft (none published)",
+     "The main board's shape: 182 ft wide off Clem's 2023 diagram, so 95 ft tall from its area; 52 to 147 ft up; the letters on top",
+     "The towers' and frames' places from Clem's diagram, their heights (frames 186 ft, the left tower 174, the right 168) and the billboards' sizes on them from photos",
+     "The roof frames stand on the drawn roof's back edge, about 60 ft nearer the plate than Clem draws them (the look's decks are shallower than the real ones)",
+     "The Shea Bridge's ends off Clem's diagram (63 to 76 deg), its deck 26 ft up and its arch 26 ft over that, the colour dark steel from photos (the audit's 'red' is the Hell Gate's)",
+     "The ribbons' tiers (the club level's and the upper deck's fascias) and lengths; every billboard, wall pad and the backstop sign's size",
+     "Deck depths, rakes and heights; the canopy's height (about 118 to 124 ft); the rotunda's windows (seven drawn round its face)",
+     "The air's carry, fitted (parkair fit): sim HR 103.2 against 100.7 for 2023 on, 96.6 against 99.1 for 2015-22"
+    ],
+    "missing": [
+     "The 2015-22 board (105 x 54 in its frame with the side boards) and the 2009-14 one: a look carries no shapes by season, so every season shows the 2023 board",
+     "The porch's 8 ft overhang over the 2015-22 nook: the look's stands carry no seasons; the deck is drawn to the 2023 fence line in every season",
+     "The apple's real size (about 18 x 16 ft; the landmark's apple is 24 ft round): the apple landmark has no size option (shared LandmarkBuilder / props, for the setup chat, D79); its square housing is drawn as a box round the landmark's hat",
+     "The towers' and frames' lattice (drawn as solid arches and panelled legs) and the flags along the canopy: no lattice or flag-row shape (for the setup chat)",
+     "The light show (the LED rails, the ribbons in blue and orange late in games, 2024) and the apple's sound: the cue hook has no light show",
+     "The Shea skyline over the centre-field food stand, the retired numbers on the upper deck, the Mets Hall of Fame banners: no wording (D80); small",
+     "Flushing Bay, Willets Point and the 7 train beyond: behind the stands and the board, not seen from the game's cameras",
+     "The board's back face (6,900 sq ft) and the marquee on the expressway: outside, not seen",
+     "The billboards' art: blank until Billy picks a style for real signage (CLAUDE.md rule 6)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The Home Run Apple (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Home_Run_Apple,_May_25,_2024_(1).jpg"
+    },
+    {
+     "what": "The blue wall, the orange line and poles, the markers 358 / 370 / 408 / 380 / 370 (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_Night_Game.jpg"
+    },
+    {
+     "what": "The 2023 board with its letters, and the right-field tower (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:2024_NLDS_final_game_(Game_4)_-_New_York_Mets_vs._Philadelphia_Phillies,_2024-10-09,_Citi_Field,_Queens,_New_York_City_03.jpg"
+    },
+    {
+     "what": "The 2015-22 board in its frame, from the booth's side",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_Night_Game.jpg"
+    },
+    {
+     "what": "The Shea Bridge's arches under the right-field tower (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_New_York_Mets_08.jpg"
+    },
+    {
+     "what": "The right-field porch and its roof sign (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Mets_2014.jpg"
+    },
+    {
+     "what": "The rotunda's arches and the brick front (nice; Billy's signature)",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_baseball_stadium_-_July_2024.jpg"
+    },
+    {
+     "what": "Lights: the arched frame on the first-base roof, from outside",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_2026.jpg"
+    },
+    {
+     "what": "Lights: both roof frames and both towers, from the south and across the bay",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_from_the_south_2025.jpg"
+    },
+    {
+     "what": "Lights: the fixtures along the canopy's front and the third-base frame",
+     "url": "https://commons.wikimedia.org/wiki/File:2024_NLDS_final_game_(Game_4)_-_New_York_Mets_vs._Philadelphia_Phillies,_2024-10-09,_Citi_Field,_Queens,_New_York_02.jpg"
+    },
+    {
+     "what": "Lights: the two outfield towers lit, from behind the plate",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_Night_Game.jpg"
+    },
+    {
+     "what": "Billboards: the right-field tower's two rows and the second board",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_New_York_Mets_08.jpg"
+    },
+    {
+     "what": "Billboards: the left-field tower's two and the long LED board under it",
+     "url": "https://commons.wikimedia.org/wiki/File:Citi_Field_Night_Game.jpg"
+    },
+    {
+     "what": "Billboards: the wall's pads",
+     "url": "https://commons.wikimedia.org/wiki/File:Travis_Jankowski_in_the_field,_June_26,_2025_(1).jpg"
+    },
+    {
+     "what": "Billboards: the ribbons on the club level's and the upper deck's fascias",
+     "url": "https://commons.wikimedia.org/wiki/File:2024_NLDS_final_game_(Game_4)_-_New_York_Mets_vs._Philadelphia_Phillies,_2024-10-09,_Citi_Field,_Queens,_New_York_01.jpg"
+    },
+    {
+     "what": "The fences by season: Clem's 2015 and 2023 diagrams",
+     "url": "http://www.andrewclem.com/Baseball/CitiField.html#diag"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons NYM 2009 on; names_by_year (Citi Field, the only name); five configurations with their real years (2009, 2010-11, 2012-14 posted; 2015-22 and 2023 on researched), nothing clipped to 2015 (years_active was 2015, now 2009); Quick Play 2016 and 2024 and a 2016 Franchise game play Citi Field in the season's fences (parkseason.spec)"
+    },
+    "B": {
+     "state": "done",
+     "why": "markers from the MLB Stats API and Wikipedia, two sources each, conflicts in alt (right-centre 375 for 2023, 398 for 2012); every angle traced off Clem's 2015 and 2023 diagrams (estimated); 8 ft all round, sourced, every configuration (all=True); poles 40 ft flagged; foul ground 20,700 and backstop 46 (Clem); pens between the 380 and 370 markers, assignment unknown; elevation 10 ft (Savant); orientation NNE flagged; air refitted (carry 0.9938); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "musts drawn: the apple (rising, now in a square housing behind the 408), the blue 8 ft wall with the orange line and orange poles, the 2023 board 182 x 95 with the shared layout; the Shea Bridge as an arched truss; the porch, green seats, the rotunda's arches and the brick front; lights as the real ones: two arched frames on the roof, two outfield towers, the canopy's LED row, lit by night, no sample banks; blank billboard slots where the real ones are (the D214 finish); dark navy backstop; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in 2026 and in 2019 (the 2015-22 fences): 91 wall rows, 1,732 and 1,713 sweep balls, no miss; booth dots 1,568, 0 misses; HR index 103.2 against 100.7 (2023 on) and 96.6 against 99.1 (2015-22), band 8; runs 101.4 against 96.8 and 99.6 against 91.7 (Savant, regressed as the HR target)"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the look's views (apple, bridge, porch, left field, grandstand, board, both towers, the roof frame, the rotunda); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, hr-audit (both configurations), hr-landing-only, runner-moves-only and throws-only (only Citi's game moved, re-pinned); the park specs and the season test; then the gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 207 calls, 16,613 triangles from the booth (budget 240 / 18,000; before 209 / 15,110); Yankee Stadium 203 on the same run, so 2 % over it"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, DECISIONS, STATE, LOG, plan/V11_BUILD_LOG_P13.md; Billy looks at the sheet after the merge"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Citi_Field",
+   "https://en.wikipedia.org/wiki/Home_Run_Apple",
+   "http://www.andrewclem.com/Baseball/CitiField.html",
+   "https://www.ballparksofbaseball.com/ballparks/citi-field/",
+   "https://thisgreatgame.com/ballparks-citi-field/",
+   "https://baseballparks.com/indepth/nycitifield/",
+   "https://www.baseball-reference.com/bullpen/Citi_Field",
+   "https://ballparkratings.com/ballparks/citi-field/",
+   "https://www.sportsvideo.org/2023/05/17/citi-field-gets-largest-videoboard-in-major-league-baseball-full-ip-powered-control-room/",
+   "http://scoopyballpark.blogspot.com/2016/02/park-orientation-and-other-physical.html"
+  ],
+  "pole_color": "#FF5910",
+  "backstop": {
+   "padding": "#16203a",
+   "height": 6
+  },
+  "shapes": [
+   {
+    "id": "roof-frame-3b",
+    "kind": "frieze",
+    "angle_from": -71.5,
+    "angle_to": -42.0,
+    "back": 124,
+    "height": 186,
+    "drop": 24,
+    "bay_ft": 47,
+    "color": "#2f3338",
+    "fill": true,
+    "step_deg": 9.8338,
+    "arch_pieces": 6,
+    "member_ft": 4.0,
+    "note": "the third-base light frame on the back of the grandstand roof: three arched steel bays, the lamps along its top (Clem's diagram, photos)"
+   },
+   {
+    "id": "roof-frame-3b-lamps-0",
+    "kind": "rim_lights",
+    "angle_from": -71.5,
+    "angle_to": -42.0,
+    "back": 124,
+    "height": 189.0,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the frame's lamps"
+   },
+   {
+    "id": "roof-frame-3b-lamps-1",
+    "kind": "rim_lights",
+    "angle_from": -71.5,
+    "angle_to": -42.0,
+    "back": 124,
+    "height": 192.2,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.0
+   },
+   {
+    "id": "roof-frame-1b",
+    "kind": "frieze",
+    "angle_from": 132.0,
+    "angle_to": 161.5,
+    "back": 124,
+    "height": 186,
+    "drop": 24,
+    "bay_ft": 47,
+    "color": "#2f3338",
+    "fill": true,
+    "step_deg": 9.8338,
+    "arch_pieces": 6,
+    "member_ft": 4.0,
+    "note": "the first-base light frame, the same"
+   },
+   {
+    "id": "roof-frame-1b-lamps-0",
+    "kind": "rim_lights",
+    "angle_from": 132.0,
+    "angle_to": 161.5,
+    "back": 124,
+    "height": 189.0,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the frame's lamps"
+   },
+   {
+    "id": "roof-frame-1b-lamps-1",
+    "kind": "rim_lights",
+    "angle_from": 132.0,
+    "angle_to": 161.5,
+    "back": 124,
+    "height": 192.2,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.0
+   },
+   {
+    "id": "lf-tower",
+    "kind": "frieze",
+    "angle_from": 16.0,
+    "angle_to": 27.4,
+    "back": 104,
+    "height": 174,
+    "drop": 26,
+    "bay_ft": 95,
+    "color": "#2f3338",
+    "fill": true,
+    "step_deg": 11.4005,
+    "arch_pieces": 6,
+    "member_ft": 4.0,
+    "note": "the left-field light tower over the back of the upper deck: two steel legs and an arch, the billboards hung on it"
+   },
+   {
+    "id": "lf-tower-lamps-0",
+    "kind": "rim_lights",
+    "angle_from": 16.0,
+    "angle_to": 27.4,
+    "back": 104,
+    "height": 177.0,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.7,
+    "note": "its lamps"
+   },
+   {
+    "id": "lf-tower-lamps-1",
+    "kind": "rim_lights",
+    "angle_from": 16.0,
+    "angle_to": 27.4,
+    "back": 104,
+    "height": 180.2,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 5.7
+   },
+   {
+    "id": "rf-tower",
+    "kind": "frieze",
+    "angle_from": 65.7,
+    "angle_to": 74.7,
+    "back": 138,
+    "height": 168,
+    "drop": 26,
+    "bay_ft": 95,
+    "color": "#2f3338",
+    "fill": true,
+    "step_deg": 9.0005,
+    "arch_pieces": 6,
+    "member_ft": 4.0,
+    "note": "the right-field light tower behind the bridge, the billboards and the second video board hung on it"
+   },
+   {
+    "id": "rf-tower-lamps-0",
+    "kind": "rim_lights",
+    "angle_from": 65.7,
+    "angle_to": 74.7,
+    "back": 138,
+    "height": 171.0,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 4.5,
+    "note": "its lamps"
+   },
+   {
+    "id": "rf-tower-lamps-1",
+    "kind": "rim_lights",
+    "angle_from": 65.7,
+    "angle_to": 74.7,
+    "back": 138,
+    "height": 174.2,
+    "color": "#8c9099",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 4.5
+   },
+   {
+    "id": "canopy-lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -1,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 10.0,
+    "note": "the round LED fixtures along the canopy's front edge, from behind the plate to the left-field pole (seen in 2024 photos)"
+   },
+   {
+    "id": "canopy-lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 91,
+    "angle_to": 225,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 10.0,
+    "note": "the same, first-base side"
+   }
+  ]
+ },
+ "sources": [
+  "wiki-nym",
+  "clem-nym",
+  "statsapi-venue-3289",
+  "steveo-nym",
+  "si-nym-2014"
+ ],
+ "number_sources": [
+  {
+   "key": "clem-nym",
+   "url": "http://www.andrewclem.com/Baseball/CitiField.html"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "Posted markers from the MLB Stats API (335/358/370/408/380/370/330 since 2015) and Wikipedia's deep corners; every angle and the curve between the markers traced off Clem's 2015 and 2023 diagrams.",
+ "home_seasons": [
+  {
+   "club": "NYM",
+   "name": "New York Mets",
+   "from": 2009,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Citi Field",
+   "from": 2009,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Citi_Field"
+  }
+ ]
+}

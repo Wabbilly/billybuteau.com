@@ -1,0 +1,3408 @@
+{
+ "schema_version": 1,
+ "id": "camden_yards",
+ "name": "Oriole Park at Camden Yards",
+ "generic_name": "Baltimore 1992-",
+ "team": "BAL",
+ "city": "Baltimore, MD",
+ "opened": 1992,
+ "years_active": [
+  1992,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Kentucky bluegrass).",
+ "altitude_ft": 33,
+ "orientation": {
+  "bearing_deg": 22.5,
+  "estimated": true,
+  "note": "Clem's stadium table gives home to centre as NNE; 22.5 is that compass point, not a measured bearing. Downtown and the Hilton stand beyond left and centre, the warehouse along right field."
+ },
+ "backstop_ft": 54,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 54 from 2002, 50 in 2001 and 58 from 1992 to 2000; two rows of seats added between the dugouts in 2004 (Clem)"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23600,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 54,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 54,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 47.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 43.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 35.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 24.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 333.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 54,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 47.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 43.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 35.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 24.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 318.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.672,
+   "area_check_sqft": 23600
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Seamheads 23.6 thousand sq ft too"
+ },
+ "bullpens": {
+  "location": "home: behind the left-centre wall, the Orioles' pen at field level in front; visitors: behind and above it, the visitors' pen raised at the back",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 26.5,
+   "angle_to_deg": 35,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre wall, the Orioles' pen at field level in front"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 26.5,
+   "angle_to_deg": 35,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "behind and above it, the visitors' pen raised at the back"
+  },
+  "spans": [
+   [
+    26.5,
+    35
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "abc7-doolittle",
+  "note": "the visitors' pen sits above the Orioles' pen, farthest from the field (Doolittle, ABC7); both beside section 86 (From This Seat); the span is the wall in front of the pens, 376 to the 410 corner"
+ },
+ "air": {
+  "temp_f": 77.0,
+  "humidity_pct": 55.6,
+  "roof_closed_share": 0.0,
+  "carry": 1.0028,
+  "carry_fit": {
+   "target_hr": 107.6,
+   "real_hr": 112.6,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 485,
+   "speed_mph": 6.4,
+   "out_mph": 1.87,
+   "out_share": 0.515,
+   "in_share": 0.256,
+   "most_common": "Out To LF"
+  },
+  "note": "Open air, hot and humid summers. Savant carry about average.",
+  "sources": [
+   "statsapi-weather",
+   "iem-BWI",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   62,
+   71,
+   80,
+   84,
+   82,
+   75
+  ],
+  "wind_mph": 7,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1992,
+    2000
+   ],
+   "status": "researched",
+   "note": "The original outfield of straight segments: 333 at the LF pole, the LCF 364 marker, the wall angling back past the bullpens (376) to the 410 corner in deep left-centre, 400 in centre, 373 in right-centre, then the 25 ft right-field scoreboard wall straight to the 318 pole. LF wall 7 ft 4 in (MLB.com), centre 7 (Clem, Seamheads).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 364,
+    "cf": 400,
+    "rcf": 373,
+    "rf_line": 318,
+    "other": [
+     {
+      "label": "bullpens",
+      "distance_ft": 376
+     },
+     {
+      "label": "LC deep",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 333.0,
+     "height_ft": 7.33,
+     "x_ft": -235.5,
+     "y_ft": 235.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.77,
+     "distance_ft": 334.8,
+     "height_ft": 7.33,
+     "x_ft": -216.2,
+     "y_ft": 255.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.46,
+     "distance_ft": 338.9,
+     "height_ft": 7.33,
+     "x_ft": -197.0,
+     "y_ft": 275.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.01,
+     "distance_ft": 345.2,
+     "height_ft": 7.33,
+     "x_ft": -177.8,
+     "y_ft": 296.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.37,
+     "distance_ft": 353.6,
+     "height_ft": 7.33,
+     "x_ft": -158.5,
+     "y_ft": 316.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 364.0,
+     "height_ft": 7.33,
+     "x_ft": -139.3,
+     "y_ft": 336.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 364"
+    },
+    {
+     "angle_deg": 26.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.33,
+     "x_ft": -119.3,
+     "y_ft": 356.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpens 376",
+     "note": "the wall in front of the bullpens; 376 per the club (2022)"
+    },
+    {
+     "angle_deg": 30.93,
+     "distance_ft": 391.9,
+     "height_ft": 7.33,
+     "x_ft": -95.3,
+     "y_ft": 380.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 403.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 410",
+     "note": "410 marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 38.27,
+     "distance_ft": 405.3,
+     "height_ft": 7.0,
+     "x_ft": -47.5,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.62,
+     "distance_ft": 402.0,
+     "height_ft": 7.0,
+     "x_ft": -23.7,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400"
+    },
+    {
+     "angle_deg": 49.2,
+     "distance_ft": 390.0,
+     "height_ft": 7.0,
+     "x_ft": 28.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 382.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 377.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.14,
+     "distance_ft": 376.6,
+     "height_ft": 7.0,
+     "x_ft": 85.6,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 373.6,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 142.7,
+     "y_ft": 344.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 373"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.0,
+     "height_ft": 25.0,
+     "x_ft": 165.7,
+     "y_ft": 325.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 76.02,
+     "distance_ft": 350.2,
+     "height_ft": 25.0,
+     "x_ft": 180.5,
+     "y_ft": 300.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.38,
+     "distance_ft": 337.3,
+     "height_ft": 25.0,
+     "x_ft": 195.3,
+     "y_ft": 275.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.05,
+     "distance_ft": 326.5,
+     "height_ft": 25.0,
+     "x_ft": 210.1,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 318.0,
+     "height_ft": 25.0,
+     "x_ft": 224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 333.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field wall with the out-of-town scoreboard, 25 ft (cut to 21 ft for 2012).",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1992,
+      2000
+     ],
+     "summary": "Original outfield of straight segments. Low LF wall, tall RF scoreboard wall in front of the warehouse.",
+     "file_match": "matches: the park file's 1992-2000 wall (V11 P11), the right-field wall 25 ft; Seamheads lists the same distances and a 58 ft backstop",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+      "http://www.andrewclem.com/Baseball/CamdenYards.html",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=BAL12&tab=dims"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2001,
+    2001
+   ],
+   "status": "researched",
+   "note": "One season with home plate moved about 7 ft back toward the backstop (and the diamond turned 2 degrees counter-clockwise, Clem); restored for 2002. No wall moved: this wall is the 1992 wall seen from the moved plate (the turn left out), which gives the deep corner 417 as Clem says and centre 407 as Seamheads lists; the lines are Seamheads' 340 and 325 (the model alone gives 338 and 322). Baseball-Reference says the fences were moved in instead.",
+   "posted": {
+    "lf_line": 340,
+    "lcf": 376,
+    "cf": 407,
+    "rcf": 393,
+    "rf_line": 325,
+    "other": [
+     {
+      "label": "LC deep",
+      "distance_ft": 417
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 340.0,
+     "height_ft": 7.33,
+     "x_ft": -240.4,
+     "y_ft": 240.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "Seamheads 340 (the 1992 wall seen from the plate 7 ft back gives 338)"
+    },
+    {
+     "angle_deg": 4.85,
+     "distance_ft": 341.5,
+     "height_ft": 7.33,
+     "x_ft": -220.2,
+     "y_ft": 261.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.62,
+     "distance_ft": 345.4,
+     "height_ft": 7.33,
+     "x_ft": -200.0,
+     "y_ft": 281.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.25,
+     "distance_ft": 351.6,
+     "height_ft": 7.33,
+     "x_ft": -179.8,
+     "y_ft": 302.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.69,
+     "distance_ft": 360.0,
+     "height_ft": 7.33,
+     "x_ft": -159.5,
+     "y_ft": 322.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.91,
+     "distance_ft": 370.5,
+     "height_ft": 7.33,
+     "x_ft": -139.3,
+     "y_ft": 343.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF"
+    },
+    {
+     "angle_deg": 26.83,
+     "distance_ft": 382.6,
+     "height_ft": 7.33,
+     "x_ft": -119.3,
+     "y_ft": 363.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpens"
+    },
+    {
+     "angle_deg": 31.18,
+     "distance_ft": 398.7,
+     "height_ft": 7.33,
+     "x_ft": -95.2,
+     "y_ft": 387.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.17,
+     "distance_ft": 416.9,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 410.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 417",
+     "note": "Clem: 417, the fourth-deepest corner in the majors that year"
+    },
+    {
+     "angle_deg": 40.03,
+     "distance_ft": 410.4,
+     "height_ft": 7.0,
+     "x_ft": -35.6,
+     "y_ft": 408.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 407.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF 407",
+     "note": "Seamheads 407"
+    },
+    {
+     "angle_deg": 49.13,
+     "distance_ft": 397.0,
+     "height_ft": 7.0,
+     "x_ft": 28.6,
+     "y_ft": 395.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.44,
+     "distance_ft": 389.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 384.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 57.91,
+     "distance_ft": 383.5,
+     "height_ft": 7.0,
+     "x_ft": 85.7,
+     "y_ft": 373.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.48,
+     "distance_ft": 380.3,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 362.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.1,
+     "distance_ft": 379.5,
+     "height_ft": 7.0,
+     "x_ft": 142.8,
+     "y_ft": 351.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF"
+    },
+    {
+     "angle_deg": 71.51,
+     "distance_ft": 371.3,
+     "height_ft": 25.0,
+     "x_ft": 165.7,
+     "y_ft": 332.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 74.8,
+     "distance_ft": 359.3,
+     "height_ft": 25.0,
+     "x_ft": 178.5,
+     "y_ft": 311.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.3,
+     "distance_ft": 348.5,
+     "height_ft": 25.0,
+     "x_ft": 191.4,
+     "y_ft": 291.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.02,
+     "distance_ft": 339.1,
+     "height_ft": 25.0,
+     "x_ft": 204.2,
+     "y_ft": 270.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.92,
+     "distance_ft": 331.3,
+     "height_ft": 25.0,
+     "x_ft": 217.0,
+     "y_ft": 250.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 325.0,
+     "height_ft": 25.0,
+     "x_ft": 229.8,
+     "y_ft": 229.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "Seamheads 325 (the model gives 322)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 340.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 325.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field scoreboard wall, 25 ft.",
+     "angle_from_deg": 71.5,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2001,
+      2001
+     ],
+     "summary": "One-year change. Clem: the diamond rotated 2 degrees counter-clockwise and home plate moved about 7 ft back (and slightly to the right), the deepest corner left of centre 417 ft; restored for 2002. Seamheads lists 340 / 376 / 407 / 393 / 325, walls 7 ft and 25 ft, a 50 ft backstop. Baseball-Reference instead says the fences were moved in.",
+     "file_match": "matches: the park file's 2001 wall is the 1992 wall seen from the plate 7 ft back (V11 P11; it gives Clem's 417 corner and Seamheads' 407 centre; the lines are Seamheads' 340 and 325), every point estimated",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/CamdenYards.html",
+      "https://www.baseball-reference.com/bullpen/Oriole_Park_at_Camden_Yards",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=BAL12&tab=dims"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2002,
+    2011
+   ],
+   "status": "researched",
+   "note": "Back to the 1992 field (Clem). 2004: two rows of seats between the dugouts cut the backstop to about 54 ft. The right-field wall still 25 ft.",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 364,
+    "cf": 400,
+    "rcf": 373,
+    "rf_line": 318,
+    "other": [
+     {
+      "label": "bullpens",
+      "distance_ft": 376
+     },
+     {
+      "label": "LC deep",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 333.0,
+     "height_ft": 7.33,
+     "x_ft": -235.5,
+     "y_ft": 235.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.77,
+     "distance_ft": 334.8,
+     "height_ft": 7.33,
+     "x_ft": -216.2,
+     "y_ft": 255.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.46,
+     "distance_ft": 338.9,
+     "height_ft": 7.33,
+     "x_ft": -197.0,
+     "y_ft": 275.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.01,
+     "distance_ft": 345.2,
+     "height_ft": 7.33,
+     "x_ft": -177.8,
+     "y_ft": 296.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.37,
+     "distance_ft": 353.6,
+     "height_ft": 7.33,
+     "x_ft": -158.5,
+     "y_ft": 316.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 364.0,
+     "height_ft": 7.33,
+     "x_ft": -139.3,
+     "y_ft": 336.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 364"
+    },
+    {
+     "angle_deg": 26.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.33,
+     "x_ft": -119.3,
+     "y_ft": 356.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpens 376"
+    },
+    {
+     "angle_deg": 30.93,
+     "distance_ft": 391.9,
+     "height_ft": 7.33,
+     "x_ft": -95.3,
+     "y_ft": 380.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 403.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 410"
+    },
+    {
+     "angle_deg": 38.27,
+     "distance_ft": 405.3,
+     "height_ft": 7.0,
+     "x_ft": -47.5,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.62,
+     "distance_ft": 402.0,
+     "height_ft": 7.0,
+     "x_ft": -23.7,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400"
+    },
+    {
+     "angle_deg": 49.2,
+     "distance_ft": 390.0,
+     "height_ft": 7.0,
+     "x_ft": 28.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 382.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 377.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.14,
+     "distance_ft": 376.6,
+     "height_ft": 7.0,
+     "x_ft": 85.6,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 373.6,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 142.7,
+     "y_ft": 344.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 373"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.0,
+     "height_ft": 25.0,
+     "x_ft": 165.7,
+     "y_ft": 325.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 76.02,
+     "distance_ft": 350.2,
+     "height_ft": 25.0,
+     "x_ft": 180.5,
+     "y_ft": 300.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.38,
+     "distance_ft": 337.3,
+     "height_ft": 25.0,
+     "x_ft": 195.3,
+     "y_ft": 275.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.05,
+     "distance_ft": 326.5,
+     "height_ft": 25.0,
+     "x_ft": 210.1,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 318.0,
+     "height_ft": 25.0,
+     "x_ft": 224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 333.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field scoreboard wall, 25 ft.",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2002,
+      2011
+     ],
+     "summary": "Back to the 1992 layout. 2004: two rows of seats added between the dugouts (backstop about 54 ft). RF wall still 25 ft.",
+     "file_match": "matches: the park file's 2002-2011 wall (V11 P11), the 1992 field with the 25 ft right-field wall",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/CamdenYards.html",
+      "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=BAL12&tab=dims"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2012,
+    2021
+   ],
+   "status": "researched",
+   "note": "The 1992 field; the right-field scoreboard wall cut from 25 to 21 ft in the 2011-12 winter (Wikipedia, Clem).",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 364,
+    "cf": 400,
+    "rcf": 373,
+    "rf_line": 318,
+    "other": [
+     {
+      "label": "bullpens",
+      "distance_ft": 376
+     },
+     {
+      "label": "LC deep",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 333.0,
+     "height_ft": 7.33,
+     "x_ft": -235.5,
+     "y_ft": 235.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.77,
+     "distance_ft": 334.8,
+     "height_ft": 7.33,
+     "x_ft": -216.2,
+     "y_ft": 255.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.46,
+     "distance_ft": 338.9,
+     "height_ft": 7.33,
+     "x_ft": -197.0,
+     "y_ft": 275.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.01,
+     "distance_ft": 345.2,
+     "height_ft": 7.33,
+     "x_ft": -177.8,
+     "y_ft": 296.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.37,
+     "distance_ft": 353.6,
+     "height_ft": 7.33,
+     "x_ft": -158.5,
+     "y_ft": 316.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 364.0,
+     "height_ft": 7.33,
+     "x_ft": -139.3,
+     "y_ft": 336.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 364"
+    },
+    {
+     "angle_deg": 26.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.33,
+     "x_ft": -119.3,
+     "y_ft": 356.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpens 376"
+    },
+    {
+     "angle_deg": 30.93,
+     "distance_ft": 391.9,
+     "height_ft": 7.33,
+     "x_ft": -95.3,
+     "y_ft": 380.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 403.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 410"
+    },
+    {
+     "angle_deg": 38.27,
+     "distance_ft": 405.3,
+     "height_ft": 7.0,
+     "x_ft": -47.5,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.62,
+     "distance_ft": 402.0,
+     "height_ft": 7.0,
+     "x_ft": -23.7,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400"
+    },
+    {
+     "angle_deg": 49.2,
+     "distance_ft": 390.0,
+     "height_ft": 7.0,
+     "x_ft": 28.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 382.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 377.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.14,
+     "distance_ft": 376.6,
+     "height_ft": 7.0,
+     "x_ft": 85.6,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 373.6,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 142.7,
+     "y_ft": 344.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 373"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.0,
+     "height_ft": 21.0,
+     "x_ft": 165.7,
+     "y_ft": 325.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 76.02,
+     "distance_ft": 350.2,
+     "height_ft": 21.0,
+     "x_ft": 180.5,
+     "y_ft": 300.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.38,
+     "distance_ft": 337.3,
+     "height_ft": 21.0,
+     "x_ft": 195.3,
+     "y_ft": 275.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.05,
+     "distance_ft": 326.5,
+     "height_ft": 21.0,
+     "x_ft": 210.1,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 318.0,
+     "height_ft": 21.0,
+     "x_ft": 224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 333.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field wall with the out-of-town scoreboard, 21 ft since 2012.",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2012,
+      2021
+     ],
+     "summary": "RF scoreboard wall lowered from 25 ft to 21 ft in the 2011 to 2012 offseason. Distances unchanged.",
+     "file_match": "matches: the park file's 2012-2021 wall (the right-field wall 21 ft)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+      "http://www.andrewclem.com/Baseball/CamdenYards.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=BAL12&tab=dims"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2022,
+    2024
+   ],
+   "status": "researched",
+   "note": "'Walltimore': the left-field wall pushed back as much as 26.5 ft and raised from 7 ft 4 in to 13 ft (MLB.com 2022): a new diagonal wall from near the pole to the LF corner (384), on to the left-centre corner (398, MLB.com 400) and a short wall back in along the visitors' bullpen to the old wall in front of the pens (the 376 marker unchanged). About 1,000 seats in sections 72 to 86 removed. Savant measures the field 4,700 sq ft bigger than 2021 (Clem 3,800); this wall adds 3,500.",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 384,
+    "cf": 400,
+    "rcf": 373,
+    "rf_line": 318,
+    "other": [
+     {
+      "label": "LC corner",
+      "distance_ft": 398
+     },
+     {
+      "label": "bullpens",
+      "distance_ft": 376
+     },
+     {
+      "label": "LC deep",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 333.0,
+     "height_ft": 7.33,
+     "x_ft": -235.5,
+     "y_ft": 235.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.0,
+     "distance_ft": 340.8,
+     "height_ft": 13.0,
+     "x_ft": -228.0,
+     "y_ft": 253.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the 13 ft wall begins",
+     "note": "Savant measures the wall at the line still about 7 ft"
+    },
+    {
+     "angle_deg": 7.32,
+     "distance_ft": 353.4,
+     "height_ft": 13.0,
+     "x_ft": -216.0,
+     "y_ft": 279.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.32,
+     "distance_ft": 367.9,
+     "height_ft": 13.0,
+     "x_ft": -204.0,
+     "y_ft": 306.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 384.0,
+     "height_ft": 13.0,
+     "x_ft": -192.0,
+     "y_ft": 332.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner 384"
+    },
+    {
+     "angle_deg": 19.58,
+     "distance_ft": 389.8,
+     "height_ft": 13.0,
+     "x_ft": -167.3,
+     "y_ft": 352.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 24.0,
+     "distance_ft": 398.0,
+     "height_ft": 13.0,
+     "x_ft": -142.6,
+     "y_ft": 371.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC corner 398",
+     "note": "Wikipedia 398; MLB.com 400"
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 381.0,
+     "height_ft": 7.33,
+     "x_ft": -111.4,
+     "y_ft": 364.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the new wall meets the old one in front of the pens",
+     "note": "the bullpens' marker, 376, stands a little to the left on the old line"
+    },
+    {
+     "angle_deg": 31.63,
+     "distance_ft": 394.8,
+     "height_ft": 7.33,
+     "x_ft": -91.3,
+     "y_ft": 384.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 403.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 410"
+    },
+    {
+     "angle_deg": 38.27,
+     "distance_ft": 405.3,
+     "height_ft": 7.0,
+     "x_ft": -47.5,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.62,
+     "distance_ft": 402.0,
+     "height_ft": 7.0,
+     "x_ft": -23.7,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400"
+    },
+    {
+     "angle_deg": 49.2,
+     "distance_ft": 390.0,
+     "height_ft": 7.0,
+     "x_ft": 28.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 382.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 377.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.14,
+     "distance_ft": 376.6,
+     "height_ft": 7.0,
+     "x_ft": 85.6,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 373.6,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 142.7,
+     "y_ft": 344.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 373"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.0,
+     "height_ft": 21.0,
+     "x_ft": 165.7,
+     "y_ft": 325.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 76.02,
+     "distance_ft": 350.2,
+     "height_ft": 21.0,
+     "x_ft": 180.5,
+     "y_ft": 300.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.38,
+     "distance_ft": 337.3,
+     "height_ft": 21.0,
+     "x_ft": 195.3,
+     "y_ft": 275.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.05,
+     "distance_ft": 326.5,
+     "height_ft": 21.0,
+     "x_ft": 210.1,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 318.0,
+     "height_ft": 21.0,
+     "x_ft": 224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 333.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "13 ft LF wall 2022-2024.",
+     "angle_from_deg": 3,
+     "angle_to_deg": 26.5
+    },
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field scoreboard wall, 21 ft.",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2022,
+      2024
+     ],
+     "summary": "'Walltimore': the left-field wall pushed back as much as 26.5 ft and raised from 7 ft 4 in to 13 ft (MLB.com): a new diagonal wall in the corner to 384 ft in true left, 398 (Wikipedia) or 400 (MLB.com) in left-centre, and a new wall along the visitors' bullpen back to the pens (376, unchanged). About 1,000 seats removed (MLB.com; Wikipedia 1,100, sections 72 to 86). Savant's fence model: the field 4,700 sq ft bigger than 2021.",
+     "file_match": "matches: corners 384 and 398 (Wikipedia; MLB.com 400) on the park file's 2022-2024 wall (V11 P11: deeper than before, 3,500 sq ft more field than 2021)",
+     "sources": [
+      "https://www.mlb.com/orioles/news/orioles-push-back-camden-yards-left-field-fence",
+      "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+      "https://www.mlb.com/orioles/ballpark/ground-rules",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2022&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all",
+      "https://sports.yahoo.com/see-transformation-camden-yards-left-145200808.html"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2025,
+    null
+   ],
+   "status": "researched",
+   "note": "The left-field wall brought back in 9 to 20 ft and lowered (the Banner, MLB ground rules; Savant dates it 2025, Wikipedia 2024): from the pole to a new power-alley corner at 363, a short wall out to 374, an 8 ft piece to a corner at 373, then the old wall in front of the bullpens (376 to the 410 corner); 8 ft near the pole, 6 ft 11 in toward the bullpens. Savant measures the field 1,900 sq ft bigger than 2021; this wall adds 1,600. Corner angles read off photographs.",
+   "posted": {
+    "lf_line": 333,
+    "lcf": 373,
+    "cf": 400,
+    "rcf": 373,
+    "rf_line": 318,
+    "other": [
+     {
+      "label": "LF power-alley corner",
+      "distance_ft": 363
+     },
+     {
+      "label": "short wall",
+      "distance_ft": 374
+     },
+     {
+      "label": "bullpens",
+      "distance_ft": 376
+     },
+     {
+      "label": "LC deep",
+      "distance_ft": 410
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 333.0,
+     "height_ft": 8.0,
+     "x_ft": -235.5,
+     "y_ft": 235.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.93,
+     "distance_ft": 340.7,
+     "height_ft": 8.0,
+     "x_ft": -219.3,
+     "y_ft": 260.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.61,
+     "distance_ft": 350.7,
+     "height_ft": 8.0,
+     "x_ft": -203.1,
+     "y_ft": 285.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.0,
+     "distance_ft": 363.0,
+     "height_ft": 6.92,
+     "x_ft": -187.0,
+     "y_ft": 311.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "power-alley corner 363",
+     "note": "363 per the club and FanGraphs; angle read off photographs"
+    },
+    {
+     "angle_deg": 17.55,
+     "distance_ft": 367.8,
+     "height_ft": 6.92,
+     "x_ft": -169.5,
+     "y_ft": 326.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 21.0,
+     "distance_ft": 374.0,
+     "height_ft": 6.92,
+     "x_ft": -152.1,
+     "y_ft": 341.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "short wall 374"
+    },
+    {
+     "angle_deg": 22.3,
+     "distance_ft": 373.0,
+     "height_ft": 6.92,
+     "x_ft": -143.9,
+     "y_ft": 344.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC corner 373",
+     "note": "an 8 ft piece of wall to this corner (Wikipedia)"
+    },
+    {
+     "angle_deg": 26.5,
+     "distance_ft": 376.0,
+     "height_ft": 7.0,
+     "x_ft": -119.3,
+     "y_ft": 356.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bullpens 376"
+    },
+    {
+     "angle_deg": 30.93,
+     "distance_ft": 391.9,
+     "height_ft": 7.0,
+     "x_ft": -95.3,
+     "y_ft": 380.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -71.2,
+     "y_ft": 403.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC deep 410"
+    },
+    {
+     "angle_deg": 38.27,
+     "distance_ft": 405.3,
+     "height_ft": 7.0,
+     "x_ft": -47.5,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.62,
+     "distance_ft": 402.0,
+     "height_ft": 7.0,
+     "x_ft": -23.7,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400"
+    },
+    {
+     "angle_deg": 49.2,
+     "distance_ft": 390.0,
+     "height_ft": 7.0,
+     "x_ft": 28.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 382.1,
+     "height_ft": 7.0,
+     "x_ft": 57.1,
+     "y_ft": 377.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.14,
+     "distance_ft": 376.6,
+     "height_ft": 7.0,
+     "x_ft": 85.6,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 373.6,
+     "height_ft": 7.0,
+     "x_ft": 114.2,
+     "y_ft": 355.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 142.7,
+     "y_ft": 344.6,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 373"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.0,
+     "height_ft": 21.0,
+     "x_ft": 165.7,
+     "y_ft": 325.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the RF scoreboard wall begins"
+    },
+    {
+     "angle_deg": 76.02,
+     "distance_ft": 350.2,
+     "height_ft": 21.0,
+     "x_ft": 180.5,
+     "y_ft": 300.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.38,
+     "distance_ft": 337.3,
+     "height_ft": 21.0,
+     "x_ft": 195.3,
+     "y_ft": 275.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.05,
+     "distance_ft": 326.5,
+     "height_ft": 21.0,
+     "x_ft": 210.1,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 318.0,
+     "height_ft": 21.0,
+     "x_ft": 224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 333.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "Right-field wall with the out-of-town board, 21 ft (a new 1,333 sq ft board in 2026).",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2025,
+      null
+     ],
+     "summary": "LF wall brought back in 9 to 20 ft and lowered. New corner at 363, short wall to 374, then corner at 373.",
+     "file_match": "matches (Savant: the 2025 wall dates from 2025, not 2024 as Wikipedia says)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+      "https://www.mlb.com/orioles/ballpark/ground-rules",
+      "https://www.thebanner.com/sports/orioles-mlb/oriole-park-at-camden-yards-left-field-wall-moving-in-W5YQAIRC7VFDBKFB4RVW3KQMIU/",
+      "https://www.baseball-reference.com/bullpen/Oriole_Park_at_Camden_Yards",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2022&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 60.0,
+   "distance_ft": 459.1,
+   "width_ft": 106.0,
+   "height_ft": [
+    42.0,
+    112.5
+   ],
+   "base_ft": 42.0,
+   "led": true,
+   "size_estimated": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the 2026 board above the right-centre bleachers, about 7,466 sq ft (the club, AV Network): drawn 106 x 70.5 ft; the game's line score"
+  },
+  {
+   "id": "board-top-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 60.0,
+   "distance_ft": 460.1,
+   "width_ft": 64,
+   "height_ft": [
+    114.0,
+    122.0
+   ],
+   "base_ft": 112.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED sign above the board (July 2024, where the newspaper's name stood); its size is not published"
+  },
+  {
+   "id": "clock-lettering",
+   "kind": "rooftop-sign",
+   "angle_deg": 60.0,
+   "distance_ft": 460.1,
+   "width_ft": 18,
+   "height_ft": [
+    138.5,
+    141.5
+   ],
+   "base_ft": 138.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club's name in neon over the clock, letters 3 ft high (2026)"
+  },
+  {
+   "id": "pen-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 26.69,
+   "distance_ft": 400.0,
+   "width_ft": 26,
+   "height_ft": [
+    10.0,
+    16.0
+   ],
+   "base_ft": 9.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "a sign on the bullpens' face, lower row (the Orioles' pen)"
+  },
+  {
+   "id": "pen-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 32.07,
+   "distance_ft": 421.3,
+   "width_ft": 26,
+   "height_ft": [
+    10.0,
+    16.0
+   ],
+   "base_ft": 9.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "a sign on the bullpens' face, lower row (the Orioles' pen)"
+  },
+  {
+   "id": "pen-sign-3",
+   "kind": "static-billboard",
+   "angle_deg": 25.48,
+   "distance_ft": 418.1,
+   "width_ft": 26,
+   "height_ft": [
+    18.0,
+    24.0
+   ],
+   "base_ft": 17.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "a sign on the bullpens' face, upper row (the visitors' pen)"
+  },
+  {
+   "id": "pen-sign-4",
+   "kind": "static-billboard",
+   "angle_deg": 30.7,
+   "distance_ft": 438.4,
+   "width_ft": 26,
+   "height_ft": [
+    18.0,
+    24.0
+   ],
+   "base_ft": 17.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "a sign on the bullpens' face, upper row (the visitors' pen)"
+  },
+  {
+   "id": "roof-deck-sign",
+   "kind": "static-billboard",
+   "angle_deg": 43.5,
+   "distance_ft": 409.7,
+   "width_ft": 46,
+   "height_ft": [
+    27.5,
+    31.5
+   ],
+   "base_ft": 27,
+   "size_estimated": true,
+   "content": null,
+   "note": "the roof deck's sign along the top of the batter's eye (2024)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.6,
+   "angle_to_deg": 26.2,
+   "height_ft": [
+    1.2,
+    6.2
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads along the 2025 left-field wall"
+  },
+  {
+   "id": "wall-pad-pens",
+   "kind": "wall-pad",
+   "angle_from_deg": 26.8,
+   "angle_to_deg": 35.2,
+   "height_ft": [
+    1.2,
+    6.2
+   ],
+   "panel_ft": 46,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads on the wall in front of the bullpens"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 51.8,
+   "angle_to_deg": 71.2,
+   "height_ft": [
+    1.2,
+    6.2
+   ],
+   "panel_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the right-centre wall in front of the bleachers"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 72.4,
+   "angle_to_deg": 89.6,
+   "height_ft": [
+    1.0,
+    5.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads along the foot of the 21 ft right-field wall"
+  },
+  {
+   "id": "rf-oot-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 73.2,
+   "angle_to_deg": 88.8,
+   "height_ft": [
+    5.8,
+    17.6
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "size_estimated": true,
+   "content": "linescore",
+   "content_id": "rf-oot-board",
+   "note": "the out-of-town board in the right-field wall (new for 2026, 1,333 sq ft: the club, Camden Chat): drawn about 100 x 12 ft; it carries the line score, since the big board is above the booth's picture (D115)"
+  },
+  {
+   "id": "rf-wall-strip",
+   "kind": "wall-pad",
+   "angle_from_deg": 72.4,
+   "angle_to_deg": 89.6,
+   "height_ft": [
+    18.2,
+    20.4
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED strip along the top of the right-field wall"
+  },
+  {
+   "id": "ribbon-club-3b-out",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -62,
+   "angle_to_deg": 8.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-club-3b-out",
+   "note": "the club level's ribbon (1,125 ft in all, 2026), from the left-field end to past third base: it carries the line score (D115)"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -62,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "note": "the club level's ribbon behind the plate, third-base side"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 152,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "note": "the club level's ribbon behind the plate, first-base side"
+  },
+  {
+   "id": "ribbon-club-1b-out",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 97.5,
+   "angle_to_deg": 152,
+   "thick_ft": 3,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-club-1b-out",
+   "note": "the club level's ribbon down the first-base line to its right-field end: it carries the line score (D115)"
+  },
+  {
+   "id": "ribbon-upper-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -112,
+   "angle_to_deg": -28,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the LED board on the upper deck's fascia (2026), third-base side; its extent is not published"
+  },
+  {
+   "id": "ribbon-upper-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 118,
+   "angle_to_deg": 202,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the LED board on the upper deck's fascia (2026), first-base side"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": 2,
+   "angle_to": 76,
+   "distance": 1900,
+   "depth": 900,
+   "heights": [
+    120,
+    380
+   ],
+   "count": 16,
+   "seed": 19,
+   "note": "the rest of downtown beyond left, centre and right-centre"
+  },
+  {
+   "id": "picnic-trees",
+   "kind": "trees",
+   "angle_from": 26.5,
+   "angle_to": 35.5,
+   "beyond": 76,
+   "depth": 24,
+   "count": 5,
+   "height": 34,
+   "note": "the trees of the picnic area behind the bullpens",
+   "distance": 485.9
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Oriole Park at Camden Yards as the Orioles have it in 2026 (the 2025 left-field wall, the 2026 board). The warehouse is set parallel to the right-field wall (the wall was built parallel to it). Sizes with a source are in the checklist; angles, deck depths and heights are read from photographs and Clem's diagram and are estimates unless the checklist says real. Written by Builds/transfer/P11/make_look.py.",
+  "structure": "#1f4a38",
+  "seat": "#1c4a35",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the lower bowl, the club level and the suites sharing one tier, the low-set upper deck under its flat sun roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 78,
+      "depth": 30,
+      "bottom": 40,
+      "top": 52,
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 80,
+      "bottom": 62,
+      "top": 110,
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 44,
+     "color": "#1f4a38",
+     "style": "flat"
+    },
+    "back": {
+     "height": 118,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 78,
+      "depth": 30,
+      "bottom": 40,
+      "top": 52,
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 80,
+      "bottom": 62,
+      "top": 110,
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 44,
+     "color": "#1f4a38",
+     "style": "flat"
+    },
+    "back": {
+     "height": 118,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 0,
+    "note": "third-base line to the left-field pole: three decks",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 32
+     },
+     {
+      "front": 74,
+      "depth": 28,
+      "bottom": 39,
+      "top": 50,
+      "fascia_ft": 6
+     },
+     {
+      "front": 78,
+      "depth": 72,
+      "bottom": 60,
+      "top": 104,
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 118,
+     "front": 112,
+     "depth": 42,
+     "color": "#1f4a38",
+     "style": "flat"
+    },
+    "back": {
+     "height": 112,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 9,
+    "note": "the three decks wrap the left-field pole and stop, opening the view of the city; the seats stand back behind the 2025 wall",
+    "decks": [
+     {
+      "front": 10,
+      "depth": 70,
+      "bottom": 9,
+      "top": 32
+     },
+     {
+      "front": 64,
+      "depth": 28,
+      "bottom": 39,
+      "top": 50,
+      "fascia_ft": 6
+     },
+     {
+      "front": 68,
+      "depth": 72,
+      "bottom": 60,
+      "top": 104,
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 118,
+     "front": 102,
+     "depth": 42,
+     "color": "#1f4a38",
+     "style": "flat"
+    },
+    "back": {
+     "height": 112,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": 9,
+    "angle_to": 26.5,
+    "note": "the left-field seats behind the 2025 wall (the strip between the 2022 wall's line and the new wall is open ground, no seats)",
+    "decks": [
+     {
+      "front": 14,
+      "depth": 62,
+      "bottom": 9,
+      "top": 32
+     }
+    ],
+    "back": {
+     "height": 36,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": 26.5,
+    "angle_to": 35.5,
+    "note": "the picnic area at street level above and behind the two-tier bullpens (trees, orange umbrellas, the statues)",
+    "decks": [
+     {
+      "front": 46,
+      "depth": 40,
+      "bottom": 16,
+      "top": 17
+     }
+    ],
+    "back": {
+     "height": 19,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": 35.5,
+    "angle_to": 51.5,
+    "note": "the roof deck on top of the batter's eye (open to fans since 2012)",
+    "decks": [
+     {
+      "front": 1,
+      "depth": 13,
+      "bottom": 32,
+      "top": 32.6,
+      "fascia": "#1f4a38",
+      "fascia_ft": 1.5
+     }
+    ],
+    "back": {
+     "height": 36,
+     "color": "#1f4a38"
+    }
+   },
+   {
+    "angle_from": 51.5,
+    "angle_to": 71.5,
+    "note": "the centre and right-centre bleachers under the board (sections 90 to 98)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 68,
+      "bottom": 8.5,
+      "top": 34
+     }
+    ],
+    "back": {
+     "height": 38,
+     "color": "#1f4a38"
+    }
+   },
+   {
+    "angle_from": 71.5,
+    "angle_to": 90,
+    "note": "the flag court: a standing deck behind the top of the 21 ft wall at street level, Eutaw Street behind it",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 28,
+      "bottom": 17.5,
+      "top": 18,
+      "fascia": "#1f4a38",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 18.5,
+     "color": "#6d5f55"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 97,
+    "note": "the right-field corner: lower deck only, so the warehouse stays in view",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 24
+     }
+    ],
+    "back": {
+     "height": 28,
+     "color": "#8e4638"
+    }
+   },
+   {
+    "angle_from": 97,
+    "angle_to": 150,
+    "note": "first-base line: three decks, ending short of the corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 32
+     },
+     {
+      "front": 74,
+      "depth": 28,
+      "bottom": 39,
+      "top": 50,
+      "fascia_ft": 6
+     },
+     {
+      "front": 78,
+      "depth": 72,
+      "bottom": 60,
+      "top": 104,
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 118,
+     "front": 112,
+     "depth": 42,
+     "color": "#1f4a38",
+     "style": "flat"
+    },
+    "back": {
+     "height": 112,
+     "color": "#8e4638"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 26.5,
+    "material": "pad",
+    "color": "#1d4a36",
+    "top": "yellow",
+    "note": "the 2025 left-field wall: 8 ft to the 363 corner, then 6 ft 11 in"
+   },
+   {
+    "angle_from": 26.5,
+    "angle_to": 35.5,
+    "material": "pad",
+    "color": "#1d4a36",
+    "top": "yellow",
+    "note": "the 7 ft wall in front of the bullpens, 376 to the 410 corner"
+   },
+   {
+    "angle_from": 35.5,
+    "angle_to": 51.5,
+    "material": "pad",
+    "color": "#1d4a36",
+    "top": "yellow",
+    "note": "under the batter's eye"
+   },
+   {
+    "angle_from": 51.5,
+    "angle_to": 71.5,
+    "material": "pad",
+    "color": "#1d4a36",
+    "top": "yellow"
+   },
+   {
+    "angle_from": 71.5,
+    "angle_to": 90,
+    "material": "board",
+    "color": "#17382b",
+    "top": "rail",
+    "note": "the 21 ft right-field wall: pads along its foot, the out-of-town board in it, an LED strip along its top, the flag court's rail on it"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3b8a3a",
+    "#479c44"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 16,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#a2603f",
+   "track": {
+    "width_ft": 16,
+    "color": "#8c4c38"
+   },
+   "note": "Kentucky bluegrass in straight stripes (the pattern varies). Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -15.0,
+    "kind": "roof",
+    "height": 172.0,
+    "back": 147,
+    "width": 176.0,
+    "rows": 2
+   },
+   {
+    "angle": -15.0,
+    "kind": "roof",
+    "height": 160.0,
+    "back": 152,
+    "width": 176.0,
+    "rows": 2
+   },
+   {
+    "angle": 118.0,
+    "kind": "roof",
+    "height": 172.0,
+    "back": 147,
+    "width": 176.0,
+    "rows": 2
+   },
+   {
+    "angle": 118.0,
+    "kind": "roof",
+    "height": 160.0,
+    "back": 152,
+    "width": 176.0,
+    "rows": 2
+   }
+  ],
+  "eye": {
+   "angle_from": 35.5,
+   "angle_to": 51.5,
+   "height": 32,
+   "depth": 14,
+   "color": "#26432c"
+  },
+  "backstop": {
+   "padding": "#7a3a2c",
+   "height": 6
+  },
+  "drop_landmarks": [
+   "warehouse",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "rack-3b-posts",
+    "shape": "box",
+    "angle": -15.0,
+    "distance": 295.7,
+    "z": 118,
+    "w": 1.8,
+    "d": 1.8,
+    "h": 48.0,
+    "color": "#4a4a56",
+    "count": 5,
+    "step": 30,
+    "note": "the rack's middle posts on the roof"
+   },
+   {
+    "id": "rack-1b-posts",
+    "shape": "box",
+    "angle": 118.0,
+    "distance": 246.7,
+    "z": 118,
+    "w": 1.8,
+    "d": 1.8,
+    "h": 48.0,
+    "color": "#4a4a56",
+    "count": 5,
+    "step": 30,
+    "note": "the rack's middle posts on the roof"
+   },
+   {
+    "id": "warehouse-base",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 0,
+    "w": 1016.0,
+    "d": 51.0,
+    "h": 16.0,
+    "color": "#6e3a2e",
+    "face_deg": -75.55,
+    "finish": "brick",
+    "note": "below street level: the warehouse's brick base, the field being 16 ft under Eutaw Street"
+   },
+   {
+    "id": "warehouse",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 16.0,
+    "w": 1016.0,
+    "d": 51.0,
+    "h": 96,
+    "color": "#8b4a3a",
+    "face_deg": -75.55,
+    "finish": "windows",
+    "note": "the brick warehouse: eight storeys, 1,016 ft long and 51 ft wide (MLB.com), its near face 439 ft from the plate at the closest point, behind the right-field pole"
+   },
+   {
+    "id": "warehouse-belt-low",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 28.0,
+    "w": 1017.0,
+    "d": 52.0,
+    "h": 1.4,
+    "color": "#c9b79c",
+    "face_deg": -75.55,
+    "note": "the stone belt course over the ground floor"
+   },
+   {
+    "id": "warehouse-belt-high",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 100.0,
+    "w": 1017.0,
+    "d": 52.0,
+    "h": 1.2,
+    "color": "#c9b79c",
+    "face_deg": -75.55,
+    "note": "the stone band under the top floor"
+   },
+   {
+    "id": "warehouse-cornice",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 112.0,
+    "w": 1018.0,
+    "d": 53.0,
+    "h": 2.5,
+    "color": "#5a3024",
+    "face_deg": -75.55,
+    "note": "the cornice"
+   },
+   {
+    "id": "warehouse-roof",
+    "shape": "box",
+    "angle": 108.12,
+    "distance": 465.5,
+    "z": 114.5,
+    "w": 1016.0,
+    "d": 45.0,
+    "h": 7,
+    "color": "#4b4f56",
+    "face_deg": -75.55,
+    "note": "the dark slate roof"
+   },
+   {
+    "id": "warehouse-lights-legs",
+    "shape": "box",
+    "angle": 65.23,
+    "distance": 599.6,
+    "z": 114.5,
+    "w": 2,
+    "d": 2,
+    "h": 22,
+    "color": "#33333c",
+    "face_deg": -75.55,
+    "count": 6,
+    "step": 40,
+    "note": "the rack's posts"
+   },
+   {
+    "id": "warehouse-lights-frame",
+    "shape": "box",
+    "angle": 73.36,
+    "distance": 540.6,
+    "z": 134.0,
+    "w": 204,
+    "d": 2,
+    "h": 19,
+    "color": "#33333c",
+    "face_deg": -75.55,
+    "pitch_deg": -10,
+    "note": "the rack's frame"
+   },
+   {
+    "id": "warehouse-lights",
+    "shape": "box",
+    "angle": 73.28,
+    "distance": 539.3,
+    "z": 136.0,
+    "w": 198,
+    "d": 1.2,
+    "h": 15,
+    "color": "#a4a4ac",
+    "face_deg": -75.55,
+    "glow": true,
+    "pitch_deg": -10,
+    "note": "the right-field lights: two rows of lamps across the rack, lit by night"
+   },
+   {
+    "id": "street",
+    "shape": "box",
+    "angle": 87.52,
+    "distance": 406.1,
+    "z": 15.2,
+    "w": 720,
+    "d": 101.00388297619276,
+    "h": 0.8,
+    "color": "#8a7466",
+    "face_deg": -75.55,
+    "note": "Eutaw Street at street level, the 60 ft promenade (MLB.com) and the walks along the warehouse"
+   },
+   {
+    "id": "flag-poles",
+    "shape": "box",
+    "angle": 74.88,
+    "distance": 385.2,
+    "z": 17.5,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 30,
+    "color": "#e8e8e4",
+    "face_deg": -75.55,
+    "count": 15,
+    "step": 7.5,
+    "note": "the flag court's 15 poles, the American League clubs' flags by the standings"
+   },
+   {
+    "id": "flags-a",
+    "shape": "box",
+    "angle": 75.27,
+    "distance": 384.1,
+    "z": 42,
+    "w": 5,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#df4601",
+    "face_deg": -75.55,
+    "count": 8,
+    "step": 15
+   },
+   {
+    "id": "flags-b",
+    "shape": "box",
+    "angle": 76.25,
+    "distance": 380.5,
+    "z": 42,
+    "w": 5,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#24365a",
+    "face_deg": -75.55,
+    "count": 7,
+    "step": 15
+   },
+   {
+    "id": "court-tower-a",
+    "shape": "box",
+    "angle": 92.69,
+    "distance": 351.4,
+    "z": 0,
+    "w": 14,
+    "d": 14,
+    "h": 40,
+    "color": "#8e4638",
+    "face_deg": -75.55,
+    "finish": "brick",
+    "note": "the brick towers at the ends of the flag court"
+   },
+   {
+    "id": "court-tower-b",
+    "shape": "box",
+    "angle": 73.83,
+    "distance": 399.7,
+    "z": 0,
+    "w": 14,
+    "d": 14,
+    "h": 40,
+    "color": "#8e4638",
+    "face_deg": -75.55,
+    "finish": "brick"
+   },
+   {
+    "id": "board-legs",
+    "shape": "box",
+    "angle": 60.0,
+    "distance": 463.1,
+    "z": 0,
+    "w": 5,
+    "d": 5,
+    "h": 124.5,
+    "color": "#23272c",
+    "count": 2,
+    "step": 114.0,
+    "note": "the black steel towers at the board's two sides, from the ground behind the bleachers"
+   },
+   {
+    "id": "board-top-frame",
+    "shape": "box",
+    "angle": 60.0,
+    "distance": 462.1,
+    "z": 112.5,
+    "w": 118.0,
+    "d": 3,
+    "h": 12,
+    "color": "#23272c",
+    "note": "the steel frame over the board that carries the sign and the clock"
+   },
+   {
+    "id": "clock-base",
+    "shape": "box",
+    "angle": 60.0,
+    "distance": 461.6,
+    "z": 122.5,
+    "w": 31,
+    "d": 4,
+    "h": 4,
+    "color": "#1f4a38",
+    "note": "the clock's base, 31 ft (the club)"
+   },
+   {
+    "id": "clock-ring",
+    "shape": "cylinder",
+    "angle": 60.0,
+    "distance": 461.7,
+    "z": 134.0,
+    "w": 16,
+    "d": 16,
+    "h": 1.6,
+    "color": "#1f4a38",
+    "pitch_deg": -90,
+    "note": "the clock's dark green ring"
+   },
+   {
+    "id": "clock-face",
+    "shape": "cylinder",
+    "angle": 60.0,
+    "distance": 460.5,
+    "z": 134.0,
+    "w": 14,
+    "d": 14,
+    "h": 1.2,
+    "color": "#f0ead2",
+    "pitch_deg": -90,
+    "glow": true,
+    "note": "the 19th-century style clock, 14 ft across (the club): a plain pale face, lit by night"
+   },
+   {
+    "id": "weathervanes",
+    "shape": "box",
+    "angle": 60.0,
+    "distance": 462.1,
+    "z": 124.5,
+    "w": 1,
+    "d": 1,
+    "h": 16,
+    "color": "#23272c",
+    "count": 2,
+    "step": 92,
+    "note": "the two weathervanes at the top corners (plain posts; the birds not drawn)"
+   },
+   {
+    "id": "pen-front",
+    "shape": "box",
+    "angle": 30.14,
+    "distance": 401.5,
+    "z": 0,
+    "w": 63.4,
+    "d": 20,
+    "h": 1.2,
+    "color": "#3f8f3f",
+    "turn_deg": 29.59,
+    "note": "the Orioles' bullpen at field level behind the wall, along it"
+   },
+   {
+    "id": "pen-step",
+    "shape": "box",
+    "angle": 29.4,
+    "distance": 410.9,
+    "z": 0,
+    "w": 63.4,
+    "d": 1.5,
+    "h": 9,
+    "color": "#8e4638",
+    "turn_deg": 28.85,
+    "finish": "brick",
+    "note": "the brick step up to the visitors' pen"
+   },
+   {
+    "id": "pen-back",
+    "shape": "box",
+    "angle": 28.72,
+    "distance": 419.9,
+    "z": 0,
+    "w": 63.4,
+    "d": 18,
+    "h": 9,
+    "color": "#3f8f3f",
+    "turn_deg": 28.17,
+    "note": "the visitors' bullpen, raised behind it so they can see the game (Clem)"
+   },
+   {
+    "id": "pen-back-wall",
+    "shape": "box",
+    "angle": 28.11,
+    "distance": 428.5,
+    "z": 0,
+    "w": 63.4,
+    "d": 1.5,
+    "h": 16,
+    "color": "#8e4638",
+    "turn_deg": 27.56,
+    "finish": "brick",
+    "note": "the brick wall up to the picnic area"
+   },
+   {
+    "id": "pen-mounds",
+    "shape": "cylinder",
+    "angle": 28.5,
+    "distance": 395.2,
+    "z": 1.2,
+    "w": 12,
+    "d": 12,
+    "h": 0.8,
+    "color": "#a2603f",
+    "turn_deg": 27.95,
+    "count": 2,
+    "step": 26
+   },
+   {
+    "id": "picnic-umbrellas",
+    "shape": "cone",
+    "angle": 30.75,
+    "beyond": 62,
+    "z": 23,
+    "w": 10,
+    "d": 10,
+    "h": 3.5,
+    "color": "#e8641f",
+    "count": 5,
+    "step": 15,
+    "note": "orange umbrellas over the picnic tables"
+   },
+   {
+    "id": "picnic-umbrella-poles",
+    "shape": "box",
+    "angle": 30.75,
+    "beyond": 62,
+    "z": 17,
+    "w": 0.5,
+    "d": 0.5,
+    "h": 6,
+    "color": "#d8d8d8",
+    "count": 5,
+    "step": 15
+   },
+   {
+    "id": "hotel",
+    "shape": "box",
+    "angle": 16,
+    "distance": 820,
+    "z": 0,
+    "w": 340,
+    "d": 90,
+    "h": 250,
+    "color": "#dcd7cc",
+    "finish": "windows",
+    "note": "the big pale hotel two blocks north, beyond left and left-centre (2009; about 22 storeys)"
+   },
+   {
+    "id": "hotel-top",
+    "shape": "box",
+    "angle": 22.5,
+    "distance": 830,
+    "z": 250,
+    "w": 70,
+    "d": 70,
+    "h": 12,
+    "color": "#c9c3b6"
+   },
+   {
+    "id": "apartments",
+    "shape": "box",
+    "angle": 31,
+    "distance": 860,
+    "z": 0,
+    "w": 120,
+    "d": 70,
+    "h": 205,
+    "color": "#e4e1da",
+    "finish": "windows",
+    "note": "the white apartment tower beside the hotel (2009)"
+   },
+   {
+    "id": "glass-tower",
+    "shape": "box",
+    "angle": 45.5,
+    "distance": 2500,
+    "z": 0,
+    "w": 130,
+    "d": 100,
+    "h": 420,
+    "color": "#5c7590",
+    "finish": "windows",
+    "note": "the tall blue glass tower beyond centre"
+   },
+   {
+    "id": "bank-tower",
+    "shape": "box",
+    "angle": 59.5,
+    "distance": 3000,
+    "z": 0,
+    "w": 95,
+    "d": 95,
+    "h": 420,
+    "color": "#c2b49a",
+    "finish": "windows",
+    "note": "the 1929 bank tower, 509 ft, behind the board"
+   },
+   {
+    "id": "bank-tower-crown",
+    "shape": "cone",
+    "angle": 59.5,
+    "distance": 3000,
+    "z": 420,
+    "w": 60,
+    "d": 60,
+    "h": 90,
+    "color": "#b89a4c",
+    "note": "its stepped gold crown (a cone)"
+   },
+   {
+    "id": "dark-tower",
+    "shape": "box",
+    "angle": 72.5,
+    "distance": 3300,
+    "z": 0,
+    "w": 105,
+    "d": 105,
+    "h": 440,
+    "color": "#6d727c",
+    "finish": "windows",
+    "note": "the dark tower right of the board"
+   },
+   {
+    "id": "clock-tower",
+    "shape": "box",
+    "angle": 65.5,
+    "distance": 2150,
+    "z": 0,
+    "w": 32,
+    "d": 32,
+    "h": 255,
+    "color": "#cfc6b4",
+    "note": "the 1911 clock tower downtown (289 ft)"
+   },
+   {
+    "id": "clock-tower-crown",
+    "shape": "cone",
+    "angle": 65.5,
+    "distance": 2150,
+    "z": 255,
+    "w": 26,
+    "d": 26,
+    "h": 34,
+    "color": "#7f8a82"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "warehouse",
+     "title": "The warehouse, the flag court and Eutaw Street over the 21 ft right-field wall",
+     "x": 215,
+     "y": 300,
+     "z": 30,
+     "yaw": -0.95,
+     "pitch": 0.08,
+     "distance": 380
+    },
+    {
+     "id": "street",
+     "title": "Eutaw Street between the flag court and the warehouse, from above",
+     "x": 270,
+     "y": 310,
+     "z": 0,
+     "yaw": -1.04,
+     "pitch": 0.6,
+     "distance": 420
+    },
+    {
+     "id": "rf_wall",
+     "title": "The right-field wall: the out-of-town board with the line score, the LED strip, the pads",
+     "x": 200,
+     "y": 275,
+     "z": 12,
+     "yaw": -0.64,
+     "pitch": 0.05,
+     "distance": 200
+    },
+    {
+     "id": "centre",
+     "title": "The board (2026) with its sign, clock and weathervanes; the batter's eye and its roof deck; the bleachers",
+     "x": 0,
+     "y": 400,
+     "z": 30,
+     "yaw": -0.05,
+     "pitch": 0.14,
+     "distance": 320
+    },
+    {
+     "id": "left_wall",
+     "title": "The 2025 left-field wall, the two-tier bullpens, the picnic area and the hotel beyond",
+     "x": -150,
+     "y": 330,
+     "z": 14,
+     "yaw": 0.45,
+     "pitch": 0.2,
+     "distance": 270
+    },
+    {
+     "id": "rack_3b",
+     "title": "The light rack on the third-base roof: one long rack on seven posts",
+     "x": -390,
+     "y": 225,
+     "z": 150,
+     "yaw": 1.31,
+     "pitch": -0.12,
+     "distance": 380
+    },
+    {
+     "id": "grandstand",
+     "title": "Three decks behind the plate under the flat sun roof; the club and upper-deck ribbons",
+     "x": 0,
+     "y": 0,
+     "z": 36,
+     "yaw": 3.14159,
+     "pitch": 0.1,
+     "distance": 330
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Its whole life: the Orioles 1992 on, one name; six configurations: 1992-2000 and 2002-2011 (the 25 ft right-field wall), 2001 (the plate 7 ft back: Clem; Seamheads 340 / 376 / 407 / 393 / 325), 2012-2021 (the wall cut to 21 ft), 2022-2024 ('Walltimore', 13 ft), 2025 on (Wikipedia, Clem, Seamheads, MLB.com, the Banner, Savant)",
+     "Distances 333 / 364 (the LCF marker) / 376 (the bullpens) / 410 (deep left-centre) / 400 / 373 / 318 from 1992; 2022: 384 and 398 (MLB.com 400); 2025: 363, 374, 373 (Clem, Seamheads, Wikipedia, MLB.com)",
+     "Heights: the left-field wall 7 ft 4 in to 2021 (MLB.com), 13 ft 2022-2024 (MLB.com), 8 ft and 6 ft 11 in from 2025 (the club's ground rules); centre 7 (Clem, Seamheads); right field 25 ft to 2011, 21 ft since (Wikipedia, Clem, Seamheads)",
+     "Savant dates the moved-in left-field wall 2025 (Wikipedia says 2024) and measures the 2022 field 4,700 sq ft bigger than 2021 (Clem 3,800)",
+     "Foul ground 23,600 sq ft and the backstop 54 ft since 2004 (Clem; Seamheads 58 to 2000, 50 in 2001)",
+     "The two-tier bullpens behind the left-centre wall: the Orioles' at field level in front, the visitors' raised behind (Doolittle, ABC7; Clem); the picnic area above and behind them with trees and orange umbrellas (Wikipedia)",
+     "The warehouse: brick, eight storeys, 1,016 x 51 ft (MLB.com; Wikipedia 1,116), 439 ft from the plate at its closest point, behind the right-field pole (MLB.com), parallel to the right-field wall",
+     "Eutaw Street, the 60 ft promenade between the stadium and the warehouse, closed to traffic (MLB.com, Wikipedia); the field 16 ft below the street",
+     "The flag court: the standing area between the right-field wall and the warehouse, its row of flag poles",
+     "The 2026 board, about 7,466 sq ft, on the old steel structure above the right-centre bleachers (the club, AV Network, the Banner); the LED sign over it (July 2024); the clock 14 ft across on a 31 ft base with its neon lettering 3 ft high (the club); the two weathervanes",
+     "The right-field wall's out-of-town board, 1,333 sq ft (2026; Camden Chat); the club level's LED ribbon, 1,125 ft (the club); an LED board on the upper deck's fascia (2026)",
+     "The lights: two long racks on steel posts on the grandstand's roof, one over each side toward the corners, and one on the warehouse roof (Clem: the outfield lights are on the warehouse; Commons photographs 2005 to 2025)",
+     "Seats dark green everywhere; three decks (the club level and suites share one tier, so the upper deck sits low) under a flat sun roof; the upper deck stops short of the right-field corner so the warehouse stays in view (Clem)",
+     "The roof deck on top of the batter's eye (open to fans since 2012, named 2024); the hotel two blocks north (2009) and the apartment tower beside it",
+     "Home dugout on the first-base side (From This Seat); elevation 33 ft (Savant); natural grass"
+    ],
+    "estimated": [
+     "Every angle: where the decks stop in left, the pens (26.5 to 35), the eye (35.5 to 51.5), the bleachers, the flag court, the corners of the 2022 and 2025 walls (read off photographs and Clem's diagram)",
+     "The 2001 wall: the 1992 wall seen from the plate 7 ft back (Clem's 417 corner and Seamheads' 407 centre come out of it; the 2 degree turn left out)",
+     "Deck depths and heights (no published figures; the sun roof about 120 ft up); the warehouse's height (eaves about 112 ft above the field)",
+     "The board's shape: 106 x 70.5 ft from its area and the old structure's frame; the sign over it 64 x 8 ft",
+     "The light racks: about 176 ft long on seven posts, about 50 ft above the roof, centred at -15 and 118 degrees; the warehouse rack about 200 ft on six posts; no source gives their size or count",
+     "Every billboard slot's size and place (the pads, the out-of-town board about 100 x 12 ft, the wall's LED strip, the pens' four signs, the roof deck's sign, the upper deck's LED board from -112 to -28 and 118 to 202)",
+     "The hotel (about 22 storeys), the towers and the clock tower: their sizes and distances; the rest of the skyline",
+     "Orientation NNE (Clem's compass point, flagged); the foul poles 40 ft (none published)",
+     "Mowing pattern, dirt and track colours; the backstop's brick colour"
+    ],
+    "missing": [
+     "The warehouse's arched windows and doors and the arcade along its foot: the windows finish has square windows (no arched-window finish: a shape for the setup chat)",
+     "The board before 2026 (the 24 x 74 ft screen of 2008, the panel under it and the two static boards beside it; the newspaper's letters over it to 2024): a look carries no seasons, so every season shows the 2026 board",
+     "The left-field seats as they were before 2022 (ten more rows) and the empty strip of 2022 to 2024: the look's decks are the 2025 ones, set back from each season's own wall",
+     "The brass markers in Eutaw Street where home runs landed, the bronze statues in the picnic area, the orange marker seat: too small for every game camera",
+     "The retired numbers on the left-field upper deck's facade, the dugouts' lettering, the clock's numerals and scrollwork, the birds on the weathervanes: no wording (D80) or too small",
+     "The Flag Court Bar (after the 2026 All-Star break) and the flags' real colours",
+     "The light racks' lattice: plain boxes and posts (no lattice shape)",
+     "The billboards' art: every slot blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "A backstop sign: none seen on the real park, so no slot"
+    ]
+   },
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons BAL 1992 on, one name; six configurations (1992-2000, 2001, 2002-2011, 2012-2021, 2022-2024, 2025 on) in the file and the history, nothing clipped to 2015; Quick Play 1995, 2001, 2015, 2023, 2025, 2026 and Franchise 2015 and 2023 play Camden Yards with the season's own wall (camdenYards.test, camdenyards.spec)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances two sources each (Clem, Seamheads, MLB.com, Wikipedia); 2022 and 2025 walls from MLB.com, Yahoo, the Banner, Savant; heights by span sourced per configuration; 2001 from Seamheads (340 / 376 / 407 / 393 / 325); foul ground 23,600 sq ft and backstop 54 (Clem); pens sourced (Doolittle, ABC7); elevation 33 ft; orientation NNE (Clem, flagged); poles 40 ft flagged; air fitted (carry 1.0031); SOURCES.md row and V11 P11 section"
+    },
+    "C": {
+     "state": "done",
+     "why": "the warehouse, Eutaw Street, the flag court, the 21 ft RF wall and the 2025 LF wall drawn (musts); three decks under the flat sun roof, green seats, the upper deck stopping short of the RF corner; lights as the real ones: two long racks on posts on the grandstand roof and one on the warehouse roof (the old generic towers gone); the 2026 board with its sign, clock and weathervanes; the two-tier pens with four sign slots; the roof deck sign; the OOT board with the line score (D115), the wall strip, the pads, the club and upper ribbons; slots blank (D214 finish); the skyline (hotel, towers, the clock tower); by day and night; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "the warehouse, the board, the racks and the flag court land as the boxes drawn; the hr-audit clean at every degree in all six configurations (1995, 2001, 2005, 2019, 2023, 2026); HR index 116.6 / 91.6 / 107.3 (targets 117.8 / 93.7 / 107.6) and runs 106.5 / 100.8 / 104.1 for 2012-21 / 2022-24 / 2025 on, all inside the band"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game; seven review views, the booth and broadcast frames by day and night; 13 photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, bullpen, hr-audit, hr-landing-only, throws-only (new camden lines); camdenYards.test; camdenyards.spec, signage, boards, cost, parkseason, parkpicker, depth; then the gate with main merged in"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 208 calls, 16,752 triangles from the booth (budget 240 / 18,000; before 210 / 13,252)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row and section, DECISIONS (D225), STATE, LOG, plan/V11_BUILD_LOG_P11.md; merged for Billy's review of the sheet"
+    }
+   },
+   "photos": [
+    {
+     "what": "The warehouse, the board and the skyline (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_Yards.jpg"
+    },
+    {
+     "what": "Eutaw Street (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:EutawSt.JPG"
+    },
+    {
+     "what": "The 21 ft right-field wall and the flag court (must), the 2025 left-field wall",
+     "url": "https://commons.wikimedia.org/wiki/File:Orioles_Opening_Day_(54424221290).jpg"
+    },
+    {
+     "what": "The skyline beyond left and centre and the hotel (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Baltimore_-_Camden_Yards_(52830814311).jpg"
+    },
+    {
+     "what": "The two-tier bullpens and the picnic area (should); the pens' signs",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_Yards_(7171271113).jpg"
+    },
+    {
+     "what": "Lights: the two grandstand racks from centre field",
+     "url": "https://commons.wikimedia.org/wiki/File:Oriole_Park_Baltimore2.jpg"
+    },
+    {
+     "what": "Lights: the third-base rack from the right-field corner",
+     "url": "https://commons.wikimedia.org/wiki/File:Oriole_Park_Panoramic_-_panoramio_(2).jpg"
+    },
+    {
+     "what": "Lights: the warehouse rack beside the board",
+     "url": "https://commons.wikimedia.org/wiki/File:OrioleParkAtCamdenYardsJune2013.jpg"
+    },
+    {
+     "what": "Lights by night",
+     "url": "https://commons.wikimedia.org/wiki/File:Orioles_vs_Yankees_at_Camden_Yards.jpg"
+    },
+    {
+     "what": "The board structure, clock and weathervanes (2008 to 2025)",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_Yards'_scoreboard.jpg"
+    },
+    {
+     "what": "The 2026 board",
+     "url": "https://www.avnetwork.com/installations/check-out-the-baltimore-orioles-new-videoboard-unveiling"
+    },
+    {
+     "what": "Billboards: the wall pads, the right-field wall's board and strip (2025)",
+     "url": "https://commons.wikimedia.org/wiki/File:Orioles_Opening_Day_(54424221290).jpg"
+    },
+    {
+     "what": "Billboards: the club and upper-deck fascias",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_Yards_Upper_Deck_Left_Field_-_panoramio.jpg"
+    }
+   ]
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+   "https://www.mlb.com/news/orioles-camden-yards-left-field-wall-modifications",
+   "http://www.andrewclem.com/Baseball/CamdenYards.html",
+   "https://www.ballparksofbaseball.com/ballparks/camden-yards/",
+   "https://thisgreatgame.com/ballparks-oriole-park-camden-yards/",
+   "https://ballparkratings.com/ballparks/oriole-park-at-camden-yards/",
+   "https://www.intheballparks.com/american/camden",
+   "https://mdstad.com/venues/warehouse-camden-yards",
+   "https://en.wikipedia.org/wiki/Baltimore_%26_Ohio_Warehouse_at_Camden_Yards",
+   "https://www.si.com/mlb/2021/03/24/mlb-outfield-walls-ranked-fenway-park-yankee-stadium"
+  ]
+ },
+ "sources": [
+  "wiki-bal",
+  "clem-bal",
+  "seamheads-bal",
+  "mlb-bal-rules",
+  "mlb-bal-2022",
+  "banner-bal-2025",
+  "savant-dims-bal"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-bal-rules",
+   "url": "https://www.mlb.com/orioles/ballpark/ground-rules"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "wiki-bal",
+   "url": "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards"
+  },
+  {
+   "key": "abc7-doolittle",
+   "url": "https://abc7news.com/post/sean-doolittle-my-eight-favorite-mlb-bullpens/1471875/"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "333 / 364 / 400 / 373 / 318 with the 410 corner in deep left-centre from 1992 (Clem, Seamheads, Wikipedia); the 2001 plate 7 ft back; the 2022 and 2025 left-field walls dated by the club and Savant; the RF wall 25 ft to 2011, 21 ft since. Corner angles are read off Clem's diagram.",
+ "home_seasons": [
+  {
+   "club": "BAL",
+   "name": "Baltimore Orioles",
+   "from": 1992,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Oriole Park at Camden Yards",
+   "from": 1992,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards"
+  }
+ ]
+}

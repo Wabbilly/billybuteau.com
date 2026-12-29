@@ -1,0 +1,2199 @@
+{
+ "schema_version": 1,
+ "id": "nationals_park",
+ "name": "Nationals Park",
+ "generic_name": "Washington 2008-",
+ "team": "WSH",
+ "city": "Washington, DC",
+ "opened": 2008,
+ "years_active": [
+  2008,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass; the warning track is crushed red lava stone (MLB.com). The field sits about 15 ft below the street on the first-base side, by the Anacostia (Clem).",
+ "altitude_ft": 35,
+ "orientation": {
+  "bearing_deg": 28,
+  "estimated": false,
+  "note": "MLB Stats API venue 3309: azimuth 28 (home plate to centre field, NNE); Clem's table says NNE. Was null (the 67 fallback)."
+ },
+ "backstop_ft": 45,
+ "backstop": {
+  "estimated": false,
+  "source": "seamheads",
+  "alt": "Baseball Data Hub and Clem 45; a forum survey says a 43 ft arc"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23100,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 45,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.0,
+     "estimated": false
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 35.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 24.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 336.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.0,
+     "estimated": false
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 35.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 24.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.679,
+   "area_check_sqft": 23100
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "the dugouts sit 42 ft off the lines (a forum survey); the seats a little past them; Clem's park page says 22,800 (alt); very little foul ground down the right-field line (In The Ballparks)"
+ },
+ "bullpens": {
+  "location": "home: in the right-field corner in front of sections 137-139, mostly under the upper deck; visitors: behind the left-field wall in front of sections 101-102",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "RF",
+   "angle_from_deg": 65,
+   "angle_to_deg": 82,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "in the right-field corner in front of sections 137-139, mostly under the upper deck"
+  },
+  "visitor": {
+   "side": "LF",
+   "angle_from_deg": 8,
+   "angle_to_deg": 25,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field wall in front of sections 101-102"
+  },
+  "spans": [
+   [
+    8,
+    25
+   ],
+   [
+    65,
+    82
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "rys-wsh",
+  "note": "Rate Your Seats and the club's tour notes (the Nationals' pen in right field, artificial turf; the visitors' in left, grass)"
+ },
+ "air": {
+  "temp_f": 76.7,
+  "humidity_pct": 53.8,
+  "roof_closed_share": 0.0,
+  "carry": 0.9967,
+  "carry_fit": {
+   "target_hr": 103.9,
+   "real_hr": 105.4,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 485,
+   "speed_mph": 6.1,
+   "out_mph": 0.12,
+   "out_share": 0.394,
+   "in_share": 0.334,
+   "most_common": "In From LF"
+  },
+  "note": "Open air, hot and humid, light wind with no prevailing direction. Savant carry about average.",
+  "sources": [
+   "statsapi-weather",
+   "iem-DCA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   63,
+   72,
+   81,
+   85,
+   83,
+   76
+  ],
+  "wind_mph": 7.5,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2008,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged since opening: the MLB Stats API's venue card gives 336 / 377 / 402 / 370 / 335 every season 2009 to 2026 (403 to centre in 2008, the same wall). 8 ft from the left-field pole to left-centre, 12 ft from centre to the right-field pole (Seamheads, Baseball Data Hub 2024), with the 102 ft out-of-town board (12 ft high, 2024) set in the right-centre wall. Where the height steps from 8 to 12 is not published: placed at the batter's eye's left edge. The angles between the markers are the V5 P6 reading (no diagram fetched this time: Clem's site does not load).",
+   "posted": {
+    "lf_line": 336,
+    "lcf": 377,
+    "cf": 402,
+    "rcf": 370,
+    "rf_line": 335
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 336.0,
+     "height_ft": 8.0,
+     "x_ft": -237.6,
+     "y_ft": 237.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.87,
+     "distance_ft": 339.7,
+     "height_ft": 8.0,
+     "x_ft": -218.9,
+     "y_ft": 259.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.61,
+     "distance_ft": 345.8,
+     "height_ft": 8.0,
+     "x_ft": -200.3,
+     "y_ft": 281.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.15,
+     "distance_ft": 354.1,
+     "height_ft": 8.0,
+     "x_ft": -181.6,
+     "y_ft": 304.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.46,
+     "distance_ft": 364.6,
+     "height_ft": 8.0,
+     "x_ft": -162.9,
+     "y_ft": 326.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 377.0,
+     "height_ft": 8.0,
+     "x_ft": -144.3,
+     "y_ft": 348.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF"
+    },
+    {
+     "angle_deg": 26.7,
+     "distance_ft": 377.0,
+     "height_ft": 8.0,
+     "x_ft": -118.4,
+     "y_ft": 357.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.88,
+     "distance_ft": 379.0,
+     "height_ft": 8.0,
+     "x_ft": -92.5,
+     "y_ft": 367.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.99,
+     "distance_ft": 383.1,
+     "height_ft": 8.0,
+     "x_ft": -66.6,
+     "y_ft": 377.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 39.0,
+     "distance_ft": 389.0,
+     "height_ft": 12.0,
+     "x_ft": -40.7,
+     "y_ft": 386.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 42.05,
+     "distance_ft": 395.0,
+     "height_ft": 12.0,
+     "x_ft": -20.3,
+     "y_ft": 394.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 402.0,
+     "height_ft": 12.0,
+     "x_ft": 0.0,
+     "y_ft": 402.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.61,
+     "distance_ft": 395.0,
+     "height_ft": 12.0,
+     "x_ft": 24.8,
+     "y_ft": 394.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.33,
+     "distance_ft": 389.6,
+     "height_ft": 12.0,
+     "x_ft": 49.7,
+     "y_ft": 386.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 56.14,
+     "distance_ft": 386.0,
+     "height_ft": 12.0,
+     "x_ft": 74.5,
+     "y_ft": 378.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 384.0,
+     "height_ft": 12.0,
+     "x_ft": 99.4,
+     "y_ft": 370.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "scoreboard wall begins",
+     "note": "the out-of-town board's left end in the right-centre wall (its 102 ft run read off photos)"
+    },
+    {
+     "angle_deg": 63.68,
+     "distance_ft": 376.2,
+     "height_ft": 12.0,
+     "x_ft": 120.5,
+     "y_ft": 356.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 370.0,
+     "height_ft": 12.0,
+     "x_ft": 141.6,
+     "y_ft": 341.8,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF"
+    },
+    {
+     "angle_deg": 70.87,
+     "distance_ft": 362.0,
+     "height_ft": 12.0,
+     "x_ft": 157.9,
+     "y_ft": 325.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 74.37,
+     "distance_ft": 355.3,
+     "height_ft": 12.0,
+     "x_ft": 174.3,
+     "y_ft": 309.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 350.0,
+     "height_ft": 12.0,
+     "x_ft": 190.6,
+     "y_ft": 293.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "scoreboard wall ends"
+    },
+    {
+     "angle_deg": 79.0,
+     "distance_ft": 348.0,
+     "height_ft": 12.0,
+     "x_ft": 194.6,
+     "y_ft": 288.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.57,
+     "distance_ft": 342.3,
+     "height_ft": 12.0,
+     "x_ft": 208.7,
+     "y_ft": 271.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.24,
+     "distance_ft": 337.9,
+     "height_ft": 12.0,
+     "x_ft": 222.8,
+     "y_ft": 254.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 12.0,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 336.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "The out-of-town board in the right-centre wall: 102 x 12 ft LED (2024; the 2008 board stood in the same place).",
+     "angle_from_deg": 60,
+     "angle_to_deg": 78
+    },
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: a triangular slope of dark grass in dead centre, seats above it (Clem).",
+     "angle_from_deg": 39,
+     "angle_to_deg": 51
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2008,
+      null
+     ],
+     "summary": "One configuration since opening: the MLB Stats API's venue card gives 336 / 377 / 402 / 370 / 335 every season 2009 to 2026 (403 to centre in 2008, the same wall). The rhombus-like outfield copies Griffith Stadium's jogs and RFK's corner distances (Clem); the right-field corner wall and the left-centre wall run parallel to First and N Streets. 8 ft from the left-field pole to left-centre, 12 ft from centre to the right-field pole (Seamheads, Baseball Data Hub 2024). Changes outside the field: a row of seats below ground by the first-base dugout (before 2017, foul ground); a new main board (102 x 47 ft, 4,780 sq ft) in the 2008 board's structure and a new 102 x 12 ft out-of-town board in the right-centre wall, with a loge-level ribbon pole to pole (2024).",
+     "file_match": "V11 P23: the file covers 2008 on; distances match; heights 8 ft to left-centre and 12 ft from centre to the right-field line (Seamheads and Baseball Data Hub agree; the file's old 8 ft right-field corner was an estimate). Where the step from 8 to 12 falls is not published (placed at the batter's eye's left edge, 39 deg).",
+     "sources": [
+      "https://statsapi.mlb.com/api/v1/venues/3309?hydrate=location,fieldInfo",
+      "https://www.mlb.com/nationals/ballpark/information/facts-and-figures",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=WAS11&tab=dimen",
+      "https://baseballdatahub.com/ballparks/was11.html",
+      "https://andrewclem.com/Baseball/NationalsPark.html",
+      "https://www.ballparksofbaseball.com/ballparks/nationals-park/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 66.5,
+   "distance_ft": 467.4,
+   "width_ft": 102.0,
+   "height_ft": [
+    62.0,
+    109.0
+   ],
+   "base_ft": 58,
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the main board over the right-field seats, 102 x 47 ft (4,780 sq ft, ANC 2024; the 2008 board 101 x 47 in the same structure): the game's line score"
+  },
+  {
+   "id": "board-static-0",
+   "kind": "static-billboard",
+   "angle_deg": 58.1,
+   "distance_ft": 472.5,
+   "width_ft": 30,
+   "height_ft": [
+    87,
+    109
+   ],
+   "base_ft": 58,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels either side of the board, two on each side (photos 2016, 2023)"
+  },
+  {
+   "id": "board-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 58.1,
+   "distance_ft": 472.5,
+   "width_ft": 30,
+   "height_ft": [
+    62,
+    84
+   ],
+   "base_ft": 58,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static panel beside the board"
+  },
+  {
+   "id": "board-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 74.7,
+   "distance_ft": 472.2,
+   "width_ft": 26,
+   "height_ft": [
+    87,
+    109
+   ],
+   "base_ft": 58,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static panel beside the board"
+  },
+  {
+   "id": "board-static-3",
+   "kind": "static-billboard",
+   "angle_deg": 74.7,
+   "distance_ft": 472.2,
+   "width_ft": 26,
+   "height_ft": [
+    62,
+    84
+   ],
+   "base_ft": 58,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static panel beside the board"
+  },
+  {
+   "id": "board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 66.5,
+   "distance_ft": 467.9,
+   "width_ft": 100,
+   "height_ft": [
+    110.0,
+    117.5
+   ],
+   "base_ft": 109.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the band of the park's name over the board"
+  },
+  {
+   "id": "board-script",
+   "kind": "rooftop-sign",
+   "angle_deg": 75.5,
+   "distance_ft": 474.2,
+   "width_ft": 54,
+   "height_ft": [
+    111.0,
+    131.0
+   ],
+   "base_ft": 110.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club's script letters on the steel arch to the board's right"
+  },
+  {
+   "id": "board-clock",
+   "kind": "rooftop-sign",
+   "angle_deg": 78.6,
+   "distance_ft": 479.0,
+   "width_ft": 22,
+   "height_ft": [
+    90.0,
+    112.0
+   ],
+   "base_ft": 89.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the round clock with the club's mark and its ring of stars, at the arch's end"
+  },
+  {
+   "id": "board-allstar",
+   "kind": "rooftop-sign",
+   "angle_deg": 62.8,
+   "distance_ft": 468.9,
+   "width_ft": 32,
+   "height_ft": [
+    110.5,
+    117.5
+   ],
+   "base_ft": 109.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small panel under the light bank, left of the letters"
+  },
+  {
+   "id": "rcf-oot-board",
+   "kind": "video-board",
+   "mount": "wall",
+   "angle_from_deg": 61.0,
+   "angle_to_deg": 77.0,
+   "width_ft": 102,
+   "height_ft": [
+    0.4,
+    11.6
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "rcf-oot-board",
+   "note": "the out-of-town board set in the right-centre wall, 102 x 12 ft (ANC 2024): it carries this game's line score at field level, where the booth sees it (D115)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.6,
+   "angle_to_deg": 38.5,
+   "height_ft": [
+    0.8,
+    7.4
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the left-field corner to the batter's eye (the 8 ft wall)"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 51.5,
+   "angle_to_deg": 60.5,
+   "height_ft": [
+    0.8,
+    11.2
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the batter's eye to the out-of-town board (the 12 ft wall)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 77.5,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    0.8,
+    11.2
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the out-of-town board to the right-field pole"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -0.5,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the LED ribbon on the third-base side, between the loge and the mezzanine, to the left-field pole (ANC 2024)"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 92.5,
+   "angle_to_deg": 225,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the LED ribbon on the first-base side, to the right-field corner (ANC 2024)"
+  },
+  {
+   "id": "ribbon-lf-terrace",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 17.5,
+   "thick_ft": 3.0,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the LED strip on the left-field second level's front"
+  },
+  {
+   "id": "ribbon-rf-upper",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 60.5,
+   "angle_to_deg": 77.5,
+   "thick_ft": 3.0,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the LED strip on the right-field second level's front, under the board (photo 2016)"
+  },
+  {
+   "id": "backstop-led-l",
+   "kind": "backstop-sign",
+   "width_ft": 20,
+   "height_ft": [
+    0.6,
+    4.4
+   ],
+   "offset_ft": -24,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "the rotating LED signs behind the plate, three of them (ANC 2024; the audit's estimate 20 x 4 each)"
+  },
+  {
+   "id": "backstop-led-c",
+   "kind": "backstop-sign",
+   "width_ft": 20,
+   "height_ft": [
+    0.6,
+    4.4
+   ],
+   "offset_ft": 0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "the centre one, the home-plate LED"
+  },
+  {
+   "id": "backstop-led-r",
+   "kind": "backstop-sign",
+   "width_ft": 20,
+   "height_ft": [
+    0.6,
+    4.4
+   ],
+   "offset_ft": 24,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "the third"
+  },
+  {
+   "id": "garage-panel-l",
+   "kind": "static-billboard",
+   "angle_deg": 37.0,
+   "distance_ft": 530.3,
+   "width_ft": 60,
+   "height_ft": [
+    30.0,
+    52.0
+   ],
+   "base_ft": 29.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad panel on the left-centre garage's face (Wikipedia: the garages beyond centre carry ads)"
+  },
+  {
+   "id": "garage-panel-r",
+   "kind": "static-billboard",
+   "angle_deg": 54.0,
+   "distance_ft": 537.3,
+   "width_ft": 60,
+   "height_ft": [
+    30.0,
+    52.0
+   ],
+   "base_ft": 29.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad panel on the right-centre garage's face"
+  },
+  {
+   "id": "cf-gate-led",
+   "kind": "video-board",
+   "angle_deg": 45.0,
+   "distance_ft": 572.5,
+   "width_ft": 60,
+   "height_ft": [
+    27.0,
+    36.0
+   ],
+   "base_ft": 26.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED message boards over the Centre Field Gate's roof"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "navy-yard-cf",
+   "kind": "skyline",
+   "angle_from": 18,
+   "angle_to": 66,
+   "distance": 760,
+   "depth": 420,
+   "heights": [
+    95,
+    130
+   ],
+   "count": 9,
+   "seed": 23,
+   "palette": [
+    "#9a8e80",
+    "#b5aa98",
+    "#8d96a0",
+    "#a38270"
+   ],
+   "note": "the Capitol Riverfront's apartment and office blocks beyond the garages (the city's height limit keeps them at 110 to 130 ft)"
+  },
+  {
+   "id": "navy-yard-lf",
+   "kind": "skyline",
+   "angle_from": -18,
+   "angle_to": 18,
+   "distance": 640,
+   "depth": 380,
+   "heights": [
+    80,
+    130
+   ],
+   "count": 7,
+   "seed": 31,
+   "palette": [
+    "#a59a8c",
+    "#8f969c",
+    "#b8ad9a",
+    "#9b7f6c"
+   ],
+   "note": "the blocks beyond left field toward Half Street and M Street, which now hide most of the Capitol"
+  },
+  {
+   "id": "navy-yard-rf",
+   "kind": "skyline",
+   "angle_from": 66,
+   "angle_to": 112,
+   "distance": 720,
+   "depth": 420,
+   "heights": [
+    70,
+    125
+   ],
+   "count": 7,
+   "seed": 47,
+   "palette": [
+    "#a39684",
+    "#8e98a2",
+    "#b2a693",
+    "#7f6a5c"
+   ],
+   "note": "the Navy Yard to the east beyond right field and the first-base side: the old yard's brick and the new blocks"
+  },
+  {
+   "id": "cherry-lf",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 2,
+   "angle_to": 30,
+   "beyond": 92,
+   "depth": 20,
+   "count": 7,
+   "height": 24,
+   "note": "the cherry trees planted behind the left-field seats (Clem; In The Ballparks: they blossom along the outfield concourse in early spring; drawn in leaf)",
+   "distance": 470.6
+  },
+  {
+   "id": "cherry-cf",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 40,
+   "angle_to": 50,
+   "beyond": 102,
+   "depth": 18,
+   "count": 3,
+   "height": 22,
+   "note": "the cherry trees on the centre-field plaza",
+   "distance": 504.0
+  },
+  {
+   "id": "anacostia",
+   "kind": "water",
+   "style": "river",
+   "face_deg": 185,
+   "distance": 700,
+   "depth": 1100,
+   "width": 7000,
+   "color": "#4a6470",
+   "note": "the Anacostia, beyond the first-base and home-plate side to the south (seen over the stands from the upper decks)"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Nationals Park (the Nationals 2008 on) as it stands in 2024 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from photographs and Clem's description, and are estimates unless the checklist says real.",
+  "structure": "#b8b5ad",
+  "seat": "#22346a",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -10,
+    "note": "behind the plate and the third-base side: the lower deck of 41 rows, the club level of 11, the suites behind it, the upper deck (Clem's 9 and 13 rows drawn as one) under the canopy that carries the lights",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     },
+     {
+      "front": 96,
+      "depth": 62,
+      "bottom": 78,
+      "top": 118,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 122,
+     "color": "#b8b5ad"
+    },
+    "roof": {
+     "height": 128,
+     "front": 100,
+     "depth": 60,
+     "color": "#c3c7ca",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -10,
+    "angle_to": 0,
+    "note": "the third-base line's last stretch to the left-field pole: the lower deck and club level; the upper deck stops short, cut off on a straight line (Clem)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 74,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 18,
+    "note": "left field: the outfield seats rising behind the 8 ft wall, the second level over them (the left-field corner's terrace)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 52,
+      "bottom": 9,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 46,
+      "depth": 34,
+      "bottom": 40,
+      "top": 60,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 66,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 18,
+    "angle_to": 31,
+    "note": "left-centre: the visitors' pen behind the wall in the jog (in front of sections 101-102), the seats rising behind it",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 40,
+      "bottom": 12,
+      "top": 30,
+      "seat": "#22346a"
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 31,
+    "angle_to": 39,
+    "note": "the Red Porch: the red seats in front of the restaurant left of centre, the red loft above (pieces)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 24,
+      "bottom": 13,
+      "top": 21,
+      "seat": "#b3202e"
+     }
+    ],
+    "back": {
+     "height": 22,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 39,
+    "angle_to": 51,
+    "note": "centre: the batter's eye's slope of dark grass, the seats above it (the centre-field reserved and lounge seats), the plaza behind",
+    "decks": [
+     {
+      "front": 36,
+      "depth": 26,
+      "bottom": 27,
+      "top": 38,
+      "seat": "#22346a"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 51,
+    "angle_to": 60,
+    "note": "right-centre: the seats rising behind the 12 ft wall (sections 140-143), the walk behind them under the board",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 56,
+      "bottom": 13,
+      "top": 34,
+      "seat": "#22346a"
+     }
+    ],
+    "back": {
+     "height": 38,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 60,
+    "angle_to": 78,
+    "note": "right field: the seats over the out-of-town board's wall and the Nationals' pen, the second level over them, the main board's structure behind",
+    "decks": [
+     {
+      "front": 20,
+      "depth": 46,
+      "bottom": 13,
+      "top": 34,
+      "seat": "#22346a"
+     },
+     {
+      "front": 52,
+      "depth": 34,
+      "bottom": 40,
+      "top": 58,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 62,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 78,
+    "angle_to": 92,
+    "note": "the right-field corner: the lower-profile grandstand (Clem) behind the Nationals' pen, the 1B upper deck reaching over the corner (the pen mostly in its shade)",
+    "decks": [
+     {
+      "front": 6,
+      "depth": 56,
+      "bottom": 13,
+      "top": 34,
+      "seat": "#22346a"
+     },
+     {
+      "front": 44,
+      "depth": 50,
+      "bottom": 66,
+      "top": 100,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 104,
+     "color": "#b8b5ad"
+    },
+    "roof": {
+     "height": 112,
+     "front": 50,
+     "depth": 46,
+     "color": "#c3c7ca",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 92,
+    "angle_to": 128,
+    "note": "the first-base side out to the right-field corner: the upper deck's first block (the split on the first-base side), under its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     },
+     {
+      "front": 96,
+      "depth": 62,
+      "bottom": 78,
+      "top": 118,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 122,
+     "color": "#b8b5ad"
+    },
+    "roof": {
+     "height": 128,
+     "front": 100,
+     "depth": 60,
+     "color": "#c3c7ca",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 128,
+    "angle_to": 140,
+    "note": "the split in the first-base upper deck (Clem; the view across to the Capitol): the lower deck and club level only",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 74,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 140,
+    "angle_to": 190,
+    "note": "the first-base side: the upper deck's second block under the canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     },
+     {
+      "front": 96,
+      "depth": 62,
+      "bottom": 78,
+      "top": 118,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 122,
+     "color": "#b8b5ad"
+    },
+    "roof": {
+     "height": 128,
+     "front": 100,
+     "depth": 60,
+     "color": "#c3c7ca",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 190,
+    "angle_to": 210,
+    "note": "the press box (the highest in baseball, In The Ballparks) breaks the upper deck on the first-base side of the plate: the decks below, the press box's glass block above (pieces)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 74,
+     "color": "#b8b5ad"
+    }
+   },
+   {
+    "angle_from": 210,
+    "angle_to": 225.01,
+    "note": "behind the plate on the first-base side: the upper deck under the canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#22346a"
+     },
+     {
+      "front": 80,
+      "depth": 32,
+      "bottom": 38,
+      "top": 52,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     },
+     {
+      "front": 96,
+      "depth": 62,
+      "bottom": 78,
+      "top": 118,
+      "seat": "#22346a",
+      "fascia": "#1b2333",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 122,
+     "color": "#b8b5ad"
+    },
+    "roof": {
+     "height": 128,
+     "front": 100,
+     "depth": 60,
+     "color": "#c3c7ca",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 39,
+    "material": "pad",
+    "color": "#2c6e5c",
+    "top": "none",
+    "note": "green padding with full-size ads, 8 ft from the left-field pole to the batter's eye; no yellow line on top (photos)"
+   },
+   {
+    "angle_from": 39,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#2c6e5c",
+    "top": "none",
+    "note": "the 12 ft wall from the batter's eye to the right-field pole, the out-of-town board set in it in right-centre"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8a3e",
+    "#4a9748"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 30,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 10,
+    "angle_deg": 0
+   },
+   "dirt": "#9d6b48",
+   "track": {
+    "width_ft": 15,
+    "color": "#8c3b2c"
+   },
+   "note": "the outfield cut in a large checker (photos 2016 to 2023); the warning track crushed red lava stone (MLB.com); colours estimated"
+  },
+  "lights": [
+   {
+    "angle": -128,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -112,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -97,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -84,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -71,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -58,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -45,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -33,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -22,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": -13,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 96,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 103,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 110,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 117,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 124,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 146,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 158,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 170,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 182,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 215,
+    "kind": "roof",
+    "height": 131.5,
+    "back": 101.5,
+    "width": 30,
+    "rows": 3
+   },
+   {
+    "angle": 2.0,
+    "kind": "tower",
+    "height": 152,
+    "back": 112,
+    "width": 34,
+    "rows": 4
+   },
+   {
+    "angle": 59.5,
+    "kind": "tower",
+    "height": 136,
+    "back": 90.8,
+    "width": 30,
+    "rows": 3
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10273510,
+    "hemiSky": 15265524,
+    "sun": 1.2,
+    "sunColor": 16773850
+   },
+   "dusk": {
+    "sky": 14263968,
+    "hemiSky": 15653590
+   }
+  },
+  "eye": {
+   "angle_from": 39.5,
+   "angle_to": 50.5,
+   "height": 1,
+   "depth": 34,
+   "color": "#1b3522"
+  },
+  "drop_landmarks": [
+   "navy-yard",
+   "rcf-trees",
+   "lights"
+  ],
+  "shapes": [],
+  "pieces": [
+   {
+    "id": "lf-tower-leg0",
+    "shape": "box",
+    "angle": 1.5,
+    "distance": 450.2,
+    "z": 0,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 140,
+    "color": "#d8dbde",
+    "note": "the left-field light tower's white lattice: two legs either side of the mast (its bracing not drawn)"
+   },
+   {
+    "id": "lf-tower-leg1",
+    "shape": "box",
+    "angle": 2.5,
+    "distance": 450.2,
+    "z": 0,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 140,
+    "color": "#d8dbde"
+   },
+   {
+    "id": "board-leg0",
+    "shape": "box",
+    "angle": 59.2,
+    "distance": 475.2,
+    "z": 0,
+    "w": 2.0,
+    "d": 2.0,
+    "h": 128,
+    "color": "#d8dbde",
+    "note": "the scoreboard structure's white steel legs (its lattice bracing not drawn)"
+   },
+   {
+    "id": "board-leg1",
+    "shape": "box",
+    "angle": 66.3,
+    "distance": 471.4,
+    "z": 0,
+    "w": 2.0,
+    "d": 2.0,
+    "h": 120,
+    "color": "#d8dbde"
+   },
+   {
+    "id": "board-leg2",
+    "shape": "box",
+    "angle": 66.7,
+    "distance": 471.4,
+    "z": 0,
+    "w": 2.0,
+    "d": 2.0,
+    "h": 120,
+    "color": "#d8dbde"
+   },
+   {
+    "id": "board-leg3",
+    "shape": "box",
+    "angle": 73.8,
+    "distance": 475.2,
+    "z": 0,
+    "w": 2.0,
+    "d": 2.0,
+    "h": 120,
+    "color": "#d8dbde"
+   },
+   {
+    "id": "board-beam",
+    "shape": "box",
+    "angle": 66.5,
+    "distance": 471.4,
+    "z": 119,
+    "w": 124,
+    "d": 2.0,
+    "h": 2.0,
+    "color": "#d8dbde",
+    "note": "the structure's top chord"
+   },
+   {
+    "id": "board-floor",
+    "shape": "box",
+    "angle": 66.5,
+    "distance": 471.4,
+    "z": 58.5,
+    "w": 168,
+    "d": 8,
+    "h": 2.5,
+    "color": "#5a5f66",
+    "note": "the catwalk under the board and its panels"
+   },
+   {
+    "id": "board-arch",
+    "shape": "box",
+    "angle": 75.2,
+    "distance": 475.9,
+    "z": 108,
+    "w": 64,
+    "d": 1.4,
+    "h": 1.6,
+    "color": "#d8dbde",
+    "note": "the steel arch carrying the script letters (drawn as its chord)"
+   },
+   {
+    "id": "eye-slope",
+    "shape": "face",
+    "angle": 45.0,
+    "beyond": 2,
+    "z": 12,
+    "w": 82,
+    "d": 0,
+    "h": 34,
+    "pitch_deg": -66,
+    "color": "#1b3522",
+    "note": "the batter's eye: a slope of a special dark grass in dead centre rising from the wall to the seats above it (Clem; its triangle drawn as a rectangle)"
+   },
+   {
+    "id": "cf-plaza-canopy",
+    "shape": "box",
+    "angle": 45.0,
+    "beyond": 74,
+    "z": 40,
+    "w": 120,
+    "d": 22,
+    "h": 2,
+    "color": "#d8dbde",
+    "note": "the canopies over the centre-field plaza behind the seats"
+   },
+   {
+    "id": "cf-gate",
+    "shape": "box",
+    "angle": 45.0,
+    "beyond": 178,
+    "z": 0,
+    "w": 110,
+    "d": 14,
+    "h": 26,
+    "color": "#b8b5ad",
+    "finish": "windows",
+    "note": "the Centre Field Gate's building, its LED message boards on the roof (slots)"
+   },
+   {
+    "id": "garage-l",
+    "shape": "box",
+    "angle": 37.0,
+    "beyond": 205,
+    "z": 0,
+    "w": 160,
+    "d": 120,
+    "h": 58,
+    "color": "#9d9a92",
+    "finish": "grid",
+    "note": "the parking garage beyond left-centre (one of the two garages beyond centre field, their facades carrying ad panels; Wikipedia)"
+   },
+   {
+    "id": "garage-r",
+    "shape": "box",
+    "angle": 54.0,
+    "beyond": 210,
+    "z": 0,
+    "w": 160,
+    "d": 120,
+    "h": 58,
+    "color": "#a19d94",
+    "finish": "grid",
+    "note": "the second garage beyond right-centre"
+   },
+   {
+    "id": "redporch",
+    "shape": "box",
+    "angle": 35.0,
+    "beyond": 34,
+    "z": 0,
+    "w": 78,
+    "d": 26,
+    "h": 30,
+    "color": "#4f6273",
+    "note": "the Red Porch restaurant behind its red seats, a glass front on the field"
+   },
+   {
+    "id": "redporch-roof",
+    "shape": "box",
+    "angle": 35.0,
+    "beyond": 34,
+    "z": 30,
+    "w": 84,
+    "d": 30,
+    "h": 2,
+    "color": "#2a2f36",
+    "note": "its roof"
+   },
+   {
+    "id": "redloft",
+    "shape": "box",
+    "angle": 35.5,
+    "beyond": 38,
+    "z": 32,
+    "w": 66,
+    "d": 20,
+    "h": 13,
+    "color": "#b3202e",
+    "note": "the Red Loft bar on top, red panelled"
+   },
+   {
+    "id": "redloft-roof",
+    "shape": "box",
+    "angle": 35.5,
+    "beyond": 38,
+    "z": 45,
+    "w": 72,
+    "d": 24,
+    "h": 1.6,
+    "color": "#b3202e",
+    "note": "its red roof edge"
+   },
+   {
+    "id": "redporch-rail",
+    "shape": "box",
+    "angle": 35.0,
+    "beyond": 26.8,
+    "z": 21,
+    "w": 70,
+    "d": 0.5,
+    "h": 3.4,
+    "color": "#b3202e",
+    "note": "the porch's red rail along its front"
+   },
+   {
+    "id": "pressbox",
+    "shape": "box",
+    "angle": 200.0,
+    "distance": 168,
+    "z": 78,
+    "w": 140,
+    "d": 34,
+    "h": 42,
+    "color": "#4f6273",
+    "finish": "windows",
+    "note": "the press box, the highest in baseball (In The Ballparks), its glass block breaking the upper deck on the first-base side of the plate"
+   },
+   {
+    "id": "pressbox-roof",
+    "shape": "box",
+    "angle": 200.0,
+    "distance": 168,
+    "z": 120,
+    "w": 146,
+    "d": 40,
+    "h": 2,
+    "color": "#c3c7ca",
+    "note": "its roof"
+   },
+   {
+    "id": "capitol",
+    "shape": "box",
+    "angle": 13.0,
+    "distance": 6300,
+    "z": 0,
+    "w": 750,
+    "d": 300,
+    "h": 95,
+    "color": "#e7e4dc",
+    "note": "the Capitol, beyond left field 2 km north (seen from the first-base upper deck, now partly behind new buildings): its wings"
+   },
+   {
+    "id": "capitol-drum",
+    "shape": "cylinder",
+    "angle": 13.0,
+    "distance": 6300,
+    "z": 95,
+    "w": 130,
+    "d": 130,
+    "h": 90,
+    "color": "#efede6",
+    "note": "the dome's drum and colonnade"
+   },
+   {
+    "id": "capitol-dome",
+    "shape": "cylinder",
+    "angle": 13.0,
+    "distance": 6300,
+    "z": 185,
+    "w": 100,
+    "d": 100,
+    "h": 40,
+    "color": "#f2f0ea",
+    "note": "the dome (stepped)"
+   },
+   {
+    "id": "capitol-dome2",
+    "shape": "cylinder",
+    "angle": 13.0,
+    "distance": 6300,
+    "z": 225,
+    "w": 64,
+    "d": 64,
+    "h": 30,
+    "color": "#f2f0ea",
+    "note": "the dome's crown"
+   },
+   {
+    "id": "capitol-lantern",
+    "shape": "cylinder",
+    "angle": 13.0,
+    "distance": 6300,
+    "z": 255,
+    "w": 20,
+    "d": 20,
+    "h": 33,
+    "color": "#e9e6de",
+    "note": "the lantern and the statue"
+   }
+  ],
+  "backstop": {
+   "padding": "#1b2333",
+   "height": 6
+  },
+  "pole_color": "#e7c43a",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nationals_Park",
+   "https://andrewclem.com/Baseball/NationalsPark.html",
+   "https://www.ballparksofbaseball.com/ballparks/nationals-park/",
+   "https://tht.fangraphs.com/say-hello-to-nationals-park",
+   "https://anc.com/news-articles/nationals-park-partners-with-anc-to-replace-more-than-9-000-square-feet-of-signage-in-time-for-opening-day",
+   "https://www.mlb.com/amp/news/nationals-park-upgrades-for-2024-season.html",
+   "https://www.mlb.com/news/featured/nationals-park-guide-capacity-seating-chart-parking-and-more",
+   "https://sites.google.com/view/intheballparks/national/nationals",
+   "https://www.rateyourseats.com/nationals-park/seating/sections/138",
+   "https://statsapi.mlb.com/api/v1/venues/3309?hydrate=location,fieldInfo",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=WAS11&tab=dimen",
+   "https://baseballdatahub.com/ballparks/was11.html",
+   "https://commons.wikimedia.org/wiki/Category:Nationals_Park"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "scoreboard",
+     "title": "The right-centre scoreboard on its white steel structure: the 102 x 47 ft board, the static panels, the letters, the script on its arch and the clock, the light bank on top; the out-of-town board in the wall below",
+     "x": 171.3,
+     "y": 434.9,
+     "z": 80,
+     "yaw": -0.375,
+     "pitch": 0.04,
+     "distance": 340
+    },
+    {
+     "id": "redporch",
+     "title": "The Red Porch left of centre: the red seats, the glass restaurant and the red loft on top; the visitors' pen in the jog to its left",
+     "x": -71.7,
+     "y": 406.8,
+     "z": 24,
+     "yaw": 0.17,
+     "pitch": 0.03,
+     "distance": 250
+    },
+    {
+     "id": "eye",
+     "title": "Centre field: the batter's eye's slope of dark grass, the seats above it, the plaza, the garages and the Navy Yard beyond",
+     "x": 0.0,
+     "y": 412.0,
+     "z": 24,
+     "yaw": 0.0,
+     "pitch": 0.04,
+     "distance": 280
+    },
+    {
+     "id": "grandstand",
+     "title": "The grandstand from centre field: the upper deck under its canopy with the banks of lights along the front edge, the press box breaking the deck, the split on the first-base side",
+     "x": 0.0,
+     "y": -20.0,
+     "z": 110,
+     "yaw": 3.14159,
+     "pitch": 0.06,
+     "distance": 440
+    },
+    {
+     "id": "split",
+     "title": "The first-base side from the left-field corner: the two blocks of the upper deck and the split between them, the right-field corner under the upper deck",
+     "x": 240.0,
+     "y": 80.0,
+     "z": 90,
+     "yaw": -1.45,
+     "pitch": 0.02,
+     "distance": 430
+    },
+    {
+     "id": "lftower",
+     "title": "The left-field corner: the white lattice light tower, the cherry trees behind the seats, the Capitol far beyond",
+     "x": -306.4,
+     "y": 328.5,
+     "z": 90,
+     "yaw": 0.75,
+     "pitch": 0.0,
+     "distance": 330
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 336 / 377 / 402 / 370 / 335, the same every season 2009 to 2026 (the MLB Stats API's venue card; 403 to centre in 2008; the club, Seamheads, Baseball Data Hub)",
+     "The wall 8 ft from the left-field pole to left-centre and 12 ft from centre to the right-field line (Seamheads, Baseball Data Hub 2024); the green padding (photos 2020)",
+     "Orientation NNE, azimuth 28 (the MLB Stats API; Clem: NNE); elevation 35 ft (the Stats API); backstop 45 ft (Seamheads, Baseball Data Hub, Clem); foul ground 23,100 sq ft (Clem's statistics)",
+     "The pens: the visitors' in left field in front of sections 101-102, the Nationals' in the right-field corner in front of sections 137-139, mostly under the upper deck (Rate Your Seats, the club's tour notes); the home dugout on the first-base side",
+     "The lights: banks along the front edge of the canopy end to end and only two towers, one near the left-field corner and one atop the right-centre scoreboard (Clem; the photos 2016 to 2023)",
+     "The main board 102 x 47 ft (4,780 sq ft, ANC 2024; the 2008 board 101 x 47 in the same structure); the out-of-town board 102 x 12 ft in the right-centre wall (ANC 2024); the LED ribbon pole to pole between the loge and the mezzanine; three rotating LED signs behind the plate (ANC)",
+     "The upper deck split on the first-base side, the press box the highest in baseball (Clem, In The Ballparks); the upper deck's ends cut off on a straight line (Clem)",
+     "The Red Porch left of centre with its red seats and the red loft above (Clem, The Hardball Times, In The Ballparks); the batter's eye a triangular slope of dark grass with seats above (Clem)",
+     "Blue seats in an all-blue bowl, the red seats of the Red Porch (The Hardball Times); the warning track crushed red lava stone (MLB.com)",
+     "Cherry trees behind the left-field seats and on the outfield concourse (Clem, In The Ballparks); the garages beyond centre with ad panels and the Centre Field Gate's LED message boards (Wikipedia)",
+     "The Capitol 2 km north of the plate (park angle about 13, beyond left field), seen from the first-base upper deck (Wikipedia, In The Ballparks); the Navy Yard to the east (Clem); the Anacostia to the south"
+    ],
+    "estimated": [
+     "Every angle: the wall's points between the markers (the V5 P6 reading; Clem's diagram did not load this time), the 8 to 12 ft step placed at the batter's eye's left edge (39 deg), the spans of the decks, the split (128 to 140 deg), the press box (190 to 210), the board at 66.5 deg about 96 ft past the wall",
+     "Deck depths and heights from the photos and Clem's row counts: the lower deck 95 ft deep rising to 30 ft, the club level 38 to 52 ft, the upper deck (Clem's 9 and 13 rows drawn as one) 78 to 118 ft, the canopy at 128 ft and 60 ft deep",
+     "The banks of lights: twenty on the canopy's front edge (ten down the third-base side and behind the plate, five on the first block, four on the second, one behind the plate on the first-base side), 30 ft wide, three rows of lamps; the left-field tower's height (152 ft) and the board's bank (136 ft)",
+     "The board's height (its bottom at 62 ft) and the sizes of the static panels, the letters, the script, the clock, the ribbons, the wall pads, the garages' panels and the gate's boards",
+     "Colours: the blue seats, the green padding, the canopy, the concrete; the red lava track's red; the Red Porch's reds",
+     "The Red Porch restaurant, the red loft and the press box's sizes; the garages' sizes and places; the Navy Yard's blocks (the city's 130 ft height limit); the cherry trees' count and size",
+     "The Capitol drawn at its real bearing and distance (6,300 ft) and height (288 ft) from stepped cylinders on its wings"
+    ],
+    "missing": [
+     "Wording and logos: the board's and signs' letters, the club's script letters and the clock's mark, the Ring of Honor's names on the upper deck's fascia, the retired numbers: D80; the billboards' art: Billy's style call (CLAUDE.md rule 6); every slot is blank",
+     "The scoreboard structure's lattice bracing and the left-field tower's lattice (drawn as plain legs): no lattice shape for the builders (for the setup chat), and the triangle budget",
+     "The baseline LED units along the first- and third-base lines (ANC 2024): no billboard mount on the field-level walls along the lines (for the setup chat)",
+     "Clem's two upper-deck tiers and the walkway between them drawn as one deck; the suites behind the club level drawn as the deck's back: the triangle budget",
+     "The cherry trees in blossom (early spring only): the trees landmark has no blossom colour; drawn in leaf",
+     "The Washington Monument (behind the third-base upper deck, out of every game camera), the Frederick Douglass Bridge over the Anacostia (behind the plate), the statues and the Centre Field Gate's plaza details: out of the game's cameras or too small",
+     "The batter's eye's triangle in plan (drawn as a rectangular slope): pieces are boxes and faces",
+     "The 2012 one-series promotional name (Natitude Park) is on file without a kind of its own (the schema's only kind is a field name); 2012 is outside the game's seasons, so nothing shows it (for the setup chat: a promotional-name kind)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The right-centre scoreboard on its white steel structure: the board, the static panels, the letters, the script on its arch, the clock, the light bank on top (must; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationals_Park_scoreboard.jpg"
+    },
+    {
+     "what": "The scoreboard and the out-of-town board in the right-centre wall below it, the Red Porch's red loft at left (must; billboards), from the third-base dugout",
+     "url": "https://commons.wikimedia.org/wiki/File:2016-05-25_08_38_15_View_towards_the_outfield_from_in_front_of_Visitors_Dugout_at_Nationals_Park_in_Washington,_D.C..jpg"
+    },
+    {
+     "what": "The whole bowl from the first-base side: the canopy's banks of lights down the third-base side, the left-field corner tower, the board and its tower, the Navy Yard beyond (lights; should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationals_Park_2022.jpg"
+    },
+    {
+     "what": "The same from higher: the banks on the canopy's front edge, the club level's ribbon (lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationals_Park_in_2022.jpg"
+    },
+    {
+     "what": "The upper deck split on the first-base side, its two blocks each with their banks on the canopy, the press box's glass (must; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:2016-09-27_16_36_06_View_across_the_playing_field_from_the_outfield_stands_before_a_baseball_game_at_Nationals_Park_in_Washington,_D.C..jpg"
+    },
+    {
+     "what": "The split upper deck and its banks from the left-field corner, the yellow foul pole, the red lava track (must; lights; nice)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationals_Park_before_a_game_2023.jpg"
+    },
+    {
+     "what": "The lights lit at dusk: the roof's banks, the left-field tower, the board's bank (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nats_Park_sunset_-_Flickr_-_randomduck.jpg"
+    },
+    {
+     "what": "The wall's green pads with their full-size ads (billboards: wall pads)",
+     "url": "https://commons.wikimedia.org/wiki/File:Adam_Eaton_watches_homerun_leave_yard_Washington_Nationals_vs._Toronto_Blue_Jays_at_Nationals_Park,_July_27,_2020_(All-Pro_Reels_Photography)_(50161785002).jpg"
+    },
+    {
+     "what": "The 2024 boards: the main board, the out-of-town board, the ribbon, the backstop signs (billboards; ANC's project page)",
+     "url": "https://www.anc.com/project/washington-nationals"
+    },
+    {
+     "what": "The third-base side's upper deck and canopy from right field (lights; billboards: the ribbons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationals_Park_rain_delay.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons WSH 2008 on (no other club; the 2018 All-Star Game; the club's 2005-07 seasons were at RFK Stadium, not this park); names: Nationals Park 2008 on, the 2012 one-series promotional rename on file; one configuration 2008 on, researched (the Stats API's markers every season); years_active was clipped to 2015 in park_data.py, now 2008; Quick Play 2015, 2019, 2026 and Franchise 2015 and 2026 play it (shots/nationalspark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 336 / 377 / 402 / 370 / 335 in two sources each (the Stats API by season, the club, Seamheads, Baseball Data Hub; 403 in 2008 kept as other); heights 8 ft to left-centre and 12 ft from centre to the line (Seamheads, Baseball Data Hub): the right-field corner settled (audit #10, was an 8 ft estimate), the conflicts kept in alt (#11); the step's angle and the angles between markers estimated (Clem's diagram did not load; the V5 P6 reading kept); poles 40 ft flagged; backstop 45 and foul ground 23,100 sourced; pens sourced (Rate Your Seats); orientation 28 (the Stats API; was null) and elevation 35 (was 20); air refitted: carry 0.995 to 0.997, target 103.9; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the right-centre scoreboard (102 x 47 ft board with the shared layout on its white steel structure, its static panels, letters, script, clock and light bank) and the out-of-town board in the right-centre wall; the Red Porch (red seats, the glass restaurant, the red loft) against an all-blue bowl; the upper deck split on the first-base side and broken by the press box, pale concrete and glass; the shoulds: the Capitol at its real bearing, the cherry trees beyond left field, the batter's eye's dark grass slope; the nice: the red lava track, the two towers; lights as the real ones are: banks along the canopy's front edge and two towers, lit by night; the generic skyline, right-centre trees (audit #59) and sample banks removed; every billboard slot blank where the real ones are; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,766 sweep balls, 300 fouls, 130 off the wall, 32 robbed, 0 misses; 1,578 home runs at rest on something drawn); HR index 102.9 against the target 103.9 (6,000 games; 105.3 before the chat, 3,000), runs 102.1 (102.6 before; real 105, home and road 101.9); booth dots Screenshots/hr_wall/nationals_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views (the scoreboard, the Red Porch, centre field, the grandstand and its lights, the split, the left-field corner); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, hr-audit, the three pinned suites (Nationals Park's line only, same score and length); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, review, cost, parkseason, parkpicker, homeparks, v11dshared, platelogos, dugout, crowdfill, homerun and the season spec (nationalspark.spec.ts); then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 204 calls, 17,544 triangles from the booth (budget 240 / 18,000; before 198 / 12,056; Yankee Stadium 203); the whole frame 276 / 17,888 (before 270 / 12,400). Cut to fit (lights, then decks, then landmarks): the right-field corner's two banks, the Ring of Honor's ribbons (names only), fewer skyline blocks and cherry trees; the upper deck's two tiers drawn as one"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows; the decision in DECISIONS.md at the merge (rule 9); STATE.md, LOG.md; the build log plan/V11_BUILD_LOG_P23.md; the report to Billy with the sheet's path"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "mlb-wsh-facts",
+  "statsapi-venue-3309",
+  "seamheads",
+  "bdh-wsh",
+  "clem",
+  "rys-wsh"
+ ],
+ "number_sources": [
+  {
+   "key": "seamheads-wsh",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=WAS11&tab=dimen"
+  },
+  {
+   "key": "seamheads",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php (parkID per park)"
+  },
+  {
+   "key": "rys-wsh",
+   "url": "https://www.rateyourseats.com/nationals-park/seating/sections/138"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "bbf-wsh",
+   "url": "https://www.baseball-fever.com/forum/national-league/washington-nationals/39830-nationals-park-playing-field-dimensions"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "336 / 377 / 402 / 370 / 335 (the MLB Stats API every season, the club, Seamheads); 8 ft to left-centre and 12 ft from centre to the right-field line (Seamheads, Baseball Data Hub 2024), the step's angle estimated; the angles between markers estimated (V5 P6).",
+ "home_seasons": [
+  {
+   "club": "WSH",
+   "name": "Washington Nationals",
+   "from": 2008,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Nationals Park",
+   "from": 2008,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Nationals_Park"
+  },
+  {
+   "name": "Natitude Park (one-series promotional rename)",
+   "from": 2012,
+   "to": 2012,
+   "source": "https://en.wikipedia.org/wiki/Nationals_Park"
+  }
+ ]
+}

@@ -1,0 +1,2811 @@
+{
+ "schema_version": 1,
+ "id": "oracle_park",
+ "name": "Oracle Park",
+ "generic_name": "San Francisco 2000-",
+ "team": "SF",
+ "city": "San Francisco, CA",
+ "opened": 2000,
+ "years_active": [
+  2000,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 10,
+ "orientation": {
+  "bearing_deg": 112,
+  "estimated": true,
+  "note": "Clem's table: ESE (flagged: his diagram's compass is not read)."
+ },
+ "backstop_ft": 48,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-sf",
+  "alt": "Clem and Seamheads 54"
+ },
+ "foul_territory": {
+  "size": "large",
+  "area_sqft": 25500,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 48,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 62.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 57.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 46.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 31.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 339.0,
+     "off_ft": 12,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 52.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 47.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 309.0,
+     "off_ft": 2,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.9,
+   "area_check_sqft": 25500
+  },
+  "lf_line_side_wall_ft": 12,
+  "rf_line_side_wall_ft": 2,
+  "side_wall_estimated": true,
+  "note": "the old bullpen strips down the lines are open foul ground since 2020; the RF line runs along the arcade"
+ },
+ "bullpens": {
+  "location": "home: behind the centre-field fence, the left-field side of the garden; visitors: behind the centre-field fence, the side nearer the deep right-centre alley",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 33,
+   "angle_to_deg": 41,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the centre-field fence, the left-field side of the garden"
+  },
+  "visitor": {
+   "side": "RCF",
+   "angle_from_deg": 49,
+   "angle_to_deg": 58,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the centre-field fence, the side nearer the deep right-centre alley"
+  },
+  "spans": [
+   [
+    33,
+    41
+   ],
+   [
+    49,
+    58
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "nbc-sf-2020",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 63.3,
+  "humidity_pct": 64.9,
+  "roof_closed_share": 0.0,
+  "carry": 0.9958,
+  "carry_fit": {
+   "target_hr": 82.6,
+   "real_hr": 80.5,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 13.4,
+   "out_mph": 9.64,
+   "out_share": 0.724,
+   "in_share": 0.004,
+   "most_common": "Out To CF"
+  },
+  "note": "Open air on San Francisco Bay: the coldest (63 F) and windiest (13 mph) park. The box-score wind is 'Out To CF' in 69 % of games (it comes over the third-base stands toward right-centre and the bay), and Savant's environment term is +5 ft, which cancels the cold: net carry -1 ft. The low HR factor is the 24 ft right-field wall and the deep right-centre alley, already in the geometry.",
+  "sources": [
+   "statsapi-weather",
+   "iem-SFO",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   59,
+   60,
+   62,
+   62,
+   64,
+   66
+  ],
+  "wind_mph": 11.5,
+  "exposure": 1.1,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2000,
+    2019
+   ],
+   "status": "researched",
+   "note": "Original: LC 404, CF 399, Triples Alley 421; the centre-field fence 8 ft; 24 ft RF arcade wall; both pens in foul ground.",
+   "posted": {
+    "lf_line": 339,
+    "lcf": 404,
+    "cf": 399,
+    "rcf": 421,
+    "rf_line": 309,
+    "other": [
+     {
+      "label": "LF",
+      "distance_ft": 354
+     },
+     {
+      "label": "RF",
+      "distance_ft": 365
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": -239.7,
+     "y_ft": 239.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.09,
+     "distance_ft": 345.7,
+     "height_ft": 8.0,
+     "x_ft": -226.4,
+     "y_ft": 261.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 354.0,
+     "height_ft": 8.0,
+     "x_ft": -213.0,
+     "y_ft": 282.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF 354"
+    },
+    {
+     "angle_deg": 12.91,
+     "distance_ft": 354.8,
+     "height_ft": 8.0,
+     "x_ft": -188.5,
+     "y_ft": 300.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.77,
+     "distance_ft": 358.1,
+     "height_ft": 8.0,
+     "x_ft": -163.9,
+     "y_ft": 318.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 364.0,
+     "height_ft": 8.0,
+     "x_ft": -139.3,
+     "y_ft": 336.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "no marker here: the bend toward the 404 corner, near Clem's estimate of the true power alley (365)"
+    },
+    {
+     "angle_deg": 26.45,
+     "distance_ft": 383.2,
+     "height_ft": 8.0,
+     "x_ft": -121.9,
+     "y_ft": 363.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 404.0,
+     "height_ft": 8.0,
+     "x_ft": -104.6,
+     "y_ft": 390.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC 404",
+     "note": "the deepest left-centre marker; its angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 33.7,
+     "distance_ft": 400.2,
+     "height_ft": 8.0,
+     "x_ft": -78.4,
+     "y_ft": 392.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 37.45,
+     "distance_ft": 398.1,
+     "height_ft": 8.0,
+     "x_ft": -52.3,
+     "y_ft": 394.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.23,
+     "distance_ft": 397.7,
+     "height_ft": 8.0,
+     "x_ft": -26.1,
+     "y_ft": 396.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 399.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 399.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "MLB.com and Wikipedia: the centre-field wall was 8 ft until 2020"
+    },
+    {
+     "angle_deg": 49.48,
+     "distance_ft": 404.0,
+     "height_ft": 8.0,
+     "x_ft": 31.6,
+     "y_ft": 402.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.83,
+     "distance_ft": 411.3,
+     "height_ft": 8.0,
+     "x_ft": 63.1,
+     "y_ft": 406.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.0,
+     "distance_ft": 421.0,
+     "height_ft": 20.0,
+     "x_ft": 94.7,
+     "y_ft": 410.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "Triples Alley",
+     "note": "angle inferred"
+    },
+    {
+     "angle_deg": 61.62,
+     "distance_ft": 400.5,
+     "height_ft": 20.0,
+     "x_ft": 114.6,
+     "y_ft": 383.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 65.62,
+     "distance_ft": 381.7,
+     "height_ft": 20.0,
+     "x_ft": 134.4,
+     "y_ft": 357.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 365.0,
+     "height_ft": 24.0,
+     "x_ft": 154.3,
+     "y_ft": 330.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF 365 / arcade wall"
+    },
+    {
+     "angle_deg": 73.46,
+     "distance_ft": 350.7,
+     "height_ft": 24.0,
+     "x_ft": 167.1,
+     "y_ft": 308.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.19,
+     "distance_ft": 337.8,
+     "height_ft": 24.0,
+     "x_ft": 180.0,
+     "y_ft": 285.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.2,
+     "distance_ft": 326.4,
+     "height_ft": 24.0,
+     "x_ft": 192.8,
+     "y_ft": 263.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.48,
+     "distance_ft": 316.8,
+     "height_ft": 24.0,
+     "x_ft": 205.6,
+     "y_ft": 241.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 309.0,
+     "height_ft": 24.0,
+     "x_ft": 218.5,
+     "y_ft": 218.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 339.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 309.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "24 ft brick arcade wall in RF; McCovey Cove beyond.",
+     "angle_from_deg": 58,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "triangle",
+     "note": "Triples Alley, 421 ft.",
+     "angle_from_deg": 50,
+     "angle_to_deg": 62
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "the hand-run out-of-town board in the arches of the RF wall",
+     "angle_from_deg": 71,
+     "angle_to_deg": 84
+    },
+    {
+     "type": "bullpen_in_play",
+     "note": "both bullpens in foul ground down the lines, in play (2000 to 2019)"
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2000,
+      2019
+     ],
+     "summary": "Original field: LF 339, LF 354, LC 404, CF 399, Triples Alley 421, RF 365, RF line 309; the centre-field fence 8 ft; 24 to 25 ft brick arcade wall in RF; both bullpens in foul ground down the lines, in play.",
+     "file_match": "settled (V11 P9): matches. The old file's left-centre 364 was never a marker (Clem's estimate of the true power alley is 365); the posted left-centre is the 404 corner, and the wall point at 22.5 degrees stays, unlabelled, as an estimate.",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oracle_Park",
+      "https://www.mlb.com/amp/news/giants-to-move-in-outfield-fences-in-2020.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=SFO03",
+      "http://andrewclem.com/Baseball/OraclePark.html"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2020,
+    null
+   ],
+   "status": "researched",
+   "note": "2020: bullpens moved behind CF; LC 404 to 399, CF 399 to 391 (7 ft, dead centre raised to 10 ft), Triples Alley 421 to 415.",
+   "posted": {
+    "lf_line": 339,
+    "lcf": 399,
+    "cf": 391,
+    "rcf": 415,
+    "rf_line": 309,
+    "other": [
+     {
+      "label": "LF",
+      "distance_ft": 354
+     },
+     {
+      "label": "RF",
+      "distance_ft": 365
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": -239.7,
+     "y_ft": 239.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.09,
+     "distance_ft": 345.7,
+     "height_ft": 8.0,
+     "x_ft": -226.4,
+     "y_ft": 261.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 354.0,
+     "height_ft": 8.0,
+     "x_ft": -213.0,
+     "y_ft": 282.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF 354"
+    },
+    {
+     "angle_deg": 12.91,
+     "distance_ft": 354.8,
+     "height_ft": 8.0,
+     "x_ft": -188.5,
+     "y_ft": 300.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.77,
+     "distance_ft": 358.1,
+     "height_ft": 8.0,
+     "x_ft": -163.9,
+     "y_ft": 318.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 364.0,
+     "height_ft": 8.0,
+     "x_ft": -139.3,
+     "y_ft": 336.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "no marker here: the bend toward the 399 corner, near Clem's estimate of the true power alley (365)"
+    },
+    {
+     "angle_deg": 26.42,
+     "distance_ft": 380.7,
+     "height_ft": 8.0,
+     "x_ft": -121.3,
+     "y_ft": 360.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 399.0,
+     "height_ft": 8.0,
+     "x_ft": -103.3,
+     "y_ft": 385.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC 399",
+     "note": "the deepest left-centre marker; its angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 33.0,
+     "distance_ft": 395.9,
+     "height_ft": 7.0,
+     "x_ft": -82.3,
+     "y_ft": 387.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 36.99,
+     "distance_ft": 393.5,
+     "height_ft": 7.0,
+     "x_ft": -54.9,
+     "y_ft": 389.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.0,
+     "distance_ft": 393.0,
+     "height_ft": 10.0,
+     "x_ft": -27.4,
+     "y_ft": 392.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "dead-center wall begins"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 391.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 391.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.0,
+     "distance_ft": 393.0,
+     "height_ft": 7.0,
+     "x_ft": 27.4,
+     "y_ft": 392.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.62,
+     "distance_ft": 402.8,
+     "height_ft": 7.0,
+     "x_ft": 60.4,
+     "y_ft": 398.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.0,
+     "distance_ft": 415.0,
+     "height_ft": 20.0,
+     "x_ft": 93.4,
+     "y_ft": 404.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "Triples Alley",
+     "note": "angle inferred"
+    },
+    {
+     "angle_deg": 61.66,
+     "distance_ft": 396.5,
+     "height_ft": 20.0,
+     "x_ft": 113.7,
+     "y_ft": 379.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 65.66,
+     "distance_ft": 379.7,
+     "height_ft": 20.0,
+     "x_ft": 134.0,
+     "y_ft": 355.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 365.0,
+     "height_ft": 24.0,
+     "x_ft": 154.3,
+     "y_ft": 330.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF 365 / arcade wall"
+    },
+    {
+     "angle_deg": 73.46,
+     "distance_ft": 350.7,
+     "height_ft": 24.0,
+     "x_ft": 167.1,
+     "y_ft": 308.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.19,
+     "distance_ft": 337.8,
+     "height_ft": 24.0,
+     "x_ft": 180.0,
+     "y_ft": 285.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.2,
+     "distance_ft": 326.4,
+     "height_ft": 24.0,
+     "x_ft": 192.8,
+     "y_ft": 263.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.48,
+     "distance_ft": 316.8,
+     "height_ft": 24.0,
+     "x_ft": 205.6,
+     "y_ft": 241.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 309.0,
+     "height_ft": 24.0,
+     "x_ft": 218.5,
+     "y_ft": 218.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 339.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 309.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "24 ft brick arcade wall in RF; McCovey Cove beyond.",
+     "angle_from_deg": 58,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "triangle",
+     "note": "Triples Alley, 415 ft.",
+     "angle_from_deg": 50,
+     "angle_to_deg": 62
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "the hand-run out-of-town board in the arches of the RF wall",
+     "angle_from_deg": 71,
+     "angle_to_deg": 84
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2020,
+      null
+     ],
+     "summary": "Bullpens moved from foul ground down the lines to behind the CF and RCF walls; about 650 bleacher seats removed. LC 404 to 399, CF 399 to 391, Triples Alley 421 to 415. CF wall 7 ft, with dead centre raised to 10 ft after the first 2020 exhibition.",
+     "file_match": "settled (V11 P9): matches (LC 399, CF 391, Triples Alley 415, CF 7 ft with dead centre 10 ft). No 364 marker exists (see 2000 to 2019); Seamheads still shows the pre-2020 numbers for 2020 on (out of date).",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oracle_Park",
+      "https://www.mlb.com/amp/news/giants-to-move-in-outfield-fences-in-2020.html",
+      "https://ballparkdigest.com/2019/12/13/giants-unveil-2020-oracle-park-dimensions/",
+      "https://www.ballparksofbaseball.com/ballparks/oracle-park/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 46.0,
+   "beyond_ft": 92.0,
+   "width_ft": 153,
+   "height_ft": [
+    50.0,
+    106.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the 2019 board, 153 ft wide (MLB.com, Mobile Sports Report: 10,700 sq ft with its top band): the game's line score on its LED face"
+  },
+  {
+   "id": "cf-board-band-0",
+   "kind": "static-billboard",
+   "angle_deg": 39.95,
+   "beyond_ft": 92.0,
+   "width_ft": 50.5,
+   "height_ft": [
+    106.0,
+    120.0
+   ],
+   "base_ft": 106.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the three panels along the board's top"
+  },
+  {
+   "id": "cf-board-band-1",
+   "kind": "static-billboard",
+   "angle_deg": 46.0,
+   "beyond_ft": 92.0,
+   "width_ft": 50.5,
+   "height_ft": [
+    106.0,
+    120.0
+   ],
+   "base_ft": 106.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the three panels along the board's top"
+  },
+  {
+   "id": "cf-board-band-2",
+   "kind": "static-billboard",
+   "angle_deg": 52.05,
+   "beyond_ft": 92.0,
+   "width_ft": 50.5,
+   "height_ft": [
+    106.0,
+    120.0
+   ],
+   "base_ft": 106.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the three panels along the board's top"
+  },
+  {
+   "id": "cf-clock",
+   "kind": "rooftop-sign",
+   "angle_deg": 46.0,
+   "beyond_ft": 92.0,
+   "width_ft": 18,
+   "height_ft": [
+    123.0,
+    141.0
+   ],
+   "base_ft": 120.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the clock in its arch over the board (blank)"
+  },
+  {
+   "id": "cf-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 46.0,
+   "beyond_ft": 92.0,
+   "width_ft": 64,
+   "height_ft": [
+    143.0,
+    152.0
+   ],
+   "base_ft": 141.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's letters over the clock"
+  },
+  {
+   "id": "cf-clock-sign-0",
+   "kind": "rooftop-sign",
+   "angle_deg": 42.2,
+   "beyond_ft": 92.0,
+   "width_ft": 20,
+   "height_ft": [
+    122.0,
+    134.0
+   ],
+   "base_ft": 120.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small signs either side of the clock"
+  },
+  {
+   "id": "cf-clock-sign-1",
+   "kind": "rooftop-sign",
+   "angle_deg": 49.8,
+   "beyond_ft": 92.0,
+   "width_ft": 20,
+   "height_ft": [
+    122.0,
+    134.0
+   ],
+   "base_ft": 120.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small signs either side of the clock"
+  },
+  {
+   "id": "tower-l-static-0",
+   "kind": "static-billboard",
+   "angle_deg": 36.09,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    50.0,
+    73.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "tower-l-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 36.09,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    75.0,
+    98.0
+   ],
+   "base_ft": 75.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "tower-l-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 36.09,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    100.0,
+    123.0
+   ],
+   "base_ft": 100.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "tower-r-static-0",
+   "kind": "static-billboard",
+   "angle_deg": 55.91,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    50.0,
+    73.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "tower-r-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 55.91,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    75.0,
+    98.0
+   ],
+   "base_ft": 75.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "tower-r-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 55.91,
+   "beyond_ft": 90.0,
+   "width_ft": 22,
+   "height_ft": [
+    100.0,
+    123.0
+   ],
+   "base_ft": 100.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels stacked on the light towers either side of the board"
+  },
+  {
+   "id": "cf-sub-board",
+   "kind": "board",
+   "angle_deg": 46.0,
+   "beyond_ft": 90.0,
+   "width_ft": 64,
+   "height_ft": [
+    40.5,
+    49.5
+   ],
+   "default": "#1c2230",
+   "palette": [
+    "#1c2230",
+    "#1c2230"
+   ],
+   "led": true,
+   "content": "linescore",
+   "size_estimated": true,
+   "note": "the line score on the dark block under the big board, where the booth's picture reaches (D115)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 32.5,
+   "height_ft": [
+    0.8,
+    7.2
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads on the 8 ft left-field fence"
+  },
+  {
+   "id": "wall-pad-cf",
+   "kind": "wall-pad",
+   "angle_from_deg": 41.3,
+   "angle_to_deg": 48.7,
+   "height_ft": [
+    0.8,
+    6.4
+   ],
+   "panel_ft": 60,
+   "size_estimated": true,
+   "content": null,
+   "note": "the wide pad on the centre-field wall"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 58.3,
+   "angle_to_deg": 69.6,
+   "height_ft": [
+    1.0,
+    8.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads low on the 20 ft right-centre wall"
+  },
+  {
+   "id": "rf-manual-board",
+   "kind": "wall-band",
+   "angle_from_deg": 71.0,
+   "angle_to_deg": 84.0,
+   "height_ft": [
+    9.5,
+    19.0
+   ],
+   "width_ft": 77,
+   "default": "#1d3a2c",
+   "palette": [
+    "#1d3a2c"
+   ],
+   "content": "monster",
+   "note": "the hand-run out-of-town board in the arches of the right-field wall: the game's line score in white tiles on green"
+  },
+  {
+   "id": "arcade-band",
+   "kind": "wall-pad",
+   "angle_from_deg": 71.0,
+   "angle_to_deg": 84.8,
+   "height_ft": [
+    19.7,
+    23.3
+   ],
+   "panel_ft": 200,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lettered band along the arcade over the arches (blank)"
+  },
+  {
+   "id": "splash-counter",
+   "kind": "wall-pad",
+   "angle_from_deg": 85.4,
+   "angle_to_deg": 89.3,
+   "height_ft": [
+    19.7,
+    23.3
+   ],
+   "panel_ft": 40,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the splash-hit counter by the right-field pole (its LED number blank)"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -1,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the LED ribbon along the club level's fascia, third-base half"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 97,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the club level's LED ribbon, first-base half"
+  },
+  {
+   "id": "ud-signs-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -1,
+   "thick_ft": 4,
+   "content": null,
+   "content_id": "ud-signs",
+   "size_estimated": true,
+   "note": "the static signs along the upper deck's fascia, third-base side"
+  },
+  {
+   "id": "ud-signs-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 122,
+   "angle_to_deg": 225,
+   "thick_ft": 4,
+   "content": null,
+   "content_id": "ud-signs",
+   "size_estimated": true,
+   "note": "the upper deck's fascia signs, first-base side"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 55,
+   "angle_to": 92,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "bay-bridge",
+   "kind": "bridge",
+   "style": "suspension",
+   "angle_from": -7,
+   "angle_to": -2,
+   "distance": 5200,
+   "heights": [
+    200,
+    520
+   ],
+   "width": 60,
+   "color": "#a9adb2",
+   "note": "the bay bridge's west span, beyond left field"
+  },
+  {
+   "id": "city",
+   "kind": "skyline",
+   "angle_from": -80,
+   "angle_to": -28,
+   "distance": 1500,
+   "depth": 900,
+   "heights": [
+    120,
+    520
+   ],
+   "count": 12,
+   "seed": 5
+  },
+  {
+   "id": "cove",
+   "kind": "water",
+   "angle_from": 55,
+   "angle_to": 108,
+   "beyond": 25,
+   "depth": 330,
+   "color": "#5f8f9f",
+   "note": "the cove right behind the arcade walkway",
+   "distance": 437.5
+  },
+  {
+   "id": "bay",
+   "kind": "water",
+   "angle_from": 0,
+   "angle_to": 110,
+   "beyond": 360,
+   "depth": 9000,
+   "color": "#6f97a6",
+   "note": "the open bay beyond the outfield, out to the east-bay hills",
+   "distance": 772.5
+  },
+  {
+   "id": "cove-shore-trees",
+   "kind": "trees",
+   "angle_from": 66,
+   "angle_to": 104,
+   "beyond": 372,
+   "count": 3,
+   "height": 34,
+   "seed": 9,
+   "note": "the park on the far side of the cove",
+   "distance": 750.5
+  },
+  {
+   "id": "fan-lot-palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 4,
+   "angle_to": 40,
+   "beyond": 150,
+   "count": 4,
+   "height": 46,
+   "seed": 4,
+   "note": "the palms behind the Fan Lot",
+   "distance": 548.0
+  },
+  {
+   "id": "east-bay-hills",
+   "kind": "hills",
+   "angle_from": 10,
+   "angle_to": 110,
+   "beyond": 12500,
+   "depth": 1500,
+   "height": 300,
+   "count": 4,
+   "color": "#a9b3b0",
+   "distance": 12915.0
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "The bayside park in San Francisco as of 2025 (the 2020 fences, the centre-field bullpens, the 2019 board), V11 P9 to the park standard. Sizes with a source are in `sources`; angles, deck depths and heights are read from photographs and are estimates unless the checklist says real.",
+  "structure": "#22503d",
+  "seat": "#1f4a37",
+  "pole_color": "#f2c230",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the lower deck, the club level and the upper deck under its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 36
+     },
+     {
+      "front": 78,
+      "depth": 36,
+      "bottom": 44,
+      "top": 58,
+      "fascia": "#163a2c",
+      "fascia_ft": 6
+     },
+     {
+      "front": 84,
+      "depth": 80,
+      "bottom": 72,
+      "top": 122,
+      "fascia": "#2a5442",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 134,
+     "front": 136,
+     "depth": 30,
+     "color": "#22503d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 128,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 36
+     },
+     {
+      "front": 78,
+      "depth": 36,
+      "bottom": 44,
+      "top": 58,
+      "fascia": "#163a2c",
+      "fascia_ft": 6
+     },
+     {
+      "front": 84,
+      "depth": 80,
+      "bottom": 72,
+      "top": 122,
+      "fascia": "#2a5442",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 134,
+     "front": 136,
+     "depth": 30,
+     "color": "#22503d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 128,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 0,
+    "note": "the third-base line to the left-field pole: the full grandstand, the upper deck to the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 72,
+      "depth": 34,
+      "bottom": 42,
+      "top": 56,
+      "fascia": "#163a2c",
+      "fascia_ft": 6
+     },
+     {
+      "front": 78,
+      "depth": 72,
+      "bottom": 70,
+      "top": 114,
+      "fascia": "#2a5442",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 126,
+     "front": 124,
+     "depth": 28,
+     "color": "#22503d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 118,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 33,
+    "note": "the left-field bleachers behind the 8 ft fence, the Fan Lot deck behind them",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 76,
+      "bottom": 8.5,
+      "top": 36
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 33,
+    "angle_to": 41,
+    "note": "bleachers above the home bullpen (the pen is the 26 ft gap behind the fence, 2020 on)",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 52,
+      "bottom": 12,
+      "top": 36,
+      "fascia": "#22503d",
+      "fascia_ft": 12
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 41,
+    "angle_to": 49,
+    "note": "the dark terraces above the garden: the batter's eye",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 52,
+      "bottom": 12,
+      "top": 36,
+      "empty": "#10241b",
+      "fascia": "#10241b",
+      "fascia_ft": 12
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#163a2c"
+    }
+   },
+   {
+    "angle_from": 49,
+    "angle_to": 58,
+    "note": "bleachers above the visitors' bullpen",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 52,
+      "bottom": 12,
+      "top": 36,
+      "fascia": "#22503d",
+      "fascia_ft": 12
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 58,
+    "angle_to": 68,
+    "note": "the arcade where the brick wall is 20 ft: a few rows on top, the promenade behind",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 13,
+      "bottom": 21,
+      "top": 27,
+      "fascia": "#8e4a34",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#8e4a34"
+    }
+   },
+   {
+    "angle_from": 68,
+    "angle_to": 90,
+    "note": "the arcade on the 24 ft wall: the promenade on top, nothing behind it but the walkway and the water",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 13,
+      "bottom": 25,
+      "top": 31,
+      "fascia": "#8e4a34",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#8e4a34"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 97,
+    "note": "the right-field corner: the lower deck only",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 24
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 97,
+    "angle_to": 122,
+    "note": "down the right-field line: the lower deck and the club level, the upper deck cut short for the bay view",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 72,
+      "depth": 34,
+      "bottom": 42,
+      "top": 56,
+      "fascia": "#163a2c",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#22503d"
+    }
+   },
+   {
+    "angle_from": 122,
+    "angle_to": 150,
+    "note": "the first-base line: the full grandstand",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 72,
+      "depth": 34,
+      "bottom": 42,
+      "top": 56,
+      "fascia": "#163a2c",
+      "fascia_ft": 6
+     },
+     {
+      "front": 78,
+      "depth": 72,
+      "bottom": 70,
+      "top": 114,
+      "fascia": "#2a5442",
+      "fascia_ft": 10
+     }
+    ],
+    "roof": {
+     "height": 126,
+     "front": 124,
+     "depth": 28,
+     "color": "#22503d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 118,
+     "color": "#22503d"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 32.9,
+    "material": "pad",
+    "color": "#1f4a37",
+    "top": "none",
+    "note": "the 8 ft padded left-field fence (dark green, no yellow line)"
+   },
+   {
+    "angle_from": 32.9,
+    "angle_to": 41,
+    "material": "chainlink",
+    "color": "#1f4a37",
+    "top": "none",
+    "note": "the 7 ft fence with openings into the home bullpen (2020 on)"
+   },
+   {
+    "angle_from": 41,
+    "angle_to": 49,
+    "material": "pad",
+    "color": "#1f4a37",
+    "top": "none",
+    "note": "the centre-field wall in front of the garden, 10 ft at dead centre"
+   },
+   {
+    "angle_from": 49,
+    "angle_to": 57.9,
+    "material": "chainlink",
+    "color": "#1f4a37",
+    "top": "none",
+    "note": "the fence in front of the visitors' bullpen"
+   },
+   {
+    "angle_from": 57.9,
+    "angle_to": 90,
+    "material": "arches",
+    "color": "#8e4a34",
+    "top": "rail",
+    "note": "the brick right-field wall with its archways, 20 ft then 24 ft"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8b3c",
+    "#418f40"
+   ],
+   "mow": {
+    "pattern": "plain"
+   },
+   "infield_mow": {
+    "pattern": "plain"
+   },
+   "dirt": "#8a5a3c",
+   "track": {
+    "width_ft": 16,
+    "color": "#7d4a34"
+   },
+   "note": "Bermuda grass mowed one way so no pattern shows (2008 reporting). Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": 36.09,
+    "kind": "tower",
+    "height": 163,
+    "back": 96.0,
+    "width": 28,
+    "rows": 6
+   },
+   {
+    "angle": 55.91,
+    "kind": "tower",
+    "height": 163,
+    "back": 96.0,
+    "width": 28,
+    "rows": 6
+   },
+   {
+    "angle": -62,
+    "kind": "roof",
+    "height": 172,
+    "back": 168,
+    "width": 96,
+    "rows": 4
+   },
+   {
+    "angle": -22,
+    "kind": "roof",
+    "height": 172,
+    "back": 152,
+    "width": 96,
+    "rows": 4
+   },
+   {
+    "angle": 172,
+    "kind": "roof",
+    "height": 172,
+    "back": 168,
+    "width": 96,
+    "rows": 4
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10798304,
+    "hemiSky": 15001074,
+    "sun": 1.05,
+    "sunColor": 16774112
+   },
+   "dusk": {
+    "sky": 14263440,
+    "hemiSky": 15911109,
+    "sun": 0.8
+   }
+  },
+  "eye": null,
+  "drop_landmarks": [
+   "big-glove"
+  ],
+  "pieces": [
+   {
+    "id": "light-tower-l",
+    "shape": "box",
+    "angle": 36.09,
+    "beyond": 96.0,
+    "z": 0,
+    "w": 10,
+    "d": 10,
+    "h": 146,
+    "color": "#24483a",
+    "finish": "grid",
+    "note": "the lattice light tower beside the board (a plain post in a grid finish)"
+   },
+   {
+    "id": "light-tower-r",
+    "shape": "box",
+    "angle": 55.91,
+    "beyond": 96.0,
+    "z": 0,
+    "w": 10,
+    "d": 10,
+    "h": 146,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry-62-leg0",
+    "shape": "box",
+    "angle": -71.82,
+    "distance": 235.0,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid",
+    "note": "the gantry's three lattice legs from the canopy up to its bank of lights"
+   },
+   {
+    "id": "gantry-62-leg1",
+    "shape": "box",
+    "angle": -62.0,
+    "distance": 235.0,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry-62-leg2",
+    "shape": "box",
+    "angle": -52.18,
+    "distance": 235.0,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry-22-leg0",
+    "shape": "box",
+    "angle": -29.98,
+    "distance": 288.7,
+    "z": 126,
+    "w": 5,
+    "d": 5,
+    "h": 36.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry-22-leg1",
+    "shape": "box",
+    "angle": -22.0,
+    "distance": 288.7,
+    "z": 126,
+    "w": 5,
+    "d": 5,
+    "h": 36.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry-22-leg2",
+    "shape": "box",
+    "angle": -14.02,
+    "distance": 288.7,
+    "z": 126,
+    "w": 5,
+    "d": 5,
+    "h": 36.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry172-leg0",
+    "shape": "box",
+    "angle": 161.44,
+    "distance": 218.6,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry172-leg1",
+    "shape": "box",
+    "angle": 172.0,
+    "distance": 218.6,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "gantry172-leg2",
+    "shape": "box",
+    "angle": 182.56,
+    "distance": 218.6,
+    "z": 134,
+    "w": 5,
+    "d": 5,
+    "h": 28.0,
+    "color": "#24483a",
+    "finish": "grid"
+   },
+   {
+    "id": "board-base",
+    "shape": "box",
+    "angle": 46.0,
+    "beyond": 95.0,
+    "z": 0,
+    "w": 150,
+    "d": 10,
+    "h": 50,
+    "color": "#183a2d",
+    "note": "the dark green block under the board, behind the centre-field terraces"
+   },
+   {
+    "id": "garden",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 15,
+    "z": 0,
+    "w": 50,
+    "d": 20,
+    "h": 2.5,
+    "color": "#4f8f3a",
+    "note": "the garden behind the centre-field wall, between the two bullpens (2020 on)"
+   },
+   {
+    "id": "fan-lot-deck",
+    "shape": "box",
+    "angle": 20.0,
+    "distance": 462.0,
+    "z": 37,
+    "w": 170,
+    "d": 46,
+    "h": 3,
+    "color": "#2b3a33",
+    "note": "the Fan Lot deck behind the left-field bleachers, where the bottle and the glove stand"
+   },
+   {
+    "id": "bottle",
+    "shape": "cylinder",
+    "angle": 15.11,
+    "distance": 454.3,
+    "z": 51.0,
+    "w": 20,
+    "d": 20,
+    "h": 54,
+    "color": "#2f7d57",
+    "face_deg": 188,
+    "roll_deg": -66,
+    "finish": "grid",
+    "note": "the 80 ft bottle: a green lattice body (its slides inside are not drawn), no brand"
+   },
+   {
+    "id": "bottle-label",
+    "shape": "cylinder",
+    "angle": 16.59,
+    "distance": 455.9,
+    "z": 56.3,
+    "w": 21,
+    "d": 21,
+    "h": 15,
+    "color": "#6a717b",
+    "face_deg": 188,
+    "roll_deg": -66,
+    "note": "the band where the label is: blank (an LED screen since 2025, switched off)"
+   },
+   {
+    "id": "bottle-shoulder",
+    "shape": "cone",
+    "angle": 18.96,
+    "distance": 459.1,
+    "z": 64.8,
+    "w": 20,
+    "d": 20,
+    "h": 16,
+    "color": "#2f7d57",
+    "face_deg": 188,
+    "roll_deg": -66,
+    "finish": "grid"
+   },
+   {
+    "id": "bottle-neck",
+    "shape": "cylinder",
+    "angle": 20.07,
+    "distance": 460.9,
+    "z": 68.9,
+    "w": 8,
+    "d": 8,
+    "h": 18,
+    "color": "#2f7d57",
+    "face_deg": 188,
+    "roll_deg": -66,
+    "finish": "grid"
+   },
+   {
+    "id": "bottle-frame",
+    "shape": "box",
+    "angle": 14.5,
+    "distance": 455,
+    "z": 40,
+    "w": 36,
+    "d": 8,
+    "h": 14,
+    "color": "#24483a",
+    "face_deg": 188,
+    "note": "the frame the bottle lies on"
+   },
+   {
+    "id": "glove-palm",
+    "shape": "box",
+    "angle": 27.5,
+    "distance": 498.0,
+    "z": 42.0,
+    "w": 24,
+    "d": 7,
+    "h": 18,
+    "color": "#9a6236",
+    "note": "the old four-fingered mitt, drawn from plain shapes at its real size"
+   },
+   {
+    "id": "glove-finger-0",
+    "shape": "box",
+    "angle": 26.53,
+    "distance": 498.0,
+    "z": 60.0,
+    "w": 5.4,
+    "d": 5.4,
+    "h": 10.2,
+    "color": "#9a6236"
+   },
+   {
+    "id": "glove-finger-1",
+    "shape": "box",
+    "angle": 27.18,
+    "distance": 498.0,
+    "z": 60.0,
+    "w": 5.4,
+    "d": 5.4,
+    "h": 11.4,
+    "color": "#9a6236"
+   },
+   {
+    "id": "glove-finger-2",
+    "shape": "box",
+    "angle": 27.82,
+    "distance": 498.0,
+    "z": 60.0,
+    "w": 5.4,
+    "d": 5.4,
+    "h": 11.4,
+    "color": "#9a6236"
+   },
+   {
+    "id": "glove-finger-3",
+    "shape": "box",
+    "angle": 28.47,
+    "distance": 498.0,
+    "z": 60.0,
+    "w": 5.4,
+    "d": 5.4,
+    "h": 10.2,
+    "color": "#9a6236"
+   },
+   {
+    "id": "glove-thumb",
+    "shape": "box",
+    "angle": 25.95,
+    "distance": 498.0,
+    "z": 46.0,
+    "w": 6,
+    "d": 6,
+    "h": 13,
+    "color": "#8a5430",
+    "roll_deg": 40
+   },
+   {
+    "id": "glove-post",
+    "shape": "box",
+    "angle": 27.5,
+    "distance": 502.0,
+    "z": 36.0,
+    "w": 6,
+    "d": 6,
+    "h": 8,
+    "color": "#24483a"
+   },
+   {
+    "id": "arcade-pillar-0",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 9,
+    "z": 20,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick",
+    "note": "the brick pillars along the arcade promenade, their white caps"
+   },
+   {
+    "id": "arcade-cap-0",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 9,
+    "z": 31,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-1",
+    "shape": "box",
+    "angle": 64,
+    "beyond": 9,
+    "z": 20,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-1",
+    "shape": "box",
+    "angle": 64,
+    "beyond": 9,
+    "z": 31,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-2",
+    "shape": "box",
+    "angle": 68,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-2",
+    "shape": "box",
+    "angle": 68,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-3",
+    "shape": "box",
+    "angle": 72,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-3",
+    "shape": "box",
+    "angle": 72,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-4",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-4",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-5",
+    "shape": "box",
+    "angle": 80,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-5",
+    "shape": "box",
+    "angle": 80,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-6",
+    "shape": "box",
+    "angle": 84,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-6",
+    "shape": "box",
+    "angle": 84,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "arcade-pillar-7",
+    "shape": "box",
+    "angle": 88,
+    "beyond": 9,
+    "z": 24,
+    "w": 5,
+    "d": 5,
+    "h": 11,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "arcade-cap-7",
+    "shape": "box",
+    "angle": 88,
+    "beyond": 9,
+    "z": 35,
+    "w": 6.5,
+    "d": 6.5,
+    "h": 1.8,
+    "color": "#eeeae0"
+   },
+   {
+    "id": "cable-car",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 26,
+    "z": 26,
+    "w": 28,
+    "d": 8,
+    "h": 10,
+    "color": "#7a1f24",
+    "note": "the old cable car parked on the arcade level in right-centre"
+   },
+   {
+    "id": "cable-car-roof",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 26,
+    "z": 36,
+    "w": 30,
+    "d": 9,
+    "h": 1.2,
+    "color": "#e6dcc2"
+   },
+   {
+    "id": "cable-car-deck",
+    "shape": "box",
+    "angle": 60,
+    "beyond": 26,
+    "z": 0,
+    "w": 40,
+    "d": 16,
+    "h": 26,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "boat-0-hull",
+    "shape": "box",
+    "angle": 74,
+    "beyond": 120,
+    "z": 0,
+    "w": 24,
+    "d": 8,
+    "h": 4,
+    "color": "#f2f2ee",
+    "turn_deg": 60,
+    "note": "the boats in the cove (splash-hit boats)"
+   },
+   {
+    "id": "boat-0-mast",
+    "shape": "box",
+    "angle": 74,
+    "beyond": 120,
+    "z": 4,
+    "w": 0.7,
+    "d": 0.7,
+    "h": 34,
+    "color": "#d8d8d8"
+   },
+   {
+    "id": "boat-1-hull",
+    "shape": "box",
+    "angle": 83,
+    "beyond": 210,
+    "z": 0,
+    "w": 24,
+    "d": 8,
+    "h": 4,
+    "color": "#f2f2ee",
+    "turn_deg": 85
+   },
+   {
+    "id": "boat-1-mast",
+    "shape": "box",
+    "angle": 83,
+    "beyond": 210,
+    "z": 4,
+    "w": 0.7,
+    "d": 0.7,
+    "h": 34,
+    "color": "#d8d8d8"
+   },
+   {
+    "id": "boat-2-hull",
+    "shape": "box",
+    "angle": 92,
+    "beyond": 150,
+    "z": 0,
+    "w": 30,
+    "d": 8,
+    "h": 4,
+    "color": "#f2f2ee",
+    "turn_deg": 110
+   },
+   {
+    "id": "boat-2-cabin",
+    "shape": "box",
+    "angle": 92,
+    "beyond": 150,
+    "z": 4,
+    "w": 12,
+    "d": 6,
+    "h": 5,
+    "color": "#d8dde2",
+    "turn_deg": 110
+   },
+   {
+    "id": "boat-3-hull",
+    "shape": "box",
+    "angle": 100,
+    "beyond": 260,
+    "z": 0,
+    "w": 24,
+    "d": 8,
+    "h": 4,
+    "color": "#f2f2ee",
+    "turn_deg": 135
+   },
+   {
+    "id": "boat-3-mast",
+    "shape": "box",
+    "angle": 100,
+    "beyond": 260,
+    "z": 4,
+    "w": 0.7,
+    "d": 0.7,
+    "h": 34,
+    "color": "#d8d8d8"
+   },
+   {
+    "id": "boat-4-hull",
+    "shape": "box",
+    "angle": 68,
+    "beyond": 250,
+    "z": 0,
+    "w": 30,
+    "d": 8,
+    "h": 4,
+    "color": "#f2f2ee",
+    "turn_deg": 160
+   },
+   {
+    "id": "boat-4-cabin",
+    "shape": "box",
+    "angle": 68,
+    "beyond": 250,
+    "z": 4,
+    "w": 12,
+    "d": 6,
+    "h": 5,
+    "color": "#d8dde2",
+    "turn_deg": 160
+   },
+   {
+    "id": "kayak-0",
+    "shape": "box",
+    "angle": 70,
+    "beyond": 60,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#f2c230",
+    "turn_deg": 20,
+    "note": "the kayaks waiting for a splash hit"
+   },
+   {
+    "id": "kayak-1",
+    "shape": "box",
+    "angle": 76,
+    "beyond": 45,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#e0483a",
+    "turn_deg": 60
+   },
+   {
+    "id": "kayak-2",
+    "shape": "box",
+    "angle": 81,
+    "beyond": 75,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#f08a24",
+    "turn_deg": 100
+   },
+   {
+    "id": "kayak-3",
+    "shape": "box",
+    "angle": 86,
+    "beyond": 52,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#3a8fd0",
+    "turn_deg": 140
+   },
+   {
+    "id": "kayak-4",
+    "shape": "box",
+    "angle": 90,
+    "beyond": 90,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#f2c230",
+    "turn_deg": 180
+   },
+   {
+    "id": "kayak-5",
+    "shape": "box",
+    "angle": 79,
+    "beyond": 130,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#e0483a",
+    "turn_deg": 220
+   },
+   {
+    "id": "kayak-6",
+    "shape": "box",
+    "angle": 95,
+    "beyond": 70,
+    "z": 0,
+    "w": 12,
+    "d": 3,
+    "h": 1.2,
+    "color": "#f08a24",
+    "turn_deg": 260
+   },
+   {
+    "id": "clock-tower-home",
+    "shape": "box",
+    "angle": 222,
+    "distance": 262,
+    "z": 0,
+    "w": 26,
+    "d": 26,
+    "h": 122,
+    "color": "#8e4a34",
+    "finish": "brick",
+    "note": "the 122 ft brick clock tower on the street side (no clock face)"
+   },
+   {
+    "id": "clock-tower-home-roof",
+    "shape": "cone",
+    "angle": 222,
+    "distance": 262,
+    "z": 122,
+    "w": 40,
+    "d": 40,
+    "h": 24,
+    "color": "#2b5a46"
+   },
+   {
+    "id": "clock-tower-lf",
+    "shape": "box",
+    "angle": -14,
+    "distance": 455,
+    "z": 0,
+    "w": 26,
+    "d": 26,
+    "h": 122,
+    "color": "#8e4a34",
+    "finish": "brick"
+   },
+   {
+    "id": "clock-tower-lf-roof",
+    "shape": "cone",
+    "angle": -14,
+    "distance": 455,
+    "z": 122,
+    "w": 40,
+    "d": 40,
+    "h": 24,
+    "color": "#2b5a46"
+   }
+  ],
+  "backstop": {
+   "padding": "#1d3a2e",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "arcade",
+     "title": "The brick right-field wall, its archways and the arcade seats",
+     "x": 150,
+     "y": 230,
+     "z": 14,
+     "yaw": -0.85,
+     "pitch": 0.12,
+     "distance": 240
+    },
+    {
+     "id": "cove",
+     "title": "The water behind the arcade, from above",
+     "x": 250,
+     "y": 290,
+     "z": 10,
+     "yaw": -0.9,
+     "pitch": 0.5,
+     "distance": 380
+    },
+    {
+     "id": "board",
+     "title": "The centre-field bleachers, the bullpens and the big board",
+     "x": 10,
+     "y": 390,
+     "z": 40,
+     "yaw": 0.03,
+     "pitch": 0.1,
+     "distance": 330
+    },
+    {
+     "id": "glove",
+     "title": "The giant glove and the tilted bottle behind the left-field bleachers",
+     "x": -200,
+     "y": 400,
+     "z": 50,
+     "yaw": 0.5,
+     "pitch": 0.08,
+     "distance": 260
+    },
+    {
+     "id": "grandstand",
+     "title": "Three decks behind the plate, the upper deck cut short in right",
+     "x": 0,
+     "y": 0,
+     "z": 30,
+     "yaw": 3.14159,
+     "pitch": 0.1,
+     "distance": 330
+    },
+    {
+     "id": "lights",
+     "title": "The gantries of lights on the grandstand's back (third-base side) and the board's towers",
+     "x": -120,
+     "y": 120,
+     "z": 120,
+     "yaw": 2.3,
+     "pitch": 0.05,
+     "distance": 420
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Every season a home: the Giants 2000 on; its four names by season are in the park file's names_by_year (history, Wikipedia, Seamheads)",
+     "Two configurations: 2000 to 2019 (339 / 354 / 404 / 399 / 421 / 365 / 309, the centre-field fence 8 ft, both pens in foul ground) and 2020 on (LC 399, CF 391 with dead centre 10 ft, Triples Alley 415; the pens behind the centre-field fence) (Wikipedia, MLB.com, Ballpark Digest)",
+     "No 364 marker: the left-centre posted number is the deep corner (404, then 399)",
+     "The right-field wall: brick, 24 ft (Wikipedia; Clem and Seamheads 25), 20 ft in right-centre, with archways; 309 ft at the pole",
+     "The hand-run out-of-town board in the arches of the right-field wall (Wikipedia; photo)",
+     "The splash-hit counter on the arcade by the right-field pole (photo)",
+     "The arcade promenade on top of the wall, its brick pillars with white caps, the water right behind (photos)",
+     "Boats and kayaks in McCovey Cove (photos)",
+     "The big board: 153 ft wide, the 2019 board (10,700 sq ft with its top band; MLB.com, Mobile Sports Report), between two lattice light towers with static panels stacked on them, the clock and the letters over it (photo)",
+     "The bottle: 80 ft long, a green lattice lying tilted, its neck up toward centre field, on the Fan Lot deck behind the left-field bleachers (Wikipedia; photos)",
+     "The glove beside the bottle, behind the 501 sign (Wikipedia; photos)",
+     "Lights: two lattice towers either side of the board and lattice gantries on the grandstand's back (photos); no light row on a rim",
+     "Every seat dark green; green steel; red brick outside",
+     "Home dugout on the third-base side; the foul poles yellow",
+     "Backstop 48 ft (Wikipedia; Clem and Seamheads 54), foul ground 25,500 sq ft (Clem)",
+     "Air from the Giants' 486 home games 2021-26: 63.3 F, 64.9 %, wind 13.4 mph out to centre in 72 %"
+    ],
+    "estimated": [
+     "Every angle: where the bleachers, the pens, the arcade, the board, the bottle, the glove and the cut-off upper deck start and stop",
+     "Deck depths and heights (none published); the upper deck's canopy",
+     "The board's height off the ground (50 ft to its LED face's bottom) and the split of its 71 ft between the LED face (56) and the band of panels (15), read off the 2021 photo",
+     "The towers' height (the banks' tops at about 178 ft) and the gantries' places: two on the third-base side, one behind the plate on the first-base side, three legs each",
+     "The glove's size (drawn about 24 ft wide and 30 ft tall against the audit's 26 x 32) and the bottle's diameter (20 ft)",
+     "Every billboard slot's size: the panels on the towers, the band over the board, the clock, the letters, the wall pads, the ribbons and fascia signs, the arcade band, the splash counter",
+     "The line-score board on the dark block under the big one (D115: the big board is above the booth's picture)",
+     "Orientation ESE (Clem's table; flagged)",
+     "The bay, the far shore, the palms, the bridge, the hills and the city: where and how big",
+     "Where the 20 ft wall turns 24 ft (70 degrees) and Triples Alley's angle (58)",
+     "Foul poles 40 ft (none published)"
+    ],
+    "missing": [
+     "2000 to 2019: the bullpens in foul ground down the lines and the bleachers up to the old centre-field fence: a look carries no seasons, so every season shows the 2020 garden and pens (the walls and the sim's foul ground are the season's own)",
+     "The bottle's contour and the slides inside it (plain cylinders, a cone and a neck in a grid finish); the glove's stitching",
+     "The board's and the arcade's wording, the retired numbers on the Fan Lot rail and the out-of-town board's team names: no wording (D80); the manual board shows the game's line score",
+     "The billboards' art: blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "The signs on the dugout roofs: a slot on a dugout roof is not a mount the builders have (D79; for the setup chat)",
+     "The towers' and gantries' lattice: plain boxes in a grid finish (no lattice shape; for the setup chat)",
+     "The lift bridge at the cove's head and the ferry pier: the bridge shape reads as a goalpost from the bench cam, and the triangle budget is spent",
+     "The foghorn under the board and the pennants along the upper deck's canopy",
+     "The 12 moving spotlights (2024) and the light shows: no light show in the cue hook",
+     "The board before 2019 (a smaller board with more static panels): slots carry pictures by season, not shapes"
+    ]
+   },
+   "photos": [
+    {
+     "what": "McCovey Cove: the water behind the arcade, boats and kayaks (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:SF_Ballpark_2_CA.jpg"
+    },
+    {
+     "what": "The brick right-field wall, its archways, the hand-run board in them (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:AT%26TPark_wall.JPG"
+    },
+    {
+     "what": "The bottle and the glove on the Fan Lot (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Attpark_cokebleachers.JPG"
+    },
+    {
+     "what": "The 2020 fence change: the pens behind the centre-field fence, 399 / 391 / 415 (must)",
+     "url": "http://andrewclem.com/Baseball/Diag/OraclePark.gif"
+    },
+    {
+     "what": "The board between its two light towers, the panels on them, the clock and letters (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Oracle_Park_2021.jpg"
+    },
+    {
+     "what": "The gantries on the grandstand's back, from above (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_AT%26T_Park,_home_of_the_San_Francisco_Giants.jpg"
+    },
+    {
+     "what": "A gantry from the left-field bleachers (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Attparkstands.JPG"
+    },
+    {
+     "what": "The lights by night (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:ATT_Night_Panorama.jpg"
+    },
+    {
+     "what": "Billboards: the wall pads in left and centre, the arcade's band (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Athletics_vs_San_Francisco_Giants_2025.jpg"
+    },
+    {
+     "what": "Billboards: the splash-hit counter on the arcade (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Splash_Hit.jpg"
+    },
+    {
+     "what": "Billboards: the club level's ribbon and the upper deck's fascia signs (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Attparkstands.JPG"
+    },
+    {
+     "what": "The bay bridge beyond left field (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:At%26tpark_sanfrancisco.jpg"
+    },
+    {
+     "what": "The grandstand, the board, the bay from behind the plate (booth angle)",
+     "url": "http://andrewclem.com/Baseball/Photos/California/OraclePark_grand_view.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons SF 2000 on; four names by season, the sponsors' included (names_by_year); two configurations, 2000-2019 and 2020 on, both researched; nothing clipped to 2015 (park_data starts in 2000); Quick Play 2015, 2019, 2020 and 2026 and Franchise 2015 and 2021 home games play it in the season's configuration (shots/oraclepark.spec.ts, packages/sim/test/oraclePark.test.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted markers in two sources each (Wikipedia, MLB.com, Ballpark Digest, Clem); section 3 settled: no 364 marker (the posted left-centre is the 404 / 399 corner, the wall point kept unlabelled as an estimate); heights by span for both configurations (8 ft to Triples Alley before 2020, then 8 / 7 / 10 / 7, 20 in right-centre, 24 in right, alt 25); poles 40 ft flagged; foul ground 25,500 (Clem) and backstop 48 (alt 54); pens 2020 on sourced, 2000-19 in foul ground noted on the configuration; elevation 10 ft; orientation ESE flagged; air fitted (carry 0.996, target 82.6); SOURCES.md row"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: McCovey Cove with boats and kayaks, the brick arcade wall with the hand-run board in its arches, the bottle (no brand, its label band blank) and the glove at its real size on the Fan Lot deck, the 2020 fences with the pens and garden; the shoulds: the board 153 ft wide between its towers, the bay view and the bridge; lights as the real ones are (two lattice towers by the board, three gantries on the grandstand's back, no rim row); blank billboard slots (D214 finish) where the real signs are; the old generic facade bands, pole banners and the line-score ribbon on the arcade gone; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in both configurations (2026: 1,564 landings, 300 fouls, 160 off the wall, 37 robbed; 2019: 1,518 / 300 / 151 / 37); HR index 82.5 against 82.6 (2020 on, 3,000 games, 2025 players) and 78.0 against 73.9 (2000-19, 2019 players; 78.9 with 2016's), runs 94.1 and 94.3; booth dots Screenshots/hr_wall/oracle_park_booth_dots.png (1,328 dots, no miss)"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed, after Kauffman; the board-picture frame; the park's close views; the photo links; the checklist and these boxes; the picker's picture; the 2000-19 configuration from the booth in the season spec's captures (Screenshots/v11p9/season/)"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; oraclePark.test, look.test, hr-audit (both seasons), the pinned hash suites unmoved; review, boards, boardpicture, depth, parks, features, signage, slots, cost, oraclepark, parkseason, parkpicker, homeparks; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 196 calls, 17,944 triangles from the booth (budget 240 / 18,000; before 194 / 12,620); the whole frame 268 / 18,288"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row, plan/V11_BUILD_LOG_P9.md, DECISIONS, STATE, LOG"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oracle_Park",
+   "http://www.andrewclem.com/Baseball/ATTPark.html",
+   "https://www.ballparksofbaseball.com/ballparks/oracle-park/",
+   "https://sabr.org/bioproj/park/oracle-park-san-francisco/",
+   "https://www.mlb.com/giants/ballpark/information/guide",
+   "https://www.mlb.com/giants/ballpark/attractions",
+   "https://www.mobilesportsreport.com/2019/08/bigger-is-better-for-san-francisco-giants-with-new-video-board-at-oracle-park/",
+   "https://mlb.com/press-release/press-release-giants-unveil-designs-for-relocated-bullpens",
+   "https://www.mlb.com/news/giants-to-move-in-outfield-fences-in-2020",
+   "https://ballparkratings.com/ballpark-revisit-san-franciscos-oracle-park/",
+   "https://www.taipeitimes.com/News/sport/archives/2008/10/02/2003424758",
+   "https://ballparkdigest.com/2019/12/13/giants-unveil-2020-oracle-park-dimensions/",
+   "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_AT%26T_Park,_home_of_the_San_Francisco_Giants.jpg"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "wiki-sf",
+   "url": "https://en.wikipedia.org/wiki/Oracle_Park"
+  },
+  {
+   "key": "mlb-sf-2020",
+   "url": "https://www.mlb.com/news/giants-to-move-in-outfield-fences-in-2020"
+  },
+  {
+   "key": "nbc-sf-2020",
+   "url": "https://www.nbcsportsbayarea.com/mlb/check-out-first-look-at-giants-new-completed-bullpens-at-oracle-park/1288731/"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "Markers and the 2020 changes in two sources (Wikipedia, MLB.com, Ballpark Digest, Clem); no 364 marker exists (the old file's left-centre 364 was Clem's alley estimate: the wall point is kept, unlabelled); the angles of Triples Alley and the left-centre corner are read off Clem's diagram.",
+ "home_seasons": [
+  {
+   "club": "SF",
+   "name": "San Francisco Giants",
+   "from": 2000,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Pacific Bell Park",
+   "from": 2000,
+   "to": 2003,
+   "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+  },
+  {
+   "name": "SBC Park",
+   "from": 2004,
+   "to": 2005,
+   "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+  },
+  {
+   "name": "AT&T Park",
+   "from": 2006,
+   "to": 2018,
+   "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+  },
+  {
+   "name": "Oracle Park",
+   "from": 2019,
+   "to": null,
+   "source": "https://www.seamheads.com/ballparks/ballpark.php?parkID=SFO03"
+  }
+ ]
+}

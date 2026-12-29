@@ -1,0 +1,3524 @@
+{
+ "schema_version": 1,
+ "id": "daikin_park",
+ "name": "Daikin Park",
+ "generic_name": "Houston 2000-",
+ "team": "HOU",
+ "city": "Houston, TX",
+ "opened": 2000,
+ "years_active": [
+  2000,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "grass",
+ "surface_note": "Natural grass (Platinum TE Paspalum, the club's facts page); the roof is shut for most games (98 % of 2021-26 home games, the MLB Stats API's game weather).",
+ "altitude_ft": 45,
+ "orientation": {
+  "bearing_deg": 343,
+  "estimated": false,
+  "note": "MLB Stats API venue 2392: azimuth 343 (home plate to centre field, NNW); OpenStreetMap's field outline (way 44530814) agrees (the bisector of the foul lines to the 315 and 326 poles reads 342). Left field is the west side on Crawford Street and the roof parks at the north end over right field (the club, Clem's text). Clem's table says ENE, which his own text contradicts: kept only as the alternate."
+ },
+ "backstop_ft": 49,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 49, Wikipedia 49 (every season since 2000)"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 21000,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 49,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 49,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 45.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 40.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 32.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 20.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 315.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 49,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 46.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 41.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 33.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 326.0,
+     "off_ft": 6,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.718,
+   "area_check_sqft": 21000
+  },
+  "lf_line_side_wall_ft": 5,
+  "rf_line_side_wall_ft": 6,
+  "side_wall_estimated": true,
+  "note": "Clem 21,000 (Seamheads 21 thousand), among the smallest; the seats 5 ft from the lines at the poles (the club); a sharp angle in the seats past third base (Clem)"
+ },
+ "bullpens": {
+  "location": "home: right-centre, behind a chain-link fence that is the wall there, about 10 ft in front of the right-field wall's line (Clem's diagram, the 2006 photo of the pen); visitors: left-centre, under the arcade's arches behind the 25 ft wall, covered (Clem: the second covered pen in the majors)",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 55.1,
+   "angle_to_deg": 62.8,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "right-centre, behind a chain-link fence that is the wall there, about 10 ft in front of the right-field wall's line (Clem's diagram, the 2006 photo of the pen)"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 24.1,
+   "angle_to_deg": 39,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "left-centre, under the arcade's arches behind the 25 ft wall, covered (Clem: the second covered pen in the majors)"
+  },
+  "spans": [
+   [
+    24.1,
+    39
+   ],
+   [
+    55.1,
+    62.8
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "clem-hou",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 72.9,
+  "humidity_pct": 50.3,
+  "roof_closed_share": 0.977,
+  "carry": 0.9753,
+  "carry_fit": {
+   "target_hr": 104.3,
+   "real_hr": 105.9,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 11,
+   "speed_mph": 11.1,
+   "out_mph": 6.27,
+   "out_share": 0.545,
+   "in_share": 0.091,
+   "most_common": "Out To LF"
+  },
+  "note": "Retractable roof, closed for 98 % of games and held near 73 F. Savant's environment term is -3 ft (still indoor air).",
+  "sources": [
+   "statsapi-weather",
+   "iem-HOU",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   76,
+   82,
+   88,
+   90,
+   91,
+   86
+  ],
+  "wind_mph": 7,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_above": 80,
+  "rain": 0.1
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2000,
+    2000
+   ],
+   "status": "researched",
+   "note": "Opening season: the field of 2001 to 2016 (Tal's Hill, centre field 436), but the yellow home-run line above the visitors' bullpen in left-centre was 10 ft (Clem; Seamheads: LCF 10 in 2000, 25 from 2001). The wall traced off Clem's 2000 diagram as for 2001-2016.",
+   "posted": {
+    "lf_line": 315,
+    "lcf": 362,
+    "cf": 436,
+    "rcf": 373,
+    "rf_line": 326,
+    "other": [
+     {
+      "label": "LC deep",
+      "distance_ft": 404
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 315.0,
+     "height_ft": 19.0,
+     "x_ft": -222.7,
+     "y_ft": 222.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / Crawford Boxes"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 315.1,
+     "height_ft": 19.0,
+     "x_ft": -202.5,
+     "y_ft": 241.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the Crawford Boxes wall runs nearly square to the plate"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 317.6,
+     "height_ft": 19.0,
+     "x_ft": -182.2,
+     "y_ft": 260.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 322.6,
+     "height_ft": 19.0,
+     "x_ft": -161.3,
+     "y_ft": 279.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 330.3,
+     "height_ft": 19.0,
+     "x_ft": -139.6,
+     "y_ft": 299.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.4,
+     "distance_ft": 335.1,
+     "height_ft": 10.0,
+     "x_ft": -128.8,
+     "y_ft": 309.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's inner corner",
+     "note": "the end of the Crawford Boxes; Clem's diagram"
+    },
+    {
+     "angle_deg": 24.1,
+     "distance_ft": 362.0,
+     "height_ft": 10.0,
+     "x_ft": -129.1,
+     "y_ft": 338.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF 362",
+     "note": "the jog's outer corner (the MLB Stats API, Clem and Seamheads 362; the club's diagram 366, kept as alt); angle Clem's diagram, which reads 361"
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 369.0,
+     "height_ft": 10.0,
+     "x_ft": -111.0,
+     "y_ft": 351.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: straight in front of the visitors' pen (the home-run line 10 ft in 2000)"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 376.2,
+     "height_ft": 10.0,
+     "x_ft": -97.4,
+     "y_ft": 363.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 384.4,
+     "height_ft": 10.0,
+     "x_ft": -83.2,
+     "y_ft": 375.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 393.7,
+     "height_ft": 10.0,
+     "x_ft": -68.4,
+     "y_ft": 387.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (the club's 'left-center 366-399')"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 404.0,
+     "height_ft": 10.0,
+     "x_ft": -52.7,
+     "y_ft": 400.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LC deep 404",
+     "note": "Clem's and Seamheads' 404; Clem's diagram reads 404.2"
+    },
+    {
+     "angle_deg": 39.5,
+     "distance_ft": 412.5,
+     "height_ft": 9.0,
+     "x_ft": -39.5,
+     "y_ft": 410.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall's left corner",
+     "note": "Clem's diagram: the left-centre wall meets the curved wall round Tal's Hill"
+    },
+    {
+     "angle_deg": 40.5,
+     "distance_ft": 419.8,
+     "height_ft": 9.0,
+     "x_ft": -32.9,
+     "y_ft": 418.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, round the hill"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 424.3,
+     "height_ft": 9.0,
+     "x_ft": -25.9,
+     "y_ft": 423.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 42.5,
+     "distance_ft": 430.6,
+     "height_ft": 9.0,
+     "x_ft": -18.8,
+     "y_ft": 430.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 43.5,
+     "distance_ft": 433.5,
+     "height_ft": 9.0,
+     "x_ft": -11.3,
+     "y_ft": 433.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 436.0,
+     "height_ft": 9.0,
+     "x_ft": 0.0,
+     "y_ft": 436.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 436",
+     "note": "the club, Clem, Seamheads; the flagpole just to its left"
+    },
+    {
+     "angle_deg": 46.5,
+     "distance_ft": 436.9,
+     "height_ft": 9.0,
+     "x_ft": 11.4,
+     "y_ft": 436.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 48.0,
+     "distance_ft": 437.3,
+     "height_ft": 9.0,
+     "x_ft": 22.9,
+     "y_ft": 436.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the deepest point, just right of centre"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 436.0,
+     "height_ft": 9.0,
+     "x_ft": 34.2,
+     "y_ft": 434.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 50.5,
+     "distance_ft": 433.5,
+     "height_ft": 9.0,
+     "x_ft": 41.5,
+     "y_ft": 431.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 51.5,
+     "distance_ft": 429.4,
+     "height_ft": 9.0,
+     "x_ft": 48.6,
+     "y_ft": 426.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 425.2,
+     "height_ft": 9.0,
+     "x_ft": 55.5,
+     "y_ft": 421.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 53.5,
+     "distance_ft": 418.5,
+     "height_ft": 9.0,
+     "x_ft": 61.9,
+     "y_ft": 413.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the hill's right end"
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 418.0,
+     "height_ft": 9.0,
+     "x_ft": 76.2,
+     "y_ft": 411.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC corner",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 56.5,
+     "distance_ft": 406.0,
+     "height_ft": 9.0,
+     "x_ft": 80.9,
+     "y_ft": 397.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the pen fence begins"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 400.6,
+     "height_ft": 9.0,
+     "x_ft": 86.7,
+     "y_ft": 391.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the Astros' pen's chain-link fence, Clem's diagram"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 386.7,
+     "height_ft": 9.0,
+     "x_ft": 100.1,
+     "y_ft": 373.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 372.9,
+     "height_ft": 9.0,
+     "x_ft": 114.0,
+     "y_ft": 355.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the pen fence's end",
+     "note": "Clem's diagram: the fence ends and the right-field wall stands about 10 ft further out"
+    },
+    {
+     "angle_deg": 63.8,
+     "distance_ft": 379.5,
+     "height_ft": 7.0,
+     "x_ft": 122.3,
+     "y_ft": 359.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the right-field wall's line, Clem's diagram (the step drawn across one degree, as the app draws a wall between whole degrees)"
+    },
+    {
+     "angle_deg": 65.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 130.6,
+     "y_ft": 349.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF 373",
+     "note": "the MLB Stats API, Clem and Seamheads 373 (the club 370, kept as alt) where the traced wall reads it"
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 366.0,
+     "height_ft": 7.0,
+     "x_ft": 140.1,
+     "y_ft": 338.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the right-field wall runs straight to the pole"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 358.2,
+     "height_ft": 7.0,
+     "x_ft": 151.4,
+     "y_ft": 324.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 351.4,
+     "height_ft": 7.0,
+     "x_ft": 162.3,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 345.5,
+     "height_ft": 7.0,
+     "x_ft": 172.7,
+     "y_ft": 299.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 340.4,
+     "height_ft": 7.0,
+     "x_ft": 182.9,
+     "y_ft": 287.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 336.2,
+     "height_ft": 7.0,
+     "x_ft": 192.8,
+     "y_ft": 275.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 332.6,
+     "height_ft": 7.0,
+     "x_ft": 202.5,
+     "y_ft": 263.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 329.7,
+     "height_ft": 7.0,
+     "x_ft": 211.9,
+     "y_ft": 252.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 327.5,
+     "height_ft": 7.0,
+     "x_ft": 221.3,
+     "y_ft": 241.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 326.0,
+     "height_ft": 7.0,
+     "x_ft": 230.5,
+     "y_ft": 230.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 315.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 326.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [],
+   "history": [
+    {
+     "seasons": [
+      2000,
+      2000
+     ],
+     "summary": "Opening season: the field of 2001 to 2016 (Tal's Hill, 436 in centre), but the yellow home-run line above the visitors' bullpen in left-centre was 10 ft (Clem; Seamheads LCF 10 in 2000). The wall traced off Clem's 2000 diagram (V11 P29).",
+     "file_match": "settled in V11 P29: researched, its own wall (the 2001-2016 wall with the left-centre line at 10 ft)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/MinuteMaidPark.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=HOU03"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2001,
+    2016
+   ],
+   "status": "researched",
+   "note": "Tal's Hill: a 30-degree slope of grass in deep centre field, about 90 ft wide, in play, with a flagpole on it just left of the 436 marker (Clem; MLB.com). The left-field wall (the Crawford Boxes, 19 ft, the hand-run out-of-town board in it) runs from the 315 pole nearly straight to a jog at 22.4 deg, where the wall steps out to the 362 corner; the left-centre wall in front of the visitors' covered bullpen (the home-run line 25 ft since 2001) runs straight to the 404 corner; the centre-field wall curves round the hill to 436 (437 at its deepest, just right of centre), straightens to its right-centre corner at 418, then the chain-link fence of the Astros' pen runs in to 373 where the fence ends and the right-field wall steps out about 10 ft and runs straight to the 326 pole. Every angle traced off Clem's 2000 diagram (1.669 ft a pixel; the poles, 436 and the markers within about 2 ft of the trace).",
+   "posted": {
+    "lf_line": 315,
+    "lcf": 362,
+    "cf": 436,
+    "rcf": 373,
+    "rf_line": 326,
+    "other": [
+     {
+      "label": "LC deep",
+      "distance_ft": 404
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 315.0,
+     "height_ft": 19.0,
+     "x_ft": -222.7,
+     "y_ft": 222.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / Crawford Boxes"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 315.1,
+     "height_ft": 19.0,
+     "x_ft": -202.5,
+     "y_ft": 241.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the Crawford Boxes wall runs nearly square to the plate"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 317.6,
+     "height_ft": 19.0,
+     "x_ft": -182.2,
+     "y_ft": 260.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 322.6,
+     "height_ft": 19.0,
+     "x_ft": -161.3,
+     "y_ft": 279.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 330.3,
+     "height_ft": 19.0,
+     "x_ft": -139.6,
+     "y_ft": 299.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.4,
+     "distance_ft": 335.1,
+     "height_ft": 25.0,
+     "x_ft": -128.8,
+     "y_ft": 309.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's inner corner",
+     "note": "the end of the Crawford Boxes; Clem's diagram"
+    },
+    {
+     "angle_deg": 24.1,
+     "distance_ft": 362.0,
+     "height_ft": 25.0,
+     "x_ft": -129.1,
+     "y_ft": 338.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF 362",
+     "note": "the jog's outer corner (the MLB Stats API, Clem and Seamheads 362; the club's diagram 366, kept as alt); angle Clem's diagram, which reads 361"
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 369.0,
+     "height_ft": 25.0,
+     "x_ft": -111.0,
+     "y_ft": 351.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: straight in front of the visitors' pen (the home-run line 25 ft)"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 376.2,
+     "height_ft": 25.0,
+     "x_ft": -97.4,
+     "y_ft": 363.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 384.4,
+     "height_ft": 25.0,
+     "x_ft": -83.2,
+     "y_ft": 375.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 393.7,
+     "height_ft": 25.0,
+     "x_ft": -68.4,
+     "y_ft": 387.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (the club's 'left-center 366-399')"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 404.0,
+     "height_ft": 25.0,
+     "x_ft": -52.7,
+     "y_ft": 400.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LC deep 404",
+     "note": "Clem's and Seamheads' 404; Clem's diagram reads 404.2"
+    },
+    {
+     "angle_deg": 39.5,
+     "distance_ft": 412.5,
+     "height_ft": 9.0,
+     "x_ft": -39.5,
+     "y_ft": 410.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall's left corner",
+     "note": "Clem's diagram: the left-centre wall meets the curved wall round Tal's Hill"
+    },
+    {
+     "angle_deg": 40.5,
+     "distance_ft": 419.8,
+     "height_ft": 9.0,
+     "x_ft": -32.9,
+     "y_ft": 418.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, round the hill"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 424.3,
+     "height_ft": 9.0,
+     "x_ft": -25.9,
+     "y_ft": 423.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 42.5,
+     "distance_ft": 430.6,
+     "height_ft": 9.0,
+     "x_ft": -18.8,
+     "y_ft": 430.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 43.5,
+     "distance_ft": 433.5,
+     "height_ft": 9.0,
+     "x_ft": -11.3,
+     "y_ft": 433.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 436.0,
+     "height_ft": 9.0,
+     "x_ft": 0.0,
+     "y_ft": 436.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 436",
+     "note": "the club, Clem, Seamheads; the flagpole just to its left"
+    },
+    {
+     "angle_deg": 46.5,
+     "distance_ft": 436.9,
+     "height_ft": 9.0,
+     "x_ft": 11.4,
+     "y_ft": 436.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 48.0,
+     "distance_ft": 437.3,
+     "height_ft": 9.0,
+     "x_ft": 22.9,
+     "y_ft": 436.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the deepest point, just right of centre"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 436.0,
+     "height_ft": 9.0,
+     "x_ft": 34.2,
+     "y_ft": 434.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 50.5,
+     "distance_ft": 433.5,
+     "height_ft": 9.0,
+     "x_ft": 41.5,
+     "y_ft": 431.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 51.5,
+     "distance_ft": 429.4,
+     "height_ft": 9.0,
+     "x_ft": 48.6,
+     "y_ft": 426.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 425.2,
+     "height_ft": 9.0,
+     "x_ft": 55.5,
+     "y_ft": 421.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 53.5,
+     "distance_ft": 418.5,
+     "height_ft": 9.0,
+     "x_ft": 61.9,
+     "y_ft": 413.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the hill's right end"
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 418.0,
+     "height_ft": 9.0,
+     "x_ft": 76.2,
+     "y_ft": 411.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC corner",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 56.5,
+     "distance_ft": 406.0,
+     "height_ft": 9.0,
+     "x_ft": 80.9,
+     "y_ft": 397.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the pen fence begins"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 400.6,
+     "height_ft": 9.0,
+     "x_ft": 86.7,
+     "y_ft": 391.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the Astros' pen's chain-link fence, Clem's diagram"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 386.7,
+     "height_ft": 9.0,
+     "x_ft": 100.1,
+     "y_ft": 373.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 372.9,
+     "height_ft": 9.0,
+     "x_ft": 114.0,
+     "y_ft": 355.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the pen fence's end",
+     "note": "Clem's diagram: the fence ends and the right-field wall stands about 10 ft further out"
+    },
+    {
+     "angle_deg": 63.8,
+     "distance_ft": 379.5,
+     "height_ft": 7.0,
+     "x_ft": 122.3,
+     "y_ft": 359.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the right-field wall's line, Clem's diagram (the step drawn across one degree, as the app draws a wall between whole degrees)"
+    },
+    {
+     "angle_deg": 65.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 130.6,
+     "y_ft": 349.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF 373",
+     "note": "the MLB Stats API, Clem and Seamheads 373 (the club 370, kept as alt) where the traced wall reads it"
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 366.0,
+     "height_ft": 7.0,
+     "x_ft": 140.1,
+     "y_ft": 338.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the right-field wall runs straight to the pole"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 358.2,
+     "height_ft": 7.0,
+     "x_ft": 151.4,
+     "y_ft": 324.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 351.4,
+     "height_ft": 7.0,
+     "x_ft": 162.3,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 345.5,
+     "height_ft": 7.0,
+     "x_ft": 172.7,
+     "y_ft": 299.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 340.4,
+     "height_ft": 7.0,
+     "x_ft": 182.9,
+     "y_ft": 287.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 336.2,
+     "height_ft": 7.0,
+     "x_ft": 192.8,
+     "y_ft": 275.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 332.6,
+     "height_ft": 7.0,
+     "x_ft": 202.5,
+     "y_ft": 263.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 329.7,
+     "height_ft": 7.0,
+     "x_ft": 211.9,
+     "y_ft": 252.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 327.5,
+     "height_ft": 7.0,
+     "x_ft": 221.3,
+     "y_ft": 241.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 326.0,
+     "height_ft": 7.0,
+     "x_ft": 230.5,
+     "y_ft": 230.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 315.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 326.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "The Crawford Boxes: the 19 ft left-field wall with the hand-run out-of-town board in it; the seats above it are a home run.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 22.4
+    },
+    {
+     "type": "notch",
+     "note": "The left-field jog: the wall steps out about 25 ft (along the line to centre field) from the end of the Crawford Boxes to the 362 corner.",
+     "angle_from_deg": 22.4,
+     "angle_to_deg": 24.1
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "The hand-run out-of-town board in the 19 ft left-field wall.",
+     "angle_from_deg": 3,
+     "angle_to_deg": 19
+    },
+    {
+     "type": "overhang",
+     "note": "The left-centre wall: the visitors' covered bullpen under the arcade's arches, the home run porch balcony over the field; a ball over the 25 ft line is a home run (10 ft in 2000).",
+     "angle_from_deg": 24.1,
+     "angle_to_deg": 39.5
+    },
+    {
+     "type": "hill",
+     "note": "Tal's Hill: a 30-degree slope of grass about 90 ft wide in deep centre field, in play (Clem; not drawn as terrain).",
+     "angle_from_deg": 41,
+     "angle_to_deg": 53
+    },
+    {
+     "type": "in_play_pole",
+     "note": "The flagpole on Tal's Hill, in play, just left of the 436 marker (Clem).",
+     "angle_from_deg": 44,
+     "angle_to_deg": 45.5
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2001,
+      2016
+     ],
+     "summary": "Tal's Hill era: CF 436 with an in-play hill (a 30-degree slope about 90 ft wide) and an in-play flagpole just left of the 436 marker (Clem). Before 2001 the yellow line above the left-centre bullpen was raised from 10 to 25 ft. The wall traced off Clem's 2000 diagram (V11 P29): the 19 ft Crawford Boxes wall from the 315 pole to a jog at 22.4 deg, the 362 corner, the 25 ft left-centre wall to the 404 corner, the curved wall round the hill (437 at its deepest, just right of centre) to the 418 corner, the Astros' pen fence in to 373, the 7 ft right-field wall to the 326 pole.",
+     "file_match": "settled in V11 P29: the file starts 2001 (was 2015); the left-centre wall 25 ft (was 10).",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/MinuteMaidPark.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=HOU03",
+      "https://www.baseball-reference.com/bullpen/Daikin_Park",
+      "https://www.ballparksofbaseball.com/ballparks/minute-maid-park/"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2017,
+    null
+   ],
+   "status": "researched",
+   "note": "2017 on: Tal's Hill and the flagpole gone, the centre-field wall moved in to 409 with new seats and a mezzanine behind it (MLB.com; Clem). The rest of the field as before: the 19 ft Crawford Boxes wall from the 315 pole to the jog at 22.4 deg, the 362 corner (the club's diagram says 366), the 25 ft left-centre line in front of the visitors' covered pen to the 404 corner, the 409 centre-field wall straightening to its 415 corner in right-centre (the club's 'deepest point'), the chain-link fence of the Astros' pen in to 373 where the fence ends and the 7 ft right-field wall steps out about 10 ft and runs straight to the 326 pole. Heights the club's (19 / 25 / 10 / 10 / 7; Clem and Seamheads 21 / 25 / 9 / 9 / 7). Every angle traced off Clem's 2017 diagram (1.669 ft a pixel; the poles, 409 and the markers within about 2 ft of the trace).",
+   "posted": {
+    "lf_line": 315,
+    "lcf": 362,
+    "cf": 409,
+    "rcf": 373,
+    "rf_line": 326,
+    "other": [
+     {
+      "label": "LC deep",
+      "distance_ft": 404
+     },
+     {
+      "label": "RC deep",
+      "distance_ft": 415
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 315.0,
+     "height_ft": 19.0,
+     "x_ft": -222.7,
+     "y_ft": 222.7,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / Crawford Boxes"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 315.1,
+     "height_ft": 19.0,
+     "x_ft": -202.5,
+     "y_ft": 241.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the Crawford Boxes wall runs nearly square to the plate"
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 317.6,
+     "height_ft": 19.0,
+     "x_ft": -182.2,
+     "y_ft": 260.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 322.6,
+     "height_ft": 19.0,
+     "x_ft": -161.3,
+     "y_ft": 279.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 330.3,
+     "height_ft": 19.0,
+     "x_ft": -139.6,
+     "y_ft": 299.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 22.4,
+     "distance_ft": 335.1,
+     "height_ft": 25.0,
+     "x_ft": -128.8,
+     "y_ft": 309.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's inner corner",
+     "note": "the end of the Crawford Boxes; Clem's diagram"
+    },
+    {
+     "angle_deg": 24.1,
+     "distance_ft": 362.0,
+     "height_ft": 25.0,
+     "x_ft": -129.1,
+     "y_ft": 338.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF 362",
+     "note": "the jog's outer corner (the MLB Stats API, Clem and Seamheads 362; the club's diagram 366, kept as alt); angle Clem's diagram, which reads 361"
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 369.0,
+     "height_ft": 25.0,
+     "x_ft": -111.0,
+     "y_ft": 351.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: straight in front of the visitors' pen (the home-run line 25 ft)"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 376.2,
+     "height_ft": 25.0,
+     "x_ft": -97.4,
+     "y_ft": 363.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 384.4,
+     "height_ft": 25.0,
+     "x_ft": -83.2,
+     "y_ft": 375.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 393.7,
+     "height_ft": 25.0,
+     "x_ft": -68.4,
+     "y_ft": 387.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (the club's 'left-center 366-399')"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 404.0,
+     "height_ft": 25.0,
+     "x_ft": -52.7,
+     "y_ft": 400.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LC deep 404",
+     "note": "Clem's and Seamheads' 404; Clem's diagram reads 404.2"
+    },
+    {
+     "angle_deg": 39.0,
+     "distance_ft": 410.5,
+     "height_ft": 10.0,
+     "x_ft": -42.9,
+     "y_ft": 408.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall's left corner",
+     "note": "Clem's diagram: the left-centre wall meets the centre-field wall"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 409.4,
+     "height_ft": 10.0,
+     "x_ft": -25.0,
+     "y_ft": 408.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 43.0,
+     "distance_ft": 409.0,
+     "height_ft": 10.0,
+     "x_ft": -14.3,
+     "y_ft": 408.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 409.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 409.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 409",
+     "note": "the club, the MLB Stats API, Clem, Seamheads"
+    },
+    {
+     "angle_deg": 47.0,
+     "distance_ft": 409.0,
+     "height_ft": 10.0,
+     "x_ft": 14.3,
+     "y_ft": 408.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 49.0,
+     "distance_ft": 409.8,
+     "height_ft": 10.0,
+     "x_ft": 28.6,
+     "y_ft": 408.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 51.0,
+     "distance_ft": 411.1,
+     "height_ft": 10.0,
+     "x_ft": 43.0,
+     "y_ft": 408.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 53.0,
+     "distance_ft": 412.7,
+     "height_ft": 10.0,
+     "x_ft": 57.4,
+     "y_ft": 408.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 55.1,
+     "distance_ft": 415.0,
+     "height_ft": 10.0,
+     "x_ft": 72.8,
+     "y_ft": 408.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC corner (deepest)",
+     "note": "the corner where the centre-field wall meets the pen fence, Clem's diagram (the lines through both meet at 415); the club's 'deepest point'"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 400.6,
+     "height_ft": 10.0,
+     "x_ft": 86.7,
+     "y_ft": 391.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the Astros' pen's chain-link fence, Clem's diagram"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 386.7,
+     "height_ft": 10.0,
+     "x_ft": 100.1,
+     "y_ft": 373.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 62.8,
+     "distance_ft": 372.9,
+     "height_ft": 10.0,
+     "x_ft": 114.0,
+     "y_ft": 355.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the pen fence's end",
+     "note": "Clem's diagram: the fence ends and the right-field wall stands about 10 ft further out"
+    },
+    {
+     "angle_deg": 63.8,
+     "distance_ft": 379.5,
+     "height_ft": 7.0,
+     "x_ft": 122.3,
+     "y_ft": 359.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the right-field wall's line, Clem's diagram (the step drawn across one degree, as the app draws a wall between whole degrees)"
+    },
+    {
+     "angle_deg": 65.5,
+     "distance_ft": 373.0,
+     "height_ft": 7.0,
+     "x_ft": 130.6,
+     "y_ft": 349.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF 373",
+     "note": "the MLB Stats API, Clem and Seamheads 373 (the club 370, kept as alt) where the traced wall reads it"
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 366.0,
+     "height_ft": 7.0,
+     "x_ft": 140.1,
+     "y_ft": 338.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the right-field wall runs straight to the pole"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 358.2,
+     "height_ft": 7.0,
+     "x_ft": 151.4,
+     "y_ft": 324.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 351.4,
+     "height_ft": 7.0,
+     "x_ft": 162.3,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 345.5,
+     "height_ft": 7.0,
+     "x_ft": 172.7,
+     "y_ft": 299.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 340.4,
+     "height_ft": 7.0,
+     "x_ft": 182.9,
+     "y_ft": 287.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 336.2,
+     "height_ft": 7.0,
+     "x_ft": 192.8,
+     "y_ft": 275.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 332.6,
+     "height_ft": 7.0,
+     "x_ft": 202.5,
+     "y_ft": 263.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 329.7,
+     "height_ft": 7.0,
+     "x_ft": 211.9,
+     "y_ft": 252.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 327.5,
+     "height_ft": 7.0,
+     "x_ft": 221.3,
+     "y_ft": 241.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 326.0,
+     "height_ft": 7.0,
+     "x_ft": 230.5,
+     "y_ft": 230.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 315.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 326.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "The Crawford Boxes: the 19 ft left-field wall with the hand-run out-of-town board in it; the seats above it are a home run.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 22.4
+    },
+    {
+     "type": "notch",
+     "note": "The left-field jog: the wall steps out about 25 ft (along the line to centre field) from the end of the Crawford Boxes to the 362 corner.",
+     "angle_from_deg": 22.4,
+     "angle_to_deg": 24.1
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "The hand-run out-of-town board in the 19 ft left-field wall.",
+     "angle_from_deg": 3,
+     "angle_to_deg": 19
+    },
+    {
+     "type": "overhang",
+     "note": "The left-centre wall: the visitors' covered bullpen under the arcade's arches, the home run porch balcony over the field; a ball over the 25 ft line is a home run.",
+     "angle_from_deg": 24.1,
+     "angle_to_deg": 39
+    },
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: an ivy-covered wall 80 ft wide and 40 ft high behind the centre-field wall (the club), the field club under it.",
+     "angle_from_deg": 40,
+     "angle_to_deg": 50
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2017,
+      null
+     ],
+     "summary": "Tal's Hill removed after 2016; the centre-field wall moved in from 436 to 409 with new seats and a mezzanine; the flagpoles out of play. The wall traced off Clem's 2017 diagram (V11 P29): 409 in centre straightening to the 415 corner in right-centre (the club's deepest point), the rest as 2001-2016.",
+     "file_match": "settled in V11 P29: LCF 362 (the MLB Stats API, Clem, Seamheads; the club's 366 kept as alt), RCF 373 (the club's 370 as alt); the club's 10 ft in centre and right-centre (Clem and Seamheads 9 as alt).",
+     "sources": [
+      "https://www.mlb.com/astros/ballpark/information/facts-and-figures",
+      "https://statsapi.mlb.com/api/v1/venues/2392?hydrate=location,fieldInfo",
+      "https://en.wikipedia.org/wiki/Daikin_Park",
+      "http://www.andrewclem.com/Baseball/MinuteMaidPark.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=HOU03",
+      "https://www.ballparksofbaseball.com/ballparks/minute-maid-park/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "rf-board",
+   "kind": "main-board",
+   "angle_deg": 69.0,
+   "distance_ft": 457.2,
+   "width_ft": 124.0,
+   "height_ft": [
+    84.0,
+    139.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "rf-board",
+   "note": "the main board, 124 x 55 ft since 2023 (the club, Samsung; 124 x 54 from 2011), high above the right-field seats: the game's line score"
+  },
+  {
+   "id": "rf-board-strip",
+   "kind": "video-board",
+   "angle_deg": 69.0,
+   "distance_ft": 457.2,
+   "width_ft": 188,
+   "height_ft": [
+    77.0,
+    81.0
+   ],
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the LED strip under the board, 188 x 4 ft (2011; its 2023 size not published)"
+  },
+  {
+   "id": "rf-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 69.0,
+   "distance_ft": 457.2,
+   "width_ft": 80,
+   "height_ft": [
+    141.0,
+    150.0
+   ],
+   "base_ft": 140.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in letters over the board"
+  },
+  {
+   "id": "rf-static-0",
+   "kind": "static-billboard",
+   "angle_deg": 57.6,
+   "distance_ft": 457.2,
+   "width_ft": 50,
+   "height_ft": [
+    88.0,
+    134.0
+   ],
+   "size_estimated": true,
+   "content": null,
+   "content_id": "rf-static",
+   "note": "the static signs either side of the board, in the old video screens' spots (Wikipedia)"
+  },
+  {
+   "id": "rf-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 80.4,
+   "distance_ft": 457.2,
+   "width_ft": 50,
+   "height_ft": [
+    88.0,
+    134.0
+   ],
+   "size_estimated": true,
+   "content": null,
+   "content_id": "rf-static"
+  },
+  {
+   "id": "lf-board",
+   "kind": "video-board",
+   "angle_deg": -4.5,
+   "distance_ft": 338.0,
+   "width_ft": 40,
+   "height_ft": [
+    92.0,
+    117.0
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "lf-board",
+   "note": "the left-field board, 40 x 25 ft since 2023 (Ballpark Digest; 40 x 24 from 2011), on the third-base upper deck's facade at the left-field corner"
+  },
+  {
+   "id": "lf-manual-board-l",
+   "kind": "wall-band",
+   "angle_from_deg": 1.5,
+   "angle_to_deg": 9.6,
+   "height_ft": [
+    3.0,
+    16.0
+   ],
+   "default": "#1d3a2c",
+   "palette": [
+    "#1d3a2c"
+   ],
+   "content": "monster",
+   "content_id": "lf-manual-board",
+   "note": "the hand-run out-of-town board in the 19 ft left-field wall (its left half): this game's line score on its green plates, where the booth sees it (D115)"
+  },
+  {
+   "id": "lf-manual-board-r",
+   "kind": "wall-band",
+   "angle_from_deg": 12.6,
+   "angle_to_deg": 21.4,
+   "height_ft": [
+    3.0,
+    16.0
+   ],
+   "default": "#1d3a2c",
+   "palette": [
+    "#1d3a2c"
+   ],
+   "content": "monster",
+   "content_id": "lf-manual-board",
+   "note": "its right half"
+  },
+  {
+   "id": "lf-wall-led",
+   "kind": "wall-pad",
+   "angle_from_deg": 9.6,
+   "angle_to_deg": 12.6,
+   "height_ft": [
+    3.0,
+    16.0
+   ],
+   "panel_ft": 18,
+   "led": true,
+   "size_estimated": true,
+   "content": "linescore",
+   "content_id": "lf-wall-led",
+   "note": "the LED panel between the board's halves: this game's line score where the booth sees it, the main board being high over right field and, with the roof shut, behind the builders' dome (D115)"
+  },
+  {
+   "id": "lcf-wall-pads",
+   "kind": "wall-pad",
+   "angle_from_deg": 24.6,
+   "angle_to_deg": 38.6,
+   "height_ft": [
+    10.0,
+    20.0
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "the signs on the bullpen's dark green gates in the 25 ft left-centre wall"
+  },
+  {
+   "id": "cf-wall-pads",
+   "kind": "wall-pad",
+   "angle_from_deg": 39.4,
+   "angle_to_deg": 54.8,
+   "height_ft": [
+    1.5,
+    8.5
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with signs on the centre-field wall"
+  },
+  {
+   "id": "rf-wall-pads",
+   "kind": "wall-pad",
+   "angle_from_deg": 64.2,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    1.0,
+    6.0
+   ],
+   "panel_ft": 28,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with signs on the 7 ft right-field wall"
+  },
+  {
+   "id": "cf-mezzanine",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 49.7,
+   "angle_to_deg": 54.9,
+   "thick_ft": 6,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the centre-field mezzanine display (2023; about 60 x 8 ft, the audit's estimate)"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -128,
+   "angle_to_deg": -1,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the club level's ribbon round the bowl (the main ring: 1,000 x 4 ft in 2011, Daktronics; the 2023 ribbons over 45,000 sq ft with the boards)"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 91,
+   "angle_to_deg": 216,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the same on the first-base side"
+  },
+  {
+   "id": "ribbon-upper-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -126,
+   "angle_to_deg": -2,
+   "thick_ft": 2.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "size_estimated": true,
+   "note": "the ribbon on the fascia under the upper deck, where the suite level's runs (2023; the suites are not drawn as a level of their own)"
+  },
+  {
+   "id": "ribbon-upper-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 92,
+   "angle_to_deg": 214,
+   "thick_ft": 2.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "size_estimated": true,
+   "note": "the same on the first-base side"
+  },
+  {
+   "id": "ribbon-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 55.4,
+   "angle_to_deg": 89.6,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon on the right-field upper level's fascia"
+  },
+  {
+   "id": "ribbon-dugout-3b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -72,
+   "angle_to_deg": -24,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the field-level LED along the front of the seats (2023: 'infield and outfield', the club)"
+  },
+  {
+   "id": "ribbon-dugout-1b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 114,
+   "angle_to_deg": 162,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the same on the first-base side"
+  },
+  {
+   "id": "community-board",
+   "kind": "static-billboard",
+   "angle_deg": 8.0,
+   "distance_ft": 344.3,
+   "width_ft": 70,
+   "height_ft": [
+    60.0,
+    66.0
+   ],
+   "base_ft": 59.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the long navy board on the ledge in front of the train's track (the 2016 and 2021 photos)"
+  },
+  {
+   "id": "arcade-sign-0",
+   "kind": "static-billboard",
+   "angle_deg": 1.8,
+   "distance_ft": 335.7,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign",
+   "note": "the row of static signs over the arcade's arches"
+  },
+  {
+   "id": "arcade-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 4.6,
+   "distance_ft": 335.8,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 7.4,
+   "distance_ft": 336.7,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-3",
+   "kind": "static-billboard",
+   "angle_deg": 10.1,
+   "distance_ft": 338.3,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-4",
+   "kind": "static-billboard",
+   "angle_deg": 12.9,
+   "distance_ft": 340.8,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-5",
+   "kind": "static-billboard",
+   "angle_deg": 15.6,
+   "distance_ft": 344.0,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-6",
+   "kind": "static-billboard",
+   "angle_deg": 18.2,
+   "distance_ft": 348.0,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-7",
+   "kind": "static-billboard",
+   "angle_deg": 20.7,
+   "distance_ft": 352.7,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-8",
+   "kind": "static-billboard",
+   "angle_deg": 25.9,
+   "distance_ft": 370.8,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-9",
+   "kind": "static-billboard",
+   "angle_deg": 28.4,
+   "distance_ft": 377.1,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-10",
+   "kind": "static-billboard",
+   "angle_deg": 30.8,
+   "distance_ft": 384.2,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-11",
+   "kind": "static-billboard",
+   "angle_deg": 33.2,
+   "distance_ft": 391.8,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-12",
+   "kind": "static-billboard",
+   "angle_deg": 35.4,
+   "distance_ft": 400.2,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  },
+  {
+   "id": "arcade-sign-13",
+   "kind": "static-billboard",
+   "angle_deg": 37.6,
+   "distance_ft": 409.1,
+   "width_ft": 20,
+   "height_ft": [
+    50.5,
+    58.5
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "arcade-sign"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 25,
+   "tiers": 1
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "train",
+   "kind": "train",
+   "angle_from": -10.3,
+   "angle_to": 17.7,
+   "distance": 356.9,
+   "height": 60.0,
+   "note": "the replica 1860s locomotive and its tender of oranges on the roof's low track along the ledge over left field (about 800 ft of track: the club); it runs after an Astros home run"
+  },
+  {
+   "id": "houston",
+   "kind": "skyline",
+   "angle_from": -52,
+   "angle_to": 8,
+   "distance": 3600,
+   "depth": 1800,
+   "heights": [
+    260,
+    1000
+   ],
+   "count": 14,
+   "seed": 343,
+   "palette": [
+    "#6d8597",
+    "#9aa7b2",
+    "#c4c0b4",
+    "#4f6577",
+    "#8a7b6a"
+   ],
+   "note": "downtown Houston west of the park, seen through the glass over left field (OpenStreetMap: its towers 3,000 to 5,500 ft away, the tallest about 1,000 ft)"
+  },
+  {
+   "id": "houston-near",
+   "kind": "skyline",
+   "angle_from": -40,
+   "angle_to": 30,
+   "distance": 1500,
+   "depth": 700,
+   "heights": [
+    80,
+    330
+   ],
+   "count": 12,
+   "seed": 29,
+   "palette": [
+    "#8c7f70",
+    "#a39a8c",
+    "#7d8a94",
+    "#9b5a43"
+   ],
+   "note": "the nearer blocks across Crawford Street (the apartments and the hotel behind left field)"
+  }
+ ],
+ "roof_display": {
+  "state": "closed"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Daikin Park (the Astros 2000 on) as it stands in 2023 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2017 diagram and profile and from photographs, and are estimates unless the checklist says real.",
+  "structure": "#8e8a82",
+  "seat": "#1d4a3a",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -104,
+    "note": "behind the plate on the third-base side: the lower deck, the club level, the suites, the upper deck; open to the sky above (the roof's panels close over it)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    }
+   },
+   {
+    "angle_from": -104,
+    "angle_to": -6,
+    "note": "the third-base side: the four levels under the fixed roof's section, its front edge carrying the field lights",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    },
+    "roof": {
+     "height": 140,
+     "front": 104,
+     "depth": 80,
+     "color": "#7c8783",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -6,
+    "angle_to": 0,
+    "note": "the left-field corner: the decks run on to the pole, the upper deck's last rows squeezed into the corner (Clem's 'nosebleed section'), the left-field board on its facade",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 22.4,
+    "note": "the Crawford Boxes: a short, steep block of seats right behind the 19 ft left-field wall, the Hall of Fame Alley's arcade behind them (the arches, the row of signs over them, the ledge with the train's track on top)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 22,
+      "bottom": 20,
+      "top": 29,
+      "seat": "#1d4a3a"
+     }
+    ],
+    "back": {
+     "height": 60.0,
+     "color": "#3d3833"
+    }
+   },
+   {
+    "angle_from": 22.4,
+    "angle_to": 24.1,
+    "note": "the jog at the end of the Crawford Boxes: the arcade's end wall",
+    "decks": [],
+    "back": {
+     "height": 60.0,
+     "color": "#3d3833"
+    }
+   },
+   {
+    "angle_from": 24.1,
+    "angle_to": 39.0,
+    "note": "left-centre: the arcade's arches stand on the 25 ft wall over the visitors' covered bullpen, the standing room and the home run porch in its arches",
+    "decks": [
+     {
+      "front": 1,
+      "depth": 9,
+      "bottom": 26,
+      "top": 28,
+      "seat": "#1d4a3a"
+     }
+    ],
+    "back": {
+     "height": 60.0,
+     "color": "#3d3833"
+    }
+   },
+   {
+    "angle_from": 39.0,
+    "angle_to": 41.0,
+    "note": "the arcade's end at centre field",
+    "decks": [],
+    "back": {
+     "height": 50,
+     "color": "#d9cdb0"
+    }
+   },
+   {
+    "angle_from": 41.0,
+    "angle_to": 49.5,
+    "note": "centre field: the ivy-covered batter's eye, 80 ft wide and 40 ft high (the club), the field club under it",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#8e8a82"
+    }
+   },
+   {
+    "angle_from": 49.5,
+    "angle_to": 55.1,
+    "note": "right-centre of the batter's eye: the 2017 seats and the centre-field mezzanine over them (its display on the fascia)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 26,
+      "bottom": 11,
+      "top": 24,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 18,
+      "depth": 26,
+      "bottom": 34,
+      "top": 48,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 62,
+     "color": "#8e8a82"
+    }
+   },
+   {
+    "angle_from": 55.1,
+    "angle_to": 63.8,
+    "note": "right-centre over the Astros' pen: the seats behind the pen and the right-field upper level",
+    "decks": [
+     {
+      "front": 16,
+      "depth": 34,
+      "bottom": 13,
+      "top": 28,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 34,
+      "depth": 42,
+      "bottom": 40,
+      "top": 72,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 84,
+     "color": "#8e8a82"
+    }
+   },
+   {
+    "angle_from": 63.8,
+    "angle_to": 90,
+    "note": "right field: two decks of seats behind the 7 ft wall under the main board (Clem's profile: the lower deck and an upper level), the fixed roof beyond",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 48,
+      "bottom": 8,
+      "top": 28,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 34,
+      "depth": 44,
+      "bottom": 40,
+      "top": 72,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 84,
+     "color": "#8e8a82"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 98,
+    "note": "the right-field corner on the foul side: the decks turn the corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    }
+   },
+   {
+    "angle_from": 98,
+    "angle_to": 192,
+    "note": "the first-base side: the four levels under the fixed roof's section, its front edge carrying the field lights",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    },
+    "roof": {
+     "height": 140,
+     "front": 104,
+     "depth": 80,
+     "color": "#7c8783",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 192,
+    "angle_to": 225.01,
+    "note": "behind the plate on the first-base side, open to the sky above",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a3a"
+     },
+     {
+      "front": 64,
+      "depth": 30,
+      "bottom": 38,
+      "top": 50,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     },
+     {
+      "front": 88,
+      "depth": 74,
+      "bottom": 66,
+      "top": 118,
+      "seat": "#1d4a3a",
+      "fascia": "#20302b",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 126,
+     "color": "#5f5b55"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 22.4,
+    "material": "pad",
+    "color": "#1f3b2f",
+    "top": "yellow",
+    "note": "the 19 ft Crawford Boxes wall, dark green, the hand-run out-of-town board in it, the yellow line on top"
+   },
+   {
+    "angle_from": 22.4,
+    "angle_to": 39.0,
+    "material": "panel",
+    "color": "#203a2e",
+    "top": "yellow",
+    "note": "the 25 ft left-centre wall in front of the visitors' covered pen: dark green gates and panels, the yellow home-run line at 25 ft"
+   },
+   {
+    "angle_from": 39.0,
+    "angle_to": 55.1,
+    "material": "pad",
+    "color": "#1f3b2f",
+    "top": "yellow",
+    "note": "the 10 ft centre-field wall, dark green padding"
+   },
+   {
+    "angle_from": 55.1,
+    "angle_to": 62.8,
+    "material": "chainlink",
+    "color": "#24453a",
+    "top": "yellow",
+    "note": "the Astros' pen's chain-link fence with its padded top rail (the 2006 photo)"
+   },
+   {
+    "angle_from": 62.8,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1f3b2f",
+    "top": "yellow",
+    "note": "the 7 ft right-field wall, dark green padding"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8c42",
+    "#4c9a4c"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 15,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#a3653f",
+   "track": {
+    "width_ft": 15,
+    "color": "#9b5f3d"
+   },
+   "note": "Platinum TE Paspalum (the club), cut in stripes; the infield clay a reddish brown (the photos); colours estimated"
+  },
+  "lighting": {
+   "day": {
+    "sky": 10470368,
+    "hemiSky": 15265007,
+    "sun": 1.25,
+    "sunColor": 16773336
+   },
+   "dusk": {
+    "sky": 14722432,
+    "hemiSky": 15783620
+   },
+   "night": {
+    "sky": 660000,
+    "hemiSky": 8161446
+   }
+  },
+  "lights": [],
+  "eye": {
+   "angle_from": 41.0,
+   "angle_to": 49.5,
+   "height": 40,
+   "depth": 14,
+   "color": "#2e5530"
+  },
+  "drop_landmarks": [
+   "lf-train",
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "arcade-lf",
+    "kind": "frieze",
+    "angle_from": 0.3,
+    "angle_to": 22.4,
+    "back": 19.0,
+    "height": 50.0,
+    "drop": 22.0,
+    "bay_ft": 24.0,
+    "color": "#d9cdb0",
+    "fill": true,
+    "arch_pieces": 6,
+    "step_deg": 4.0,
+    "member_ft": 2.5,
+    "note": "the Hall of Fame Alley's arcade over the Crawford Boxes: round-headed arches in cream cast stone, the alley's standing room in them (the 2016 and 2021 photos)"
+   },
+   {
+    "id": "arcade-lcf",
+    "kind": "frieze",
+    "angle_from": 24.1,
+    "angle_to": 39.0,
+    "back": 3.0,
+    "height": 50.0,
+    "drop": 22.0,
+    "bay_ft": 24.0,
+    "color": "#d9cdb0",
+    "fill": true,
+    "arch_pieces": 6,
+    "step_deg": 4.0,
+    "member_ft": 2.5,
+    "note": "the arcade over the visitors' covered bullpen in left-centre: the same arches on the 25 ft wall, the home run porch in them"
+   },
+   {
+    "id": "lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -102,
+    "angle_to": -8,
+    "height": 134,
+    "color": "#4a5250",
+    "lamp_color": "#fff3da",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the field lights along the third-base section's front edge: a continuous row of fixtures, about 130 ft over the field, no towers (the photos; Bergstrom, STMA 2017)"
+   },
+   {
+    "id": "lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 100,
+    "angle_to": 190,
+    "height": 134,
+    "color": "#4a5250",
+    "lamp_color": "#fff3da",
+    "lamps": "housing",
+    "step_deg": 5.0,
+    "note": "the field lights along the first-base section's front edge: a continuous row of fixtures, about 130 ft over the field, no towers (the photos; Bergstrom, STMA 2017)"
+   },
+   {
+    "id": "roof-panels",
+    "kind": "retractable_roof",
+    "axis_deg": 97,
+    "panels": 3,
+    "height": 242,
+    "rise": 120,
+    "radius": 270,
+    "center_ft": 205,
+    "color": "#c9cdcc",
+    "track_color": "#5c6460",
+    "state": "parked",
+    "note": "the three moving panels (two 537 x 120 ft and the 589 x 242 ft middle one, 242 ft at the top: the club) on the east and west tracks; open they park at the north end over right field. Shut, the game draws the builders' dome"
+   }
+  ],
+  "pieces": [
+   {
+    "id": "lf-ledge-0",
+    "shape": "box",
+    "angle": 2.4,
+    "distance": 344.4,
+    "z": 50.0,
+    "w": 32,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0",
+    "note": "the ledge on top of the arcade, the roof's low track along Crawford Street (the train runs on it)"
+   },
+   {
+    "id": "lf-ledge-1",
+    "shape": "box",
+    "angle": 7.2,
+    "distance": 344.9,
+    "z": 50.0,
+    "w": 32,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-2",
+    "shape": "box",
+    "angle": 11.9,
+    "distance": 347.8,
+    "z": 50.0,
+    "w": 32,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-3",
+    "shape": "box",
+    "angle": 16.6,
+    "distance": 353.1,
+    "z": 50.0,
+    "w": 32,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-4",
+    "shape": "box",
+    "angle": 21.0,
+    "distance": 360.6,
+    "z": 50.0,
+    "w": 32,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-5",
+    "shape": "box",
+    "angle": 25.4,
+    "distance": 375.4,
+    "z": 50.0,
+    "w": 30,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-6",
+    "shape": "box",
+    "angle": 29.6,
+    "distance": 385.7,
+    "z": 50.0,
+    "w": 30,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-7",
+    "shape": "box",
+    "angle": 33.5,
+    "distance": 397.9,
+    "z": 50.0,
+    "w": 30,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "lf-ledge-8",
+    "shape": "box",
+    "angle": 37.2,
+    "distance": 411.9,
+    "z": 50.0,
+    "w": 30,
+    "d": 10,
+    "h": 10.0,
+    "color": "#d9cdb0"
+   },
+   {
+    "id": "glass-truss-0",
+    "shape": "box",
+    "angle": 3.2,
+    "distance": 368.6,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f",
+    "note": "the glass wall's main trusses over the ledge (50,000 sq ft of glass in the roof's west wall: the club); drawn as its steel frame, the panes clear"
+   },
+   {
+    "id": "glass-truss-1",
+    "shape": "box",
+    "angle": 9.6,
+    "distance": 369.3,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-truss-2",
+    "shape": "box",
+    "angle": 15.9,
+    "distance": 374.5,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-truss-3",
+    "shape": "box",
+    "angle": 22.0,
+    "distance": 384.1,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-truss-4",
+    "shape": "box",
+    "angle": 27.7,
+    "distance": 397.7,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-truss-5",
+    "shape": "box",
+    "angle": 32.9,
+    "distance": 415.1,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-truss-6",
+    "shape": "box",
+    "angle": 37.8,
+    "distance": 435.6,
+    "z": 60.0,
+    "w": 4,
+    "d": 6,
+    "h": 90,
+    "color": "#62786f"
+   },
+   {
+    "id": "glass-rail-0",
+    "shape": "box",
+    "angle": 22.0,
+    "distance": 384.1,
+    "z": 90.0,
+    "w": 292.6,
+    "d": 2.5,
+    "h": 2.5,
+    "color": "#62786f",
+    "turn_deg": 16.5,
+    "note": "the glass wall's horizontal rails"
+   },
+   {
+    "id": "glass-rail-1",
+    "shape": "box",
+    "angle": 22.0,
+    "distance": 384.1,
+    "z": 120.0,
+    "w": 292.6,
+    "d": 2.5,
+    "h": 2.5,
+    "color": "#62786f",
+    "turn_deg": 16.5
+   },
+   {
+    "id": "glass-rail-2",
+    "shape": "box",
+    "angle": 22.0,
+    "distance": 384.1,
+    "z": 148.0,
+    "w": 292.6,
+    "d": 2.5,
+    "h": 2.5,
+    "color": "#62786f",
+    "turn_deg": 16.5
+   },
+   {
+    "id": "lf-tower-0",
+    "shape": "box",
+    "angle": 16.5,
+    "distance": 361.6,
+    "z": 60.0,
+    "w": 6,
+    "d": 6,
+    "h": 64.0,
+    "color": "#62786f",
+    "note": "the two lattice towers behind the ledge that carry the left-field rack of lights"
+   },
+   {
+    "id": "lf-tower-1",
+    "shape": "box",
+    "angle": 29.5,
+    "distance": 389.7,
+    "z": 60.0,
+    "w": 6,
+    "d": 6,
+    "h": 64.0,
+    "color": "#62786f"
+   },
+   {
+    "id": "lf-rack",
+    "shape": "box",
+    "angle": 23.2,
+    "distance": 375.2,
+    "z": 124.0,
+    "w": 112,
+    "d": 4,
+    "h": 14,
+    "color": "#3d4544",
+    "note": "the rack across the towers' tops, about 110 ft wide, 124 ft up (the lights hang about 130 ft over the field: Bergstrom, STMA 2017)"
+   },
+   {
+    "id": "lf-rack-lamps",
+    "shape": "box",
+    "angle": 23.2,
+    "distance": 372.7,
+    "z": 125.5,
+    "w": 108,
+    "d": 1.2,
+    "h": 11,
+    "color": "#fff3da",
+    "glow": true,
+    "note": "its lamps, one lit face by night"
+   },
+   {
+    "id": "rf-board-frame",
+    "shape": "box",
+    "angle": 69.0,
+    "distance": 465.2,
+    "z": 70,
+    "w": 210,
+    "d": 10,
+    "h": 94,
+    "color": "#3e4341",
+    "note": "the structure the board and its side signs hang on, behind the right-field upper level"
+   },
+   {
+    "id": "rf-rack",
+    "shape": "box",
+    "angle": 69.0,
+    "distance": 451.2,
+    "z": 150,
+    "w": 150,
+    "d": 4,
+    "h": 8,
+    "color": "#3d4544",
+    "note": "the rack of lights hung from the fixed roof's front over the board (the 2015, 2021 and 2023 photos)"
+   },
+   {
+    "id": "rf-rack-lamps",
+    "shape": "box",
+    "angle": 69.0,
+    "distance": 448.7,
+    "z": 151.5,
+    "w": 146,
+    "d": 1.2,
+    "h": 5,
+    "color": "#fff3da",
+    "glow": true,
+    "note": "its lamps, one lit strip by night"
+   },
+   {
+    "id": "rf-roof",
+    "shape": "box",
+    "angle": 72.0,
+    "distance": 482.7,
+    "z": 158,
+    "w": 330,
+    "d": 120,
+    "h": 4,
+    "color": "#7c8783",
+    "note": "the fixed roof's section over right field (the panels park under and beyond it when the roof is open: the club)"
+   },
+   {
+    "id": "rf-roof-truss-0",
+    "shape": "box",
+    "angle": 55.7,
+    "distance": 482.7,
+    "z": 140,
+    "w": 4,
+    "d": 118,
+    "h": 18,
+    "color": "#62786f",
+    "note": "two of its trusses"
+   },
+   {
+    "id": "rf-roof-truss-1",
+    "shape": "box",
+    "angle": 88.3,
+    "distance": 482.7,
+    "z": 140,
+    "w": 4,
+    "d": 118,
+    "h": 18,
+    "color": "#62786f"
+   },
+   {
+    "id": "rf-roundels",
+    "shape": "box",
+    "angle": 69.0,
+    "distance": 456.2,
+    "z": 149.5,
+    "w": 7,
+    "d": 0.6,
+    "h": 7,
+    "color": "#f1ece0",
+    "count": 9,
+    "step": 15,
+    "note": "the retired numbers' roundels along the structure's top (plain plaques: no numbers)"
+   },
+   {
+    "id": "hr-pump",
+    "shape": "box",
+    "angle": 31.5,
+    "distance": 388.0,
+    "z": 28,
+    "w": 6,
+    "d": 4,
+    "h": 12,
+    "color": "#c8202a",
+    "note": "the old-style gas pump on the home run porch in left-centre that counts the Astros' home runs (the club)"
+   },
+   {
+    "id": "hr-pump-globe",
+    "shape": "box",
+    "angle": 31.5,
+    "distance": 388.0,
+    "z": 40,
+    "w": 4,
+    "d": 4,
+    "h": 3,
+    "color": "#f2efe6"
+   },
+   {
+    "id": "pennant-0",
+    "shape": "face",
+    "angle": 3.0,
+    "distance": 357.8,
+    "z": 86,
+    "w": 6,
+    "d": 0.2,
+    "h": 16,
+    "color": "#d8692c",
+    "note": "the title pennants hanging in front of the glass over the Crawford Boxes (plain colours: the years are wording, D80)"
+   },
+   {
+    "id": "pennant-1",
+    "shape": "face",
+    "angle": 6.2,
+    "distance": 358.5,
+    "z": 86,
+    "w": 6,
+    "d": 0.2,
+    "h": 16,
+    "color": "#1e2f55"
+   },
+   {
+    "id": "pennant-2",
+    "shape": "face",
+    "angle": 9.4,
+    "distance": 360.2,
+    "z": 86,
+    "w": 6,
+    "d": 0.2,
+    "h": 16,
+    "color": "#d8692c"
+   },
+   {
+    "id": "pennant-3",
+    "shape": "face",
+    "angle": 12.6,
+    "distance": 362.9,
+    "z": 86,
+    "w": 6,
+    "d": 0.2,
+    "h": 16,
+    "color": "#1e2f55"
+   },
+   {
+    "id": "pennant-4",
+    "shape": "face",
+    "angle": 15.8,
+    "distance": 366.6,
+    "z": 86,
+    "w": 6,
+    "d": 0.2,
+    "h": 16,
+    "color": "#d8692c"
+   },
+   {
+    "id": "union-station-brick",
+    "shape": "box",
+    "angle": -11.0,
+    "distance": 452,
+    "z": 0,
+    "w": 256,
+    "d": 90,
+    "h": 88,
+    "color": "#9b5a43",
+    "finish": "windows",
+    "note": "Union Station (1911), the park's front door at the left-field corner on Crawford Street: six storeys of red brick, 256 by 91 ft (OpenStreetMap), the club's offices"
+   },
+   {
+    "id": "union-station-cornice",
+    "shape": "box",
+    "angle": -11.0,
+    "distance": 451,
+    "z": 84,
+    "w": 258,
+    "d": 92,
+    "h": 8,
+    "color": "#d9cdb0",
+    "note": "its cream cornice and the roof deck on top"
+   }
+  ],
+  "backstop": {
+   "padding": "#1d3a2e",
+   "height": 6
+  },
+  "sources": [
+   "https://www.mlb.com/astros/ballpark/information/facts-and-figures",
+   "https://en.wikipedia.org/wiki/Daikin_Park",
+   "http://www.andrewclem.com/Baseball/MinuteMaidPark.html",
+   "http://www.andrewclem.com/Baseball/Diag/MinuteMaidPark.gif",
+   "https://www.ballparksofbaseball.com/ballparks/minute-maid-park/",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=HOU03",
+   "https://statsapi.mlb.com/api/v1/venues/2392?hydrate=location,fieldInfo",
+   "https://ballparkdigest.com/2023/03/31/2023-preview-minute-maid-park-houston-astros/",
+   "https://insights.samsung.com/2024/04/19/houston-astros-up-the-score-at-minute-maid-park-with-state-of-the-art-samsung-displays/",
+   "https://www.nbcnews.com/news/amp/wbna40254099",
+   "https://www.stma.org/wp-content/uploads/2017/11/Bergstrom-LED-2017.pdf",
+   "https://www.openstreetmap.org/way/44530814",
+   "https://www.openstreetmap.org/way/44129794",
+   "https://www.rateyourseats.com/daikin-park/seating/sections/122",
+   "https://commons.wikimedia.org/wiki/Category:Daikin_Park"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "lf",
+     "title": "Left field: the Crawford Boxes over the 19 ft wall and its hand-run board, the arcade, the ledge with the train, the light towers and the glass wall",
+     "x": -190.6,
+     "y": 293.5,
+     "z": 48,
+     "yaw": 0.5,
+     "pitch": 0.03,
+     "distance": 300
+    },
+    {
+     "id": "lcf",
+     "title": "Left-centre: the 25 ft wall in front of the visitors' covered pen, the arches over it, the home run porch and its gas pump",
+     "x": -93.4,
+     "y": 374.5,
+     "z": 30,
+     "yaw": 0.24,
+     "pitch": 0.04,
+     "distance": 210
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the main board high over the two decks of seats, its rack of lights and the fixed roof's section over it",
+     "x": 185.1,
+     "y": 415.7,
+     "z": 105,
+     "yaw": -0.42,
+     "pitch": 0.02,
+     "distance": 390
+    },
+    {
+     "id": "cf",
+     "title": "Centre field: the ivy batter's eye, the 2017 seats and mezzanine, the Astros' pen behind its chain-link fence",
+     "x": 28.7,
+     "y": 411.0,
+     "z": 24,
+     "yaw": -0.07,
+     "pitch": 0.05,
+     "distance": 300
+    },
+    {
+     "id": "canopy",
+     "title": "The grandstand from the outfield: the four levels, the fixed roof's sections and the light rows along their front edges",
+     "x": 0.0,
+     "y": -30.0,
+     "z": 95,
+     "yaw": 3.14159,
+     "pitch": 0.08,
+     "distance": 230
+    },
+    {
+     "id": "glass",
+     "title": "The glass wall and the downtown skyline over left field, from the first-base side",
+     "x": -228.7,
+     "y": 303.5,
+     "z": 105,
+     "yaw": 0.9,
+     "pitch": -0.02,
+     "distance": 300
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 315 / 362 / 409 / 373 / 326 with the 404 corner in left-centre (the MLB Stats API's venue card, Clem, Seamheads; the club's facts page gives 366 and 370, kept as alternates); 436 in centre from 2000 to 2016 (Tal's Hill), 409 since 2017 (the club, Clem, Seamheads, MLB.com)",
+     "Wall heights: 19 ft in front of the Crawford Boxes, the 25 ft home-run line above the visitors' pen in left-centre, 10 ft in centre, at the deepest point and in right-centre, 7 ft in right (the club; Clem and Seamheads 21 / 25 / 9 / 9 / 7); the left-centre line 10 ft in 2000, raised to 25 in 2001 (Clem, Seamheads)",
+     "The jog at the end of the Crawford Boxes and the Astros' pen behind a chain-link fence in right-centre about 10 ft inside the right-field wall's line (Clem's 2000 and 2017 diagrams; the Commons diagram from Google Earth shows both); the visitors' pen covered, under the arches (Clem)",
+     "The hand-run out-of-town board in the 19 ft left-field wall, the arcade of the Hall of Fame Alley over the Crawford Boxes with a row of static signs over its arches, the train on the ledge on top (the 2016 and 2021 photos; the club: a replica 1860s locomotive and tender on about 800 ft of the roof's low track on the west side)",
+     "The roof: three panels (two 537 x 120 ft and the 589 x 242 ft middle one), 242 ft at the top, parking at the north end over right field when open, the 50,000 sq ft glass wall in its west side over left field (the club); shut for 98 % of the 2021 to 2026 home games (the MLB Stats API's game weather)",
+     "The field lights hung on the roof, about 130 ft over the field (Bergstrom, STMA 2017; LED since 2016): rows along the fixed sections' front edges over the third- and first-base upper decks, a rack on two lattice towers over left field, a rack over the main board (the 2010, 2014, 2016, 2021 and 2023 photos)",
+     "The main board 124 x 55 ft since 2023 high over the right-field seats (Samsung, the club; 124 x 54 from 2011, Daktronics), the LED strip under it (188 x 4 ft in 2011), the left-field board 40 x 25 ft (40 x 24 from 2011); the club-level ribbon round the bowl (1,000 x 4 ft in 2011); the centre-field mezzanine display and field-level LED since 2023",
+     "Seats deep green (the club); the batter's eye ivy-covered, 40 x 80 ft (the club); the home run porch over the field in left-centre with the old-style gas pump counting the Astros' home runs (the club)",
+     "Home dugout first base (Rate Your Seats: sections 122 to 126 behind the Astros' dugout, 112 to 116 behind the visitors' on the third-base line); backstop 49 ft and foul ground 21,000 sq ft (Clem, Seamheads)",
+     "Orientation 343, home plate to centre field NNW (the MLB Stats API's azimuth; OpenStreetMap's field outline reads 342; left field is the west side on Crawford Street); elevation 45 ft (the Stats API; was 50)",
+     "Union Station (1911), six storeys of red brick at the left-field corner on Crawford Street, 256 x 91 ft (OpenStreetMap, the club); downtown Houston west of the park (OpenStreetMap)",
+     "Names: Enron Field 2000-01, Astros Field February to June 2002, Minute Maid Park June 2002 to 2024, Daikin Park 2025 on (Clem, Wikipedia)"
+    ],
+    "estimated": [
+     "Every angle of the wall: traced off Clem's 2000 and 2017 diagrams at 1.669 ft a pixel along rays from the plate every half degree, the straight runs fitted as lines (the poles, 409, 436 and the markers within about 2 ft of the trace); where each height starts and ends",
+     "The decks: read off Clem's profile and the photos (the lower deck 0 to 92 ft back rising to 30 ft, the club level 64 to 94 ft at 38 to 50, the upper deck 88 to 162 ft at 66 to 118, the fixed roof's sections 140 ft up from 104 ft back); the suite level between the club level and the upper deck is not a level of its own (the triangle budget)",
+     "Left field: the Crawford Boxes 22 ft deep from 20 to 29 ft; the arcade's arches from 28 to 50 ft, 19 ft behind the Crawford wall and 3 ft behind the left-centre wall, one every 24 ft; the ledge and the train's track at 60 ft; the glass wall's trusses and rails to 150 ft; the light towers at 16.5 and 29.5 deg with the rack at 124 ft",
+     "Right field: the two decks behind the 7 ft wall, the main board centred at 69 deg 96 ft past the wall from 84 to 139 ft, its rack at 150 ft, the fixed roof's section over it at 158 ft, the static signs either side of it, the roundels on top",
+     "The roof's moving panels drawn as the general retractable roof (three arched panels, 242 ft at the top, 120 ft rise, parking toward 97 deg); the light rows' extents (-102 to -8 and 100 to 190 deg)",
+     "Signs: the static signs over the arches (14 of about 20 x 8 ft), the wall pads in left-centre, centre and right, the ribbons by level, the community board on the ledge: spans read off the 2016, 2021 and 2023 photos, sizes estimated",
+     "The skyline (two rows, 1,500 and 3,600 ft west, to about 1,000 ft tall) and Union Station's place (-11 deg, 452 ft) from OpenStreetMap; colours read off the photos"
+    ],
+    "missing": [
+     "The roof shut (98 % of games): the game draws any shut retractable roof as the builders' shared dome (its rim 44 ft up about 110 ft past the field, its crown about 194 ft), not this roof's high arched panels over the stands. Under it the main board in right field, the fixed roof's sections, the light rows and the skyline beyond the glass are above or behind the dome and do not show; the line score shows on the hand-run board in the left-field wall (D115). A shape for a real shut retractable roof that covers without enclosing the stands is shared code (for the setup chat, D79). Open, the park is drawn as it is",
+     "Tal's Hill (2001 to 2016) and its flagpole: the hill is terrain in play (the sim's ground has no slope) and a look's pieces carry no seasons, so it would also show after 2016; the 2015 and 2016 games play its 436 wall without the hill (audit #12, for the setup chat)",
+     "The train's whole 800 ft of track and its run: the landmark's track is straight between two points at one distance, so it is drawn over the Crawford Boxes only (about 140 ft), the train running along it after an Astros home run as before",
+     "Wording and logos: the boards', signs' and roundels' words, the title pennants' years, the gas pump's counter, the park's name on the roof and over the board (D80). The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The suite level as a level of its own, the arcade's recesses in play in front of the visitors' pen (Clem), the balcony of the porch over the field: the triangle budget and the sim's wall (one line)",
+     "The glass itself and the roof's west wall moving with the panels: the frame is drawn standing over the ledge in both states (the panes clear, so the skyline shows through with the roof open)",
+     "The 2011 to 2022 boards (124 x 54 ft and the 2011 left-field board): a look's pieces and slots carry no seasons, so every season shows the 2023 boards",
+     "The home plate tower and its carillon, the plaza and the exterior's brick: outside the bowl, out of every game camera"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The Crawford Boxes, the 19 ft wall with its hand-run board, the arcade with its signs, the train on the ledge and the glass wall, roof shut, 2021 (must; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:MinuteMaid2021.png"
+    },
+    {
+     "what": "Left field with the roof open, 2016: the arcade, the train, the two light towers with their rack, Union Station and downtown (must; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_2016-04-23.jpg"
+    },
+    {
+     "what": "The whole park from behind the plate, roof shut, 2023: the glass, the light racks, the main board with its side signs and letters, the ribbons (must; lights; billboards)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Texas/MinuteMaidPark_grand_view_sun.jpg"
+    },
+    {
+     "what": "Right field from the third-base side, 2023: the main board, its rack, the two decks of seats, the light row on the first-base section's edge (should; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_during_Astros_vs_Reds_game_2023.jpg"
+    },
+    {
+     "what": "The third-base side and its light row on the roof's edge, from the right-field upper deck, 2021 (lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_interior.jpg"
+    },
+    {
+     "what": "The grandstand from centre field with the roof open, 2010: the fixed sections and their light racks, the levels (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_Centerfield.JPG"
+    },
+    {
+     "what": "The roof open at dusk, 2015: the panels parked over right field, the light towers in left, the board (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park,_Opening_Day_2015.png"
+    },
+    {
+     "what": "Centre field with the ribbon round the bowl under the shut roof, 2014 (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:MinuteMaidPark_-_Center_Field_-_Flickr_-_pinemikey.jpg"
+    },
+    {
+     "what": "Tal's Hill and its flagpole, 2008 and 2015 (nice; missing)",
+     "url": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_flag_pole_configuration.jpg"
+    },
+    {
+     "what": "The Astros' pen behind the chain-link fence in right-centre (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Bullpen.jpg"
+    },
+    {
+     "what": "Clem's 2017 diagram the wall was traced off (and the 2000 one, by the rollover on his page)",
+     "url": "http://www.andrewclem.com/Baseball/MinuteMaidPark.html"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons HOU 2000 on (the 2020 bubble's neutral games, the 2004 All-Star Game, the 2026 Classic noted); four names (Enron Field 2000-01, Astros Field 2002, Minute Maid Park 2002-24, Daikin Park 2025 on); three configurations all researched (2000 with the 10 ft left-centre line, 2001-2016 Tal's Hill, 2017 on); nothing clipped (park_data started 2015); Quick Play 2015, 2016, 2017, 2023, 2026 and Franchise 2015 and 2026 play the season's configuration under the season's name, every season 2000 to 2026 resolves to it (shots/daikinpark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 315 / 362 / 409 (436) / 373 / 326 and the 404 corner in two or three sources each; every angle traced off Clem's 2000 and 2017 diagrams (the left field was 315 to 362 at 19 deg on file, the Crawford wall really runs 315 to 335 to the jog); heights by stretch from the club (Clem and Seamheads as alt); section 3's differences settled (362 and 373 used, the club's 366 and 370 as alt; the left-centre line 25 ft since 2001; centre 10 ft since 2017, 9 before); poles 40 ft flagged; foul ground 21,000 and backstop 49 (Clem, Seamheads); pens sourced (Clem); orientation 343 (the Stats API, OpenStreetMap; was null), elevation 45 (was 50); air refitted, carry 1.003 to 0.975, target 104.3; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the Crawford Boxes over the 19 ft wall with the hand-run board (the line score, D115) and the arcade, the train on its ledge, the roof (the moving panels parked over right field when open, the shut roof the builders' dome: missing) with the glass wall's frame over left field; the shoulds: Union Station, the main board over two decks of right-field seats, the jog, the 404 corner, the 415 corner and the pen fence; the nices: the gas pump on the porch (Tal's Hill missing, why listed); lights as the real ones are: rows along the fixed roof's edges (rim lights), the rack on two towers over left field, the rack over the main board; no generic towers; blank slots for the boards, ribbons, pads and signs; deep green seats, dark green walls with the yellow line, the ivy batter's eye; home dugout first base"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in both played configurations (2026: 91 wall rows, 1,591 sweep balls, 300 fouls, 137 off the wall, 27 robbed; 2016: 1,540 / 300 / 125 / 22; 0 misses); HR index 103.6 against 104.3 and runs 100.1 (real 99) for 2017 on, 100.4 against 101.9 and runs 99.0 for 2001-2016 (6,000 games each, band 8); the booth dots in Screenshots/hr_wall/daikin_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed (the roof as the weather has it: shut); the board-picture frame; the look's views (left field, left-centre, right field, centre field, the grandstand, the glass); the photo links; the checklist and these boxes; the picker's picture replaced; the roof shut and open by day and night in Screenshots/v11p29/after/"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Daikin Park joins the look parks), the HR audit in both configurations, review, boards, depth, parks, features, signage, slots, the cost spec, boardpicture, the season test (daikinpark.spec), the three pinned suites (only Daikin Park's game hash moved, same score and length); the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 218 calls and 17083 triangles (budget 240 / 18,000; was 204 / 12112); the light rows rim lights in 5 degree pieces, the racks one lit face each, the roundels plaques not discs, no suite level"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P29.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "seamheads",
+  "mlb-hou-facts",
+  "statsapi-venue-2392",
+  "mlb-hou-hill",
+  "crawfishboxes-2017",
+  "osm-hou"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-hou-facts",
+   "url": "https://www.mlb.com/astros/ballpark/information/facts-and-figures"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "clem-hou",
+   "url": "https://andrewclem.com/Baseball/MinuteMaidPark.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "315 / 362 / 409 / 373 / 326 with the 404 corner in left-centre (the MLB Stats API, Clem, Seamheads; the club's 366 and 370 kept as alternates), 436 in centre to 2016 (Tal's Hill); the club's heights 19 / 25 / 10 / 10 / 7 (Clem and Seamheads 21 / 25 / 9 / 9 / 7; the left-centre line 10 ft in 2000); every angle traced off Clem's 2000 and 2017 diagrams (the jog at the end of the Crawford Boxes, the pen fence in right-centre about 10 ft inside the right-field wall's line); orientation 343 from the Stats API and OpenStreetMap.",
+ "home_seasons": [
+  {
+   "club": "HOU",
+   "name": "Houston Astros",
+   "from": 2000,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Enron Field",
+   "from": 2000,
+   "to": 2001,
+   "source": "http://www.andrewclem.com/Baseball/MinuteMaidPark.html"
+  },
+  {
+   "name": "Astros Field",
+   "from": 2002,
+   "to": 2002,
+   "source": "http://www.andrewclem.com/Baseball/MinuteMaidPark.html"
+  },
+  {
+   "name": "Minute Maid Park",
+   "from": 2002,
+   "to": 2024,
+   "source": "http://www.andrewclem.com/Baseball/MinuteMaidPark.html"
+  },
+  {
+   "name": "Daikin Park",
+   "from": 2025,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Daikin_Park"
+  }
+ ]
+}

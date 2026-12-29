@@ -1,0 +1,1814 @@
+{
+ "schema_version": 1,
+ "id": "globe_life_field",
+ "name": "Globe Life Field",
+ "generic_name": "Arlington 2020-",
+ "team": "TEX",
+ "city": "Arlington, TX",
+ "opened": 2020,
+ "years_active": [
+  2020,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "turf",
+ "surface_note": "Shaw Sports Turf B1K synthetic grass with Geofill infill on concrete (the club); clay infield and warning track.",
+ "altitude_ft": 545,
+ "orientation": {
+  "bearing_deg": 30,
+  "estimated": false,
+  "note": "MLB Stats API venue 5325: azimuth 30 (Clem's table: NNE; the club's facts page says the field runs east-northeast, kept as the alternate)."
+ },
+ "backstop_ft": 42,
+ "backstop": {
+  "estimated": false,
+  "source": "mlb-tex-facts",
+  "alt": "Wikipedia, Seamheads and Clem: 42 (home plate to the Field Suites wall, for Jackie Robinson's 42)"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23100,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 42,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 42,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 329.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 42,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 326.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.717,
+   "area_check_sqft": 23100
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Clem 23,100; Seamheads 23.1 thousand"
+ },
+ "bullpens": {
+  "location": "home: behind the right-centre wall, from the 410 corner to the 374 corner; visitors: a narrow strip behind the left-centre wall, from the step to the 410 corner",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 53,
+   "angle_to_deg": 61,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre wall, from the 410 corner to the 374 corner"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 26.1,
+   "angle_to_deg": 38,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "a narrow strip behind the left-centre wall, from the step to the 410 corner"
+  },
+  "spans": [
+   [
+    26.1,
+    38
+   ],
+   [
+    53,
+    61
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-tex-facts",
+  "note": "the club: Rangers' bullpen right field, visitors' left field; the spans traced off Clem's diagram"
+ },
+ "air": {
+  "temp_f": 74.2,
+  "humidity_pct": 49.1,
+  "roof_closed_share": 0.879,
+  "carry": 1.0004,
+  "carry_fit": {
+   "target_hr": 103.4,
+   "real_hr": 104.9,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 59,
+   "speed_mph": 9.2,
+   "out_mph": -1.42,
+   "out_share": 0.153,
+   "in_share": 0.254,
+   "most_common": "Varies"
+  },
+  "note": "Retractable roof, closed for 88 % of games and held near 74 F, the field 545 ft up (the Stats API; the file said 278, the roof's height). Savant carry swings from +8 ft to -1 ft by season with how often the roof opens.",
+  "sources": [
+   "statsapi-weather",
+   "iem-DFW",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   74,
+   81,
+   89,
+   93,
+   94,
+   87
+  ],
+  "wind_mph": 9.5,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_above": 80,
+  "rain": 0.1
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2020,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged since opening (the club, Seamheads 2020 to 2025, the Stats API). 329 / 372 / 407 / 374 / 326, 410 at the two deep corners either side of the straight centre-field wall, the club's 334 marker just off the left-field pole; 8 ft pole to pole. The wall's corners and the markers' angles traced off Clem's diagram (the exposed view, about 1.7 ft a pixel, scaled so CF = 407): from the left-field pole the wall runs out at about 45 deg to the line to a corner at 9 deg, then straight across left field (its nearest point the 372 marker), steps back where the visitors' bullpen begins, runs out to the 410 corner, straight across centre, back in along the Rangers' bullpen to the 374 corner, then down to the right-field corner and the pole. The traced fair area 110,600 sq ft (Clem 110,400, Seamheads 110.4, Savant's 2025 fence model 111,347; the posted-marker curve held 107,600).",
+   "posted": {
+    "lf_line": 329,
+    "lcf": 372,
+    "cf": 407,
+    "rcf": 374,
+    "rf_line": 326,
+    "other": [
+     {
+      "label": "deep L of CF",
+      "distance_ft": 410
+     },
+     {
+      "label": "deep R of CF",
+      "distance_ft": 410
+     },
+     {
+      "label": "LF marker by the pole",
+      "distance_ft": 334
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 329.0,
+     "height_ft": 8.0,
+     "x_ft": -232.6,
+     "y_ft": 232.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / pole"
+    },
+    {
+     "angle_deg": 4.79,
+     "distance_ft": 350.4,
+     "height_ft": 8.0,
+     "x_ft": -226.2,
+     "y_ft": 267.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 374.0,
+     "height_ft": 8.0,
+     "x_ft": -219.8,
+     "y_ft": 302.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner: the angled stretch from the pole ends",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 12.14,
+     "distance_ft": 372.4,
+     "height_ft": 8.0,
+     "x_ft": -202.1,
+     "y_ft": 312.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.3,
+     "distance_ft": 372.0,
+     "height_ft": 8.0,
+     "x_ft": -184.3,
+     "y_ft": 323.1,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF 372",
+     "note": "the left-field straight's nearest point to the plate, where its marker stands (Clem's diagram; 22.5 by convention before)"
+    },
+    {
+     "angle_deg": 18.66,
+     "distance_ft": 372.4,
+     "height_ft": 8.0,
+     "x_ft": -165.2,
+     "y_ft": 333.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.0,
+     "distance_ft": 374.1,
+     "height_ft": 8.0,
+     "x_ft": -146.2,
+     "y_ft": 344.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 25.3,
+     "distance_ft": 377.0,
+     "height_ft": 8.0,
+     "x_ft": -127.1,
+     "y_ft": 354.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the straight, where the visitors' bullpen begins",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 26.1,
+     "distance_ft": 386.0,
+     "height_ft": 8.0,
+     "x_ft": -125.0,
+     "y_ft": 365.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the step back along the visitors' bullpen",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 30.22,
+     "distance_ft": 392.1,
+     "height_ft": 8.0,
+     "x_ft": -100.0,
+     "y_ft": 379.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.2,
+     "distance_ft": 400.1,
+     "height_ft": 8.0,
+     "x_ft": -75.0,
+     "y_ft": 393.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 410.0,
+     "height_ft": 8.0,
+     "x_ft": -50.0,
+     "y_ft": 406.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "deep left of CF 410",
+     "note": "the corner where the straight centre-field wall begins (the club: deepest 410; Seamheads 410; its angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 41.49,
+     "distance_ft": 407.7,
+     "height_ft": 8.0,
+     "x_ft": -25.0,
+     "y_ft": 407.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 407.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 407.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 407"
+    },
+    {
+     "angle_deg": 49.01,
+     "distance_ft": 407.5,
+     "height_ft": 8.0,
+     "x_ft": 28.5,
+     "y_ft": 406.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.0,
+     "distance_ft": 410.0,
+     "height_ft": 8.0,
+     "x_ft": 57.1,
+     "y_ft": 406.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "deep right of CF 410",
+     "note": "the corner where the straight centre-field wall ends (its angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 56.82,
+     "distance_ft": 391.0,
+     "height_ft": 8.0,
+     "x_ft": 80.1,
+     "y_ft": 382.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 61.0,
+     "distance_ft": 374.0,
+     "height_ft": 8.0,
+     "x_ft": 103.1,
+     "y_ft": 359.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF 374: the end of the Rangers' bullpen",
+     "note": "the marker at the corner on Clem's diagram (67.5 by convention before)"
+    },
+    {
+     "angle_deg": 64.84,
+     "distance_ft": 369.7,
+     "height_ft": 8.0,
+     "x_ft": 125.4,
+     "y_ft": 347.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.75,
+     "distance_ft": 367.0,
+     "height_ft": 8.0,
+     "x_ft": 147.8,
+     "y_ft": 335.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 357.0,
+     "height_ft": 8.0,
+     "x_ft": 164.8,
+     "y_ft": 316.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 76.09,
+     "distance_ft": 350.3,
+     "height_ft": 8.0,
+     "x_ft": 180.9,
+     "y_ft": 300.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 79.8,
+     "distance_ft": 345.0,
+     "height_ft": 8.0,
+     "x_ft": 196.9,
+     "y_ft": 283.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.62,
+     "distance_ft": 341.2,
+     "height_ft": 8.0,
+     "x_ft": 213.0,
+     "y_ft": 266.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": 229.0,
+     "y_ft": 249.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 326.0,
+     "height_ft": 8.0,
+     "x_ft": 230.5,
+     "y_ft": 230.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / pole"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 329.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 326.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "turf",
+     "note": "Synthetic turf (Shaw B1K)."
+    },
+    {
+     "type": "angled_wall",
+     "note": "From the left-field pole the wall runs out at about 45 deg to the line before turning across left field (Clem's diagram)."
+    },
+    {
+     "type": "batters_eye",
+     "note": "dark green, 120 ft long and 40 ft high (the club).",
+     "angle_from_deg": 37.5,
+     "angle_to_deg": 53.5
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2020,
+      null
+     ],
+     "summary": "No changes since opening (the club, Seamheads 2020 to 2025, the Stats API's 2026 card). 329 / 372 / 407 / 374 / 326, the deepest 410 at the two corners either side of the straight centre-field wall, the club's 334 marker just off the left-field pole. From the left-field pole the wall runs out at about 45 deg to the line, turns across left field (the 372 marker its nearest point), steps back where the visitors' bullpen begins, runs out to the 410 corner, straight across centre, back in along the Rangers' bullpen to the 374 corner, then down to the right-field corner and the pole (traced off Clem's diagram, V11 P18; fair area 110,400 sq ft per Clem and Seamheads, 111,347 per Savant's 2025 fence model). Foul ground 23,100 sq ft; backstop 42 (the Field Suites wall).",
+     "file_match": "matches (V11 P18: the corners traced off Clem's diagram; the posted-marker curve the file held before ran up to 35 ft short in the left-field corner)",
+     "sources": [
+      "https://www.mlb.com/rangers/ballpark/facts-figures",
+      "https://statsapi.mlb.com/api/v1/venues/5325?hydrate=location,fieldInfo",
+      "http://www.andrewclem.com/Baseball/GlobeLifeField.html",
+      "http://www.andrewclem.com/Baseball/Diag/GlobeLifeField_exposed.gif",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL03&tab=dims",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025",
+      "https://en.wikipedia.org/wiki/Globe_Life_Field"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "rf-main-board",
+   "kind": "main-board",
+   "angle_deg": 78.6,
+   "beyond_ft": 36,
+   "width_ft": 150,
+   "height_ft": [
+    66.0,
+    124.0
+   ],
+   "base_ft": 66,
+   "led": true,
+   "content": "linescore",
+   "content_id": "rf-main-board",
+   "note": "the 58 x 150 ft board (the club, HKS, Daktronics): the game's line score. The real one hangs from the fixed roof's leading truss 40 to 60 ft out over the field, its bottom 131 ft 4 in above the track (the club, Clem); here it hangs 36 ft past the wall (so a home run off its face falls into the seats, not back onto the track) with its bottom at 66 ft, since a slot must stand past the wall and under 160 ft and the builders' shut-roof dome is 107 to 147 ft over its span (review.checklist.missing)"
+  },
+  {
+   "id": "lf-video-board",
+   "kind": "video-board",
+   "angle_deg": 12,
+   "beyond_ft": 6,
+   "width_ft": 111,
+   "height_ft": [
+    74.0,
+    114.0
+   ],
+   "base_ft": 74,
+   "led": true,
+   "size_estimated": false,
+   "content": null,
+   "note": "the 40 x 111 ft board hung from the roof's trusses over left field, above the Sky Porch (Daktronics, the club); hung here just past the wall over the left-field decks, its height an estimate kept under the builders' shut-roof dome"
+  },
+  {
+   "id": "cf-vertical-board",
+   "kind": "video-board",
+   "angle_deg": 43,
+   "distance_ft": 430,
+   "width_ft": 20,
+   "height_ft": [
+    42.0,
+    122.0
+   ],
+   "base_ft": 40,
+   "led": true,
+   "content": null,
+   "note": "the 80 ft tall, 20 ft wide display on the centre-field structure (out-of-town scores; the old park's left-field board's modules), just left of centre (2021 photo)"
+  },
+  {
+   "id": "ribbon-main-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": 0,
+   "thick_ft": 2.5,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-main-3b",
+   "note": "the 2.5 x 925 ft ribbon on the seating fascia from pole to pole (Daktronics), third-base half: it carries the line score, since the two big boards hang above the booth's picture (D115)"
+  },
+  {
+   "id": "ribbon-main-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 90,
+   "angle_to_deg": 225,
+   "thick_ft": 2.5,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-main-1b",
+   "note": "the 925 ft ribbon, first-base half: the line score as on the third-base half"
+  },
+  {
+   "id": "ribbon-suite-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 185,
+   "angle_to_deg": 225,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-suite",
+   "note": "the 3.5 x 211 ft ribbon on the suite level's fascia behind the plate (Daktronics)"
+  },
+  {
+   "id": "ribbon-suite-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -95,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-suite",
+   "note": "the suite-level ribbon, third-base side"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 58,
+   "beyond_ft": 36,
+   "on_deck": true,
+   "width_ft": 72,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 32,
+   "size_estimated": true,
+   "note": "the LED band on the right-centre upper deck's fascia (2021 photo), carrying the line score where the booth sees it, since the two big boards hang above the booth's picture (D115)"
+  },
+  {
+   "id": "ribbon-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 64,
+   "angle_to_deg": 89.5,
+   "thick_ft": 4,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-rf",
+   "note": "the LED band on the right-field upper deck's fascia on toward the pole (2021 photo)"
+  },
+  {
+   "id": "lf-fascia-ribbon",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 1,
+   "angle_to_deg": 37,
+   "thick_ft": 4,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lf-fascia-ribbon",
+   "note": "the LED band on the left-field second deck's fascia (2021 photo)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 37.5,
+   "height_ft": [
+    0.6,
+    7.2
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static ad pads along the left-field and left-centre wall (photos)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 53.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    0.6,
+    7.2
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static ad pads from right-centre to the right-field pole (photos)"
+  },
+  {
+   "id": "backstop-led-3b",
+   "kind": "backstop-sign",
+   "width_ft": 24,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "offset_ft": -15,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED display on the field-level suites' fascia behind the plate, third-base side (Daktronics; size not published)"
+  },
+  {
+   "id": "backstop-led-1b",
+   "kind": "backstop-sign",
+   "width_ft": 24,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "offset_ft": 15,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the field-level suites' LED display, first-base side"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [],
+ "roof_display": {
+  "state": "closed"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Globe Life Field, the Rangers 2020 on (one configuration). The look is V11 P18's, from Clem's diagrams (the exposed, closed and half-closed views and his three profiles), the club's facts page, HKS, Daktronics and photos (review.photos). Sizes with a source are in the checklist; every angle, deck depth and height read off the diagrams or photos is an estimate. The roof is shut in about 88 % of games: the builders draw it shut as their shared dome (see review.checklist.missing), so the fixed roof, its trusses, the parked panel and the lights here are what an open roof shows.",
+  "structure": "#d6d9dc",
+  "seat": "#1f4a3b",
+  "pole_color": "#f2c832",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 78,
+      "bottom": 3,
+      "top": 24
+     },
+     {
+      "front": 76,
+      "depth": 49,
+      "bottom": 32,
+      "top": 47,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 101,
+      "depth": 32,
+      "bottom": 72,
+      "top": 91,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 129,
+      "depth": 34,
+      "bottom": 101,
+      "top": 123,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 7
+     }
+    ],
+    "back": {
+     "height": 128,
+     "color": "#c3c7cc"
+    },
+    "note": "behind the plate, first-base side: the lower bowl with the field boxes, the second deck, the suite levels, the two upper decks (Clem's profile: 21, 47, 91 and 123 ft at the backs)"
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 78,
+      "bottom": 3,
+      "top": 24
+     },
+     {
+      "front": 76,
+      "depth": 49,
+      "bottom": 32,
+      "top": 47,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 101,
+      "depth": 32,
+      "bottom": 72,
+      "top": 91,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 129,
+      "depth": 34,
+      "bottom": 101,
+      "top": 123,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 7
+     }
+    ],
+    "back": {
+     "height": 128,
+     "color": "#c3c7cc"
+    },
+    "note": "behind the plate, third-base side"
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -16,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 70,
+      "bottom": 3,
+      "top": 22
+     },
+     {
+      "front": 68,
+      "depth": 48,
+      "bottom": 30,
+      "top": 46,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 94,
+      "depth": 32,
+      "bottom": 70,
+      "top": 88,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 122,
+      "depth": 32,
+      "bottom": 98,
+      "top": 118,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 7
+     }
+    ],
+    "back": {
+     "height": 122,
+     "color": "#c3c7cc"
+    },
+    "note": "down the third-base line"
+   },
+   {
+    "angle_from": 108,
+    "angle_to": 150,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 70,
+      "bottom": 3,
+      "top": 22
+     },
+     {
+      "front": 68,
+      "depth": 48,
+      "bottom": 30,
+      "top": 47,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 93,
+      "depth": 32,
+      "bottom": 72,
+      "top": 81,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 118,
+      "depth": 30,
+      "bottom": 94,
+      "top": 115,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 7
+     }
+    ],
+    "back": {
+     "height": 120,
+     "color": "#c3c7cc"
+    },
+    "note": "down the first-base line (Clem's first-base profile)"
+   },
+   {
+    "angle_from": -16,
+    "angle_to": 0,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 46,
+      "bottom": 3,
+      "top": 20
+     },
+     {
+      "front": 40,
+      "depth": 40,
+      "bottom": 30,
+      "top": 46,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 70,
+      "depth": 30,
+      "bottom": 72,
+      "top": 88,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 96,
+     "color": "#c3c7cc"
+    },
+    "note": "the left-field corner, where the decks narrow toward the pole"
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 26,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 39,
+      "bottom": 4,
+      "top": 21
+     },
+     {
+      "front": 11,
+      "depth": 31,
+      "bottom": 31,
+      "top": 46,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 5
+     },
+     {
+      "front": 29,
+      "depth": 21,
+      "bottom": 75,
+      "top": 89,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#c3c7cc"
+    },
+    "note": "left field: three small decks (Clem's left-field profile), the top one set high (the Sky Porch level), the arches behind"
+   },
+   {
+    "angle_from": 26,
+    "angle_to": 37.5,
+    "decks": [
+     {
+      "front": 13,
+      "depth": 22,
+      "bottom": 9,
+      "top": 22
+     },
+     {
+      "front": 16,
+      "depth": 20,
+      "bottom": 31,
+      "top": 44,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 5
+     },
+     {
+      "front": 26,
+      "depth": 17,
+      "bottom": 75,
+      "top": 87,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#c3c7cc"
+    },
+    "note": "left-centre, behind the visitors' bullpen strip along the wall"
+   },
+   {
+    "angle_from": 53.5,
+    "angle_to": 61,
+    "decks": [
+     {
+      "front": 32,
+      "depth": 46,
+      "bottom": 8,
+      "top": 28
+     },
+     {
+      "front": 60,
+      "depth": 50,
+      "bottom": 46,
+      "top": 80,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 84,
+     "color": "#c3c7cc"
+    },
+    "note": "right-centre, behind the Rangers' bullpen"
+   },
+   {
+    "angle_from": 61,
+    "angle_to": 90,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 55,
+      "bottom": 4,
+      "top": 28
+     },
+     {
+      "front": 44,
+      "depth": 62,
+      "bottom": 46,
+      "top": 82,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 86,
+     "color": "#c3c7cc"
+    },
+    "note": "right field: the two big decks (Clem), the lower one and the overhanging upper one"
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 108,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 66,
+      "bottom": 3,
+      "top": 24
+     },
+     {
+      "front": 54,
+      "depth": 50,
+      "bottom": 34,
+      "top": 50,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     },
+     {
+      "front": 86,
+      "depth": 36,
+      "bottom": 64,
+      "top": 84,
+      "fascia": "#e6e8ea",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 90,
+     "color": "#c3c7cc"
+    },
+    "note": "the right-field corner into the first-base side"
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 37.5,
+    "material": "pad",
+    "color": "#1d4434",
+    "top": "none",
+    "note": "dark green padding with ad pads, left field to the deep corner left of centre (photos); no yellow line"
+   },
+   {
+    "angle_from": 37.5,
+    "angle_to": 53.5,
+    "material": "pad",
+    "color": "#1a3a2c",
+    "top": "none",
+    "note": "the straight centre-field wall under the batter's eye"
+   },
+   {
+    "angle_from": 53.5,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1d4434",
+    "top": "none",
+    "note": "right-centre to the right-field pole: dark green pads with ad pads (photos)"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3c8a3e",
+    "#45944a"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 15,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#b8704a",
+   "track": {
+    "width_ft": 15,
+    "color": "#a9643f"
+   },
+   "note": "synthetic turf (Shaw B1K, the club) laid in stripes toward centre (photos); reddish clay infield and track (the club: clay)"
+  },
+  "eye": {
+   "angle_from": 37.5,
+   "angle_to": 53.5,
+   "height": 40,
+   "depth": 26,
+   "color": "#1a3528"
+  },
+  "backstop": {
+   "padding": "#1d4434",
+   "height": 7
+  },
+  "lights": [],
+  "lighting": {
+   "day": {
+    "sky": 10467016
+   }
+  },
+  "drop_landmarks": [
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "lights-lf",
+    "kind": "rim_lights",
+    "angle_from": -16,
+    "angle_to": 38,
+    "back": 54,
+    "height": 146,
+    "step_deg": 3,
+    "lamps": "housing",
+    "color": "#5c6168",
+    "lamp_color": "#fff3d4",
+    "note": "the row of LED fixtures under the roof's edge over the left-field colonnade (photos)"
+   },
+   {
+    "id": "lights-rf",
+    "kind": "rim_lights",
+    "angle_from": 55,
+    "angle_to": 92,
+    "back": -45,
+    "height": 186,
+    "step_deg": 3,
+    "lamps": "housing",
+    "color": "#5c6168",
+    "lamp_color": "#fff3d4",
+    "note": "the row under the fixed roof's leading truss over right field, either side of the main board (photos; Clem: the truss stands 40 to 60 ft out over the field)"
+   },
+   {
+    "id": "lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -16,
+    "back": 125,
+    "height": 158,
+    "step_deg": 4,
+    "lamps": "housing",
+    "color": "#5c6168",
+    "lamp_color": "#fff3d4",
+    "note": "the row under the roof's edge over the upper decks behind the plate and down the third-base line (photos)"
+   },
+   {
+    "id": "lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 92,
+    "angle_to": 225,
+    "back": 125,
+    "height": 158,
+    "step_deg": 4,
+    "lamps": "housing",
+    "color": "#5c6168",
+    "lamp_color": "#fff3d4",
+    "note": "the row under the roof's edge over the upper decks behind the plate and down the first-base line (photos)"
+   },
+   {
+    "id": "roof-panel",
+    "kind": "retractable_roof",
+    "axis_deg": -74,
+    "panels": 1,
+    "height": 278,
+    "rise": 60,
+    "radius": 292,
+    "center_ft": 151,
+    "color": "#d9dde2",
+    "track_color": "#5c6168",
+    "state": "parked",
+    "note": "the single moving panel (240,000 sq ft, the club; 278 ft at its top): parked west behind the third-base side when open; shut it sits over the field (drawn as the builders' dome today)"
+   }
+  ],
+  "pieces": [
+   {
+    "id": "north-glass",
+    "shape": "box",
+    "angle": 12.9,
+    "distance": 441.2,
+    "face_deg": 195.7,
+    "z": 0,
+    "w": 393.8,
+    "h": 142,
+    "d": 3,
+    "color": "#7d93a6",
+    "finish": "windows",
+    "note": "the glass curtain wall of the north concourse behind the arches, out to the plaza (photos)"
+   },
+   {
+    "id": "north-piers",
+    "shape": "box",
+    "angle": 12.9,
+    "distance": 432.2,
+    "face_deg": 195.7,
+    "z": 0,
+    "w": 10,
+    "h": 110,
+    "d": 12,
+    "color": "#8a4a34",
+    "finish": "brick",
+    "count": 7,
+    "step": 56.3,
+    "note": "the colonnade's brick piers, one every 56 ft (Clem's 18 arches over the 1,000 ft north side)"
+   },
+   {
+    "id": "north-arch-band",
+    "shape": "box",
+    "angle": 12.9,
+    "distance": 432.2,
+    "face_deg": 195.7,
+    "z": 110,
+    "w": 347.8,
+    "h": 28,
+    "d": 12,
+    "color": "#8a4a34",
+    "finish": "brick",
+    "note": "the brick over the arches' heads"
+   },
+   {
+    "id": "north-arch-head-1",
+    "shape": "box",
+    "angle": 12.8,
+    "distance": 425.7,
+    "face_deg": 195.7,
+    "z": 110,
+    "w": 46,
+    "h": 10,
+    "d": 1,
+    "color": "#6f879b",
+    "count": 6,
+    "step": 56.3,
+    "note": "an arch's round head stepped in three (the glass seen through the opening)"
+   },
+   {
+    "id": "north-arch-head-2",
+    "shape": "box",
+    "angle": 12.8,
+    "distance": 425.7,
+    "face_deg": 195.7,
+    "z": 120,
+    "w": 38,
+    "h": 6,
+    "d": 1,
+    "color": "#6f879b",
+    "count": 6,
+    "step": 56.3,
+    "note": "an arch's round head stepped in three (the glass seen through the opening)"
+   },
+   {
+    "id": "north-arch-head-3",
+    "shape": "box",
+    "angle": 12.8,
+    "distance": 425.7,
+    "face_deg": 195.7,
+    "z": 126,
+    "w": 26,
+    "h": 4,
+    "d": 1,
+    "color": "#6f879b",
+    "count": 6,
+    "step": 56.3,
+    "note": "an arch's round head stepped in three (the glass seen through the opening)"
+   },
+   {
+    "id": "north-cornice",
+    "shape": "box",
+    "angle": 12.9,
+    "distance": 432.2,
+    "face_deg": 195.7,
+    "z": 138,
+    "w": 401.8,
+    "h": 6,
+    "d": 14,
+    "color": "#5c6168",
+    "note": "the steel cornice over the colonnade"
+   },
+   {
+    "id": "north-track-1",
+    "shape": "box",
+    "angle": -25.4,
+    "distance": 563.3,
+    "z": 150,
+    "w": 156.4,
+    "h": 16,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 195.7,
+    "note": "the girder the moving panel rides on the north side (the long bar on Clem's diagrams), out past the building to the west"
+   },
+   {
+    "id": "north-track-2",
+    "shape": "box",
+    "angle": -11.1,
+    "distance": 475.6,
+    "z": 150,
+    "w": 156.4,
+    "h": 16,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 195.7,
+    "note": "the girder the moving panel rides on the north side (the long bar on Clem's diagrams), out past the building to the west"
+   },
+   {
+    "id": "north-track-3",
+    "shape": "box",
+    "angle": 7.9,
+    "distance": 428.6,
+    "z": 150,
+    "w": 156.4,
+    "h": 16,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 195.7,
+    "note": "the girder the moving panel rides on the north side (the long bar on Clem's diagrams), out past the building to the west"
+   },
+   {
+    "id": "north-track-4",
+    "shape": "box",
+    "angle": 28.7,
+    "distance": 435.8,
+    "z": 150,
+    "w": 156.4,
+    "h": 16,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 195.7,
+    "note": "the girder the moving panel rides on the north side (the long bar on Clem's diagrams), out past the building to the west"
+   },
+   {
+    "id": "east-truss-1",
+    "shape": "box",
+    "angle": 45.0,
+    "distance": 403.9,
+    "z": 190,
+    "w": 151.6,
+    "h": 18,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": -91.1,
+    "note": "the fixed roof's leading truss over right field, the panel's stop when shut; the main board hangs under it (Clem)"
+   },
+   {
+    "id": "east-truss-2",
+    "shape": "box",
+    "angle": 65.0,
+    "distance": 318.4,
+    "z": 190,
+    "w": 151.6,
+    "h": 18,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": -91.1,
+    "note": "the fixed roof's leading truss over right field, the panel's stop when shut; the main board hangs under it (Clem)"
+   },
+   {
+    "id": "east-truss-3",
+    "shape": "box",
+    "angle": 93.2,
+    "distance": 292.0,
+    "z": 190,
+    "w": 151.6,
+    "h": 18,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": -91.1,
+    "note": "the fixed roof's leading truss over right field, the panel's stop when shut; the main board hangs under it (Clem)"
+   },
+   {
+    "id": "east-truss-4",
+    "shape": "box",
+    "angle": 119.6,
+    "distance": 338.8,
+    "z": 190,
+    "w": 151.6,
+    "h": 18,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": -91.1,
+    "note": "the fixed roof's leading truss over right field, the panel's stop when shut; the main board hangs under it (Clem)"
+   },
+   {
+    "id": "east-roof-1",
+    "shape": "box",
+    "angle": 56.4,
+    "distance": 475.2,
+    "z": 172,
+    "w": 202.5,
+    "h": 4,
+    "d": 226,
+    "color": "#e4e7ea",
+    "face_deg": -91.1,
+    "pitch_deg": -14,
+    "note": "the fixed part of the roof over right field and right-centre, sloping down to the eaves (Clem, the club's 278 ft top)"
+   },
+   {
+    "id": "east-roof-2",
+    "shape": "box",
+    "angle": 81.3,
+    "distance": 404.7,
+    "z": 172,
+    "w": 202.5,
+    "h": 4,
+    "d": 226,
+    "color": "#e4e7ea",
+    "face_deg": -91.1,
+    "pitch_deg": -14,
+    "note": "the fixed part of the roof over right field and right-centre, sloping down to the eaves (Clem, the club's 278 ft top)"
+   },
+   {
+    "id": "east-roof-3",
+    "shape": "box",
+    "angle": 109.1,
+    "distance": 427.6,
+    "z": 172,
+    "w": 202.5,
+    "h": 4,
+    "d": 226,
+    "color": "#e4e7ea",
+    "face_deg": -91.1,
+    "pitch_deg": -14,
+    "note": "the fixed part of the roof over right field and right-centre, sloping down to the eaves (Clem, the club's 278 ft top)"
+   },
+   {
+    "id": "truss-hanger-1",
+    "shape": "box",
+    "angle": 67.6,
+    "distance": 390,
+    "z": 124,
+    "w": 1.5,
+    "h": 66,
+    "d": 1.5,
+    "color": "#5c6168",
+    "note": "a hanger from the fixed roof's truss to the main board, standing in for the height the board was lowered"
+   },
+   {
+    "id": "truss-hanger-2",
+    "shape": "box",
+    "angle": 89.6,
+    "distance": 390,
+    "z": 124,
+    "w": 1.5,
+    "h": 66,
+    "d": 1.5,
+    "color": "#5c6168",
+    "note": "a hanger from the fixed roof's truss to the main board, standing in for the height the board was lowered"
+   },
+   {
+    "id": "south-track-1",
+    "shape": "box",
+    "angle": -101.0,
+    "distance": 410.1,
+    "z": 160,
+    "w": 160.0,
+    "h": 14,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 15.7,
+    "note": "the girder the moving panel rides on the south side, over the first-base and home-plate upper decks, out west past the building"
+   },
+   {
+    "id": "south-track-2",
+    "shape": "box",
+    "angle": -114.9,
+    "distance": 272.7,
+    "z": 160,
+    "w": 160.0,
+    "h": 14,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 15.7,
+    "note": "the girder the moving panel rides on the south side, over the first-base and home-plate upper decks, out west past the building"
+   },
+   {
+    "id": "south-track-3",
+    "shape": "box",
+    "angle": 211.3,
+    "distance": 177.4,
+    "z": 160,
+    "w": 160.0,
+    "h": 14,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 15.7,
+    "note": "the girder the moving panel rides on the south side, over the first-base and home-plate upper decks, out west past the building"
+   },
+   {
+    "id": "south-track-4",
+    "shape": "box",
+    "angle": 161.4,
+    "distance": 198.5,
+    "z": 160,
+    "w": 160.0,
+    "h": 14,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 15.7,
+    "note": "the girder the moving panel rides on the south side, over the first-base and home-plate upper decks, out west past the building"
+   },
+   {
+    "id": "south-track-5",
+    "shape": "box",
+    "angle": 135.8,
+    "distance": 313.4,
+    "z": 160,
+    "w": 160.0,
+    "h": 14,
+    "d": 12,
+    "color": "#5c6168",
+    "face_deg": 15.7,
+    "note": "the girder the moving panel rides on the south side, over the first-base and home-plate upper decks, out west past the building"
+   },
+   {
+    "id": "cf-structure",
+    "shape": "box",
+    "angle": 45,
+    "distance": 462,
+    "z": 40,
+    "w": 150,
+    "h": 34,
+    "d": 40,
+    "color": "#d3d7dc",
+    "finish": "windows",
+    "note": "the centre-field structure over the batter's eye (the Wild Rag Deck's tables on top, glass on its face), set back behind the display"
+   },
+   {
+    "id": "cf-flagpoles",
+    "shape": "box",
+    "angle": 51,
+    "distance": 470,
+    "z": 74,
+    "w": 1,
+    "h": 50,
+    "d": 1,
+    "color": "#d8d8d8",
+    "count": 2,
+    "step": 14,
+    "note": "the two flagpoles on the centre-field structure, right of the display (2021 photo)"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "The main board over right field (the shared layout), hung from the fixed roof's truss; shut, the dome clips its right end",
+     "x": 212,
+     "y": 319,
+     "z": 95,
+     "yaw": -0.586,
+     "pitch": 0.02,
+     "distance": 300
+    },
+    {
+     "id": "arches",
+     "title": "The north colonnade's brick arches and glass over left field, the left-field board in front (shut, the dome hides their tops)",
+     "x": -226,
+     "y": 360,
+     "z": 80,
+     "yaw": 0.56,
+     "pitch": 0.02,
+     "distance": 330
+    },
+    {
+     "id": "cf",
+     "title": "Centre field: the batter's eye, the 80 x 20 ft display, the structure and its flagpoles",
+     "x": 0,
+     "y": 440,
+     "z": 60,
+     "yaw": 0,
+     "pitch": 0.02,
+     "distance": 330
+    },
+    {
+     "id": "rf_roof",
+     "title": "Looking up at right field: the main board, the fixed roof's leading truss and its row of lights when open; shut, the builders' dome",
+     "x": 160,
+     "y": 280,
+     "z": 100,
+     "yaw": -0.75,
+     "pitch": -0.25,
+     "distance": 250
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 329 / 372 / 407 / 374 / 326, the deepest 410 at the two corners either side of the straight centre-field wall, the 334 marker by the left-field pole (the club's facts page; the Stats API; Seamheads 2020 to 2025; Clem)",
+     "The wall 8 ft pole to pole (the club's facts page; Clem; Seamheads); the batter's eye 120 x 40 ft (the club)",
+     "Backstop 42 ft, the Field Suites wall (the club; Seamheads; Clem); foul ground 23,100 sq ft (Clem; Seamheads 23.1)",
+     "Elevation 545 ft and azimuth 30 (the MLB Stats API; Clem: NNE); the file said 278 ft, the roof's height",
+     "The main board 58 x 150 ft over right field, its bottom 131 ft 4 in above the track, reaching 40 ft out over the field, a ball off it a home run (the club; HKS; Daktronics; Clem)",
+     "The left-field board 40 x 111 ft, the centre-field display 80 x 20 ft (out-of-town scores, the old park's left-field board's modules), the 2.5 x 925 ft ribbon pole to pole, the 3.5 x 211 ft suite ribbon, two field-level suite displays (the club; Daktronics)",
+     "The roof: one moving panel of 240,000 sq ft (5.5 acres) with 223 clear ETFE cushions, 278 ft at its top, its truss 193 ft 10 in over the plate and 210 ft 6 in over second when shut, docked behind the third-base side when open; five steel trusses (the club; HKS; Ballparks of Baseball; Clem's diagrams)",
+     "The 18 tall brick arches of the north colonnade that carry the roof over left field (Clem; HKS)",
+     "Synthetic turf (Shaw B1K), clay infield and track (the club); the Rangers' dugout on the first-base side, their bullpen in right, the visitors' in left (the club)",
+     "Seven seating tiers (the club; Clem); dark green seats, dark green padding, yellow foul poles (the 2021 photos)"
+    ],
+    "estimated": [
+     "The wall's corners and the markers' angles traced off Clem's exposed diagram (1.7 ft a pixel, scaled to CF 407): out from the pole at about 45 deg to a 9 deg corner, the left-field straight (its nearest point the 372 marker), the step at the visitors' bullpen, the 410 corners at 38 and 53, the 374 corner at 61, the right-field corner at 87.5; the traced area 110,800 sq ft against Clem's 110,400 and Savant's 111,347",
+     "Every deck's depth and height read off Clem's plan and his three profiles (behind the plate the backs at 21, 47, 91 and 123 ft; left field's three small decks with the top one high; right field's two big decks)",
+     "The roof's lines traced off Clem's closed and half-closed diagrams: the north and south tracks, the fixed roof's leading truss across right-centre to the first-base side, the panel rolling toward park -74 to dock; the parked panel drawn with the builders' arched shape (one panel, 585 ft across, its length along the tracks the shape's own)",
+     "The lights: rows of fixtures under the roof's edges (over the colonnade, along the fixed roof's truss over right field, over the upper decks behind the plate), from the photos and the lamps Clem marks in his profiles at about 140 ft",
+     "The colonnade drawn as seven arches seen from the field, one every 56 ft (Clem's 18 over the 1,000 ft north side), 10 ft piers, round heads stepped in three, the glass wall behind",
+     "The left-field board's and the centre-field display's places and heights; the sizes of the wall pads, the LED bands on the outfield fascias, the backstop displays",
+     "The bullpens' spans traced (the visitors' 26 to 38 deg, the Rangers' 53 to 61); the centre-field structure and flagpoles; the colours of the dirt, track, structure and glass",
+     "The carry refitted to the target with the traced wall and the real elevation (parkair fit: 1.000, was 0.985)"
+    ],
+    "missing": [
+     "The roof shut, the state of 88 % of games: the builders draw any shut roof as their shared dome (LandmarkBuilder domeMesh: 44 ft at its edge 110 ft past the field's edge, about 194 ft at its crown), not this roof (its truss 194 ft over the plate, 210 over second, 278 ft at the top, over the whole 785 x 815 ft building). Shut, the dome hides the upper decks behind the plate, the colonnade's tops, the lights and the fixed roof, and clips the main board's right end. Needs a shut roof sized by data (base, rise, reach) or a look-drawn shut roof with no dome: a shared shape, for the setup chat (D79; this chat's brief: this park's files only)",
+     "The main board's real place and height: the real one hangs 40 to 60 ft out over the field from the fixed roof's truss with its bottom at 131 ft; a slot must stand past the wall (validate_parks), under 160 ft (schema), and a home run off a board hung over the track does not settle in the landing, so it hangs 36 ft past the wall at 66 to 124 ft with two hangers; one number to change when those are lifted",
+     "The lights under the shut roof: the builders leave rim lights out under a closed roof (and the dome would hide them); open, they burn",
+     "The roof's clear ETFE middle: the panel is one colour (the shape has no second finish)",
+     "The Sky Porch's rocking chairs and its video wall: small, behind the left-field decks",
+     "The centre-field display's out-of-town scores, the ribbons' and boards' pictures, the retired numbers: blank (Billy's style call for signage art, CLAUDE.md rule 6; no wording, D80)",
+     "The building's box seen from the overview: the stands' backs are the builders' sloped backs"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The roof shut from behind the plate: the colonnade's piers and glass over left field, the centre-field display, the main board, the decks and the yellow poles (must: roof, board, arches)",
+     "url": "https://commons.wikimedia.org/wiki/File:GlobeLifeField2021.jpg"
+    },
+    {
+     "what": "From high in centre field: the row of lights under the roof's edge over the upper decks, the ribbons, the seven tiers (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:20210523_globe_life_field_interior.jpg"
+    },
+    {
+     "what": "From the third-base upper deck: the main board hung under the fixed roof's truss, the trusses and their lights, the right-field decks (must: board; lights)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Texas/GlobeLifeField_from_3B_UD.jpg"
+    },
+    {
+     "what": "The roof open, half and shut, the tracks, the fixed part over right field (Clem's diagrams: must: roof)",
+     "url": "http://www.andrewclem.com/Baseball/GlobeLifeField.html"
+    },
+    {
+     "what": "The north side's brick arches and the roof from outside (must: arches)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globelifefield_june2020.jpg"
+    },
+    {
+     "what": "The wall's pads and LED panels, the outfield fascias' LED bands, the backstop (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:GlobeLifeField2021.jpg"
+    },
+    {
+     "what": "More photos (the park's Commons category)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Globe_Life_Field"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons TEX 2020 on (the 2020 neutral-site postseason and the 2024 All-Star Game noted); one name, Globe Life Field 2020 on; one configuration 2020 on, researched; nothing clipped; Quick Play 2020, 2023 and 2026 and Franchise 2021 and 2026 play Globe Life Field in its 2020 configuration (shots/globelifefield.spec.ts); 2019 stays Globe Life Park in Arlington"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in two or more sources each (the club, the Stats API, Seamheads, Clem); 8 ft pole to pole (the club; Savant's 6.4 to 9.7 kept as the alternate); the corners and the markers' angles traced off Clem's diagram, the area checked against Clem, Seamheads and Savant (the posted-marker curve before ran up to 35 ft short in the left-field corner); poles 40 ft flagged (none published); foul ground 23,100 and backstop 42 sourced; pens sourced (the club), spans traced; elevation 545 (was 278, the roof's height) and azimuth 30 (Stats API); air refitted, carry 1.000; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "the musts drawn: the roof (open, the fixed roof over right field with its leading truss, the tracks and the parked panel; shut, the builders' dome, listed as missing), the 58 x 150 ft board with the shared layout, the brick colonnade over left field; the shoulds: turf in stripes, the small left-field decks against the big right-field ones; dark green seats and pads, yellow poles; lights as rows under the roof's edges (rim_lights), lit along their length by night; boards and blank slots where the real ones are (the D214 finish); the backstop's padding dark green; the home dugout first base. Missing items need shared shapes (checklist)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL=1 hr-audit clean at every degree; HR index 102.0 against the target 103.4 (before 102.9), runs 102.5 (before 101.3; real 96.2), 6,000 games against neutral; booth dots in the review pack"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game (TEX v BOS, held at the first pitch of the bottom of the 7th, pens staffed), the board frame after another park, the photo links, the checklist and these boxes; the roof-open frames in Screenshots/v11p18/; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build_parks and validate_parks --strict; look.test, the HR audit, review, boards, depth, parks, features, signage, slots, cost, parkseason, parkpicker, homeparks, globelifefield (the season test); the pinned suites; the full gate before the merge (plan/V11_BUILD_LOG_P18.md)"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 202 calls and 16,379 triangles shut, 201 and 14,831 open (budget 240 / 18,000; before 194 / 11,200); the whole frame 270 / 16,507"
+    },
+    "H": {
+     "state": "done",
+     "why": "the park's rows in parks/SOURCES.md, its decision in DECISIONS.md, STATE.md, LOG.md, the build log, the report"
+    }
+   }
+  },
+  "sources": [
+   "https://www.mlb.com/rangers/ballpark/facts-figures",
+   "https://statsapi.mlb.com/api/v1/venues/5325?hydrate=location,fieldInfo",
+   "http://www.andrewclem.com/Baseball/GlobeLifeField.html",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL03&tab=dims",
+   "https://www.hksinc.com/our-news/articles/seven-surprising-things-about-globe-life-fields-design/",
+   "https://www.mlb.com/news/globe-life-field-to-have-better-video-boards",
+   "https://www.mlb.com/press-release/rangers-announce-globe-life-field-video-boards",
+   "https://www.ballparksofbaseball.com/ballparks/globe-life-field/",
+   "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-tex-facts",
+   "url": "https://www.mlb.com/rangers/ballpark/facts-figures"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Distances in the club's facts page, Seamheads, Clem and the Stats API; 8 ft walls (the club); the corners and the markers' angles traced off Clem's diagram, the traced area within 1 % of Clem's and Savant's.",
+ "home_seasons": [
+  {
+   "club": "TEX",
+   "name": "Texas Rangers",
+   "from": 2020,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Globe Life Field",
+   "from": 2020,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Globe_Life_Field"
+  }
+ ]
+}

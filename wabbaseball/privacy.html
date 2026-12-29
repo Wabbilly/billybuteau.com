@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · WABB Baseball</title>
+    <meta name="description" content="What WABB Baseball counts, what it never sees, and how to turn it off or erase it." />
+    <link rel="icon" href="favicon-32.png" />
+    <style>
+      @font-face { font-family: "Press Start 2P"; src: url("play/assets/fonts/PressStart2P-Regular.ttf"); }
+      @font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("play/assets/fonts/ChakraPetch-SemiBold.ttf"); }
+      :root { color-scheme: dark; }
+      body { margin: 0; background: #0b0b12; color: #e8e8f0; font: 600 18px/28px "Chakra Petch", sans-serif; }
+      main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+      h1 { font: 24px/36px "Press Start 2P", monospace; color: #ffd75e; margin: 0 0 24px; text-shadow: 3px 3px 0 #7a4a00; }
+      h2 { font: 16px/28px "Press Start 2P", monospace; margin: 44px 0 12px; }
+      p, ul { margin: 0 0 14px; } ul { padding-left: 22px; } li { margin-bottom: 6px; }
+      a { color: #ffd75e; }
+      .box { background: #14141f; border: 2px solid #4a4a6a; box-shadow: 4px 4px 0 #000; padding: 18px 20px; margin: 20px 0; }
+      .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+      button, .btn { font: 600 16px/24px "Chakra Petch", sans-serif; color: #e8e8f0; background: #1c1c2c; border: 2px solid #4a4a6a; box-shadow: 2px 2px 0 #000; padding: 8px 14px; cursor: pointer; text-decoration: none; }
+      button:hover, .btn:hover { color: #ffd75e; border-color: #ffd75e; }
+      button:disabled { color: #77778c; cursor: default; border-color: #4a4a6a; }
+      :focus-visible { outline: 2px solid #ffd75e; outline-offset: 2px; }
+      .small { color: #aeaec4; font-size: 16px; line-height: 24px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>PRIVACY</h1>
+      <p>WABB Baseball is free, has no ads and sells nothing. This page says what the website at wabbilly.com/wabbaseball and the game at wabbilly.com/wabbaseball/play count, and how to stop it.</p>
+
+      <div class="box">
+        <div id="state">Visits are counted without knowing who you are.</div>
+        <div class="row">
+          <button id="off" type="button">Stop counting me</button>
+          <button id="erase" type="button">Erase what was counted about me</button>
+        </div>
+        <p class="small" id="said" role="status" style="margin:12px 0 0"></p>
+      </div>
+
+      <h2>THE GAME</h2>
+      <p>When you open it, the game makes a random number and keeps it in this browser. That number stands for you: it holds no name, no email and nothing that says who you are. With it, the game sends:</p>
+      <ul>
+        <li>the game's version, the kind of device, system and browser, the screen's size, and whether it is a touch screen</li>
+        <li>your country, and the website that sent you here (its name, not the page)</li>
+        <li>the modes you open, the games you start and finish, and the clubs, seasons, challenge or Derby rules you pick</li>
+        <li>while the game is on screen, once a minute, which screen you are on, and how long you stay</li>
+        <li>errors: what broke and where in the game's code</li>
+      </ul>
+      <p>Your saves and settings stay in this browser. The game does not send them.</p>
+
+      <h2>LEADERBOARDS AND ACCOUNTS</h2>
+      <p>While the leaderboards are open, the game also does this, whether or not visits are counted:</p>
+      <ul>
+        <li>The first time you open the game it makes you a guest: a random id and a name like Guest 4821, kept on the server and in this browser. Nothing in it says who you are. A new guest is checked once by Cloudflare Turnstile, which looks at the browser and your internet address to tell a person from a program (<a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare's Turnstile privacy addendum</a>).</li>
+        <li>When you finish a game, a Derby, a Battleworld run or a Franchise season, the game sends how it was set up, every choice, swing and pitch you made, the result, when you finished and how long it took. The server plays it again from that and keeps the numbers it gets.</li>
+        <li>If you sign in with Google, the server keeps your Google account's id and email address, and the name and picture address Google sends with them. Only the game's maker can see those. Other players see the name you pick for the game, never your email.</li>
+        <li>If you are signed in, your account's id is kept beside the random number of the counts below, so the maker can see which visits were yours.</li>
+      </ul>
+      <p>The leaderboards are public: the name you picked, your numbers and the day your account was made. Guests are not listed. Your swings and pitches are kept for 30 days (longer only while a run is being looked at), then only the numbers. A guest who has not played for 90 days is deleted with everything of theirs.</p>
+      <p>To erase it all, open PROFILE in the game and press DELETE MY ACCOUNT (DELETE MY GAMES for a guest): the account, the name, the email and every game it sent are deleted at once, and its rows leave the leaderboards.</p>
+
+      <h2>THE WEBSITE</h2>
+      <p>The page at wabbilly.com/wabbaseball counts views, the website that sent you, your country, the kind of device, system and browser, how far down you scroll and which links you press. It keeps nothing in your browser for this. To count you once a day and not at every visit, the server turns your internet address and browser into a code with a key that it throws away the next day. After that the code cannot be traced back or matched to another day.</p>
+
+      <h2>WHAT IS NEVER KEPT</h2>
+      <p>Your internet address, your browser's full description, your exact location, the full address of the page you came from, or anything you type (the one exception is the name you pick for the leaderboards). There are no cookies, no advertising and no other company's trackers.</p>
+
+      <h2>WHERE IT GOES, AND FOR HOW LONG</h2>
+      <p>To a database that only the game's maker reads, run by Cloudflare. The site and the game are hosted by GitHub. Both, like any web host, handle your internet address to deliver what you ask for. Counts are deleted after 13 months. Accounts, games and leaderboards are kept in a second database, run by Supabase in the United States.</p>
+
+      <h2>TURNING IT OFF</h2>
+      <p>Use the buttons at the top of this page, in the browser you play in: they stop the website's counts and the game's, not the leaderboards (DELETE MY ACCOUNT is for those). Both also stop by themselves when your browser sends Do Not Track or Global Privacy Control. Clearing this site's data in your browser removes the random number (and your saves with it, so export those first).</p>
+
+      <h2>QUESTIONS</h2>
+      <p>Write to <a href="https://x.com/wabbilly">@wabbilly</a> on X. This page changes when what the game counts changes. Last changed December 28, 2026.</p>
+      <p style="margin-top:36px"><a class="btn" href="./">WABBASEBALL HOME</a> <a class="btn" href="play/">PLAY</a></p>
+    </main>
+    <script>
+      // the same names as packages/app/src/renderer/web/count.ts
+      const PLAYER = "wabb-player", OFF = "wabb-nocount";
+      const EVENTS = /^(www\.)?wabbilly\.com$/.test(location.hostname) ? "https://wabb-events.billybuteau.workers.dev" : "/_events";
+      const $ = (id) => document.getElementById(id);
+      const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+      const asked = navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+      function draw() {
+        const off = get(OFF) === "1";
+        $("state").textContent = asked ? "Your browser asks not to be tracked, so you are not counted." : off ? "You are not counted in this browser." : "Visits are counted without knowing who you are.";
+        $("off").textContent = off ? "Count me again" : "Stop counting me";
+        $("off").disabled = asked;
+        $("erase").disabled = !get(PLAYER);
+      }
+      $("off").onclick = () => {
+        try {
+          if (get(OFF) === "1") localStorage.removeItem(OFF); else localStorage.setItem(OFF, "1");
+          $("said").textContent = get(OFF) === "1" ? "Done. It holds from the next time you open the website or the game in this browser." : "Done.";
+        } catch { $("said").textContent = "This browser keeps nothing for this site, so there is nothing to switch."; }
+        draw();
+      };
+      $("erase").onclick = async () => {
+        const pid = get(PLAYER);
+        $("erase").disabled = true;
+        try {
+          const r = await fetch(EVENTS + "/forget", { method: "POST", body: JSON.stringify({ pid }), credentials: "omit" });
+          if (!r.ok) throw 0;
+          localStorage.removeItem(PLAYER);
+          $("said").textContent = "Erased. Close the game if it is open in another tab, or it starts again under the old number.";
+        } catch { $("said").textContent = "That did not go through. Nothing was erased; try again in a little while."; }
+        draw();
+      };
+      draw();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2945 @@
+{
+ "schema_version": 1,
+ "id": "t_mobile_park",
+ "name": "T-Mobile Park",
+ "generic_name": "Seattle 1999-",
+ "team": "SEA",
+ "city": "Seattle, WA",
+ "opened": 1999,
+ "years_active": [
+  1999,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "grass",
+ "surface_note": "Kentucky bluegrass and ryegrass (Wikipedia).",
+ "altitude_ft": 17,
+ "orientation": {
+  "bearing_deg": 45,
+  "estimated": true,
+  "note": "Clem's table gives NE; his diagrams draw north about 40 deg left of centre field. 45 is that compass point, not a measured bearing."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "seamheads-sea",
+  "alt": "Baseball Data Hub 55; Clem 56; Seamheads 56 before 2013; Wikipedia 69 (no source for it); no club figure"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 24300,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 49.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 44.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 331.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 49.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 44.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 326.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.696,
+   "area_check_sqft": 24300
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Slightly above average for a park of its era (Clem)."
+ },
+ "bullpens": {
+  "location": "home: behind the left-centre fence, the nearer centre field, beside the 'Pen standing area; visitors: behind the left-field fence, nearer the corner",
+  "in_play": false,
+  "visible": true,
+  "layout": "side-by-side",
+  "orientation": "parallel",
+  "assignment": "inferred",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 19.5,
+   "angle_to_deg": 30,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre fence, the nearer centre field, beside the 'Pen standing area"
+  },
+  "visitor": {
+   "side": "LF",
+   "angle_from_deg": 9,
+   "angle_to_deg": 19.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field fence, nearer the corner"
+  },
+  "spans": [
+   [
+    9,
+    19.5
+   ],
+   [
+    19.5,
+    30
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-sea-pen",
+  "note": "both pens side by side behind the LF / LCF fence by sections 151-152 (fromthisseat, Grantland 2015); the club's 'Pen page puts the Mariners' pen next to the standing area in centre, so theirs is taken to be the one nearer centre; the spans are read off Clem's 2013 diagram (the two BP marks at about 13 and 24 deg)"
+ },
+ "air": {
+  "temp_f": 65.0,
+  "humidity_pct": 50.8,
+  "roof_closed_share": 0.152,
+  "carry": 0.9788,
+  "carry_fit": {
+   "target_hr": 97.7,
+   "real_hr": 98.2,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 412,
+   "speed_mph": 4.3,
+   "out_mph": 0.59,
+   "out_share": 0.369,
+   "in_share": 0.218,
+   "most_common": "L To R"
+  },
+  "note": "Retractable roof that covers but does not enclose the park, closed for 15 % of games (rain); when it closes the game is still at outdoor temperature (54 F on average). The coldest air after San Francisco (65 F) and marine. Savant carry -4 ft, temperature and sea level. The park's real effect is on strikeouts and hits on contact (the batter's eye), which no air model reaches.",
+  "sources": [
+   "statsapi-weather",
+   "iem-BFI",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   56,
+   62,
+   67,
+   73,
+   74,
+   68
+  ],
+  "wind_mph": 7,
+  "exposure": 0.7,
+  "estimated": true,
+  "rain": 0.2,
+  "open_air": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1999,
+    2012
+   ],
+   "status": "posted_only",
+   "note": "Original field, 1999 to 2012 (posted 331 / 390 / 405 / 385 / 326; the LF corner jutted to 341). The 16 ft hand-operated scoreboard formed the LF corner wall; elsewhere 8 ft. The 1999 opening release gave right-centre 386 (DJC); Seamheads lists left-centre 388 for 2003 to 2012 and the intermediate points 353 / 368 / 357 / 340; backstop 56 (Seamheads, Clem).",
+   "posted": {
+    "lf_line": 331,
+    "lcf": 390,
+    "cf": 405,
+    "rcf": 385,
+    "rf_line": 326
+   },
+   "wall_heights": "LF corner 16 ft (the scoreboard section), the rest 8 ft (the club's 2012 release)",
+   "sources": [
+    "https://www.mlb.com/news/mariners-revise-outfield-wall-dimensions-in-2013/c-39366456",
+    "https://ballparkdigest.com/201210025653/major-league-baseball/news/mariners-to-move-in-the-fences-for-2013",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=SEA03",
+    "https://www.djc.com/special/safeco/10053884.htm",
+    "https://www.andrewclem.com/Baseball/T-MobilePark.html"
+   ]
+  },
+  {
+   "seasons": [
+    2013,
+    null
+   ],
+   "status": "researched",
+   "note": "The 2013 fences (the club's 2012 release): in 4 ft from the LF corner to the middle of the bullpens, 4 to 17 ft from left-centre to dead centre, 4 ft from centre to right-centre, the right-field alley to the line unchanged; the 16 ft hand-operated scoreboard section in the LF corner taken out of play, the wall 8 ft pole to pole. The points between the posted markers and the right-centre corner traced off Clem's 2013 diagram, scaled so CF = 401.",
+   "posted": {
+    "lf_line": 331,
+    "lcf": 378,
+    "cf": 401,
+    "rcf": 381,
+    "rf_line": 326
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 331.0,
+     "height_ft": 8.0,
+     "x_ft": -234.1,
+     "y_ft": 234.1,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / pole"
+    },
+    {
+     "angle_deg": 3.39,
+     "distance_ft": 332.9,
+     "height_ft": 8.0,
+     "x_ft": -221.0,
+     "y_ft": 248.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 6.73,
+     "distance_ft": 335.9,
+     "height_ft": 8.0,
+     "x_ft": -208.0,
+     "y_ft": 263.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 340.0,
+     "height_ft": 8.0,
+     "x_ft": -195.0,
+     "y_ft": 278.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner, toward the bullpens",
+     "note": "traced off Clem's 2013 diagram (Seamheads posts a 337 point in the corner)"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 349.5,
+     "height_ft": 8.0,
+     "x_ft": -174.7,
+     "y_ft": 302.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 359.0,
+     "height_ft": 8.0,
+     "x_ft": -151.7,
+     "y_ft": 325.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "traced off Clem's 2013 diagram"
+    },
+    {
+     "angle_deg": 24.5,
+     "distance_ft": 368.5,
+     "height_ft": 8.0,
+     "x_ft": -129.1,
+     "y_ft": 345.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 29.0,
+     "distance_ft": 378.0,
+     "height_ft": 8.0,
+     "x_ft": -104.2,
+     "y_ft": 363.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF 378",
+     "note": "the marker sits about 29 deg on Clem's 2013 diagram (by convention 22.5 before)"
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 382.5,
+     "height_ft": 8.0,
+     "x_ft": -82.8,
+     "y_ft": 373.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 387.0,
+     "height_ft": 8.0,
+     "x_ft": -60.5,
+     "y_ft": 382.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "traced off Clem's 2013 diagram"
+    },
+    {
+     "angle_deg": 40.5,
+     "distance_ft": 394.0,
+     "height_ft": 8.0,
+     "x_ft": -30.9,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 401.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 401.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 401"
+    },
+    {
+     "angle_deg": 49.0,
+     "distance_ft": 394.5,
+     "height_ft": 8.0,
+     "x_ft": 27.5,
+     "y_ft": 393.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.0,
+     "distance_ft": 388.0,
+     "height_ft": 8.0,
+     "x_ft": 54.0,
+     "y_ft": 384.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "traced off Clem's 2013 diagram"
+    },
+    {
+     "angle_deg": 57.0,
+     "distance_ft": 384.5,
+     "height_ft": 8.0,
+     "x_ft": 79.9,
+     "y_ft": 376.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 61.0,
+     "distance_ft": 381.0,
+     "height_ft": 8.0,
+     "x_ft": 105.0,
+     "y_ft": 366.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF 381",
+     "note": "the marker sits about 61 deg on Clem's 2013 diagram, just short of the corner"
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 382.0,
+     "height_ft": 8.0,
+     "x_ft": 114.9,
+     "y_ft": 364.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF corner: the straight right-field wall to the pole begins"
+    },
+    {
+     "angle_deg": 65.84,
+     "distance_ft": 369.4,
+     "height_ft": 8.0,
+     "x_ft": 131.4,
+     "y_ft": 345.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 69.4,
+     "distance_ft": 358.1,
+     "height_ft": 8.0,
+     "x_ft": 147.9,
+     "y_ft": 326.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 73.18,
+     "distance_ft": 348.2,
+     "height_ft": 8.0,
+     "x_ft": 164.4,
+     "y_ft": 307.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.15,
+     "distance_ft": 340.0,
+     "height_ft": 8.0,
+     "x_ft": 181.0,
+     "y_ft": 287.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.31,
+     "distance_ft": 333.5,
+     "height_ft": 8.0,
+     "x_ft": 197.5,
+     "y_ft": 268.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.6,
+     "distance_ft": 328.8,
+     "height_ft": 8.0,
+     "x_ft": 214.0,
+     "y_ft": 249.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 326.0,
+     "height_ft": 8.0,
+     "x_ft": 230.5,
+     "y_ft": 230.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / pole"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 331.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 326.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "manual_scoreboard",
+     "note": "The hand-operated scoreboard: the 16 ft LF corner wall 1999 to 2012, set back above the new 8 ft wall since 2013 (out of play).",
+     "angle_from_deg": 0,
+     "angle_to_deg": 10
+    },
+    {
+     "type": "batters_eye",
+     "note": "black batter's eye under the centre-field bleachers and the big board.",
+     "angle_from_deg": 38,
+     "angle_to_deg": 53
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2013,
+      null
+     ],
+     "summary": "The 2013 fences (the club's 2012 release): in 4 ft from the LF corner to the middle of the bullpens, 4 to 17 ft from left-centre to dead centre, 4 ft from centre to right-centre, the right-field alley to the line unchanged; the hand-operated scoreboard set back above the wall, out of play; 8 ft pole to pole. Posted 331 / 378 / 401 / 381 / 326 (Seamheads also posts a 337 corner point). Backstop 55 (Seamheads, Baseball Data Hub; Clem 56; Wikipedia 69 with no source). Main board 201.5 x 56.7 ft 2013 to 2025, 201 x 56.5 from 2026; LED lights since 2015; ribbons, backstop, out-of-town and feature displays 2024.",
+     "file_match": "matches the file (2013 on): the posted markers; the markers' angles and the curve between them traced off Clem's 2013 diagram (V11 P14)",
+     "sources": [
+      "https://www.mlb.com/news/mariners-revise-outfield-wall-dimensions-in-2013/c-39366456",
+      "https://ballparkdigest.com/201210025653/major-league-baseball/news/mariners-to-move-in-the-fences-for-2013",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=SEA03",
+      "https://www.baseballdatahub.com/ballparks/sea03.html",
+      "https://www.andrewclem.com/Baseball/T-MobilePark.html",
+      "https://en.wikipedia.org/wiki/T-Mobile_Park"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 45,
+   "distance_ft": 494.0,
+   "width_ft": 201,
+   "height_ft": [
+    64.0,
+    120.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the centre-field board above the bleachers: 201 x 56.5 ft since 2026 (Daktronics), 201.5 x 56.7 from 2013 (MLB.com): the game's line score"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 62,
+   "beyond_ft": 10,
+   "on_deck": true,
+   "width_ft": 72,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the right-centre fascia (the big board is above the booth's picture)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 9,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sponsor pads along the left-field wall"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 30,
+   "angle_to_deg": 37.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads in left-centre past the bullpens' fence"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 53.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sponsor pads along the right-field wall"
+  },
+  {
+   "id": "oot-board",
+   "kind": "video-board",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 4,
+   "angle_to_deg": 30,
+   "thick_ft": 5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the out-of-town LED board (2024) on the left-field bleachers' front"
+  },
+  {
+   "id": "lf-corner-sign",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 0.3,
+   "angle_to_deg": 3.6,
+   "thick_ft": 4,
+   "size_estimated": true,
+   "content": null,
+   "note": "the cantina's sign on the bleachers' front at the corner"
+  },
+  {
+   "id": "ribbon-terrace-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -119,
+   "angle_to_deg": -1,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-terrace",
+   "note": "the LED ribbon on the Terrace Club level's fascia (2024), third-base side"
+  },
+  {
+   "id": "ribbon-terrace-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 91,
+   "angle_to_deg": 209,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-terrace",
+   "note": "the ribbon on the first-base side"
+  },
+  {
+   "id": "ribbon-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 66,
+   "angle_to_deg": 79,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-terrace",
+   "note": "the ribbon on the right-field second level"
+  },
+  {
+   "id": "hit-it-here",
+   "kind": "video-board",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 80,
+   "angle_to_deg": 89,
+   "thick_ft": 5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the feature display (2024) at the right-field cafe on the second level"
+  },
+  {
+   "id": "welcome-sign-3b",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -120,
+   "thick_ft": 4,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "welcome-sign",
+   "note": "the long welcome sign on the press level behind the plate, third-base half"
+  },
+  {
+   "id": "welcome-sign-1b",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 210,
+   "angle_to_deg": 225,
+   "thick_ft": 4,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "welcome-sign",
+   "note": "the welcome sign, first-base half"
+  },
+  {
+   "id": "backstop-led",
+   "kind": "backstop-sign",
+   "width_ft": 64,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED display on the backstop behind the plate (2024)"
+  },
+  {
+   "id": "lf-tower-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 8,
+   "distance_ft": 450.0,
+   "width_ft": 84,
+   "height_ft": [
+    92.0,
+    108.0
+   ],
+   "base_ft": 90,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name on the left-field light tower's face"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown-north",
+   "kind": "skyline",
+   "angle_from": -42,
+   "angle_to": 18,
+   "beyond": 1500,
+   "depth": 900,
+   "heights": [
+    160,
+    760
+   ],
+   "count": 22,
+   "seed": 13,
+   "note": "downtown Seattle north of the park, beyond left field and Lumen Field",
+   "distance": 1855.2
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "open"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "The retractable-roof park in Seattle as of 2025, roof open. Sizes with a source are in `sources`; every angle, deck depth and height is an estimate unless the checklist says real.",
+  "structure": "#1F4A3A",
+  "seat": "#1B4636",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: main level, club level, the upper deck under its small fixed roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 62,
+      "bottom": 3,
+      "top": 25.32,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 34,
+      "top": 46.6,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 58,
+      "depth": 72,
+      "bottom": 62,
+      "top": 105.19999999999999,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 119,
+     "front": 116,
+     "depth": 20,
+     "color": "#2f6650",
+     "style": "flat"
+    },
+    "back": {
+     "height": 117,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side (brick outside)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 62,
+      "bottom": 3,
+      "top": 25.32,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 34,
+      "top": 46.6,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 58,
+      "depth": 72,
+      "bottom": 62,
+      "top": 105.19999999999999,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 119,
+     "front": 116,
+     "depth": 20,
+     "color": "#2f6650",
+     "style": "flat"
+    },
+    "back": {
+     "height": 117,
+     "color": "#8F4A3A"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -7,
+    "note": "third-base line to the left-field pole: three levels, brick outside",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 40,
+      "depth": 28,
+      "bottom": 34,
+      "top": 45.76,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 52,
+      "depth": 62,
+      "bottom": 62,
+      "top": 99.19999999999999,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 113,
+     "front": 100,
+     "depth": 20,
+     "color": "#2f6650",
+     "style": "flat"
+    },
+    "back": {
+     "height": 111,
+     "color": "#8F4A3A"
+    }
+   },
+   {
+    "angle_from": -7,
+    "angle_to": 0,
+    "note": "Lookout Landing (the Trident Deck since 2020): the open standing deck at the top of the left-field corner, over the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 40,
+      "depth": 28,
+      "bottom": 34,
+      "top": 45.76,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 52,
+      "depth": 62,
+      "bottom": 62,
+      "top": 99.19999999999999,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6,
+      "empty": "#7a7f7b"
+     }
+    ],
+    "roof": {
+     "height": 113,
+     "front": 100,
+     "depth": 20,
+     "color": "#2f6650",
+     "style": "flat"
+    },
+    "back": {
+     "height": 111,
+     "color": "#8F4A3A"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 12,
+    "note": "left-field corner: bleachers raised above the board in the wall",
+    "decks": [
+     {
+      "front": 10,
+      "depth": 54,
+      "bottom": 20,
+      "top": 50,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 12,
+    "angle_to": 36,
+    "note": "left field to left-centre: bleachers raised above the two bullpens and the standing area",
+    "decks": [
+     {
+      "front": 28,
+      "depth": 54,
+      "bottom": 22,
+      "top": 52,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 56,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 36,
+    "angle_to": 42,
+    "note": "centre field: the bleachers above the black batter's eye, set at a skew to the wall (Clem): stepped back toward right-centre",
+    "decks": [
+     {
+      "front": 12,
+      "depth": 52,
+      "bottom": 32,
+      "top": 60,
+      "seat": "#1B4636",
+      "fascia": "#0d1110",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 42,
+    "angle_to": 48.5,
+    "note": "centre field: the bleachers above the black batter's eye, set at a skew to the wall (Clem): stepped back toward right-centre",
+    "decks": [
+     {
+      "front": 19,
+      "depth": 52,
+      "bottom": 32,
+      "top": 60,
+      "seat": "#1B4636",
+      "fascia": "#0d1110",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 48.5,
+    "angle_to": 55,
+    "note": "centre field: the bleachers above the black batter's eye, set at a skew to the wall (Clem): stepped back toward right-centre",
+    "decks": [
+     {
+      "front": 27,
+      "depth": 52,
+      "bottom": 32,
+      "top": 60,
+      "seat": "#1B4636",
+      "fascia": "#0d1110",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 55,
+    "angle_to": 90,
+    "note": "right-centre and right field: three levels wrap past the pole; the parked roof stands above and behind",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 44,
+      "bottom": 9,
+      "top": 26,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 32,
+      "depth": 28,
+      "bottom": 34,
+      "top": 46,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 44,
+      "depth": 52,
+      "bottom": 60,
+      "top": 92,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 98,
+     "color": "#1F4A3A"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 150,
+    "note": "first-base line: three levels, green steel outside",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 23.16,
+      "seat": "#1B4636"
+     },
+     {
+      "front": 40,
+      "depth": 28,
+      "bottom": 34,
+      "top": 45.76,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 5
+     },
+     {
+      "front": 52,
+      "depth": 62,
+      "bottom": 62,
+      "top": 99.19999999999999,
+      "seat": "#1B4636",
+      "fascia": "#1F4A3A",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 113,
+     "front": 100,
+     "depth": 20,
+     "color": "#2f6650",
+     "style": "flat"
+    },
+    "back": {
+     "height": 111,
+     "color": "#1F4A3A"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 9,
+    "material": "pad",
+    "color": "#1B4433",
+    "top": "none"
+   },
+   {
+    "angle_from": 9,
+    "angle_to": 30,
+    "material": "chainlink",
+    "color": "#1B4433",
+    "top": "none",
+    "note": "the see-through fence in front of the two bullpens"
+   },
+   {
+    "angle_from": 30,
+    "angle_to": 38,
+    "material": "pad",
+    "color": "#1B4433",
+    "top": "none"
+   },
+   {
+    "angle_from": 38,
+    "angle_to": 53,
+    "material": "pad",
+    "color": "#0d1110",
+    "top": "none",
+    "note": "black under the batter's eye"
+   },
+   {
+    "angle_from": 53,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1B4433",
+    "top": "none"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3a8a3a",
+    "#4a9c46"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 24,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#a5623e",
+   "track": {
+    "width_ft": 16,
+    "color": "#8c4c36"
+   },
+   "note": "A bluegrass and ryegrass blend (sourced); the pattern changes, a checkerboard is one of the regular ones. Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -12,
+    "kind": "roof",
+    "height": 128,
+    "width": 46,
+    "rows": 3
+   },
+   {
+    "angle": 97,
+    "kind": "roof",
+    "height": 128,
+    "width": 46,
+    "rows": 3
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10139864
+   }
+  },
+  "eye": {
+   "angle_from": 38,
+   "angle_to": 53,
+   "height": 30,
+   "depth": 14,
+   "color": "#0d1110"
+  },
+  "drop_landmarks": [
+   "downtown"
+  ],
+  "pieces": [
+   {
+    "id": "wide-board-frame",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 98,
+    "z": 0,
+    "w": 214,
+    "d": 5,
+    "h": 126,
+    "color": "#1F4A3A",
+    "note": "the green steel structure the board hangs on"
+   },
+   {
+    "id": "standing-area",
+    "shape": "box",
+    "angle": 19.5,
+    "beyond": 40,
+    "z": 0,
+    "w": 150,
+    "d": 26,
+    "h": 4,
+    "color": "#5a5f5c",
+    "note": "the 'Pen: the standing area beside and behind the bullpens (a standing area, not a pen: audit #45)"
+   },
+   {
+    "id": "pen-divider",
+    "shape": "box",
+    "angle": 19.5,
+    "beyond": 14,
+    "z": 0,
+    "w": 1.2,
+    "d": 24,
+    "h": 8,
+    "color": "#1B4433",
+    "note": "the fence between the two bullpens"
+   },
+   {
+    "id": "pen-back-rail",
+    "shape": "box",
+    "angle": 19.5,
+    "beyond": 27,
+    "z": 0,
+    "w": 130,
+    "d": 0.8,
+    "h": 5,
+    "color": "#2a2f2c"
+   },
+   {
+    "id": "roof-p1-deck-0",
+    "shape": "box",
+    "angle": 49.92,
+    "distance": 539.7,
+    "z": 164.1,
+    "w": 110.5,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 16.5
+   },
+   {
+    "id": "roof-p1-deck-1",
+    "shape": "box",
+    "angle": 59.58,
+    "distance": 478.9,
+    "z": 188.9,
+    "w": 107.6,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 10.08
+   },
+   {
+    "id": "roof-p1-deck-2",
+    "shape": "box",
+    "angle": 71.59,
+    "distance": 435.3,
+    "z": 201.4,
+    "w": 106.2,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 3.39
+   },
+   {
+    "id": "roof-p1-deck-3",
+    "shape": "box",
+    "angle": 85.5,
+    "distance": 414.3,
+    "z": 201.4,
+    "w": 106.2,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -3.39
+   },
+   {
+    "id": "roof-p1-deck-4",
+    "shape": "box",
+    "angle": 99.96,
+    "distance": 419.3,
+    "z": 188.9,
+    "w": 107.6,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -10.08
+   },
+   {
+    "id": "roof-p1-deck-5",
+    "shape": "box",
+    "angle": 113.26,
+    "distance": 449.5,
+    "z": 164.1,
+    "w": 110.5,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -16.5
+   },
+   {
+    "id": "roof-p1-brow-0",
+    "shape": "box",
+    "angle": 43.43,
+    "distance": 478.5,
+    "z": 149.6,
+    "w": 110.5,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 16.5
+   },
+   {
+    "id": "roof-p1-brow-1",
+    "shape": "box",
+    "angle": 53.61,
+    "distance": 408.7,
+    "z": 174.4,
+    "w": 107.6,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 10.08
+   },
+   {
+    "id": "roof-p1-brow-2",
+    "shape": "box",
+    "angle": 67.32,
+    "distance": 356.6,
+    "z": 186.9,
+    "w": 106.2,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 3.39
+   },
+   {
+    "id": "roof-p1-brow-3",
+    "shape": "box",
+    "angle": 84.36,
+    "distance": 330.6,
+    "z": 186.9,
+    "w": 106.2,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -3.39
+   },
+   {
+    "id": "roof-p1-brow-4",
+    "shape": "box",
+    "angle": 102.43,
+    "distance": 336.9,
+    "z": 174.4,
+    "w": 107.6,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -10.08
+   },
+   {
+    "id": "roof-p1-brow-5",
+    "shape": "box",
+    "angle": 118.35,
+    "distance": 373.8,
+    "z": 149.6,
+    "w": 110.5,
+    "d": 2,
+    "h": 16,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -16.5
+   },
+   {
+    "id": "roof-p1-truss-0-0",
+    "shape": "box",
+    "angle": 43.69,
+    "distance": 480.6,
+    "z": 173.0,
+    "w": 117.3,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 25.46
+   },
+   {
+    "id": "roof-p1-truss-0-1",
+    "shape": "box",
+    "angle": 53.85,
+    "distance": 411.1,
+    "z": 213.0,
+    "w": 110.2,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 15.95
+   },
+   {
+    "id": "roof-p1-truss-0-2",
+    "shape": "box",
+    "angle": 67.5,
+    "distance": 359.3,
+    "z": 233.0,
+    "w": 106.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 5.44
+   },
+   {
+    "id": "roof-p1-truss-0-3",
+    "shape": "box",
+    "angle": 84.41,
+    "distance": 333.6,
+    "z": 233.0,
+    "w": 106.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -5.44
+   },
+   {
+    "id": "roof-p1-truss-0-4",
+    "shape": "box",
+    "angle": 102.32,
+    "distance": 339.8,
+    "z": 213.0,
+    "w": 110.2,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -15.95
+   },
+   {
+    "id": "roof-p1-truss-0-5",
+    "shape": "box",
+    "angle": 118.13,
+    "distance": 376.5,
+    "z": 173.0,
+    "w": 117.3,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -25.46
+   },
+   {
+    "id": "roof-p3-deck-0",
+    "shape": "box",
+    "angle": 51.76,
+    "distance": 561.5,
+    "z": 170.6,
+    "w": 110.8,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 17.06
+   },
+   {
+    "id": "roof-p3-deck-1",
+    "shape": "box",
+    "angle": 61.19,
+    "distance": 503.3,
+    "z": 196.4,
+    "w": 107.8,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 10.43
+   },
+   {
+    "id": "roof-p3-deck-2",
+    "shape": "box",
+    "angle": 72.68,
+    "distance": 461.9,
+    "z": 209.3,
+    "w": 106.2,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 3.51
+   },
+   {
+    "id": "roof-p3-deck-3",
+    "shape": "box",
+    "angle": 85.79,
+    "distance": 442.2,
+    "z": 209.3,
+    "w": 106.2,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -3.51
+   },
+   {
+    "id": "roof-p3-deck-4",
+    "shape": "box",
+    "angle": 99.34,
+    "distance": 446.9,
+    "z": 196.4,
+    "w": 107.8,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -10.43
+   },
+   {
+    "id": "roof-p3-deck-5",
+    "shape": "box",
+    "angle": 111.92,
+    "distance": 475.4,
+    "z": 170.6,
+    "w": 110.8,
+    "d": 170,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -17.06
+   },
+   {
+    "id": "roof-p2-deck-0",
+    "shape": "box",
+    "angle": 57.9,
+    "distance": 672.8,
+    "z": 182.3,
+    "w": 115.7,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 18.07
+   },
+   {
+    "id": "roof-p2-deck-1",
+    "shape": "box",
+    "angle": 66.44,
+    "distance": 621.8,
+    "z": 210.7,
+    "w": 112.1,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 11.07
+   },
+   {
+    "id": "roof-p2-deck-2",
+    "shape": "box",
+    "angle": 76.25,
+    "distance": 586.8,
+    "z": 224.9,
+    "w": 110.2,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": 3.73
+   },
+   {
+    "id": "roof-p2-deck-3",
+    "shape": "box",
+    "angle": 86.94,
+    "distance": 570.8,
+    "z": 224.9,
+    "w": 110.2,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -3.73
+   },
+   {
+    "id": "roof-p2-deck-4",
+    "shape": "box",
+    "angle": 97.84,
+    "distance": 575.4,
+    "z": 210.7,
+    "w": 112.1,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -11.07
+   },
+   {
+    "id": "roof-p2-deck-5",
+    "shape": "box",
+    "angle": 108.21,
+    "distance": 600.0,
+    "z": 182.3,
+    "w": 115.7,
+    "d": 340,
+    "h": 3,
+    "color": "#9ba1a7",
+    "face_deg": -90,
+    "roll_deg": -18.07
+   },
+   {
+    "id": "roof-p2-brow-0",
+    "shape": "box",
+    "angle": 48.28,
+    "distance": 537.2,
+    "z": 173.8,
+    "w": 115.7,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 18.07
+   },
+   {
+    "id": "roof-p2-brow-1",
+    "shape": "box",
+    "angle": 58.21,
+    "distance": 471.8,
+    "z": 202.2,
+    "w": 112.1,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 11.07
+   },
+   {
+    "id": "roof-p2-brow-2",
+    "shape": "box",
+    "angle": 70.82,
+    "distance": 424.6,
+    "z": 216.4,
+    "w": 110.2,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": 3.73
+   },
+   {
+    "id": "roof-p2-brow-3",
+    "shape": "box",
+    "angle": 85.65,
+    "distance": 402.2,
+    "z": 216.4,
+    "w": 110.2,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -3.73
+   },
+   {
+    "id": "roof-p2-brow-4",
+    "shape": "box",
+    "angle": 101.08,
+    "distance": 408.6,
+    "z": 202.2,
+    "w": 112.1,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -11.07
+   },
+   {
+    "id": "roof-p2-brow-5",
+    "shape": "box",
+    "angle": 115.06,
+    "distance": 442.7,
+    "z": 173.8,
+    "w": 115.7,
+    "d": 2,
+    "h": 10,
+    "color": "#c3c8cd",
+    "face_deg": -90,
+    "roll_deg": -18.07
+   },
+   {
+    "id": "roof-p2-truss-0-0",
+    "shape": "box",
+    "angle": 48.63,
+    "distance": 541.0,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 26.54
+   },
+   {
+    "id": "roof-p2-truss-0-1",
+    "shape": "box",
+    "angle": 58.53,
+    "distance": 476.0,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 16.68
+   },
+   {
+    "id": "roof-p2-truss-0-2",
+    "shape": "box",
+    "angle": 71.04,
+    "distance": 429.3,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 5.7
+   },
+   {
+    "id": "roof-p2-truss-0-3",
+    "shape": "box",
+    "angle": 85.7,
+    "distance": 407.1,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -5.7
+   },
+   {
+    "id": "roof-p2-truss-0-4",
+    "shape": "box",
+    "angle": 100.94,
+    "distance": 413.5,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -16.68
+   },
+   {
+    "id": "roof-p2-truss-0-5",
+    "shape": "box",
+    "angle": 114.79,
+    "distance": 447.2,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -26.54
+   },
+   {
+    "id": "roof-p2-truss-1-0",
+    "shape": "box",
+    "angle": 55.39,
+    "distance": 629.4,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 26.54
+   },
+   {
+    "id": "roof-p2-truss-1-1",
+    "shape": "box",
+    "angle": 64.37,
+    "distance": 574.5,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 16.68
+   },
+   {
+    "id": "roof-p2-truss-1-2",
+    "shape": "box",
+    "angle": 74.93,
+    "distance": 536.5,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 5.7
+   },
+   {
+    "id": "roof-p2-truss-1-3",
+    "shape": "box",
+    "angle": 86.63,
+    "distance": 518.9,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -5.7
+   },
+   {
+    "id": "roof-p2-truss-1-4",
+    "shape": "box",
+    "angle": 98.62,
+    "distance": 523.9,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -16.68
+   },
+   {
+    "id": "roof-p2-truss-1-5",
+    "shape": "box",
+    "angle": 109.9,
+    "distance": 550.9,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -26.54
+   },
+   {
+    "id": "roof-p2-truss-2-0",
+    "shape": "box",
+    "angle": 60.43,
+    "distance": 724.4,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 26.54
+   },
+   {
+    "id": "roof-p2-truss-2-1",
+    "shape": "box",
+    "angle": 68.47,
+    "distance": 677.2,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 16.68
+   },
+   {
+    "id": "roof-p2-truss-2-2",
+    "shape": "box",
+    "angle": 77.51,
+    "distance": 645.3,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 5.7
+   },
+   {
+    "id": "roof-p2-truss-2-3",
+    "shape": "box",
+    "angle": 87.23,
+    "distance": 630.7,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -5.7
+   },
+   {
+    "id": "roof-p2-truss-2-4",
+    "shape": "box",
+    "angle": 97.1,
+    "distance": 634.9,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -16.68
+   },
+   {
+    "id": "roof-p2-truss-2-5",
+    "shape": "box",
+    "angle": 106.57,
+    "distance": 657.3,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -26.54
+   },
+   {
+    "id": "roof-p2-truss-3-0",
+    "shape": "box",
+    "angle": 64.03,
+    "distance": 816.4,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 26.54
+   },
+   {
+    "id": "roof-p2-truss-3-1",
+    "shape": "box",
+    "angle": 71.3,
+    "distance": 774.9,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 16.68
+   },
+   {
+    "id": "roof-p2-truss-3-2",
+    "shape": "box",
+    "angle": 79.24,
+    "distance": 747.1,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": 5.7
+   },
+   {
+    "id": "roof-p2-truss-3-3",
+    "shape": "box",
+    "angle": 87.62,
+    "distance": 734.6,
+    "z": 256.6,
+    "w": 110.5,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -5.7
+   },
+   {
+    "id": "roof-p2-truss-3-4",
+    "shape": "box",
+    "angle": 96.1,
+    "distance": 738.2,
+    "z": 234.8,
+    "w": 114.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -16.68
+   },
+   {
+    "id": "roof-p2-truss-3-5",
+    "shape": "box",
+    "angle": 104.33,
+    "distance": 757.6,
+    "z": 191.2,
+    "w": 122.8,
+    "d": 4,
+    "h": 4,
+    "color": "#b4bac0",
+    "face_deg": -90,
+    "roll_deg": -26.54
+   },
+   {
+    "id": "roof-legs-n",
+    "shape": "box",
+    "angle": 52.81,
+    "distance": 671.6,
+    "z": 50,
+    "w": 6,
+    "d": 6,
+    "h": 116,
+    "color": "#b4bac0",
+    "face_deg": 180,
+    "count": 6,
+    "step": 80
+   },
+   {
+    "id": "roof-legs-s",
+    "shape": "box",
+    "angle": 113.8,
+    "distance": 584.7,
+    "z": 100,
+    "w": 6,
+    "d": 6,
+    "h": 66,
+    "color": "#b4bac0",
+    "face_deg": 180,
+    "count": 6,
+    "step": 80
+   },
+   {
+    "id": "runway-n",
+    "shape": "box",
+    "angle": 32.88,
+    "distance": 488.2,
+    "z": 41,
+    "w": 1010,
+    "d": 16,
+    "h": 9,
+    "color": "#8e9297",
+    "face_deg": 180,
+    "note": "a roof runway"
+   },
+   {
+    "id": "trestle-cols-n",
+    "shape": "box",
+    "angle": 43.01,
+    "distance": 560.7,
+    "z": 0,
+    "w": 5,
+    "d": 5,
+    "h": 41,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "count": 9,
+    "step": 95.6
+   },
+   {
+    "id": "trestle-girder-n",
+    "shape": "box",
+    "angle": 56.4,
+    "distance": 740.8,
+    "z": 29,
+    "w": 300,
+    "d": 4,
+    "h": 12,
+    "color": "#1F4A3A",
+    "face_deg": 180
+   },
+   {
+    "id": "trestle-brace-na",
+    "shape": "box",
+    "angle": 56.42,
+    "distance": 741.2,
+    "z": 13.5,
+    "w": 79.2,
+    "d": 1.6,
+    "h": 1.6,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "roll_deg": 21.47,
+    "count": 4,
+    "step": 73.75
+   },
+   {
+    "id": "trestle-brace-nb",
+    "shape": "box",
+    "angle": 56.42,
+    "distance": 741.2,
+    "z": 13.5,
+    "w": 79.2,
+    "d": 1.6,
+    "h": 1.6,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "roll_deg": -21.47,
+    "count": 4,
+    "step": 73.75
+   },
+   {
+    "id": "runway-s",
+    "shape": "box",
+    "angle": 132.17,
+    "distance": 357.5,
+    "z": 91,
+    "w": 1010,
+    "d": 16,
+    "h": 9,
+    "color": "#8e9297",
+    "face_deg": 180
+   },
+   {
+    "id": "trestle-cols-s",
+    "shape": "box",
+    "angle": 111.24,
+    "distance": 662.5,
+    "z": 0,
+    "w": 5,
+    "d": 5,
+    "h": 91,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "count": 5,
+    "step": 73.75
+   },
+   {
+    "id": "trestle-girder-s",
+    "shape": "box",
+    "angle": 111.25,
+    "distance": 662.0,
+    "z": 79,
+    "w": 300,
+    "d": 4,
+    "h": 12,
+    "color": "#1F4A3A",
+    "face_deg": 180
+   },
+   {
+    "id": "trestle-brace-sa",
+    "shape": "box",
+    "angle": 111.24,
+    "distance": 662.5,
+    "z": 38.5,
+    "w": 108.1,
+    "d": 1.6,
+    "h": 1.6,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "roll_deg": 46.97,
+    "count": 4,
+    "step": 73.75
+   },
+   {
+    "id": "trestle-brace-sb",
+    "shape": "box",
+    "angle": 111.24,
+    "distance": 662.5,
+    "z": 38.5,
+    "w": 108.1,
+    "d": 1.6,
+    "h": 1.6,
+    "color": "#1F4A3A",
+    "face_deg": 180,
+    "roll_deg": -46.97,
+    "count": 4,
+    "step": 73.75
+   },
+   {
+    "id": "trestle-tie-470",
+    "shape": "box",
+    "angle": 79.75,
+    "distance": 477.6,
+    "z": 30,
+    "w": 650,
+    "d": 3,
+    "h": 4,
+    "color": "#1F4A3A",
+    "face_deg": -90
+   },
+   {
+    "id": "trestle-tie-620",
+    "shape": "box",
+    "angle": 82.19,
+    "distance": 625.8,
+    "z": 30,
+    "w": 650,
+    "d": 3,
+    "h": 4,
+    "color": "#1F4A3A",
+    "face_deg": -90
+   },
+   {
+    "id": "trestle-tie-765",
+    "shape": "box",
+    "angle": 83.66,
+    "distance": 769.7,
+    "z": 30,
+    "w": 650,
+    "d": 3,
+    "h": 4,
+    "color": "#1F4A3A",
+    "face_deg": -90
+   },
+   {
+    "id": "rail-bed",
+    "shape": "box",
+    "angle": 82.13,
+    "distance": 620.8,
+    "z": 0,
+    "w": 1700,
+    "d": 70,
+    "h": 1.5,
+    "color": "#3d3934",
+    "face_deg": -90,
+    "note": "the rail yard east of the park, under the parked roof"
+   },
+   {
+    "id": "train-cars",
+    "shape": "box",
+    "angle": 60.1,
+    "distance": 692.1,
+    "z": 1.5,
+    "w": 52,
+    "d": 10,
+    "h": 13,
+    "color": "#7e3a2a",
+    "face_deg": -90,
+    "count": 8,
+    "step": 58,
+    "note": "a freight train on the tracks (plain boxes)"
+   },
+   {
+    "id": "train-engine",
+    "shape": "box",
+    "angle": 82.69,
+    "distance": 604.9,
+    "z": 1.5,
+    "w": 70,
+    "d": 10,
+    "h": 15,
+    "color": "#d4762a",
+    "face_deg": -90,
+    "note": "its engine"
+   },
+   {
+    "id": "lf-tower-leg-00",
+    "shape": "box",
+    "angle": 1.69,
+    "distance": 454.8,
+    "z": 0,
+    "w": 3.5,
+    "d": 3.5,
+    "h": 176.0,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-leg-01",
+    "shape": "box",
+    "angle": 2.0,
+    "distance": 478.6,
+    "z": 0,
+    "w": 3.5,
+    "d": 3.5,
+    "h": 176.0,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-leg-10",
+    "shape": "box",
+    "angle": 14.31,
+    "distance": 454.8,
+    "z": 0,
+    "w": 3.5,
+    "d": 3.5,
+    "h": 176.0,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-leg-11",
+    "shape": "box",
+    "angle": 14.0,
+    "distance": 478.6,
+    "z": 0,
+    "w": 3.5,
+    "d": 3.5,
+    "h": 176.0,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-beam-60-0",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 452.0,
+    "z": 60,
+    "w": 104,
+    "d": 2.5,
+    "h": 3,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-beam-118-0",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 452.0,
+    "z": 118,
+    "w": 104,
+    "d": 2.5,
+    "h": 3,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-beam-170.0-0",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 452.0,
+    "z": 170.0,
+    "w": 104,
+    "d": 2.5,
+    "h": 3,
+    "color": "#3f4a46"
+   },
+   {
+    "id": "lf-tower-brace-60a",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 451.5,
+    "z": 88.0,
+    "w": 115.6027681329474,
+    "d": 1.5,
+    "h": 2,
+    "color": "#3f4a46",
+    "roll_deg": 30.11
+   },
+   {
+    "id": "lf-tower-brace-60b",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 451.5,
+    "z": 88.0,
+    "w": 115.6027681329474,
+    "d": 1.5,
+    "h": 2,
+    "color": "#3f4a46",
+    "roll_deg": -30.11
+   },
+   {
+    "id": "lf-tower-brace-118a",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 451.5,
+    "z": 143.0,
+    "w": 112.71202242884297,
+    "d": 1.5,
+    "h": 2,
+    "color": "#3f4a46",
+    "roll_deg": 27.47
+   },
+   {
+    "id": "lf-tower-brace-118b",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 451.5,
+    "z": 143.0,
+    "w": 112.71202242884297,
+    "d": 1.5,
+    "h": 2,
+    "color": "#3f4a46",
+    "roll_deg": -27.47
+   },
+   {
+    "id": "lf-tower-bank",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 450.0,
+    "z": 176.0,
+    "w": 112,
+    "d": 4,
+    "h": 24,
+    "color": "#2f3436",
+    "pitch_deg": -12,
+    "note": "the bank of LED lamps on top of the left-field tower (578 LED fixtures in the park since 2015: MLB.com)"
+   },
+   {
+    "id": "lf-tower-lamps",
+    "shape": "box",
+    "angle": 8.0,
+    "distance": 447.4,
+    "z": 178.0,
+    "w": 108,
+    "d": 0.6,
+    "h": 20,
+    "color": "#fff6d8",
+    "glow": true,
+    "pitch_deg": -12,
+    "note": "the lamps' face, lit by night"
+   },
+   {
+    "id": "lumen-bowl",
+    "shape": "box",
+    "angle": 5.49,
+    "distance": 1567.2,
+    "z": 0,
+    "w": 640,
+    "d": 820,
+    "h": 112,
+    "color": "#8f9499",
+    "face_deg": 180,
+    "note": "the football stadium's bowl beyond left field"
+   },
+   {
+    "id": "lumen-roof-w",
+    "shape": "box",
+    "angle": -3.67,
+    "distance": 1563.2,
+    "z": 112,
+    "w": 140,
+    "d": 700,
+    "h": 6,
+    "color": "#5d6268",
+    "face_deg": 180
+   },
+   {
+    "id": "lumen-roof-e",
+    "shape": "box",
+    "angle": 14.38,
+    "distance": 1610.5,
+    "z": 112,
+    "w": 140,
+    "d": 700,
+    "h": 6,
+    "color": "#5d6268",
+    "face_deg": 180
+   },
+   {
+    "id": "lumen-arch-w0",
+    "shape": "box",
+    "angle": -4.57,
+    "distance": 1882.7,
+    "z": 127.6,
+    "w": 142.6,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 25.76
+   },
+   {
+    "id": "lumen-arch-w1",
+    "shape": "box",
+    "angle": -4.9,
+    "distance": 1756.4,
+    "z": 176.4,
+    "w": 133.9,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 16.14
+   },
+   {
+    "id": "lumen-arch-w2",
+    "shape": "box",
+    "angle": -5.28,
+    "distance": 1630.2,
+    "z": 200.9,
+    "w": 129.3,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 5.51
+   },
+   {
+    "id": "lumen-arch-w3",
+    "shape": "box",
+    "angle": -5.72,
+    "distance": 1504.2,
+    "z": 200.9,
+    "w": 129.3,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -5.51
+   },
+   {
+    "id": "lumen-arch-w4",
+    "shape": "box",
+    "angle": -6.25,
+    "distance": 1378.2,
+    "z": 176.4,
+    "w": 133.9,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -16.14
+   },
+   {
+    "id": "lumen-arch-w5",
+    "shape": "box",
+    "angle": -6.88,
+    "distance": 1252.3,
+    "z": 127.6,
+    "w": 142.6,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -25.76
+   },
+   {
+    "id": "lumen-arch-e0",
+    "shape": "box",
+    "angle": 13.48,
+    "distance": 1929.9,
+    "z": 127.6,
+    "w": 142.6,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 25.76
+   },
+   {
+    "id": "lumen-arch-e1",
+    "shape": "box",
+    "angle": 14.42,
+    "distance": 1806.9,
+    "z": 176.4,
+    "w": 133.9,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 16.14
+   },
+   {
+    "id": "lumen-arch-e2",
+    "shape": "box",
+    "angle": 15.49,
+    "distance": 1684.6,
+    "z": 200.9,
+    "w": 129.3,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": 5.51
+   },
+   {
+    "id": "lumen-arch-e3",
+    "shape": "box",
+    "angle": 16.73,
+    "distance": 1562.9,
+    "z": 200.9,
+    "w": 129.3,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -5.51
+   },
+   {
+    "id": "lumen-arch-e4",
+    "shape": "box",
+    "angle": 18.18,
+    "distance": 1442.0,
+    "z": 176.4,
+    "w": 133.9,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -16.14
+   },
+   {
+    "id": "lumen-arch-e5",
+    "shape": "box",
+    "angle": 19.9,
+    "distance": 1322.3,
+    "z": 127.6,
+    "w": 142.6,
+    "d": 7,
+    "h": 7,
+    "color": "#e9ebed",
+    "face_deg": -90,
+    "roll_deg": -25.76
+   },
+   {
+    "id": "title-banners",
+    "shape": "box",
+    "angle": 58.5,
+    "distance": 548,
+    "z": 128,
+    "w": 13,
+    "d": 0.6,
+    "h": 30,
+    "color": "#e4e6e8",
+    "count": 4,
+    "step": 17,
+    "note": "the four division-title banners right of the board (plain, no wording)"
+   },
+   {
+    "id": "manual-board",
+    "shape": "box",
+    "angle": 4.5,
+    "beyond": 7,
+    "z": 10,
+    "w": 42,
+    "d": 2,
+    "h": 12,
+    "color": "#1d4a37",
+    "finish": "grid",
+    "note": "the hand-operated scoreboard by the left-field pole, set back above the wall since 2013; size estimated"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "roof",
+     "title": "The roof parked open over right field and the rail yard: three barrel panels under upturned trusses, the brow over the board",
+     "x": 315,
+     "y": 435,
+     "z": 150,
+     "yaw": -0.63,
+     "pitch": 0.12,
+     "distance": 760
+    },
+    {
+     "id": "board",
+     "title": "The 201 x 56.5 ft board over the centre-field bleachers, under the roof's brow; the banners right of it",
+     "x": 0,
+     "y": 470,
+     "z": 92,
+     "yaw": 0,
+     "pitch": 0.04,
+     "distance": 330
+    },
+    {
+     "id": "lf_corner",
+     "title": "The left-field corner: the light tower and its sign, the hand-operated board over the wall, the out-of-town board, Lookout Landing; Lumen Field and downtown beyond",
+     "x": -253,
+     "y": 335,
+     "z": 70,
+     "yaw": 0.65,
+     "pitch": 0.06,
+     "distance": 430
+    },
+    {
+     "id": "trestle",
+     "title": "The runways on their steel trestle over the rail yard beyond right field, a freight train beneath",
+     "x": 297,
+     "y": 580,
+     "z": 30,
+     "yaw": -1.57,
+     "pitch": 0.3,
+     "distance": 520
+    },
+    {
+     "id": "grandstand",
+     "title": "The three decks behind the plate, the canopy with its row of lights, the ribbons and the welcome sign",
+     "x": 0,
+     "y": -10,
+     "z": 50,
+     "yaw": 3.14159,
+     "pitch": 0.12,
+     "distance": 380
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Its whole life: the Mariners 1999 on (first game July 15, 1999); Safeco Field 1999-2018, T-Mobile Park from January 1, 2019 (Wikipedia, Clem)",
+     "Distances 331 / 378 / 401 / 381 / 326 since 2013; 331 / 390 / 405 / 385 / 326 for 1999 to 2012 (the club's 2012 release, Ballpark Digest, Seamheads)",
+     "The fence change for 2013: in 4 ft from the LF corner to the bullpens, 4 to 17 ft from left-centre to dead centre, 4 ft to right-centre; the 16 ft hand-operated scoreboard section in the LF corner taken out of play; the wall 8 ft pole to pole (the club's 2012 release; Seamheads, Baseball Data Hub)",
+     "Backstop 55 ft (Seamheads, Baseball Data Hub); foul ground 24,300 sq ft (clem-stats); elevation 17 ft (Baseball Data Hub)",
+     "The retractable roof: three panels (655 and 631 ft spans), about 9 acres, underside 217 ft over second base, upturned arched trusses; parked open over the right-field side and the rail yard east of the park; it covers but does not enclose the park (AISC 2000, DJC, HMS, MLB ground rules, Clem's roof diagrams)",
+     "The two concrete runways the roof rides, north 50 ft and south 100 ft up, carried east of the stands over the rail yard on a steel frame of braced columns and trusses: the trestle beyond right field (DJC, HMS)",
+     "The rail yard (BNSF and the Sounder line) beyond right field under the parked roof (Clem, Wikipedia)",
+     "The centre-field board above the bleachers: 201 x 56.5 ft since 2026 (Daktronics), 201.5 x 56.7 ft 2013 to 2025 (MLB.com): the shared board layout with the batter's face",
+     "578 LED light fixtures since 2015, the first in the majors (MLB.com); one lattice light tower at the left-field corner with a bank on top and the park's sign on its face, a row along the upper-deck canopy's rim (photos)",
+     "The hand-operated scoreboard by the left-field pole, set back above the wall since 2013 (MLB.com 2012, Ballparks of Baseball)",
+     "Bleachers raised over the two bullpens behind the left / left-centre fence, and a block over the black batter's eye at a skew to the wall (Clem)",
+     "Both pens side by side behind the LF / LCF fence by sections 151-152 (From This Seat, Grantland 2015)",
+     "Three levels from the LF pole round the plate to the RF pole and into right-centre, the upper deck under its own fixed canopy with a glass back (Ballparks of Baseball, Clem)",
+     "Lookout Landing (the Trident Deck since 2020): the open deck at the top of the left-field corner over the pole (MLB.com 2020)",
+     "Dark green seats and steel, red brick outside on the third-base side (DJC, photos)",
+     "The 2024 displays: LED ribbons on the seating fascias, the backstop display, the dugout-lip displays, the out-of-town board and the right-field feature display (Daktronics)",
+     "Lumen Field just north beyond the left-field corner, downtown beyond it (Wikipedia, photos)",
+     "Home dugout on the first-base side (From This Seat); yellow foul poles, dark green padding (photos)",
+     "Kentucky bluegrass and ryegrass (Wikipedia)"
+    ],
+    "estimated": [
+     "The wall between the posted markers, and the markers' own angles: traced off Clem's 2013 diagram (LCF 378 at about 29 deg, RCF 381 at about 61 just short of the right-centre corner, then straight to the pole); Clem's 1999 diagram traced the same way lands on Seamheads' 1999-2012 intermediate points within a foot or two",
+     "Poles 40 ft (none published); orientation NE drawn as 45 (Clem's compass point)",
+     "Which pen is the Mariners': the one nearer centre beside the 'Pen standing area (inferred from the club's 'Pen page); the pens' spans (9 to 19.5 and 19.5 to 30 deg) read off Clem's diagram",
+     "The parked roof's place and shapes: the footprint off Clem's roof-open diagram (east of the plate 325 to 740 ft, the runways 240 ft south and 410 ft north of it), panel 2 about twice the width of panels 1 and 3 (HMS), edges 150 to 166 ft, crowns 206 to 230 ft, the trusses 34 ft above the deck; drawn as straight pieces",
+     "The runways' line and the trestle's columns, girders and bracing; the train's cars",
+     "The light tower: about 8 deg behind the left-field bleachers, 176 ft to the bank, 100 ft wide (photos); the canopy's rim row from -135 to -14 and 96 to 225 deg; a bank at each end of the canopy (photos); no source places the fixtures",
+     "Every deck depth, rake and height (kept from the P7 look); the skewed centre-field block stepped in three",
+     "The board's height (64 to 120.5 ft) and distance (494 ft); the hand-operated board's size (42 x 12 ft) and place",
+     "Lumen Field's place (about 1,600 ft out at 5 deg), its bowl and its two arches' height; downtown's",
+     "Every billboard slot's size and place but the main board's: the wall pads, the out-of-town board, the ribbons, the feature display, the welcome sign, the backstop display, the tower's sign",
+     "The backstop padding's colour (dark green in the photos)",
+     "The checkerboard mowing; dirt and track colours"
+    ],
+    "missing": [
+     "The roof shut: the builders draw a shut retractable roof as a dome over the whole stadium with indoor light, so T-Mobile Park shut is enclosed and the board is under the dome; the real roof covers the field with its sides open (a roof_display option for a covering roof that does not enclose, for the setup chat; D79). About 15 % of games",
+     "The roof's lattice and its 128 wheels: the trusses are drawn as top chords only (no lattice shape; the look's 120-piece cap)",
+     "The hand-operated board's number slots: the board_face shape's slots stand proud of its backing, which the landing audit reads as a ball passing through them, so the board is a plain grid panel (for the setup chat)",
+     "The dugout-lip LED displays (2024): no slot mounts on a dugout (for the setup chat)",
+     "The giant W the roof's trusses light after a win: no cue for lighting a set piece's lights (for the setup chat)",
+     "A moving train and its horn: the moving train landmarks are Houston's steam train and Yankee Stadium's elevated line; the freight here stands still (for the setup chat)",
+     "The glass wall behind the upper deck's last row, the Hit It Here cafe's glass and Edgar's Cantina: small, behind decks from every game camera",
+     "The pre-2013 field and its 16 ft scoreboard wall: posted only (the game plays 2015 on); Clem's 1999 diagram is the source to trace",
+     "Older boards (1999 to 2012: a 26 x 46 video board and a 34 x 76 matrix board) and the 2013 board's 201.5 x 56.7: slots have no seasons, the 2026 size is drawn",
+     "The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The batter's eye effect (strikeouts, contact): no part of the sim reaches it, so the runs index stays above the real one"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The roof parked over right field with its upturned trusses, the board under its brow, the LF light tower and its sign, Lumen Field, the pads, ribbons and banners (must, lights, billboards)",
+     "url": "https://www.ballparksofbaseball.com/wp-content/uploads/2016/03/tmob26953.jpg"
+    },
+    {
+     "what": "The whole park from behind the plate, roof open: the wall, the LF corner boards, the board (must, billboards)",
+     "url": "https://dt1jqiolganbd.cloudfront.net/wp-content/uploads/2026/03/tmobilepark-pano-1600.jpg"
+    },
+    {
+     "what": "Behind the plate from centre: the canopy and its row of lights, the welcome sign, the ribbons, the backstop and dugout-lip displays (lights, billboards)",
+     "url": "https://dt1jqiolganbd.cloudfront.net/wp-content/uploads/2026/03/tmobileparkoutfield-1600.jpg"
+    },
+    {
+     "what": "By night from the first-base upper deck: the LF tower lit, the canopy's end bank, the hand-operated board lit, the 2013 board (lights, must)",
+     "url": "https://www.ballparksofbaseball.com/wp-content/uploads/2016/03/safeco13952.jpg"
+    },
+    {
+     "what": "The roof's brow and underside over right field from the third-base side (must)",
+     "url": "https://www.ballparksofbaseball.com/wp-content/uploads/2016/03/safeco10851.jpg"
+    },
+    {
+     "what": "From the air: the open roof stacked east over the rail yard, the runways, Lumen Field to the north (must: the roof and the trestle)",
+     "url": "https://www.ballparksofbaseball.com/wp-content/uploads/2016/03/safeco13951.jpg"
+    },
+    {
+     "what": "The roof's supports standing over the tracks east of the park (must: the trestle)",
+     "url": "https://web.railpictures.net/photo/787778"
+    },
+    {
+     "what": "Clem's 2013 and 1999 diagrams and the roof diagrams (the wall, the fence change, the roof's footprint)",
+     "url": "https://www.andrewclem.com/Baseball/T-MobilePark.html"
+    },
+    {
+     "what": "The 2026 board (must)",
+     "url": "https://www.daktronics.com/news/seattle-mariners-upgrade-video-board-at-t-mobile-park-with-daktronics"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons SEA 1999 on; names Safeco Field 1999-2018, T-Mobile Park 2019 on; configurations 1999-2012 (posted only: 331/390/405/385/326, the 16 ft scoreboard wall in the LF corner) and 2013 on (researched); nothing clipped to 2015 (park_data's years and configuration now say 1999 and 2013); Quick Play 2015, 2018, 2019 and 2026 and Franchise 2015 and 2026 play the park in the 2013 configuration under that season's name (shots/tmobilepark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in the club's 2012 release, Seamheads and Clem; 8 ft pole to pole (release, Seamheads, Data Hub); the markers' angles and the curve traced off Clem's 2013 diagram (his 1999 diagram lands on Seamheads' old intermediate points); backstop 55 settled (Seamheads, Data Hub; Clem 56 and Wikipedia 69 in alt, audit #11); poles 40 ft flagged; foul ground 24,300 (clem-stats); pens side by side, the Mariners' nearer centre (inferred from the club's 'Pen page); elevation 17 ft (Data Hub); orientation NE flagged; carry refitted 0.979 for the new wall (target HR 97.7); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the roof parked over right field and the rail yard in its real footprint (three barrel panels, the brow, the upturned trusses, the legs), the 201 x 56.5 ft board with the shared layout under the brow; the shoulds: the hand-operated board set back over the wall, Lumen Field and downtown, the LF and CF bleachers (the CF block stepped for its skew); the nices: the trains on the yard under the trestle, the feature display, Lookout Landing; lights as the real ones are (the LF lattice tower, the canopy's rim row, a bank at each canopy end), lit by night; billboard slots blank where the real signs are; the roof shut is drawn as the builders' dome (listed under missing: a shared option, D79)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,656 sweep balls, 300 fouls, 169 off the wall, 32 robbed, no misses); HR index 96.2 against the target 97.7 (6,000 games; before 98.1); runs 96.1 (before 98.0) against the real 84.5, outside the band before and after: the batter's eye effect no sim model reaches (missing); booth dots Screenshots/hr_wall/t_mobile_park_booth_dots.png (1,474 at rest, no misses)"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed (SEA v BOS, after Kauffman); the board-picture frame; the park's close views (the roof, the board, the LF corner, the trestle, the grandstand); the photo links; the checklist and these boxes; the picker's picture"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, the HR audit, the pinned suites (only this park's game moved), the season spec (tmobilepark.spec), review, boards, depth, parks, features, signage, slots, cost; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 211 calls, 17,038 triangles from the booth (before 212 / 14,172; budget 240 / 18,000; Yankee Stadium's cap 220); the whole frame 275 / 17,374"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision, STATE, LOG and the build log plan/V11_BUILD_LOG_P14.md; the report to Billy"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/T-Mobile_Park",
+   "http://www.andrewclem.com/Baseball/SafecoField.html",
+   "https://www.ballparksofbaseball.com/ballparks/t-mobile-park/",
+   "https://thisgreatgame.com/ballparks-t-mobile-park/",
+   "https://ballparkratings.com/ballparks/safeco-field/",
+   "https://www.mlb.com/press-release/press-release-what-s-new-at-t-mobile-park",
+   "https://www.mlb.com/news/safeco-field-first-major-league-park-to-illuminate-field-with-led-lights/c-106941794",
+   "http://scoopyballpark.blogspot.com/2016/02/park-orientation-and-other-physical.html"
+  ],
+  "shapes": [
+   {
+    "id": "rim-lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": -14,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "step_deg": 7.5,
+    "lamps": "housing",
+    "note": "the LED fixtures along the upper-deck canopy's rim, third-base side (578 LED fixtures in the park since 2015; where each sits is read off the photos)"
+   },
+   {
+    "id": "rim-lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 96,
+    "angle_to": 225,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "step_deg": 7.5,
+    "lamps": "housing",
+    "note": "the row along the canopy's rim on the first-base side"
+   }
+  ],
+  "backstop": {
+   "padding": "#1B4433",
+   "height": 6
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-sea-2013",
+   "url": "https://www.mlb.com/news/mariners-revise-outfield-wall-dimensions-in-2013/c-39366456"
+  },
+  {
+   "key": "seamheads-sea",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=SEA03"
+  },
+  {
+   "key": "mlb-sea-pen",
+   "url": "https://www.mlb.com/mariners/tickets/the-pen"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "331/378/401/381/326 and an 8 ft wall pole to pole since 2013 (the club's 2012 release, Seamheads, Baseball Data Hub); backstop 55 (Seamheads, Data Hub; Clem 56, Wikipedia 69 unsourced); the curve traced off Clem's 2013 diagram.",
+ "home_seasons": [
+  {
+   "club": "SEA",
+   "name": "Seattle Mariners",
+   "from": 1999,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Safeco Field",
+   "from": 1999,
+   "to": 2018,
+   "source": "https://en.wikipedia.org/wiki/T-Mobile_Park"
+  },
+  {
+   "name": "T-Mobile Park",
+   "from": 2019,
+   "to": null,
+   "source": "https://www.andrewclem.com/Baseball/T-MobilePark.html"
+  }
+ ]
+}

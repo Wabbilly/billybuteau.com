@@ -1,0 +1,3042 @@
+{
+ "schema_version": 1,
+ "id": "wrigley_field",
+ "name": "Wrigley Field",
+ "generic_name": "Chicago North Side 1914-",
+ "team": "CHC",
+ "city": "Chicago, IL",
+ "opened": 1914,
+ "years_active": [
+  1916,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 595,
+ "orientation": {
+  "bearing_deg": 40,
+  "estimated": true,
+  "note": "Clem (andrewclem.com/Baseball/WrigleyField.html): home to centre NE; 40 read off his 2019 diagram, where Waveland Avenue behind the left-field bleachers runs east-west. Not a measured bearing."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-chc",
+  "alt": "Clem 55; an older listing says 60"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 18600,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 32.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 25.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 16.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 355.0,
+     "off_ft": 3,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 36.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 32.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 25.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 16.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 353.0,
+     "off_ft": 3,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.596,
+   "area_check_sqft": 18600
+  },
+  "lf_line_side_wall_ft": 3,
+  "rf_line_side_wall_ft": 3,
+  "side_wall_estimated": true,
+  "note": "Clem's stadium table; V11 P7: his own Wrigley page gives 16,500 from 2017 (about 2,000 sq ft less after 2016, the bullpens out of foul ground and seats added down the lines), but his 2019 diagram's foul ground traces to about 18,800, so the table's figure is kept (the outline and the dugouts follow it); Seamheads 16,500"
+ },
+ "bullpens": {
+  "location": "home: enclosed under the left-centre bleachers, behind a door in the ivy; visitors: enclosed under the right-centre bleachers, behind a door in the ivy",
+  "in_play": false,
+  "visible": false,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LCF",
+   "angle_from_deg": 21,
+   "angle_to_deg": 34,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "enclosed under the left-centre bleachers, behind a door in the ivy"
+  },
+  "visitor": {
+   "side": "RCF",
+   "angle_from_deg": 59,
+   "angle_to_deg": 72,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "enclosed under the right-centre bleachers, behind a door in the ivy"
+  },
+  "spans": [
+   [
+    21,
+    34
+   ],
+   [
+    59,
+    72
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "wiki-chc-reno",
+  "note": "since 2017 (Wikipedia, Wrigley Field renovations: the Cubs' pen under the left-field seats, the visitors' under the right-field seats; Clem: right-centre and left-centre); the angles read off Clem's diagram's BP marks; in foul ground down the lines in 2015 and 2016"
+ },
+ "air": {
+  "temp_f": 70.0,
+  "humidity_pct": 53.6,
+  "roof_closed_share": 0.0,
+  "carry": 1.0103,
+  "carry_fit": {
+   "target_hr": 103.8,
+   "real_hr": 105.3,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 484,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 484,
+   "speed_mph": 9.0,
+   "out_mph": -0.99,
+   "out_share": 0.314,
+   "in_share": 0.463,
+   "most_common": "In From CF"
+  },
+  "note": "Open air a mile from Lake Michigan: the most variable wind in the majors. It blows in 46 % of games and out 31 %, so the same park is a pitchers' park in April and a launching pad in July. On average the wind costs carry: Savant's environment term is -2.5 ft.",
+  "sources": [
+   "statsapi-weather",
+   "iem-ORD",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   54,
+   65,
+   75,
+   80,
+   78,
+   71
+  ],
+  "wind_mph": 10,
+  "exposure": 1.3,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1914,
+    1922
+   ],
+   "status": "not_researched",
+   "note": "Weeghman Park, one deck, built for the Federal League Whales; Cubs from 1916. New LF bleachers 1915. Conflict: ballparksofbaseball gives 310 / 440 / 356; Seamheads gives LF 327, CF 376 (1914) then 425, RF 298.",
+   "sources": [
+    "https://www.ballparksofbaseball.com/ballparks/wrigley-field/",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=CHI11"
+   ]
+  },
+  {
+   "seasons": [
+    1923,
+    1937
+   ],
+   "status": "not_researched",
+   "note": "1923: grandstand moved back about 60 ft, field lowered 3 ft, RF bleachers added. Upper deck 1927 (LF side) and 1928 (RF side). Seamheads true distances: 1923 to 1927 LF 319 to 325, CF 420, RF 318; 1928 to 1937 LF 364, CF 436 to 440, RF 321.",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=CHI11",
+    "http://www.andrewclem.com/Baseball/WrigleyField.html"
+   ]
+  },
+  {
+   "seasons": [
+    1938,
+    2005
+   ],
+   "status": "posted_only",
+   "note": "Bleachers rebuilt in 1937 (Clem says 1938), ivy planted, hand-turned scoreboard built. Marked distances 'essentially unchanged since' (Wikipedia). Basket added on the bleacher wall in 1970. Lights 1988 (six banks on 33 ft towers on the grandstand roof). Clem: the 1938 diagram shows the early 1950s; the far ends of the lower deck were turned toward the infield later.",
+   "posted": {
+    "lf_line": 355,
+    "lcf": 368,
+    "cf": 400,
+    "rcf": 368,
+    "rf_line": 353
+   },
+   "wall_heights": "Corners 16 ft, bleacher wall about 11.5 ft (Clem 16; Seamheads 16 / 11).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wrigley_Field",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=CHI11",
+    "http://www.andrewclem.com/Baseball/WrigleyField.html"
+   ]
+  },
+  {
+   "seasons": [
+    2006,
+    2014
+   ],
+   "status": "researched",
+   "note": "The bleachers rebuilt for 2006 over the same field (Clem's 2006 and 2019 diagrams trace the same wall). Corner walls of brick and ivy 16 ft from each pole to its well, the bleacher wall 11.5 ft between them.",
+   "posted": {
+    "lf_line": 355,
+    "lcf": 368,
+    "cf": 400,
+    "rcf": 368,
+    "rf_line": 353,
+    "other": [
+     {
+      "label": "LF well",
+      "distance_ft": 357
+     },
+     {
+      "label": "RF well",
+      "distance_ft": 363
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 355.0,
+     "height_ft": 16.0,
+     "x_ft": -251.0,
+     "y_ft": 251.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.5,
+     "height_ft": 16.0,
+     "x_ft": -227.9,
+     "y_ft": 271.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.26,
+     "distance_ft": 354.9,
+     "height_ft": 16.0,
+     "x_ft": -212.3,
+     "y_ft": 284.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.5,
+     "distance_ft": 356.5,
+     "height_ft": 16.0,
+     "x_ft": -196.8,
+     "y_ft": 297.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.5,
+     "distance_ft": 357.0,
+     "height_ft": 16.0,
+     "x_ft": -181.2,
+     "y_ft": 307.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF well",
+     "note": "the recess where the corner wall meets the bleachers; angle read off Clem's diagram (he draws it about 359)"
+    },
+    {
+     "angle_deg": 15.4,
+     "distance_ft": 358.0,
+     "height_ft": 16.0,
+     "x_ft": -176.8,
+     "y_ft": 311.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the well's back corner (Clem's diagram)"
+    },
+    {
+     "angle_deg": 16.0,
+     "distance_ft": 352.0,
+     "height_ft": 11.5,
+     "x_ft": -170.7,
+     "y_ft": 307.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bleacher wall begins",
+     "note": "the end of the left-field bleachers juts out past the well (Clem's diagram)"
+    },
+    {
+     "angle_deg": 19.0,
+     "distance_ft": 352.0,
+     "height_ft": 11.5,
+     "x_ft": -154.3,
+     "y_ft": 316.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.0,
+     "distance_ft": 354.5,
+     "height_ft": 11.5,
+     "x_ft": -132.8,
+     "y_ft": 328.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.0,
+     "distance_ft": 359.0,
+     "height_ft": 11.5,
+     "x_ft": -110.9,
+     "y_ft": 341.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.0,
+     "distance_ft": 368.0,
+     "height_ft": 11.5,
+     "x_ft": -82.8,
+     "y_ft": 358.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the 368 marker, where Clem's diagram puts it (not at the conventional 22.5: the alleys are short)"
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 376.5,
+     "height_ft": 11.5,
+     "x_ft": -58.9,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 387.0,
+     "height_ft": 11.5,
+     "x_ft": -33.7,
+     "y_ft": 385.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 397.0,
+     "height_ft": 11.5,
+     "x_ft": 0.0,
+     "y_ft": 397.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "dead centre",
+     "note": "Clem: dead centre is about 395; the 400 marker stands about 25 ft to its right, in line with the scoreboard"
+    },
+    {
+     "angle_deg": 48.5,
+     "distance_ft": 400.0,
+     "height_ft": 11.5,
+     "x_ft": 24.4,
+     "y_ft": 399.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "the 400 marker (its angle from Clem)"
+    },
+    {
+     "angle_deg": 52.0,
+     "distance_ft": 401.5,
+     "height_ft": 11.5,
+     "x_ft": 48.9,
+     "y_ft": 398.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 399.0,
+     "height_ft": 11.5,
+     "x_ft": 72.7,
+     "y_ft": 392.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 59.0,
+     "distance_ft": 392.5,
+     "height_ft": 11.5,
+     "x_ft": 95.0,
+     "y_ft": 380.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 382.0,
+     "height_ft": 11.5,
+     "x_ft": 118.0,
+     "y_ft": 363.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 368.0,
+     "height_ft": 11.5,
+     "x_ft": 143.8,
+     "y_ft": 338.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the 368 marker, where Clem's diagram puts it"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 359.5,
+     "height_ft": 11.5,
+     "x_ft": 163.2,
+     "y_ft": 320.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 354.5,
+     "height_ft": 11.5,
+     "x_ft": 177.2,
+     "y_ft": 307.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 76.5,
+     "distance_ft": 355.0,
+     "height_ft": 16.0,
+     "x_ft": 185.5,
+     "y_ft": 302.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bleacher wall ends",
+     "note": "the right-field bleachers' end (Clem's diagram); the corner wall from here"
+    },
+    {
+     "angle_deg": 79.0,
+     "distance_ft": 363.0,
+     "height_ft": 16.0,
+     "x_ft": 203.0,
+     "y_ft": 300.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF well",
+     "note": "angle read off Clem's diagram (he draws it about 366)"
+    },
+    {
+     "angle_deg": 81.0,
+     "distance_ft": 362.0,
+     "height_ft": 16.0,
+     "x_ft": 212.8,
+     "y_ft": 292.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 84.0,
+     "distance_ft": 358.5,
+     "height_ft": 16.0,
+     "x_ft": 225.6,
+     "y_ft": 278.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.0,
+     "distance_ft": 355.0,
+     "height_ft": 16.0,
+     "x_ft": 237.5,
+     "y_ft": 263.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 353.0,
+     "height_ft": 16.0,
+     "x_ft": 249.6,
+     "y_ft": 249.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 355.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 353.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "ivy",
+     "note": "Ivy-covered brick wall the whole way; a ball lost in the ivy is a ground-rule double.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "Hand-operated scoreboard above the CF bleachers; cosmetic."
+    },
+    {
+     "type": "notch",
+     "note": "Wells where the corner walls meet the bleachers (357 LF, 363 RF).",
+     "angle_from_deg": 11.5,
+     "angle_to_deg": 16
+    },
+    {
+     "type": "notch",
+     "note": "The right-field well.",
+     "angle_from_deg": 76.5,
+     "angle_to_deg": 81
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2006,
+      2014
+     ],
+     "summary": "Bleachers completely rebuilt and enlarged for 2006 (Clem) over the same field: Clem's 2006 diagram and his 2019 diagram trace the same wall to within a foot, corner walls in both corners from the pole to the wells (about 16 degrees from each pole) and the bleacher wall between them. A video board above the right-field corner from 2012 (Clem).",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/WrigleyField.html",
+      "http://www.andrewclem.com/Baseball/Diag/WrigleyField2006.gif",
+      "https://en.wikipedia.org/wiki/Wrigley_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=CHI11"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2015,
+    null
+   ],
+   "status": "researched",
+   "note": "The 1060 Project's field: the same wall since 2006. The corner walls cut to 11 ft of brick and ivy for 2015 with an LED sign on top of each up to the first bleacher row, so the face a home run clears is still about 15 ft; the bleacher wall 11.5 ft (audit #23 settled). No distance changes.",
+   "posted": {
+    "lf_line": 355,
+    "lcf": 368,
+    "cf": 400,
+    "rcf": 368,
+    "rf_line": 353,
+    "other": [
+     {
+      "label": "LF well",
+      "distance_ft": 357
+     },
+     {
+      "label": "RF well",
+      "distance_ft": 363
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 355.0,
+     "height_ft": 15.0,
+     "x_ft": -251.0,
+     "y_ft": 251.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.5,
+     "height_ft": 15.0,
+     "x_ft": -227.9,
+     "y_ft": 271.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.26,
+     "distance_ft": 354.9,
+     "height_ft": 15.0,
+     "x_ft": -212.3,
+     "y_ft": 284.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.5,
+     "distance_ft": 356.5,
+     "height_ft": 15.0,
+     "x_ft": -196.8,
+     "y_ft": 297.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 14.5,
+     "distance_ft": 357.0,
+     "height_ft": 15.0,
+     "x_ft": -181.2,
+     "y_ft": 307.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF well",
+     "note": "the recess where the corner wall meets the bleachers; angle read off Clem's diagram (he draws it about 359)"
+    },
+    {
+     "angle_deg": 15.4,
+     "distance_ft": 358.0,
+     "height_ft": 15.0,
+     "x_ft": -176.8,
+     "y_ft": 311.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the well's back corner (Clem's diagram)"
+    },
+    {
+     "angle_deg": 16.0,
+     "distance_ft": 352.0,
+     "height_ft": 11.5,
+     "x_ft": -170.7,
+     "y_ft": 307.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bleacher wall begins",
+     "note": "the end of the left-field bleachers juts out past the well (Clem's diagram)"
+    },
+    {
+     "angle_deg": 19.0,
+     "distance_ft": 352.0,
+     "height_ft": 11.5,
+     "x_ft": -154.3,
+     "y_ft": 316.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.0,
+     "distance_ft": 354.5,
+     "height_ft": 11.5,
+     "x_ft": -132.8,
+     "y_ft": 328.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.0,
+     "distance_ft": 359.0,
+     "height_ft": 11.5,
+     "x_ft": -110.9,
+     "y_ft": 341.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.0,
+     "distance_ft": 368.0,
+     "height_ft": 11.5,
+     "x_ft": -82.8,
+     "y_ft": 358.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the 368 marker, where Clem's diagram puts it (not at the conventional 22.5: the alleys are short)"
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 376.5,
+     "height_ft": 11.5,
+     "x_ft": -58.9,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 387.0,
+     "height_ft": 11.5,
+     "x_ft": -33.7,
+     "y_ft": 385.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 397.0,
+     "height_ft": 11.5,
+     "x_ft": 0.0,
+     "y_ft": 397.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "dead centre",
+     "note": "Clem: dead centre is about 395; the 400 marker stands about 25 ft to its right, in line with the scoreboard"
+    },
+    {
+     "angle_deg": 48.5,
+     "distance_ft": 400.0,
+     "height_ft": 11.5,
+     "x_ft": 24.4,
+     "y_ft": 399.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "the 400 marker (its angle from Clem)"
+    },
+    {
+     "angle_deg": 52.0,
+     "distance_ft": 401.5,
+     "height_ft": 11.5,
+     "x_ft": 48.9,
+     "y_ft": 398.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 399.0,
+     "height_ft": 11.5,
+     "x_ft": 72.7,
+     "y_ft": 392.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 59.0,
+     "distance_ft": 392.5,
+     "height_ft": 11.5,
+     "x_ft": 95.0,
+     "y_ft": 380.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 382.0,
+     "height_ft": 11.5,
+     "x_ft": 118.0,
+     "y_ft": 363.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 368.0,
+     "height_ft": 11.5,
+     "x_ft": 143.8,
+     "y_ft": 338.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the 368 marker, where Clem's diagram puts it"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 359.5,
+     "height_ft": 11.5,
+     "x_ft": 163.2,
+     "y_ft": 320.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 354.5,
+     "height_ft": 11.5,
+     "x_ft": 177.2,
+     "y_ft": 307.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 76.5,
+     "distance_ft": 355.0,
+     "height_ft": 15.0,
+     "x_ft": 185.5,
+     "y_ft": 302.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "bleacher wall ends",
+     "note": "the right-field bleachers' end (Clem's diagram); the corner wall from here"
+    },
+    {
+     "angle_deg": 79.0,
+     "distance_ft": 363.0,
+     "height_ft": 15.0,
+     "x_ft": 203.0,
+     "y_ft": 300.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF well",
+     "note": "angle read off Clem's diagram (he draws it about 366)"
+    },
+    {
+     "angle_deg": 81.0,
+     "distance_ft": 362.0,
+     "height_ft": 15.0,
+     "x_ft": 212.8,
+     "y_ft": 292.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 84.0,
+     "distance_ft": 358.5,
+     "height_ft": 15.0,
+     "x_ft": 225.6,
+     "y_ft": 278.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.0,
+     "distance_ft": 355.0,
+     "height_ft": 15.0,
+     "x_ft": 237.5,
+     "y_ft": 263.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 353.0,
+     "height_ft": 15.0,
+     "x_ft": 249.6,
+     "y_ft": 249.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 355.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 353.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "ivy",
+     "note": "Ivy-covered brick wall the whole way; a ball lost in the ivy is a ground-rule double.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "manual_scoreboard",
+     "note": "Hand-operated scoreboard above the CF bleachers; cosmetic."
+    },
+    {
+     "type": "notch",
+     "note": "Wells where the corner walls meet the bleachers (357 LF, 363 RF).",
+     "angle_from_deg": 11.5,
+     "angle_to_deg": 16
+    },
+    {
+     "type": "notch",
+     "note": "The right-field well.",
+     "angle_from_deg": 76.5,
+     "angle_to_deg": 81
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2015,
+      null
+     ],
+     "summary": "1060 Project: bleachers rebuilt again (twenty rows in the alleys, Clem) and pushed out over Waveland and Sheffield, the left-centre board (95 x 42) and the right-field board (2,400 sq ft) added for 2015, seven new outfield signs; bullpens moved under the bleachers in left-centre (Cubs) and right-centre (visitors) for 2017, foul ground about 2,000 sq ft smaller after 2016 (Clem: 16,500); the dugouts rebuilt 20 to 30 ft farther from the plate and the lower deck rebuilt for 2018; LED lights on the six roof towers November 2022 (Musco). Distances unchanged. Settled (audit #23, #60): the corner walls were lowered to 11 ft of brick and ivy for 2015 (Wikipedia's text: 15 to 11; Clem: 16 to 11) with an LED sign on top of each up to the first bleacher row, so the face a home run clears is still about 15 ft (the Cubs' and the infobox's 15); the bleacher wall stayed 11.5 ft. The ground rules: a ball off the railing or screen on the bleacher wall is in play.",
+     "file_match": "settled by V11 P7: the file had the bleacher wall lowered; it was the corner walls (now 11 ft with a sign to 15). The file keeps 15 in the corners (the sign is part of the wall) and 11.5 elsewhere; the wall's corners re-read from Clem's 2019 diagram (the 368 markers about 32 and 68 degrees, the wells about 14 and 79).",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Wrigley_Field",
+      "https://www.mlb.com/cubs/ballpark/information/history",
+      "http://www.andrewclem.com/Baseball/WrigleyField.html",
+      "https://www.ballparksofbaseball.com/ballparks/wrigley-field/",
+      "https://en.wikipedia.org/wiki/Wrigley_Field_renovations",
+      "https://www.mlb.com/cubs/ballpark/ground-rules"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 27,
+   "distance_ft": 425.0,
+   "width_ft": 95,
+   "height_ft": [
+    46.0,
+    88.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the left-field video board (2015, screen refreshed 2026, same size): 95 x 42 ft (3,990 sq ft) above the back of the left-field bleachers: the game's line score with the batter's face"
+  },
+  {
+   "id": "lf-board-script",
+   "kind": "rooftop-sign",
+   "angle_deg": 27,
+   "distance_ft": 425.0,
+   "width_ft": 74,
+   "height_ft": [
+    89.5,
+    103.0
+   ],
+   "base_ft": 88,
+   "size_estimated": true,
+   "content": null,
+   "note": "the script sign across the top of the left-field board (the whole structure was planned 95 x 60)"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 84,
+   "distance_ft": 392.0,
+   "width_ft": 68,
+   "height_ft": [
+    40.0,
+    75.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the right-field video board (2015, refreshed 2026): 2,400 sq ft (Wikipedia, MLB; 2,250 Ballparks of Baseball), drawn 68 x 35, above the right-field corner"
+  },
+  {
+   "id": "rf-board-script",
+   "kind": "rooftop-sign",
+   "angle_deg": 84,
+   "distance_ft": 392.0,
+   "width_ft": 58,
+   "height_ft": [
+    76.0,
+    88.0
+   ],
+   "base_ft": 75,
+   "size_estimated": true,
+   "content": null,
+   "note": "the script sign above the right-field board (about 80 % bigger than the old one)"
+  },
+  {
+   "id": "cf-scoreboard-game",
+   "kind": "board",
+   "angle_deg": 49,
+   "distance_ft": 485.8,
+   "width_ft": 73,
+   "height_ft": [
+    59.0,
+    67.0
+   ],
+   "default": "#1d3a2a",
+   "palette": [
+    "#1d3a2a"
+   ],
+   "content": "monster",
+   "note": "the bottom of the hand-turned board: this game's line score on its number plates (the Monster's manual-board picture, green plates and white numbers)"
+  },
+  {
+   "id": "cf-message-board",
+   "kind": "video-board",
+   "angle_deg": 49,
+   "distance_ft": 485.0,
+   "width_ft": 40,
+   "height_ft": [
+    51.5,
+    56.5
+   ],
+   "led": true,
+   "size_estimated": true,
+   "base_ft": 50,
+   "content": null,
+   "note": "the message board under the scoreboard (1982, Ballparks of Baseball); its size is not published"
+  },
+  {
+   "id": "lf-corner-led",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.4,
+   "angle_to_deg": 15.3,
+   "height_ft": [
+    11.0,
+    15.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": "linescore",
+   "content_id": "lf-corner-led",
+   "note": "the LED sign on top of the left-field corner wall (2015), up to the first bleacher row; it carries the line score where the booth sees it (D115), since the boards are above the booth's picture"
+  },
+  {
+   "id": "rf-corner-led",
+   "kind": "wall-pad",
+   "angle_from_deg": 76.7,
+   "angle_to_deg": 89.6,
+   "height_ft": [
+    11.0,
+    15.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": "linescore",
+   "content_id": "rf-corner-led",
+   "note": "the LED sign on top of the right-field corner wall (2015); the line score, as on the left"
+  },
+  {
+   "id": "door-logo-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 27.0,
+   "angle_to_deg": 28.0,
+   "height_ft": [
+    2.5,
+    7.0
+   ],
+   "size_estimated": true,
+   "content": null,
+   "note": "the logo on the left-centre bullpen door in the ivy (2007)"
+  },
+  {
+   "id": "door-logo-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 63.0,
+   "angle_to_deg": 64.0,
+   "height_ft": [
+    2.5,
+    7.0
+   ],
+   "size_estimated": true,
+   "content": null,
+   "note": "the logo on the right-centre bullpen door"
+  },
+  {
+   "id": "ribbon-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -58,
+   "angle_to_deg": -8,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the LED ribbon along the upper deck's railing, third-base side (one of two; refreshed 2026)"
+  },
+  {
+   "id": "ribbon-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 98,
+   "angle_to_deg": 148,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-upper",
+   "note": "the LED ribbon along the upper deck's railing, first-base side"
+  },
+  {
+   "id": "backstop-led",
+   "kind": "backstop-sign",
+   "width_ft": 44,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "offset_ft": 0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign behind the plate (physical and electronic ads since 2006, Wikipedia; LED allowed by MLB since 2022)"
+  },
+  {
+   "id": "roof-sign-waveland-corner",
+   "kind": "rooftop-sign",
+   "angle_deg": 5,
+   "beyond_ft": 175,
+   "width_ft": 84,
+   "height_ft": [
+    58,
+    70
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big letters on the rooftop building across Waveland behind the left-field corner"
+  },
+  {
+   "id": "roof-sign-waveland-lcf",
+   "kind": "rooftop-sign",
+   "angle_deg": 37,
+   "beyond_ft": 175,
+   "width_ft": 46,
+   "height_ft": [
+    58,
+    70
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "the painted sign on a Waveland rooftop behind left-centre (the sloped roof has carried a sign since the 1940s)"
+  },
+  {
+   "id": "roof-sign-sheffield-rcf",
+   "kind": "rooftop-sign",
+   "angle_deg": 57,
+   "beyond_ft": 175,
+   "width_ft": 26,
+   "height_ft": [
+    64,
+    72
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small counter sign on a rooftop club behind right-centre"
+  },
+  {
+   "id": "roof-sign-sheffield-rf",
+   "kind": "rooftop-sign",
+   "angle_deg": 73,
+   "beyond_ft": 175,
+   "width_ft": 48,
+   "height_ft": [
+    60,
+    72
+   ],
+   "base_ft": 42,
+   "size_estimated": true,
+   "content": null,
+   "note": "a sign on a Sheffield rooftop behind right field"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 90,
+   "tiers": 1
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "north-side",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 34,
+   "angle_to": 56,
+   "beyond": 150,
+   "count": 6,
+   "height": 38,
+   "distance": 551.3
+  },
+  {
+   "id": "lakefront",
+   "kind": "skyline",
+   "angle_from": 40,
+   "angle_to": 86,
+   "beyond": 2200,
+   "depth": 900,
+   "heights": [
+    150,
+    420
+   ],
+   "count": 12,
+   "seed": 7,
+   "note": "the high-rises along the lakefront east of the park, over centre and right field (Clem's 2017 photos)",
+   "distance": 2601.3
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Wrigley Field as of 2025 (after the 2015-19 rebuild), to the V11 park standard (V11 P7). Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's diagram and photographs and are estimates unless the checklist says real.",
+  "structure": "#234a38",
+  "seat": "#1f4d3a",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the double-deck grandstand, the upper deck set back under its roof on posts",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     },
+     {
+      "front": 44,
+      "depth": 54,
+      "bottom": 40,
+      "top": 68,
+      "seat": "#1f4d3a",
+      "fascia": "#e8e4d6",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 82,
+     "front": 52,
+     "depth": 50,
+     "color": "#3a4f44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#d9d2bf"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     },
+     {
+      "front": 44,
+      "depth": 54,
+      "bottom": 40,
+      "top": 68,
+      "seat": "#1f4d3a",
+      "fascia": "#e8e4d6",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 82,
+     "front": 52,
+     "depth": 50,
+     "color": "#3a4f44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#d9d2bf"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -6,
+    "note": "third-base line to the left-field corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     },
+     {
+      "front": 44,
+      "depth": 54,
+      "bottom": 40,
+      "top": 68,
+      "seat": "#1f4d3a",
+      "fascia": "#e8e4d6",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 82,
+     "front": 52,
+     "depth": 50,
+     "color": "#3a4f44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#d9d2bf"
+    }
+   },
+   {
+    "angle_from": -6,
+    "angle_to": 0,
+    "note": "the left-field corner where the grandstand meets the bleachers",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     }
+    ],
+    "back": {
+     "height": 28,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 15.4,
+    "note": "the left-field corner bleachers, behind the corner wall and its LED sign (the first row about 15 ft up)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 60,
+      "bottom": 15.5,
+      "top": 40,
+      "seat": "#2b5a41",
+      "fascia": "#234a38",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 15.4,
+    "angle_to": 39,
+    "note": "the left-field bleachers: twenty rows in the alley since 2015 (Clem), over the Waveland sidewalk",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 62,
+      "bottom": 12.5,
+      "top": 44,
+      "seat": "#2b5a41",
+      "fascia": "#8b4a36",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 48,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 39,
+    "angle_to": 50,
+    "note": "centre field: the dark green batter's eye in front, the raised bleachers above it under the scoreboard (Clem's diagram: 39 to 50)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 26,
+      "bottom": 12.5,
+      "top": 23,
+      "empty": "#16241c",
+      "fascia": "#8b4a36",
+      "fascia_ft": 1
+     },
+     {
+      "front": 28,
+      "depth": 46,
+      "bottom": 25,
+      "top": 50,
+      "seat": "#2b5a41",
+      "fascia": "#234a38",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 50,
+    "angle_to": 76.5,
+    "note": "the right-field bleachers, over the Sheffield sidewalk",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 62,
+      "bottom": 12.5,
+      "top": 44,
+      "seat": "#2b5a41",
+      "fascia": "#8b4a36",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 48,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 76.5,
+    "angle_to": 90,
+    "note": "the right-field corner: the seats and the patio under the right-field board, behind the corner wall and its LED sign",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 52,
+      "bottom": 15.5,
+      "top": 36,
+      "seat": "#2b5a41",
+      "fascia": "#234a38",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 96,
+    "note": "the right-field corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     }
+    ],
+    "back": {
+     "height": 28,
+     "color": "#234a38"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 150,
+    "note": "first-base line to the right-field corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1f4d3a",
+      "fascia": "#8b4a36"
+     },
+     {
+      "front": 44,
+      "depth": 54,
+      "bottom": 40,
+      "top": 68,
+      "seat": "#1f4d3a",
+      "fascia": "#e8e4d6",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 82,
+     "front": 52,
+     "depth": 50,
+     "color": "#3a4f44",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 78,
+     "color": "#d9d2bf"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 16,
+    "material": "ivy",
+    "color": "#3f7a3a",
+    "top": "none",
+    "note": "the left-field corner wall: brick and ivy 11 ft, the LED sign above it to the first bleacher row (2015)"
+   },
+   {
+    "angle_from": 16,
+    "angle_to": 76.5,
+    "material": "ivy",
+    "color": "#3f7a3a",
+    "top": "basket",
+    "top_color": "#6b756b",
+    "note": "the bleacher wall: Boston ivy over the brick, the wire basket along the top (1970)"
+   },
+   {
+    "angle_from": 76.5,
+    "angle_to": 90,
+    "material": "ivy",
+    "color": "#3f7a3a",
+    "top": "none",
+    "note": "the right-field corner wall, the LED sign above it"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3a8a3a",
+    "#48994a"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 20,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#9a6a44",
+   "track": {
+    "width_ft": 16,
+    "color": "#8a5238"
+   },
+   "note": "The box cut: half the passes parallel to each foul line, a diamond check from the plate. Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -66,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 56,
+    "rows": 4,
+    "color": "#f4f7ff"
+   },
+   {
+    "angle": -40,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 62,
+    "rows": 4,
+    "color": "#f4f7ff"
+   },
+   {
+    "angle": -14,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 56,
+    "rows": 4,
+    "color": "#f4f7ff"
+   },
+   {
+    "angle": 104,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 56,
+    "rows": 4,
+    "color": "#f4f7ff"
+   },
+   {
+    "angle": 130,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 62,
+    "rows": 4,
+    "color": "#f4f7ff"
+   },
+   {
+    "angle": 156,
+    "kind": "roof",
+    "height": 126.0,
+    "back": 86,
+    "width": 56,
+    "rows": 4,
+    "color": "#f4f7ff"
+   }
+  ],
+  "eye": null,
+  "drop_landmarks": [],
+  "shapes": [
+   {
+    "id": "scoreboard-face",
+    "kind": "board_face",
+    "angle": 49,
+    "distance": 485.8,
+    "z": 67.5,
+    "w": 73,
+    "h": 16,
+    "d": 1.2,
+    "cols": 12,
+    "rows": 4,
+    "color": "#1d3a2a",
+    "slot_color": "#142a1e",
+    "mark_color": "#f4f1e4",
+    "note": "the board's face above the game: the other games' line scores on number plates (out-of-town scores, hand-turned)"
+   }
+  ],
+  "pieces": [
+   {
+    "id": "light-brace--66-0",
+    "shape": "box",
+    "angle": -66,
+    "distance": 134.4,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace--66-1",
+    "shape": "box",
+    "angle": -66,
+    "distance": 134.4,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt--66",
+    "shape": "box",
+    "angle": -66,
+    "distance": 134.4,
+    "z": 113.5,
+    "w": 52,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "light-brace--40-0",
+    "shape": "box",
+    "angle": -40,
+    "distance": 137.8,
+    "z": 98.0,
+    "w": 66.7,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 29.6,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace--40-1",
+    "shape": "box",
+    "angle": -40,
+    "distance": 137.8,
+    "z": 98.0,
+    "w": 66.7,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -29.6,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt--40",
+    "shape": "box",
+    "angle": -40,
+    "distance": 137.8,
+    "z": 113.5,
+    "w": 58,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "light-brace--14-0",
+    "shape": "box",
+    "angle": -14,
+    "distance": 193.8,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace--14-1",
+    "shape": "box",
+    "angle": -14,
+    "distance": 193.8,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt--14",
+    "shape": "box",
+    "angle": -14,
+    "distance": 193.8,
+    "z": 113.5,
+    "w": 52,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "light-brace-104-0",
+    "shape": "box",
+    "angle": 104,
+    "distance": 193.8,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace-104-1",
+    "shape": "box",
+    "angle": 104,
+    "distance": 193.8,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt-104",
+    "shape": "box",
+    "angle": 104,
+    "distance": 193.8,
+    "z": 113.5,
+    "w": 52,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "light-brace-130-0",
+    "shape": "box",
+    "angle": 130,
+    "distance": 137.8,
+    "z": 98.0,
+    "w": 66.7,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 29.6,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace-130-1",
+    "shape": "box",
+    "angle": 130,
+    "distance": 137.8,
+    "z": 98.0,
+    "w": 66.7,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -29.6,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt-130",
+    "shape": "box",
+    "angle": 130,
+    "distance": 137.8,
+    "z": 113.5,
+    "w": 58,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "light-brace-156-0",
+    "shape": "box",
+    "angle": 156,
+    "distance": 134.4,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": 32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-brace-156-1",
+    "shape": "box",
+    "angle": 156,
+    "distance": 134.4,
+    "z": 98.0,
+    "w": 61.6,
+    "d": 0.9,
+    "h": 1.0,
+    "roll_deg": -32.4,
+    "color": "#4a4a56",
+    "note": "the tower's cross brace (the towers are steel lattice, 33 ft)"
+   },
+   {
+    "id": "light-girt-156",
+    "shape": "box",
+    "angle": 156,
+    "distance": 134.4,
+    "z": 113.5,
+    "w": 52,
+    "d": 1.0,
+    "h": 1.2,
+    "color": "#4a4a56",
+    "note": "the tower's top girt under the lamps"
+   },
+   {
+    "id": "scoreboard",
+    "shape": "box",
+    "angle": 49,
+    "distance": 488.5,
+    "z": 57,
+    "w": 77,
+    "d": 5,
+    "h": 29,
+    "color": "#21402f",
+    "note": "the hand-turned board (1937): 75 x 27 ft (Ballparks of Baseball), dark green steel, high above the centre-field bleachers"
+   },
+   {
+    "id": "scoreboard-base",
+    "shape": "box",
+    "angle": 49,
+    "distance": 490.0,
+    "z": 0,
+    "w": 40,
+    "d": 6,
+    "h": 57,
+    "color": "#234a38",
+    "note": "the structure that carries the board"
+   },
+   {
+    "id": "scoreboard-clock",
+    "shape": "cylinder",
+    "angle": 49,
+    "distance": 486.6,
+    "z": 89.5,
+    "w": 9,
+    "d": 9,
+    "h": 1,
+    "pitch_deg": 90,
+    "color": "#f2f2ee",
+    "note": "the round clock on top of the board (1941)"
+   },
+   {
+    "id": "scoreboard-clock-back",
+    "shape": "box",
+    "angle": 49,
+    "distance": 487.6,
+    "z": 85,
+    "w": 12,
+    "d": 2,
+    "h": 10,
+    "color": "#21402f",
+    "note": "the clock's housing"
+   },
+   {
+    "id": "scoreboard-mast-0",
+    "shape": "box",
+    "angle": 51.82,
+    "distance": 488.5,
+    "z": 86,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 30,
+    "color": "#e8e8e0",
+    "note": "a standings flagpole"
+   },
+   {
+    "id": "scoreboard-flag-0-0",
+    "shape": "box",
+    "angle": 51.45,
+    "distance": 488.5,
+    "z": 111.0,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#c8102e",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-0-1",
+    "shape": "box",
+    "angle": 51.45,
+    "distance": 488.5,
+    "z": 106.4,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#0c2340",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-0-2",
+    "shape": "box",
+    "angle": 51.45,
+    "distance": 488.5,
+    "z": 101.8,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#f2f2ee",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-0-3",
+    "shape": "box",
+    "angle": 51.45,
+    "distance": 488.5,
+    "z": 97.2,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#005a9c",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-0-4",
+    "shape": "box",
+    "angle": 51.45,
+    "distance": 488.5,
+    "z": 92.6,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#e8e4d6",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-mast-1",
+    "shape": "box",
+    "angle": 49.0,
+    "distance": 488.5,
+    "z": 86,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 36,
+    "color": "#e8e8e0",
+    "note": "a standings flagpole"
+   },
+   {
+    "id": "scoreboard-flag-1-0",
+    "shape": "box",
+    "angle": 48.62,
+    "distance": 488.5,
+    "z": 117.0,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#0c2340",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-1-1",
+    "shape": "box",
+    "angle": 48.62,
+    "distance": 488.5,
+    "z": 112.4,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#f2f2ee",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-1-2",
+    "shape": "box",
+    "angle": 48.62,
+    "distance": 488.5,
+    "z": 107.8,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#005a9c",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-1-3",
+    "shape": "box",
+    "angle": 48.62,
+    "distance": 488.5,
+    "z": 103.2,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#e8e4d6",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-1-4",
+    "shape": "box",
+    "angle": 48.62,
+    "distance": 488.5,
+    "z": 98.6,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#c8102e",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-mast-2",
+    "shape": "box",
+    "angle": 46.18,
+    "distance": 488.5,
+    "z": 86,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 30,
+    "color": "#e8e8e0",
+    "note": "a standings flagpole"
+   },
+   {
+    "id": "scoreboard-flag-2-0",
+    "shape": "box",
+    "angle": 45.8,
+    "distance": 488.5,
+    "z": 111.0,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#f2f2ee",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-2-1",
+    "shape": "box",
+    "angle": 45.8,
+    "distance": 488.5,
+    "z": 106.4,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#005a9c",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-2-2",
+    "shape": "box",
+    "angle": 45.8,
+    "distance": 488.5,
+    "z": 101.8,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#e8e4d6",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-2-3",
+    "shape": "box",
+    "angle": 45.8,
+    "distance": 488.5,
+    "z": 97.2,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#c8102e",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "scoreboard-flag-2-4",
+    "shape": "box",
+    "angle": 45.8,
+    "distance": 488.5,
+    "z": 92.6,
+    "w": 5.4,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#0c2340",
+    "note": "a club's flag (standings order)"
+   },
+   {
+    "id": "lf-board-tower",
+    "shape": "box",
+    "angle": 19.73,
+    "distance": 430.5,
+    "z": 0,
+    "w": 14,
+    "d": 14,
+    "h": 92,
+    "color": "#9aa0a2",
+    "note": "the grey stair tower at the board's left end"
+   },
+   {
+    "id": "rf-board-tower",
+    "shape": "box",
+    "angle": 89.8,
+    "distance": 396.0,
+    "z": 0,
+    "w": 12,
+    "d": 12,
+    "h": 78,
+    "color": "#c9bfa8",
+    "note": "the pale frame tower at the right-field board's right end"
+   },
+   {
+    "id": "door-lf",
+    "shape": "box",
+    "angle": 27.5,
+    "beyond": -0.5,
+    "z": 0,
+    "w": 9,
+    "d": 0.4,
+    "h": 8,
+    "color": "#2f6a4c",
+    "note": "the Cubs' bullpen door in the ivy, left-centre (the pen is under the bleachers since 2017)"
+   },
+   {
+    "id": "door-rf",
+    "shape": "box",
+    "angle": 63.5,
+    "beyond": -0.5,
+    "z": 0,
+    "w": 9,
+    "d": 0.4,
+    "h": 8,
+    "color": "#2f6a4c",
+    "note": "the visitors' bullpen door in the ivy, right-centre"
+   },
+   {
+    "id": "pole-flag-lf-0",
+    "shape": "box",
+    "angle": 0.55,
+    "distance": 355,
+    "z": 34.0,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-lf-1",
+    "shape": "box",
+    "angle": 0.55,
+    "distance": 355,
+    "z": 29.6,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-lf-2",
+    "shape": "box",
+    "angle": 0.55,
+    "distance": 355,
+    "z": 25.2,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-rf-0",
+    "shape": "box",
+    "angle": 89.45,
+    "distance": 353,
+    "z": 34.0,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-rf-1",
+    "shape": "box",
+    "angle": 89.45,
+    "distance": 353,
+    "z": 29.6,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-rf-2",
+    "shape": "box",
+    "angle": 89.45,
+    "distance": 353,
+    "z": 25.2,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "pole-flag-rf-3",
+    "shape": "box",
+    "angle": 89.45,
+    "distance": 353,
+    "z": 20.799999999999997,
+    "w": 5.6,
+    "d": 0.3,
+    "h": 3.6,
+    "color": "#f2f2ee",
+    "note": "a retired number's flag on the foul pole"
+   },
+   {
+    "id": "waveland-bldg-0",
+    "shape": "box",
+    "angle": -5.0,
+    "distance": 628.5,
+    "z": 0,
+    "w": 50,
+    "d": 62,
+    "h": 45,
+    "color": "#8c5a3c",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-0",
+    "shape": "box",
+    "angle": -5.67,
+    "distance": 615.4,
+    "z": 56,
+    "w": 46,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#5d7a5d",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-1",
+    "shape": "box",
+    "angle": -0.85,
+    "distance": 606.2,
+    "z": 0,
+    "w": 46,
+    "d": 62,
+    "h": 50,
+    "color": "#6e4a3a",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-1",
+    "shape": "box",
+    "angle": -1.45,
+    "distance": 592.6,
+    "z": 61,
+    "w": 42,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#8b4e4e",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-2",
+    "shape": "box",
+    "angle": 3.78,
+    "distance": 586.6,
+    "z": 0,
+    "w": 54,
+    "d": 62,
+    "h": 40,
+    "color": "#a0784e",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-2",
+    "shape": "box",
+    "angle": 3.27,
+    "distance": 572.5,
+    "z": 51,
+    "w": 50,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#4f5f7a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-3",
+    "shape": "box",
+    "angle": 8.79,
+    "distance": 570.9,
+    "z": 0,
+    "w": 48,
+    "d": 62,
+    "h": 45,
+    "color": "#5d4037",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-3",
+    "shape": "box",
+    "angle": 8.4,
+    "distance": 556.4,
+    "z": 56,
+    "w": 44,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#6a6a70",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-4",
+    "shape": "box",
+    "angle": 13.54,
+    "distance": 560.5,
+    "z": 0,
+    "w": 44,
+    "d": 62,
+    "h": 50,
+    "color": "#7d5a48",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-4",
+    "shape": "box",
+    "angle": 13.27,
+    "distance": 545.8,
+    "z": 61,
+    "w": 40,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#557e6a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-5",
+    "shape": "box",
+    "angle": 18.64,
+    "distance": 554.0,
+    "z": 0,
+    "w": 52,
+    "d": 62,
+    "h": 40,
+    "color": "#94573f",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-5",
+    "shape": "box",
+    "angle": 18.51,
+    "distance": 539.1,
+    "z": 51,
+    "w": 48,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#7a5a4a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "waveland-bldg-6",
+    "shape": "box",
+    "angle": 24.03,
+    "distance": 552.0,
+    "z": 0,
+    "w": 48,
+    "d": 62,
+    "h": 45,
+    "color": "#6a3b30",
+    "finish": "windows",
+    "face_deg": 204,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "waveland-rack-6",
+    "shape": "box",
+    "angle": 24.04,
+    "distance": 537.0,
+    "z": 56,
+    "w": 44,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": 204,
+    "color": "#4e6a8a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-0",
+    "shape": "box",
+    "angle": 95.08,
+    "distance": 629.0,
+    "z": 0,
+    "w": 48,
+    "d": 62,
+    "h": 45,
+    "color": "#5d4037",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-0",
+    "shape": "box",
+    "angle": 95.75,
+    "distance": 615.9,
+    "z": 56,
+    "w": 44,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#6a6a70",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-1",
+    "shape": "box",
+    "angle": 90.76,
+    "distance": 605.8,
+    "z": 0,
+    "w": 52,
+    "d": 62,
+    "h": 50,
+    "color": "#7d5a48",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-1",
+    "shape": "box",
+    "angle": 91.36,
+    "distance": 592.2,
+    "z": 61,
+    "w": 48,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#557e6a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-2",
+    "shape": "box",
+    "angle": 86.31,
+    "distance": 587.0,
+    "z": 0,
+    "w": 44,
+    "d": 62,
+    "h": 40,
+    "color": "#94573f",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-2",
+    "shape": "box",
+    "angle": 86.82,
+    "distance": 572.9,
+    "z": 51,
+    "w": 40,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#7a5a4a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-3",
+    "shape": "box",
+    "angle": 81.69,
+    "distance": 572.2,
+    "z": 0,
+    "w": 50,
+    "d": 62,
+    "h": 45,
+    "color": "#6a3b30",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-3",
+    "shape": "box",
+    "angle": 82.09,
+    "distance": 557.7,
+    "z": 56,
+    "w": 46,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#4e6a8a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-4",
+    "shape": "box",
+    "angle": 76.36,
+    "distance": 560.4,
+    "z": 0,
+    "w": 54,
+    "d": 62,
+    "h": 50,
+    "color": "#7a3d2e",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-4",
+    "shape": "box",
+    "angle": 76.63,
+    "distance": 545.6,
+    "z": 61,
+    "w": 50,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#4f6f95",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-5",
+    "shape": "box",
+    "angle": 71.05,
+    "distance": 553.8,
+    "z": 0,
+    "w": 46,
+    "d": 62,
+    "h": 40,
+    "color": "#8c5a3c",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-5",
+    "shape": "box",
+    "angle": 71.18,
+    "distance": 538.8,
+    "z": 51,
+    "w": 42,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#5d7a5d",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-6",
+    "shape": "box",
+    "angle": 65.97,
+    "distance": 552.0,
+    "z": 0,
+    "w": 48,
+    "d": 62,
+    "h": 45,
+    "color": "#6e4a3a",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-6",
+    "shape": "box",
+    "angle": 65.96,
+    "distance": 537.0,
+    "z": 56,
+    "w": 44,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#8b4e4e",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   },
+   {
+    "id": "sheffield-bldg-7",
+    "shape": "box",
+    "angle": 60.7,
+    "distance": 554.8,
+    "z": 0,
+    "w": 50,
+    "d": 62,
+    "h": 50,
+    "color": "#a0784e",
+    "finish": "windows",
+    "face_deg": -114,
+    "note": "a three- or four-storey building across the street"
+   },
+   {
+    "id": "sheffield-rack-7",
+    "shape": "box",
+    "angle": 60.54,
+    "distance": 539.8,
+    "z": 61,
+    "w": 46,
+    "d": 38,
+    "h": 2.5,
+    "pitch_deg": 34,
+    "face_deg": -114,
+    "color": "#4f5f7a",
+    "finish": "grid",
+    "note": "the rooftop bleachers (the benches, raked toward the field)"
+   }
+  ],
+  "backstop": {
+   "padding": "#24452f",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wrigley_Field",
+   "https://en.wikipedia.org/wiki/Wrigley_Field_renovations",
+   "http://www.andrewclem.com/Baseball/WrigleyField.html",
+   "https://www.ballparksofbaseball.com/ballparks/wrigley-field/",
+   "https://www.mlb.com/cubs/ballpark/information/history",
+   "https://www.mlb.com/cubs/ballpark/ground-rules",
+   "https://www.mlb.com/cubs/guide/chicago-cubs-legends-where-to-find-their-legacy-at-wrigley-field",
+   "https://x.com/Cubs/status/1589754722751492096",
+   "https://inside.lighting/news/23-03/dodgers-red-sox-and-cubs-debut-new-led-lighting",
+   "https://designandbuildwithmetal.com/featured-projects/wrigley-field-video-boards",
+   "https://www.sportsvideo.org/2026/03/24/daktronics-to-upgrade-led-displays-at-wrigley-field/",
+   "https://www.chicago.gov/dam/city/depts/zlup/Historic_Preservation/Publications/Wrigley_Field.pdf"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "scoreboard",
+     "title": "The hand-turned scoreboard: the out-of-town plates, this game's line score, the clock, the standings flags (must)",
+     "x": 34.0,
+     "y": 485.8,
+     "z": 72,
+     "yaw": 0,
+     "pitch": 0.02,
+     "distance": 230
+    },
+    {
+     "id": "ivy_corner",
+     "title": "The ivy, the corner wall's LED sign with the line score, the well and the basket (must)",
+     "x": -204.2,
+     "y": 291.6,
+     "z": 10,
+     "yaw": 0.55,
+     "pitch": 0.08,
+     "distance": 140
+    },
+    {
+     "id": "left_board",
+     "title": "The left-field board (2015) over the bleachers, its script and stair tower, the Waveland rooftops (should)",
+     "x": -131.3,
+     "y": 404.2,
+     "z": 62,
+     "yaw": 0.3,
+     "pitch": 0.03,
+     "distance": 300
+    },
+    {
+     "id": "right_board",
+     "title": "The right-field board and its script above the right-field corner (should)",
+     "x": 246.7,
+     "y": 304.6,
+     "z": 55,
+     "yaw": -0.7,
+     "pitch": 0.04,
+     "distance": 250
+    },
+    {
+     "id": "waveland",
+     "title": "The rooftop bleachers across Waveland Avenue behind left field (must)",
+     "x": -252.1,
+     "y": 454.8,
+     "z": 55,
+     "yaw": 0.42,
+     "pitch": -0.12,
+     "distance": 420
+    },
+    {
+     "id": "sheffield",
+     "title": "The rooftop bleachers across Sheffield Avenue behind right field (must)",
+     "x": 252.1,
+     "y": 454.8,
+     "z": 55,
+     "yaw": -0.42,
+     "pitch": -0.12,
+     "distance": 420
+    },
+    {
+     "id": "lights",
+     "title": "The six light towers on the grandstand roof, three down each line (lights)",
+     "x": 0,
+     "y": -10,
+     "z": 70,
+     "yaw": 3.14159,
+     "pitch": -0.06,
+     "distance": 360
+    },
+    {
+     "id": "poles",
+     "title": "The left-field pole and its retired numbers' flags (should)",
+     "x": -251,
+     "y": 251,
+     "z": 30,
+     "yaw": 0.0,
+     "pitch": 0.0,
+     "distance": 90
+    }
+   ],
+   "checklist": {
+    "real": [
+     "History: the Cubs' home 1916 on (the Federal League's Chicago Whales 1914 to 1915 first, not a club in the game: in the history's other_tenants); Weeghman Park 1914-1919, Cubs Park 1920-1926, Wrigley Field 1927 on (the Cubs' history page; Clem has Cubs Park from 1916, kept in the note) [wiki-chc, clem-chc]",
+     "Configurations: 1914-1922 and 1923-1937 (not researched: Seamheads' estimates in the notes), 1938-2005 (posted 355 / 368 / 400 / 368 / 353, no wall built), 2006-2014 (researched: the same wall as now, corners 16 ft) and 2015 on (researched) [clem-chc, seamheads, wiki-chc]",
+     "Distances 355 / 368 / 400 / 368 / 353, the wells 357 and 363 [wiki-chc, bob-chc]",
+     "Wall heights: the bleacher wall 11 ft 6 in; the corner walls cut to 11 ft of brick and ivy for 2015 with an LED sign on top to about 15 ft (the face a home run clears: 15; 16 ft of brick 2006 to 2014) [wiki-chc, clem-chc; audit #23 and #60 settled]",
+     "Boston ivy over the brick wall from pole to pole, the wire basket on the bleacher wall since 1970 (a ball in it is a home run) [wiki-chc]",
+     "The hand-turned scoreboard (1937) above the centre-field bleachers, 75 x 27 ft, the clock on top (1941), three standings flagpoles with fifteen club flags over it, in line with the 400 marker [bob-chc, wiki-chc, clem-chc]",
+     "The left-field video board (2015, refreshed 2026): 95 x 42 ft, 3,990 sq ft, with a script sign across its top [wiki-chc, designandbuildwithmetal, sportsvideo 2026]",
+     "The right-field video board (2015): 2,400 sq ft (Wikipedia, MLB; 2,250 Ballparks of Baseball), with a script sign above it [wiki-chc-reno]",
+     "The lights: six banks on 33 ft steel towers on the grandstand roof (1988, the Cubs), three down each side, none behind the plate or in the outfield; LED since November 2022 (Musco) [cubs-1988 tweet, inside.lighting]",
+     "Bullpens enclosed under the left-centre (Cubs) and right-centre (visitors) bleachers since 2017, behind doors in the ivy [wiki-chc-reno, clem-chc]",
+     "Retired numbers flown as pinstriped flags atop the poles: three on the left-field pole, four on the right [the Cubs' legends guide]",
+     "The rooftop bleachers on the buildings across Waveland and Sheffield [wiki-chc, Wrigley Rooftops]",
+     "Home dugout on the third-base side [clem-chc diagram]",
+     "Backstop 55 ft; foul ground 18,600 sq ft (Clem's table; his page has 16,500 from 2017, kept as the other value: his 2019 diagram's foul ground traces to about 18,800) [wiki-chc, clem-stats, clem-chc]",
+     "Elevation 595 ft [savant]",
+     "A double-deck grandstand from corner to corner, the upper deck under a flat roof on posts [clem-chc]"
+    ],
+    "estimated": [
+     "Every angle on the wall but the poles: the wells (about 14.5 and 79), where the bleacher wall begins and ends (16, 76.5), the 368s (32 and 68) and the 400 (48.5), traced off Clem's 2019 diagram (his 2006 diagram traces the same to a foot)",
+     "Orientation 40 degrees (NE in Clem's table; the angle read off his diagram's street grid)",
+     "Foul poles 40 ft (no height published)",
+     "Where the boards stand: the left-field board at 27 degrees and 425 ft, the right-field one at 84 and 392 (Clem's diagram); their heights above the field; the right-field board's 68 x 35 split of its area",
+     "The light towers' angles (-66, -40, -14; 104, 130, 156), widths and height (the roof at 82 ft plus the 33 ft towers), read off Clem's 2017 photos; the cross braces stand for the lattice",
+     "Stand depths and heights: roof about 82 ft, bleacher backs about 44 ft (20 rows), the corner bleachers' first row about 15 ft",
+     "The scoreboard's face: out-of-town plates in a 12 x 4 grid and this game's line score along the bottom (the Monster's manual-board picture); the flags' colours (plain blocks)",
+     "The rooftop buildings: fifteen of three or four storeys along the two streets, 66 ft across from the bleachers' backs, their bleachers one raked stand each",
+     "The lakefront high-rises over centre and right field (count, heights, distance)",
+     "Every billboard slot's size but the boards' (none published): the script signs, the corner LED signs (11 to 15 ft), the message board under the scoreboard, the door logos, the upper-deck ribbons, the backstop sign, the rooftop signs",
+     "Seat, steel, brick and roof colours; the backstop padding's dark green; the mowing; dirt and warning-track colours"
+    ],
+    "missing": [
+     "The ivy's seasons (brown vines in April, red in autumn): the wall has one colour all season",
+     "The distance markers on the wall and the 'Hey Hey' on the poles, the numbers on the retired-number flags, the scoreboard's lettering: no wording (D80)",
+     "The billboards' art: every slot blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "The four extra outfield signs (2015-16) and the two upper-deck displays: no source says where they stand and Clem's photos do not show them",
+     "The rooftop crowds: the crowd draws only on the park's own decks, so the rooftop bleachers are coloured benches without fans",
+     "The W and L flag over the scoreboard after a game, and the board's numbers turning by hand: the cue hook has no flag or plate change (for the setup chat)",
+     "The 2015 and 2016 bullpens in foul ground down the lines, and the corner walls' 2006-2014 look: look pieces and the bullpen block have no seasons",
+     "The red marquee at Clark and Addison, the plaza and the statues outside: outside every game camera's picture",
+     "The elevated train a block east: hidden behind the right-field buildings from every game camera"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The hand-turned scoreboard, its clock and the standings flags (must)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Illinois/WrigleyField_RF_bleachers-2017.jpg"
+    },
+    {
+     "what": "The ivy on the brick wall, the basket, the corner LED sign (must)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/WrigleyField_LF_line_2017.jpg"
+    },
+    {
+     "what": "The bleachers pole to pole and the rooftops across Waveland and Sheffield (must)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Illinois/WrigleyField-2017.jpg"
+    },
+    {
+     "what": "The rooftop bleachers across Waveland (must)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/WrigleyField_bleachers_2017.jpg"
+    },
+    {
+     "what": "The left- and right-field video boards (2015) and their script signs (should)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/WrigleyField_pan_1B_UD.jpg"
+    },
+    {
+     "what": "The three light towers on the first-base roof (lights)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Illinois/WrigleyField_1B_grandstand-2017.jpg"
+    },
+    {
+     "what": "The three light towers on the third-base roof (lights)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/WrigleyField_pan_1B_UD.jpg"
+    },
+    {
+     "what": "The towers from behind the plate's upper deck (lights)",
+     "url": "http://www.andrewclem.com/Baseball/Photos/WrigleyField_pan_3B_UD.jpg"
+    },
+    {
+     "what": "Billboards: the corner LED signs, the door logos, the rooftop signs",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Illinois/WrigleyField-2017.jpg"
+    },
+    {
+     "what": "Billboards: the upper-deck LED ribbons",
+     "url": "http://www.andrewclem.com/Baseball/Photos/Illinois/WrigleyField_1B_grandstand-2017.jpg"
+    },
+    {
+     "what": "The wall's corners, the wells, the bullpens and the boards in plan",
+     "url": "http://www.andrewclem.com/Baseball/Diag/WrigleyField.gif"
+    },
+    {
+     "what": "Billboards and boards: Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Wrigley_Field_scoreboards_and_video_boards"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons CHC 1916 on (the Whales 1914-15 in the history's other_tenants, not a game club); names Weeghman Park 1914-1919, Cubs Park 1920-1926, Wrigley Field 1927 on; configurations 1914-1922 and 1923-1937 (not_researched), 1938-2005 (posted_only), 2006-2014 and 2015 on (researched); nothing clipped; Quick Play 2015, 2021, 2026 and Franchise 2015, 2026 play the 2015 configuration, 2010 picks 2006-2014 (wrigleyField.test, shots/wrigleyfield.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in Wikipedia and Ballparks of Baseball; heights by span sourced and audit #23 / #60 settled (corners 11 ft of ivy with the LED sign to 15 since 2015, 16 before; bleacher wall 11.5); every corner and the markers' angles traced off Clem's 2019 diagram, flagged; poles 40 flagged; foul ground 18,600 (Clem's table, his page's 16,500 in alt) and backstop 55 sourced; pens under the bleachers since 2017, sourced; elevation 595 (Savant); orientation 40 flagged (Clem's NE); carry refitted 1.010 for the re-read wall; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the ivy and the basket, the hand-turned scoreboard with its plates, this game's line score, clock and standings flags, the bleachers and the rooftop bleachers across Waveland and Sheffield); the shoulds (the 2015 boards at their sizes and places, the basket, the retired numbers' flags on both poles); lights as the real ones are: six banks on 33 ft lattice towers on the grandstand roof, three down each side, none behind the plate; billboard slots blank where the real ones are (the boards, scripts, corner LED signs, door logos, ribbons, backstop, rooftop signs); the line score on the corner LED signs where the booth sees it (D115); what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,876 landings, 300 fouls, 160 off the wall, 40 robbed, 0 misses); HR index 102.3 against 103.8 (6,000 games, 2025 players; 98.5 with the 2015 players), runs 105.8 (104.0) against Savant 98.6, all inside the band of 8; 2006-2014's wall 102.7 on the fit's sample; before: HR 105.5, runs 108.5; booth dots Screenshots/hr_wall/wrigley_field_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed (CHC v BOS, seed 3, after Kauffman); the board-picture frame (the left-field board, shared layout with the batter's face); the park's close views; the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; wrigleyField.test, look.test, hr-audit, the pinned hash suites (only the Wrigley games moved), the season spec (wrigleyfield.spec), review, boards, depth, parks, features, signage, slots, boardpicture, parkseason, parkpicker, homeparks, v11dshared, platelogos, dugout, crowdfill, homerun, bullpen, cost; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 207 calls, 16,400 triangles from the booth (budget 240 / 18,000; Yankee Stadium 200, its 10 % cap 220), before 203 / 12,484; the whole frame 279 / 16,744, before 275 / 12,828"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, plan/V11_BUILD_LOG_P7.md, DECISIONS, STATE, LOG"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "wiki-chc",
+   "url": "https://en.wikipedia.org/wiki/Wrigley_Field"
+  },
+  {
+   "key": "wiki-chc-reno",
+   "url": "https://en.wikipedia.org/wiki/Wrigley_Field_renovations"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Distances are long established; the wall's corners and the markers' angles are read off Clem's diagram (estimated); the 2015 corner height is settled from the sources' descriptions.",
+ "home_seasons": [
+  {
+   "club": "CHC",
+   "name": "Chicago Cubs",
+   "from": 1916,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Weeghman Park",
+   "from": 1914,
+   "to": 1919,
+   "source": "https://www.mlb.com/cubs/ballpark/information/history"
+  },
+  {
+   "name": "Cubs Park",
+   "from": 1920,
+   "to": 1926,
+   "source": "https://www.mlb.com/cubs/ballpark/information/history"
+  },
+  {
+   "name": "Wrigley Field",
+   "from": 1927,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Wrigley_Field"
+  }
+ ]
+}

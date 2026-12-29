@@ -1,0 +1,2745 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://tbd-baseball/parks/schema.json",
+ "title": "TBD Baseball ballpark",
+ "description": "One ballpark, with one or more dimension configurations keyed by season range. Units: feet and degrees throughout. Angles are measured from the left-field foul line (0) to the right-field foul line (90); straightaway center field is 45. Home plate is the origin. See PARKS.md.",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "id",
+  "name",
+  "city",
+  "years_active",
+  "roof",
+  "surface",
+  "altitude_ft",
+  "orientation",
+  "configurations"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "const": 1
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9_]+$",
+   "description": "File name stem; stable forever."
+  },
+  "name": {
+   "type": "string",
+   "description": "Current official name (may include a sponsor; the app may show generic_name instead)."
+  },
+  "generic_name": {
+   "type": "string",
+   "description": "Sponsor-free display name, e.g. 'Bronx 2009-'."
+  },
+  "team": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Club abbreviation as used in teams_<year>.json (null for neutral)."
+  },
+  "city": {
+   "type": "string"
+  },
+  "opened": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "years_active": {
+   "type": "array",
+   "minItems": 2,
+   "maxItems": 2,
+   "items": {
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "description": "[first season, last season] as a big-league home (full scope, V11 W9: never clipped to the game's window); null last season = still in use."
+  },
+  "roof": {
+   "enum": [
+    "open",
+    "retractable",
+    "fixed"
+   ]
+  },
+  "surface": {
+   "enum": [
+    "grass",
+    "turf"
+   ]
+  },
+  "surface_note": {
+   "type": "string"
+  },
+  "altitude_ft": {
+   "type": "number"
+  },
+  "air": {
+   "description": "The park's average air (V4 P6): what a fly ball meets there on a typical day, 2021-2026 home games. null = the reference air (the neutral park). The sim reads temp_f, humidity_pct, roof_closed_share and carry; the rest is the record behind them and the means a later per-game weather draw varies around. See PARKS.md, 'Park air'.",
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "temp_f",
+      "humidity_pct",
+      "roof_closed_share",
+      "carry",
+      "estimated",
+      "games",
+      "seasons",
+      "sources"
+     ],
+     "properties": {
+      "temp_f": {
+       "type": "number",
+       "minimum": 50,
+       "maximum": 95,
+       "description": "Mean first-pitch temperature, deg F (indoors when the roof is closed)."
+      },
+      "humidity_pct": {
+       "type": "number",
+       "minimum": 5,
+       "maximum": 95,
+       "description": "Mean relative humidity at game time, %. Humid air is slightly LESS dense."
+      },
+      "roof_closed_share": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1,
+       "description": "Share of games with the roof closed: 0 open air, 1 a fixed dome."
+      },
+      "carry": {
+       "type": "number",
+       "minimum": 0.94,
+       "maximum": 1.06,
+       "description": "Fitted residual: a multiplier on the carry of a 400 ft fly ball for what density does not explain. From air/fit.json, never typed."
+      },
+      "carry_fit": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "additionalProperties": false,
+       "description": "What the fit aimed at and whether the band stopped it. null = not fitted (carry is 1).",
+       "properties": {
+        "target_hr": {
+         "type": "number"
+        },
+        "real_hr": {
+         "type": "number"
+        },
+        "seasons": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "clamped": {
+         "type": "boolean"
+        }
+       }
+      },
+      "estimated": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "temp_f",
+         "humidity_pct",
+         "roof_closed_share",
+         "carry"
+        ]
+       },
+       "description": "Which of the values are estimates rather than measurements. carry always is (it is fitted)."
+      },
+      "games": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "seasons": {
+       "type": "array",
+       "items": {
+        "type": "integer"
+       },
+       "minItems": 2,
+       "maxItems": 2,
+       "description": "First and last season of the record."
+      },
+      "wind": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "additionalProperties": false,
+       "description": "Box-score wind over the open-air games. Not read by the sim today (the mean wind's effect is inside carry); the mean a per-game wind draw starts from. null under a fixed dome.",
+       "properties": {
+        "games": {
+         "type": "integer"
+        },
+        "speed_mph": {
+         "type": "number"
+        },
+        "out_mph": {
+         "type": "number",
+         "description": "Mean of speed x (+1 blowing out, -1 blowing in, 0 across / calm / varies)."
+        },
+        "out_share": {
+         "type": "number"
+        },
+        "in_share": {
+         "type": "number"
+        },
+        "most_common": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       }
+      },
+      "note": {
+       "type": "string"
+      },
+      "sources": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "orientation": {
+   "type": "object",
+   "required": [
+    "bearing_deg",
+    "estimated"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "bearing_deg": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 360,
+     "description": "Compass bearing from home plate to straightaway CF (0 = north, 90 = east). Sun and shadows only; null = unknown (the app should fall back to 67, the ENE that MLB Rule 2.01 recommends)."
+    },
+    "estimated": {
+     "type": "boolean"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "backstop_ft": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Home plate to the backstop wall."
+  },
+  "foul_territory": {
+   "type": "object",
+   "required": [
+    "size"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "size": {
+     "enum": [
+      "small",
+      "average",
+      "large"
+     ]
+    },
+    "lf_line_side_wall_ft": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Distance from the LF foul line to the side wall, measured near the foul pole. Null if unknown."
+    },
+    "rf_line_side_wall_ft": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "note": {
+     "type": "string"
+    },
+    "area_sqft": {
+     "type": "number",
+     "description": "V5 P6: the foul ground's area. The sim's foul-out rate follows it."
+    },
+    "area_estimated": {
+     "type": "boolean"
+    },
+    "area_source": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "outline": {
+     "type": "object",
+     "required": [
+      "backstop_ft",
+      "lf",
+      "rf"
+     ],
+     "additionalProperties": false,
+     "description": "V5 P6: the park's own foul outline. A quarter circle of backstop_ft behind the plate, then the stands' distance off each foul line at stations down the line; the last station is the pole.",
+     "properties": {
+      "backstop_ft": {
+       "type": "number"
+      },
+      "lf": {
+       "type": "array",
+       "minItems": 3,
+       "items": {
+        "type": "object",
+        "required": [
+         "along_ft",
+         "off_ft",
+         "estimated"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "along_ft": {
+          "type": "number",
+          "description": "Feet down the foul line from the plate."
+         },
+         "off_ft": {
+          "type": "number",
+          "description": "Feet from the foul line to the stands, at right angles to the line."
+         },
+         "estimated": {
+          "type": "boolean"
+         }
+        }
+       }
+      },
+      "rf": {
+       "type": "array",
+       "minItems": 3,
+       "items": {
+        "type": "object",
+        "required": [
+         "along_ft",
+         "off_ft",
+         "estimated"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "along_ft": {
+          "type": "number",
+          "description": "Feet down the foul line from the plate."
+         },
+         "off_ft": {
+          "type": "number",
+          "description": "Feet from the foul line to the stands, at right angles to the line."
+         },
+         "estimated": {
+          "type": "boolean"
+         }
+        }
+       }
+      },
+      "fit_scale": {
+       "type": "number",
+       "description": "The one factor the generic shape was scaled by so the outline's area equals area_sqft."
+      },
+      "area_check_sqft": {
+       "type": "number"
+      }
+     }
+    },
+    "side_wall_estimated": {
+     "type": "boolean"
+    }
+   }
+  },
+  "bullpens": {
+   "type": "object",
+   "required": [
+    "location",
+    "in_play"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "location": {
+     "type": "string"
+    },
+    "in_play": {
+     "type": "boolean",
+     "description": "True when bullpen mounds sit in live foul territory (e.g. Tropicana Field)."
+    },
+    "visible": {
+     "type": "boolean",
+     "description": "Worth rendering from the booth camera."
+    },
+    "layout": {
+     "enum": [
+      "split",
+      "side-by-side",
+      "stacked",
+      "foul"
+     ]
+    },
+    "orientation": {
+     "enum": [
+      "parallel",
+      "perpendicular",
+      "unknown"
+     ]
+    },
+    "assignment": {
+     "enum": [
+      "sourced",
+      "inferred",
+      "unknown"
+     ],
+     "description": "Whether a source says which club has which pen."
+    },
+    "home": {
+     "type": "object",
+     "required": [
+      "side",
+      "behind_wall",
+      "foul_territory",
+      "where"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "side": {
+       "type": "string"
+      },
+      "angle_from_deg": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "angle_to_deg": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "behind_wall": {
+       "type": "boolean"
+      },
+      "foul_territory": {
+       "type": "boolean"
+      },
+      "level": {
+       "enum": [
+        "field",
+        "raised"
+       ]
+      },
+      "where": {
+       "type": "string"
+      }
+     }
+    },
+    "visitor": {
+     "type": "object",
+     "required": [
+      "side",
+      "behind_wall",
+      "foul_territory",
+      "where"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "side": {
+       "type": "string"
+      },
+      "angle_from_deg": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "angle_to_deg": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "behind_wall": {
+       "type": "boolean"
+      },
+      "foul_territory": {
+       "type": "boolean"
+      },
+      "level": {
+       "enum": [
+        "field",
+        "raised"
+       ]
+      },
+      "where": {
+       "type": "string"
+      }
+     }
+    },
+    "spans": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "description": "The wall angles a pen sits behind."
+    },
+    "angles_estimated": {
+     "type": "boolean"
+    },
+    "source": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "configurations": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "seasons",
+     "status"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "seasons": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "description": "[first season, last season] this configuration applies to, its real years (V11 W9); null last season = current."
+     },
+     "note": {
+      "type": "string"
+     },
+     "posted": {},
+     "wall": {
+      "type": "array",
+      "minItems": 3,
+      "description": "Outfield wall as a polyline from the LF foul pole (angle 0) to the RF foul pole (angle 90). Angles strictly increase. The wall between point i and point i+1 is a straight segment whose height is height_ft of point i. Points at least every 5 degrees plus every real corner and height change.",
+      "items": {
+       "type": "object",
+       "required": [
+        "angle_deg",
+        "distance_ft",
+        "height_ft",
+        "estimated",
+        "height_estimated"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "angle_deg": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 90
+        },
+        "distance_ft": {
+         "type": "number",
+         "description": "From home plate to the base of the wall."
+        },
+        "height_ft": {
+         "type": "number",
+         "description": "Wall height at this point, applying to the segment that starts here."
+        },
+        "x_ft": {
+         "type": "number",
+         "description": "Convenience: distance_ft * sin(angle_deg - 45). Negative = left of the plate-to-CF line."
+        },
+        "y_ft": {
+         "type": "number",
+         "description": "Convenience: distance_ft * cos(angle_deg - 45). Toward CF."
+        },
+        "estimated": {
+         "type": "boolean",
+         "description": "True when the point's position was interpolated or inferred rather than read from a source (posted markers and sourced corners are false)."
+        },
+        "height_estimated": {
+         "type": "boolean",
+         "description": "True when the wall height at this point is assumed rather than published."
+        },
+        "angle_assumed": {
+         "type": "boolean",
+         "description": "True when the distance is a posted marker but the marker's angle is assumed (power alleys default to 22.5 / 67.5)."
+        },
+        "label": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "foul_poles": {
+      "type": "object",
+      "required": [
+       "lf",
+       "rf"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "lf": {
+        "$ref": "#/$defs/pole"
+       },
+       "rf": {
+        "$ref": "#/$defs/pole"
+       }
+      }
+     },
+     "features": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "type",
+        "note"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "type": {
+         "type": "string",
+         "description": "Free text but prefer: high_wall, short_porch, notch, triangle, angled_wall, hill, catwalk, ivy, overhang, yellow_line, bullpen_in_play, manual_scoreboard, batters_eye, pool, in_play_pole, turf, scoreboard_wall."
+        },
+        "note": {
+         "type": "string"
+        },
+        "angle_from_deg": {
+         "type": "number"
+        },
+        "angle_to_deg": {
+         "type": "number"
+        }
+       }
+      }
+     },
+     "status": {
+      "enum": [
+       "researched",
+       "posted_only",
+       "not_researched"
+      ],
+      "description": "V11 W9: researched = a wall polyline the game plays; posted_only = posted distances known, no wall built (not playable); not_researched = known to exist, no numbers. The game only ever plays researched configurations."
+     },
+     "history": {
+      "type": "array",
+      "description": "V11 W9: the history's configurations this one stands for (their summary, the audit's comparison with the file, sources).",
+      "items": {
+       "type": "object"
+      }
+     },
+     "wall_heights": {
+      "description": "posted_only / not_researched: the heights as the history gives them (words or angle spans)"
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "allOf": [
+     {
+      "if": {
+       "properties": {
+        "status": {
+         "const": "researched"
+        }
+       }
+      },
+      "then": {
+       "required": [
+        "seasons",
+        "posted",
+        "wall",
+        "foul_poles"
+       ],
+       "properties": {
+        "posted": {
+         "type": "object",
+         "additionalProperties": false,
+         "description": "The distances painted on the wall, for display. The polyline is the geometry the sim uses.",
+         "properties": {
+          "lf_line": {
+           "type": "number"
+          },
+          "lcf": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "cf": {
+           "type": "number"
+          },
+          "rcf": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "rf_line": {
+           "type": "number"
+          },
+          "other": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "label",
+             "distance_ft"
+            ],
+            "properties": {
+             "label": {
+              "type": "string"
+             },
+             "distance_ft": {
+              "type": "number"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "else": {
+       "not": {
+        "anyOf": [
+         {
+          "required": [
+           "wall"
+          ]
+         },
+         {
+          "required": [
+           "foul_poles"
+          ]
+         }
+        ]
+       },
+       "properties": {
+        "posted": {
+         "type": [
+          "object",
+          "null"
+         ],
+         "description": "posted distances where known (any may be null)",
+         "additionalProperties": {
+          "type": [
+           "number",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Short source keys; full citations and confidence live in SOURCES.md."
+  },
+  "confidence": {
+   "enum": [
+    "high",
+    "medium",
+    "low"
+   ]
+  },
+  "confidence_note": {
+   "type": "string"
+  },
+  "stands": {
+   "type": "array",
+   "description": "V2: how many stand decks (0-4) run at each span of park angles (-135..225). The first span that contains an angle wins; build_parks writes the park's own spans first, then the generic ones. The app builds the decks from it (StandsBuilder.ts).",
+   "items": {
+    "type": "object",
+    "required": [
+     "angle_from",
+     "angle_to",
+     "tiers"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "angle_from": {
+      "type": "number",
+      "minimum": -135,
+      "maximum": 225
+     },
+     "angle_to": {
+      "type": "number",
+      "minimum": -135,
+      "maximum": 225
+     },
+     "tiers": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+     }
+    }
+   }
+  },
+  "landmarks": {
+   "type": "array",
+   "description": "V2 ballpark features: the landmarks that make the park itself, drawn in code and unbranded (LandmarkBuilder.ts). Angles in park terms, distances in feet from the plate; `beyond` is feet past the wall (bands that hug the wall follow it by angle).",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+     },
+     "kind": {
+      "enum": [
+       "skyline",
+       "mountains",
+       "hills",
+       "trees",
+       "water",
+       "building",
+       "rooftops",
+       "bridge",
+       "tower",
+       "fountains",
+       "pool",
+       "rocks",
+       "train",
+       "apple",
+       "bell",
+       "glove",
+       "pinwheels",
+       "crown",
+       "deck",
+       "berm",
+       "boat",
+       "lights"
+      ]
+     },
+     "angle_from": {
+      "type": "number"
+     },
+     "angle_to": {
+      "type": "number"
+     },
+     "angle": {
+      "type": "number"
+     },
+     "distance": {
+      "type": "number",
+      "minimum": 0
+     },
+     "beyond": {
+      "type": "number"
+     },
+     "depth": {
+      "type": "number",
+      "minimum": 0
+     },
+     "height": {
+      "type": "number",
+      "minimum": 0
+     },
+     "heights": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": "number"
+      }
+     },
+     "width": {
+      "type": "number",
+      "minimum": 0
+     },
+     "count": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "seed": {
+      "type": "integer"
+     },
+     "style": {
+      "type": "string"
+     },
+     "color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+     },
+     "palette": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "face_deg": {
+      "type": "number"
+     },
+     "note": {
+      "type": "string"
+     },
+     "distance_to": {
+      "type": "number",
+      "minimum": 0,
+      "description": "V10: the far end's distance from the plate (a bridge running away from the park, a boat's course)"
+     }
+    }
+   }
+  },
+  "home_dugout": {
+   "enum": [
+    "1B",
+    "3B"
+   ],
+   "description": "V2: which side the home club's dugout is on (the app draws both; the visitors take the other)."
+  },
+  "roof_display": {
+   "type": "object",
+   "required": [
+    "state"
+   ],
+   "additionalProperties": false,
+   "description": "V2: how the roof is shown: none (open air), dome (a fixed roof), closed or open (a retractable roof, parked over parked_from..parked_to when open).",
+   "properties": {
+    "state": {
+     "enum": [
+      "none",
+      "dome",
+      "closed",
+      "open"
+     ]
+    },
+    "parked_from": {
+     "type": "number"
+    },
+    "parked_to": {
+     "type": "number"
+    },
+    "back": {
+     "type": "number"
+    },
+    "base_height": {
+     "type": "number"
+    },
+    "span": {
+     "type": "number"
+    },
+    "width": {
+     "type": "number"
+    },
+    "rise": {
+     "type": "number"
+    },
+    "shut": {
+     "enum": ["dome", "shape"],
+     "description": "V11 P27: shut, 'dome' (default) draws the builders' shallow dome over the field; 'shape' draws the look's own retractable_roof shape closed and no dome"
+    }
+   }
+  },
+  "signage": {
+   "type": "array",
+   "description": "BRIEF_15 signage slots: named colour blocks where the park carries signage (wall bands, tier facades, boards, pole banners). The sim never reads this; the app draws each slot flat in `default` (or cycles `palette` per `panel_ft` panel) until `content` points at art (v2). Angles in park terms; facades may run into foul territory (-135..225). Facade `tier` is one of the app's four stand tiers (tops 8 / 18 / 28 / 44 ft). V11 D (settle pass 21) adds the billboard slot kinds (main-board, video-board, ribbon, wall-pad, static-billboard, rooftop-sign, backstop-sign, pole-sign), drawn blank (a neutral panel in a dark frame) with the content hook `signage_content`; the four old kinds need `default`.",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+     },
+     "kind": {
+      "enum": [
+       "wall-band",
+       "facade",
+       "board",
+       "pole-banner",
+       "main-board",
+       "video-board",
+       "ribbon",
+       "wall-pad",
+       "static-billboard",
+       "rooftop-sign",
+       "backstop-sign",
+       "pole-sign"
+      ]
+     },
+     "angle_from_deg": {
+      "type": "number",
+      "minimum": -135,
+      "maximum": 225
+     },
+     "angle_to_deg": {
+      "type": "number",
+      "minimum": -135,
+      "maximum": 225
+     },
+     "angle_deg": {
+      "type": "number",
+      "minimum": -135,
+      "maximum": 225,
+      "description": "board: where it faces the plate from"
+     },
+     "distance_ft": {
+      "type": "number",
+      "minimum": 0,
+      "description": "board: feet from the plate to its face"
+     },
+     "width_ft": {
+      "type": "number",
+      "minimum": 0
+     },
+     "height_ft": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 160
+      },
+      "description": "[bottom, top] in feet above the field (wall-band: clamped to the wall; facades sit under their tier's top and ignore it)"
+     },
+     "tier": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+     },
+     "side": {
+      "enum": [
+       "lf",
+       "rf"
+      ]
+     },
+     "panel_ft": {
+      "type": "number",
+      "minimum": 4,
+      "description": "the band is cut into panels this long, cycling `palette`"
+     },
+     "default": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+     },
+     "palette": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string",
+       "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+     },
+     "content": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "null for now; v2: an image path or a generated board id"
+     },
+     "note": {
+      "type": "string"
+     },
+     "beyond_ft": {
+      "type": "number",
+      "minimum": 0,
+      "description": "board (V8 note 6): instead of distance_ft, feet past the wall at angle_deg; the app places the face there"
+     },
+     "on_deck": {
+      "type": "boolean",
+      "description": "board (V8 note 6): height_ft counts up from the top of the stands under the board (a ribbon board on the fascia), not from the field"
+     },
+     "sweet_ft": {
+      "type": "number",
+      "minimum": 0,
+      "description": "board (V8 note 6, on_deck): the height the app aims the ribbon's top at when it picks a fascia (default about 40 ft)"
+     },
+     "mount": {
+      "enum": [
+       "wall",
+       "fascia",
+       "structure",
+       "backstop",
+       "pole"
+      ],
+      "description": "V11 D billboard slots: where the slot hangs, when not its kind's default (wall-pad: wall; ribbon: fascia; main-board, video-board, static-billboard, rooftop-sign: structure; backstop-sign: backstop; pole-sign: pole)"
+     },
+     "led": {
+      "type": "boolean",
+      "description": "V11 D: an LED face (blank it is a dark screen; its signage_content pictures rotate)"
+     },
+     "size_estimated": {
+      "type": "boolean",
+      "description": "V11 D: the size is an estimate read off photos (no source publishes it)"
+     },
+     "content_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "V11 D: the key of the slot's art in signage_content (default the slot's id)"
+     },
+     "base_ft": {
+      "type": "number",
+      "minimum": 0,
+      "description": "V11 D (structure): the frame box stands on this height instead of the deck under it (a rooftop sign on a structure)"
+     },
+     "thick_ft": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 20,
+      "description": "V11 D (fascia): the strip's height on the deck's face (default 3 ft)"
+     },
+     "offset_ft": {
+      "type": "number",
+      "description": "V11 D (backstop): feet off the line through the plate and second base, + toward first base"
+     }
+    }
+   }
+  },
+  "backstop": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "V5 P6: where backstop_ft comes from.",
+   "additionalProperties": false,
+   "properties": {
+    "estimated": {
+     "type": "boolean"
+    },
+    "source": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "alt": {
+     "type": "string",
+     "description": "Other values seen in sources."
+    }
+   }
+  },
+  "number_sources": {
+   "type": "array",
+   "description": "V5 P6: the sources behind the researched numbers (wall heights, poles, backstop, foul ground, bullpens).",
+   "items": {
+    "type": "object",
+    "required": [
+     "key",
+     "url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "key": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "look": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "description": "V5 P7: the park's look (PARKS.md, \"Park looks\"). Authored in parks/looks/<id>.json; the app's alone, the sim never reads it.",
+   "properties": {
+    "structure": {
+     "type": "string",
+     "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "seat": {
+     "type": "string",
+     "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "stands": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "angle_from",
+       "angle_to",
+       "decks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "angle_from": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225
+       },
+       "angle_to": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 226
+       },
+       "decks": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "required": [
+          "front",
+          "depth",
+          "bottom",
+          "top"
+         ],
+         "additionalProperties": false,
+         "properties": {
+          "front": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 260,
+           "description": "Feet back from the field's edge to the front row."
+          },
+          "depth": {
+           "type": "number",
+           "minimum": 4,
+           "maximum": 220
+          },
+          "bottom": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 220
+          },
+          "top": {
+           "type": "number",
+           "minimum": 1,
+           "maximum": 260
+          },
+          "seat": {
+           "type": "string",
+           "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "fascia": {
+           "type": "string",
+           "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "fascia_ft": {
+           "type": "number",
+           "minimum": 1,
+           "maximum": 20
+          },
+          "stripe": {
+           "type": "object",
+           "required": [
+            "at",
+            "depth",
+            "color"
+           ],
+           "additionalProperties": false,
+           "properties": {
+            "at": {
+             "type": "number",
+             "minimum": 0,
+             "maximum": 1
+            },
+            "depth": {
+             "type": "number"
+            },
+            "color": {
+             "type": "string",
+             "pattern": "^#[0-9A-Fa-f]{6}$"
+            }
+           }
+          },
+          "empty": {
+           "type": "string",
+           "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+         }
+        },
+        "maxItems": 5
+       },
+       "roof": {
+        "type": "object",
+        "required": [
+         "height",
+         "front",
+         "depth"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "height": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 300
+         },
+         "front": {
+          "type": "number"
+         },
+         "depth": {
+          "type": "number",
+          "minimum": 2
+         },
+         "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+         },
+         "style": {
+          "enum": [
+           "flat",
+           "frieze",
+           "zigzag",
+           "canopy"
+          ]
+         },
+         "trim": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+         },
+         "trim_ft": {
+          "type": "number"
+         },
+         "posts": {
+          "type": "boolean"
+         }
+        }
+       },
+       "back": {
+        "type": "object",
+        "required": [
+         "height"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "height": {
+          "type": "number"
+         },
+         "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+         }
+        }
+       },
+       "note": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "wall": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "angle_from",
+       "angle_to",
+       "material"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "angle_from": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 90
+       },
+       "angle_to": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 90
+       },
+       "material": {
+        "enum": [
+         "pad",
+         "brick",
+         "ivy",
+         "panel",
+         "chainlink",
+         "board",
+         "concrete",
+         "arches"
+        ]
+       },
+       "color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "top": {
+        "enum": [
+         "yellow",
+         "none",
+         "basket",
+         "rail"
+        ]
+       },
+       "note": {
+        "type": "string"
+       },
+       "top_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       }
+      }
+     }
+    },
+    "surface": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "grass": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "minItems": 2,
+       "maxItems": 2
+      },
+      "mow": {
+       "type": "object",
+       "required": [
+        "pattern"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "pattern": {
+         "enum": [
+          "stripes",
+          "checker",
+          "plain"
+         ]
+        },
+        "width_ft": {
+         "type": "number",
+         "minimum": 4,
+         "maximum": 60
+        },
+        "angle_deg": {
+         "type": "number"
+        }
+       }
+      },
+      "infield_mow": {
+       "type": "object",
+       "required": [
+        "pattern"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "pattern": {
+         "enum": [
+          "stripes",
+          "checker",
+          "plain"
+         ]
+        },
+        "width_ft": {
+         "type": "number",
+         "minimum": 4,
+         "maximum": 60
+        },
+        "angle_deg": {
+         "type": "number"
+        }
+       }
+      },
+      "dirt": {
+       "type": "string",
+       "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "track": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "width_ft": {
+         "type": "number",
+         "minimum": 8,
+         "maximum": 30
+        },
+        "color": {
+         "type": "string",
+         "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+       }
+      },
+      "mound": {
+       "type": "string",
+       "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
+    "lights": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "angle",
+       "kind",
+       "height"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "angle": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225
+       },
+       "kind": {
+        "enum": [
+         "tower",
+         "roof"
+        ]
+       },
+       "height": {
+        "type": "number",
+        "minimum": 20,
+        "maximum": 320
+       },
+       "back": {
+        "type": "number"
+       },
+       "width": {
+        "type": "number"
+       },
+       "rows": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 8
+       },
+       "color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       }
+      }
+     }
+    },
+    "lighting": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "day": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "sky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiSky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiGround": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemi": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sun": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sunColor": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "crowd": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        }
+       }
+      },
+      "dusk": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "sky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiSky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiGround": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemi": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sun": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sunColor": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "crowd": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        }
+       }
+      },
+      "night": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "sky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiSky": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemiGround": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "hemi": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sun": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        },
+        "sunColor": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 16777215
+        },
+        "crowd": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 3
+        }
+       }
+      }
+     }
+    },
+    "pieces": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "shape",
+       "angle",
+       "w",
+       "d",
+       "h",
+       "color"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "shape": {
+        "enum": [
+         "box",
+         "cylinder",
+         "cone",
+         "hex",
+         "face"
+        ]
+       },
+       "angle": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225
+       },
+       "distance": {
+        "type": "number"
+       },
+       "beyond": {
+        "type": "number"
+       },
+       "z": {
+        "type": "number"
+       },
+       "w": {
+        "type": "number",
+        "exclusiveMinimum": 0
+       },
+       "d": {
+        "type": "number",
+        "minimum": 0
+       },
+       "h": {
+        "type": "number",
+        "exclusiveMinimum": 0
+       },
+       "color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "face_deg": {
+        "type": "number"
+       },
+       "turn_deg": {
+        "type": "number"
+       },
+       "pitch_deg": {
+        "type": "number"
+       },
+       "roll_deg": {
+        "type": "number"
+       },
+       "finish": {
+        "enum": [
+         "plain",
+         "windows",
+         "grid",
+         "brick"
+        ]
+       },
+       "glow": {
+        "type": "boolean"
+       },
+       "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 40
+       },
+       "step": {
+        "type": "number"
+       },
+       "note": {
+        "type": "string"
+       }
+      }
+     },
+     "maxItems": 120
+    },
+    "eye": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "required": [
+      "angle_from",
+      "angle_to",
+      "height"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "angle_from": {
+       "type": "number"
+      },
+      "angle_to": {
+       "type": "number"
+      },
+      "height": {
+       "type": "number"
+      },
+      "depth": {
+       "type": "number"
+      },
+      "color": {
+       "type": "string",
+       "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+     }
+    },
+    "drop_landmarks": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "review": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "views": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "id",
+         "title",
+         "x",
+         "y",
+         "yaw",
+         "pitch",
+         "distance"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+         },
+         "title": {
+          "type": "string"
+         },
+         "x": {
+          "type": "number"
+         },
+         "y": {
+          "type": "number"
+         },
+         "z": {
+          "type": "number"
+         },
+         "yaw": {
+          "type": "number"
+         },
+         "pitch": {
+          "type": "number"
+         },
+         "distance": {
+          "type": "number"
+         }
+        }
+       }
+      },
+      "checklist": {
+       "type": "object",
+       "required": [
+        "real",
+        "estimated",
+        "missing"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "real": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "estimated": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "missing": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       }
+      },
+      "standard": {
+       "description": "V11 park standard: the boxes A to H, each done, n/a (with why) or open (with why); a map {box: state | {state, why}} or a list [{box, state, why}] (scripts/review-sheets.py)",
+       "type": ["object", "array"]
+      },
+      "photos": {
+       "description": "V11 park standard E: the photo-reference list, links only",
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": ["what", "url"],
+        "additionalProperties": false,
+        "properties": {
+         "what": {"type": "string"},
+         "url": {"type": "string"}
+        }
+       }
+      }
+     }
+    },
+    "sources": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "note": {
+     "type": "string"
+    },
+    "signage": {
+     "type": "array",
+     "description": "Slots that replace (by id), add to or remove from the park's generated signage.",
+     "items": {
+      "type": "object",
+      "required": [
+       "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+       },
+       "kind": {
+        "enum": [
+         "wall-band",
+         "facade",
+         "board",
+         "pole-banner",
+         "main-board",
+         "video-board",
+         "ribbon",
+         "wall-pad",
+         "static-billboard",
+         "rooftop-sign",
+         "backstop-sign",
+         "pole-sign"
+        ]
+       },
+       "angle_from_deg": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225
+       },
+       "angle_to_deg": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225
+       },
+       "angle_deg": {
+        "type": "number",
+        "minimum": -135,
+        "maximum": 225,
+        "description": "board: where it faces the plate from"
+       },
+       "distance_ft": {
+        "type": "number",
+        "minimum": 0,
+        "description": "board: feet from the plate to its face"
+       },
+       "width_ft": {
+        "type": "number",
+        "minimum": 0
+       },
+       "height_ft": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 160
+        },
+        "description": "[bottom, top] in feet above the field (wall-band: clamped to the wall; facades sit under their tier's top and ignore it)"
+       },
+       "tier": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 3
+       },
+       "side": {
+        "enum": [
+         "lf",
+         "rf"
+        ]
+       },
+       "panel_ft": {
+        "type": "number",
+        "minimum": 4,
+        "description": "the band is cut into panels this long, cycling `palette`"
+       },
+       "default": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "palette": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "type": "string",
+         "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+       },
+       "content": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "null for now; v2: an image path or a generated board id"
+       },
+       "note": {
+        "type": "string"
+       },
+       "remove": {
+        "type": "boolean",
+        "description": "Drop the generated slot with this id."
+       },
+       "beyond_ft": {
+        "type": "number",
+        "minimum": 0,
+        "description": "board (V8 note 6): instead of distance_ft, feet past the wall at angle_deg; the app places the face there"
+       },
+       "on_deck": {
+        "type": "boolean",
+        "description": "board (V8 note 6): height_ft counts up from the top of the stands under the board (a ribbon board on the fascia), not from the field"
+       },
+       "sweet_ft": {
+        "type": "number",
+        "minimum": 0,
+        "description": "board (V8 note 6, on_deck): the height the app aims the ribbon's top at when it picks a fascia (default about 40 ft)"
+       },
+       "mount": {
+        "enum": [
+         "wall",
+         "fascia",
+         "structure",
+         "backstop",
+         "pole"
+        ],
+        "description": "V11 D billboard slots: where the slot hangs, when not its kind's default (wall-pad: wall; ribbon: fascia; main-board, video-board, static-billboard, rooftop-sign: structure; backstop-sign: backstop; pole-sign: pole)"
+       },
+       "led": {
+        "type": "boolean",
+        "description": "V11 D: an LED face (blank it is a dark screen; its signage_content pictures rotate)"
+       },
+       "size_estimated": {
+        "type": "boolean",
+        "description": "V11 D: the size is an estimate read off photos (no source publishes it)"
+       },
+       "content_id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "description": "V11 D: the key of the slot's art in signage_content (default the slot's id)"
+       },
+       "base_ft": {
+        "type": "number",
+        "minimum": 0,
+        "description": "V11 D (structure): the frame box stands on this height instead of the deck under it (a rooftop sign on a structure)"
+       },
+       "thick_ft": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 20,
+        "description": "V11 D (fascia): the strip's height on the deck's face (default 3 ft)"
+       },
+       "offset_ft": {
+        "type": "number",
+        "description": "V11 D (backstop): feet off the line through the plate and second base, + toward first base"
+       }
+      }
+     }
+    },
+    "landmarks": {
+     "type": "array",
+     "description": "Typed landmarks (the kinds of park_data.LANDMARKS) added to the park's own.",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+       },
+       "kind": {
+        "enum": [
+         "skyline",
+         "mountains",
+         "hills",
+         "trees",
+         "water",
+         "building",
+         "rooftops",
+         "bridge",
+         "tower",
+         "fountains",
+         "pool",
+         "rocks",
+         "train",
+         "apple",
+         "bell",
+         "glove",
+         "pinwheels",
+         "crown",
+         "deck",
+         "berm",
+         "boat",
+         "lights"
+        ]
+       },
+       "angle_from": {
+        "type": "number"
+       },
+       "angle_to": {
+        "type": "number"
+       },
+       "angle": {
+        "type": "number"
+       },
+       "distance": {
+        "type": "number",
+        "minimum": 0
+       },
+       "beyond": {
+        "type": "number"
+       },
+       "depth": {
+        "type": "number",
+        "minimum": 0
+       },
+       "height": {
+        "type": "number",
+        "minimum": 0
+       },
+       "heights": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": "number"
+        }
+       },
+       "width": {
+        "type": "number",
+        "minimum": 0
+       },
+       "count": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "seed": {
+        "type": "integer"
+       },
+       "style": {
+        "type": "string"
+       },
+       "color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "palette": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "face_deg": {
+        "type": "number"
+       },
+       "note": {
+        "type": "string"
+       },
+       "distance_to": {
+        "type": "number",
+        "minimum": 0,
+        "description": "V10: the far end's distance from the plate (a bridge running away from the park, a boat's course)"
+       }
+      }
+     }
+    },
+    "home_dugout": {
+     "enum": [
+      "1B",
+      "3B"
+     ]
+    },
+    "roof_display": {
+     "type": "object",
+     "required": [
+      "state"
+     ],
+     "additionalProperties": false,
+     "description": "V2: how the roof is shown: none (open air), dome (a fixed roof), closed or open (a retractable roof, parked over parked_from..parked_to when open).",
+     "properties": {
+      "state": {
+       "enum": [
+        "none",
+        "dome",
+        "closed",
+        "open"
+       ]
+      },
+      "parked_from": {
+       "type": "number"
+      },
+      "parked_to": {
+       "type": "number"
+      },
+      "back": {
+       "type": "number"
+      },
+      "base_height": {
+       "type": "number"
+      },
+      "span": {
+       "type": "number"
+      },
+      "width": {
+       "type": "number"
+      },
+      "rise": {
+       "type": "number"
+      },
+      "shut": {
+       "enum": ["dome", "shape"],
+       "description": "V11 P27: shut, 'dome' (default) the builders' dome; 'shape' the look's own retractable_roof closed, no dome"
+      }
+     }
+    },
+    "pole_color": {
+     "type": "string",
+     "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "signage_content": {
+     "type": "object",
+     "description": "V11 D (settle pass 21): pictures for the billboard slots, by the slot's content_id (default its id). Blank in v.11 (D80); a missing file leaves the blank panel. See PARKS.md 'Signage slots'.",
+     "additionalProperties": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "image": {
+        "type": "string",
+        "description": "a repo path under assets/, data/ or parks/ (assets/signage/ by convention)"
+       },
+       "seasons": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "description": "[from, to | null]: the image is in force only in these seasons"
+       },
+       "images": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "required": [
+          "image"
+         ],
+         "additionalProperties": false,
+         "properties": {
+          "image": {
+           "type": "string"
+          },
+          "seasons": {
+           "type": "array",
+           "minItems": 2,
+           "maxItems": 2,
+           "items": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           }
+          }
+         }
+        }
+       },
+       "rotate_s": {
+        "type": "number",
+        "minimum": 1,
+        "description": "an LED slot cycles its images every rotate_s seconds (default 8)"
+       }
+      }
+     }
+    },
+    "cues": {
+     "type": "array",
+     "description": "V11 D: the park's cues (packages/app/src/renderer/game/park/cues.ts): a sound and a picture on a moment of the game. None shipped yet.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "event"
+      ],
+      "properties": {
+       "event": {
+        "enum": [
+         "home_run",
+         "home_run_home",
+         "home_run_away",
+         "strikeout",
+         "strikeout_home",
+         "strikeout_away",
+         "win",
+         "win_home",
+         "win_away",
+         "first_pitch"
+        ]
+       },
+       "sound": {
+        "type": "string"
+       },
+       "picture": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "target",
+         "action"
+        ],
+        "properties": {
+         "target": {
+          "type": "string"
+         },
+         "action": {
+          "enum": [
+           "raise",
+           "spin",
+           "light",
+           "show"
+          ]
+         },
+         "amount": {
+          "type": "number"
+         },
+         "seconds": {
+          "type": "number"
+         }
+        }
+       },
+       "note": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "shapes": {
+     "type": "array",
+     "description": "V11 D: the general shapes (packages/sim/src/lookShapes.ts; the app draws and the landing reads the same boxes): board_face (a scoreboard face with number slots), frieze (an arched lattice under a roof rim), rim_lights (a continuous row of low lights along a roof rim), retractable_roof (arched panels on tracks).",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "kind"
+      ],
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "kind": {
+        "enum": [
+         "board_face",
+         "frieze",
+         "rim_lights",
+         "retractable_roof"
+        ]
+       },
+       "angle": {
+        "type": "number"
+       },
+       "distance": {
+        "type": "number"
+       },
+       "beyond": {
+        "type": "number"
+       },
+       "z": {
+        "type": "number"
+       },
+       "w": {
+        "type": "number"
+       },
+       "h": {
+        "type": "number"
+       },
+       "d": {
+        "type": "number"
+       },
+       "face_deg": {
+        "type": "number"
+       },
+       "cols": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "rows": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "gap_ft": {
+        "type": "number"
+       },
+       "slot_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "mark_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "angle_from": {
+        "type": "number"
+       },
+       "angle_to": {
+        "type": "number"
+       },
+       "back": {
+        "type": "number"
+       },
+       "height": {
+        "type": "number"
+       },
+       "drop": {
+        "type": "number"
+       },
+       "bay_ft": {
+        "type": "number"
+       },
+       "lamp_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "step_deg": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "V11 P1 (frieze, rim_lights): degrees one straight piece of the rim covers (default 2.5)"
+       },
+       "arch_pieces": {
+        "type": "integer",
+        "minimum": 2,
+        "description": "V11 P1 (frieze): straight pieces per arch (default 4)"
+       },
+       "fill": {
+        "type": "boolean",
+        "description": "V11 P1 (frieze): an arcade, the spandrels filled between the arches and the top bar"
+       },
+       "member_ft": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "V11 P1 (frieze): the width of a post and the depth of the lattice (default 0.8)"
+       },
+       "lamps": {
+        "enum": ["row", "housing"],
+        "description": "V11 P1 (rim_lights): lamps as their own strip (row, default) or the housing lit by night"
+       },
+       "axis_deg": {
+        "type": "number"
+       },
+       "panels": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "rise": {
+        "type": "number"
+       },
+       "radius": {
+        "type": "number"
+       },
+       "center_ft": {
+        "type": "number"
+       },
+       "span_ft": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "V11 P27 (retractable_roof): the arch's span across the tracks (default 2 x radius)"
+       },
+       "split": {
+        "type": "boolean",
+        "description": "V11 P27 (retractable_roof): the panels part in the middle, half parking nested at each end of the tracks"
+       },
+       "nest_ft": {
+        "type": "number",
+        "description": "V11 P27 (retractable_roof, split): the step between nested parked panels (default 9)"
+       },
+       "track_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "state": {
+        "enum": [
+         "closed",
+         "parked"
+        ]
+       },
+       "color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "backstop": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "V11 D (#70): the padded wall at the foot of the backstop (ParkBuilder.ts backstopPad).",
+     "properties": {
+      "padding": {
+       "type": "string",
+       "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "height": {
+       "type": "number",
+       "minimum": 2,
+       "maximum": 20
+      }
+     }
+    }
+   }
+  },
+  "climate": {
+   "type": "object",
+   "required": [
+    "temps_f",
+    "wind_mph",
+    "exposure"
+   ],
+   "additionalProperties": false,
+   "description": "V4 P14: what a game's weather is drawn from (all [est], see park_data.CLIMATE). The sim centres a park on its own season average, so this adds game-to-game variety without moving the park's factor.",
+   "properties": {
+    "temps_f": {
+     "type": "array",
+     "minItems": 6,
+     "maxItems": 6,
+     "items": {
+      "type": "number"
+     },
+     "description": "Game-time temperature, April to September, degrees F."
+    },
+    "wind_mph": {
+     "type": "number",
+     "minimum": 0
+    },
+    "exposure": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1.5
+    },
+    "estimated": {
+     "type": "boolean"
+    },
+    "close_above": {
+     "type": "number",
+     "description": "Retractable roof: closed when the outdoor temperature is above this."
+    },
+    "close_below": {
+     "type": "number"
+    },
+    "rain": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "Retractable roof: share of games closed for rain."
+    },
+    "open_air": {
+     "type": "boolean",
+     "description": "The roof is an umbrella: closed, the air is still the outdoor air."
+    }
+   }
+  },
+  "home_seasons": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "club",
+     "from",
+     "to"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "club": {
+      "type": "string",
+      "description": "the game's club abbreviation (the park file's team)"
+     },
+     "name": {
+      "type": "string",
+      "description": "the club's name in the source (e.g. Tampa Bay Devil Rays / Rays)"
+     },
+     "from": {
+      "type": "integer"
+     },
+     "to": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "description": "null = still the club's home"
+     }
+    }
+   },
+   "description": "V11 W9: every season the park was a big-league club's home, full scope. A club away for a while (another park on file for those seasons) gets two rows. Built from history/park_history.json."
+  },
+  "names_by_year": {
+   "type": "array",
+   "description": "V11 W9: the park's names by season, sponsors included, announced future names too (announced: true). kind \"field\" is a name for the playing field only; the park's shown name does not change for it.",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "from",
+     "to"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "from": {
+      "type": "integer"
+     },
+     "to": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "kind": {
+      "enum": [
+       "field"
+      ]
+     },
+     "announced": {
+      "type": "boolean"
+     },
+     "source": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "signage_content": {
+   "type": "object",
+   "description": "V11 D (settle pass 21): pictures for the billboard slots, by the slot's content_id (default its id). Blank in v.11 (D80); a missing file leaves the blank panel. See PARKS.md 'Signage slots'.",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "image": {
+      "type": "string",
+      "description": "a repo path under assets/, data/ or parks/ (assets/signage/ by convention)"
+     },
+     "seasons": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "description": "[from, to | null]: the image is in force only in these seasons"
+     },
+     "images": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "image"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "image": {
+         "type": "string"
+        },
+        "seasons": {
+         "type": "array",
+         "minItems": 2,
+         "maxItems": 2,
+         "items": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     },
+     "rotate_s": {
+      "type": "number",
+      "minimum": 1,
+      "description": "an LED slot cycles its images every rotate_s seconds (default 8)"
+     }
+    }
+   }
+  }
+ },
+ "$defs": {
+  "pole": {
+   "type": "object",
+   "required": [
+    "distance_ft",
+    "height_ft",
+    "height_estimated"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "distance_ft": {
+     "type": "number"
+    },
+    "height_ft": {
+     "type": "number",
+     "description": "Pole height above the field. Rarely published; 40 ft is the estimate used when unknown."
+    },
+    "height_estimated": {
+     "type": "boolean"
+    }
+   }
+  }
+ }
+}

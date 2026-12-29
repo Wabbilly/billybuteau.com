@@ -1,0 +1,217 @@
+{
+ "season": 2016,
+ "source": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2016&standingsTypes=regularSeason",
+ "fetched": "2026-09-29",
+ "teams": [
+  {
+   "team_id": 108,
+   "name": "Angels",
+   "w": 74,
+   "l": 88,
+   "pct": 0.457
+  },
+  {
+   "team_id": 109,
+   "name": "D-backs",
+   "w": 69,
+   "l": 93,
+   "pct": 0.426
+  },
+  {
+   "team_id": 110,
+   "name": "Orioles",
+   "w": 89,
+   "l": 73,
+   "pct": 0.549
+  },
+  {
+   "team_id": 111,
+   "name": "Red Sox",
+   "w": 93,
+   "l": 69,
+   "pct": 0.574
+  },
+  {
+   "team_id": 112,
+   "name": "Cubs",
+   "w": 103,
+   "l": 58,
+   "pct": 0.64
+  },
+  {
+   "team_id": 113,
+   "name": "Reds",
+   "w": 68,
+   "l": 94,
+   "pct": 0.42
+  },
+  {
+   "team_id": 114,
+   "name": "Indians",
+   "w": 94,
+   "l": 67,
+   "pct": 0.584
+  },
+  {
+   "team_id": 115,
+   "name": "Rockies",
+   "w": 75,
+   "l": 87,
+   "pct": 0.463
+  },
+  {
+   "team_id": 116,
+   "name": "Tigers",
+   "w": 86,
+   "l": 75,
+   "pct": 0.534
+  },
+  {
+   "team_id": 117,
+   "name": "Astros",
+   "w": 84,
+   "l": 78,
+   "pct": 0.519
+  },
+  {
+   "team_id": 118,
+   "name": "Royals",
+   "w": 81,
+   "l": 81,
+   "pct": 0.5
+  },
+  {
+   "team_id": 119,
+   "name": "Dodgers",
+   "w": 91,
+   "l": 71,
+   "pct": 0.562
+  },
+  {
+   "team_id": 120,
+   "name": "Nationals",
+   "w": 95,
+   "l": 67,
+   "pct": 0.586
+  },
+  {
+   "team_id": 121,
+   "name": "Mets",
+   "w": 87,
+   "l": 75,
+   "pct": 0.537
+  },
+  {
+   "team_id": 133,
+   "name": "Athletics",
+   "w": 69,
+   "l": 93,
+   "pct": 0.426
+  },
+  {
+   "team_id": 134,
+   "name": "Pirates",
+   "w": 78,
+   "l": 83,
+   "pct": 0.484
+  },
+  {
+   "team_id": 135,
+   "name": "Padres",
+   "w": 68,
+   "l": 94,
+   "pct": 0.42
+  },
+  {
+   "team_id": 136,
+   "name": "Mariners",
+   "w": 86,
+   "l": 76,
+   "pct": 0.531
+  },
+  {
+   "team_id": 137,
+   "name": "Giants",
+   "w": 87,
+   "l": 75,
+   "pct": 0.537
+  },
+  {
+   "team_id": 138,
+   "name": "Cardinals",
+   "w": 86,
+   "l": 76,
+   "pct": 0.531
+  },
+  {
+   "team_id": 139,
+   "name": "Rays",
+   "w": 68,
+   "l": 94,
+   "pct": 0.42
+  },
+  {
+   "team_id": 140,
+   "name": "Rangers",
+   "w": 95,
+   "l": 67,
+   "pct": 0.586
+  },
+  {
+   "team_id": 141,
+   "name": "Blue Jays",
+   "w": 89,
+   "l": 73,
+   "pct": 0.549
+  },
+  {
+   "team_id": 142,
+   "name": "Twins",
+   "w": 59,
+   "l": 103,
+   "pct": 0.364
+  },
+  {
+   "team_id": 143,
+   "name": "Phillies",
+   "w": 71,
+   "l": 91,
+   "pct": 0.438
+  },
+  {
+   "team_id": 144,
+   "name": "Braves",
+   "w": 68,
+   "l": 93,
+   "pct": 0.422
+  },
+  {
+   "team_id": 145,
+   "name": "White Sox",
+   "w": 78,
+   "l": 84,
+   "pct": 0.481
+  },
+  {
+   "team_id": 146,
+   "name": "Marlins",
+   "w": 79,
+   "l": 82,
+   "pct": 0.491
+  },
+  {
+   "team_id": 147,
+   "name": "Yankees",
+   "w": 84,
+   "l": 78,
+   "pct": 0.519
+  },
+  {
+   "team_id": 158,
+   "name": "Brewers",
+   "w": 73,
+   "l": 89,
+   "pct": 0.451
+  }
+ ]
+}

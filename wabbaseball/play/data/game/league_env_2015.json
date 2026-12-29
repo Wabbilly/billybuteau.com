@@ -1,0 +1,219 @@
+{
+ "schema_version": "2.0",
+ "kind": "league_env",
+ "season": 2015,
+ "definition": "MLB 2015 regular season, all players (Stats API playerPool=all), through 2015 season complete",
+ "data_through": "2015 season complete",
+ "generated": "2026-11-28",
+ "totals": {
+  "pa": 183628,
+  "ab": 165488,
+  "h": 42106,
+  "2b": 8242,
+  "3b": 939,
+  "hr": 4909,
+  "bb": 14073,
+  "ibb": 951,
+  "hbp": 1602,
+  "so": 37446,
+  "sb": 2505,
+  "cs": 1064,
+  "sf": 1232,
+  "sh": 1200,
+  "gidp": 3739,
+  "go": 46351,
+  "ao": 42018,
+  "pitches": 702301,
+  "team_games": 4858,
+  "runs": 20647,
+  "innings": 43407.7,
+  "wp": 1758,
+  "pb": 321,
+  "pickoffs": 295,
+  "catcher_pickoffs": 72,
+  "balks": 141,
+  "sh_pitchers": 491,
+  "pa_pitchers": 5406,
+  "called_strikeouts": 8729,
+  "fielders_entered": 6130
+ },
+ "pa_outcomes": {
+  "k": 0.20392,
+  "bb": 0.07664,
+  "ibb": 0.00518,
+  "hbp": 0.00872,
+  "1b": 0.15257,
+  "2b": 0.04488,
+  "3b": 0.00511,
+  "hr": 0.02673,
+  "in_play_out": 0.48141,
+  "sac_bunt": 0.00653,
+  "sac_fly": 0.00671,
+  "sac_bunt_position_players": 0.00398,
+  "note": "fractions of PA; in_play_out includes sacrifices, GIDP and reached-on-error; sac_bunt_position_players is per PA by everyone but pitchers"
+ },
+ "on_contact": {
+  "babip": 0.2991,
+  "hr_per_bbe": 0.03761,
+  "hr_per_fb": 0.19441,
+  "woba_on_contact_actual": 0.36587,
+  "xwoba_on_contact": 0.36144,
+  "gb_pct": 46.45166,
+  "fb_pct": 20.142,
+  "ld_pct": 26.70275,
+  "pu_pct": 6.70524,
+  "pull_pct": 36.3209,
+  "center_pct": 37.88427,
+  "oppo_pct": 25.30026,
+  "ground_out_to_air_out": 1.10312,
+  "note": "batted-ball mix is the PA-weighted mean over hitters with 100+ PA (Savant custom leaderboard); hr_per_fb uses the same hitters' HR and fly-ball counts; out rates by batted-ball type are not on any cached source"
+ },
+ "running": {
+  "sb_per_pa": 0.01364,
+  "cs_per_pa": 0.00579,
+  "sb_success": 0.70188,
+  "sb_attempts_per_baserunner": 0.08169,
+  "gidp_per_pa": 0.02036,
+  "sprint_speed_mean_ftps": 26.89569,
+  "pa_on_third_lt2_per_pa": 0.05126,
+  "note": "attempts per baserunner uses 1B + BB + HBP as the opportunity proxy (true steal opportunities are not on any cached source); pa_on_third_lt2_per_pa is the share of plate appearances that began with a runner on third and fewer than two out (Savant search)"
+ },
+ "pitch_level": {
+  "pitches_per_pa": 3.82459,
+  "swing_pct": 47.20826,
+  "z_swing_pct": 66.41416,
+  "o_swing_pct": 29.48247,
+  "z_contact_pct": 84.69649,
+  "o_contact_pct": 62.11475,
+  "whiff_pct": 22.51804,
+  "zone_pct": 48.29544,
+  "edge_pct": 42.78173,
+  "f_strike_pct": 60.95638,
+  "meatball_pct": 7.19489,
+  "fastball_pct": 62.91344,
+  "breaking_pct": 24.89563,
+  "offspeed_pct": 12.92943,
+  "fastball_velo_mean": 92.25372,
+  "k_looking_share": 0.23311,
+  "note": "k_looking_share is called third strikes over strikeouts (Savant search); hitter-side rates are PA-weighted means over hitters with 100+ PA; zone / edge / first-pitch-strike / pitch mix are BF-weighted means over pitchers with 15+ IP; foul % is not on any cached source"
+ },
+ "batted_ball_quality": {
+  "avg_ev": 88.30907,
+  "ev50": 98.37188,
+  "hard_hit_pct": 33.80838,
+  "barrel_pct": 5.38695,
+  "avg_la": 11.09568,
+  "sweet_spot_pct": 31.91719,
+  "avg_distance_ft": 169.5449,
+  "avg_hr_distance_ft": 397.4924,
+  "player_mean_sd": {
+   "avg_ev": 2.370160123668905,
+   "avg_la": 4.530768117418995
+  },
+  "note": "BBE-weighted means over hitters on the exit-velocity leaderboard; player_mean_sd is the spread of player averages, not of individual batted balls"
+ },
+ "scoring": {
+  "runs_per_team_game": 4.2501,
+  "league_era": 3.95495,
+  "runs_per_9": 4.28088
+ },
+ "battery": {
+  "wp_per_pa": 0.00957,
+  "pb_per_pa": 0.00175,
+  "pickoff_per_pa": 0.00161,
+  "catcher_pickoff_per_pa": 0.00039,
+  "balk_per_pa": 0.00077,
+  "note": "wild pitches, balks and pickoffs from the pitching lines, passed balls and catcher pickoffs from the catchers' fielding lines (Stats API season totals); a pickoff that became a caught stealing is in both counts"
+ },
+ "substitutions": {
+  "fielders_entered_per_team_game": 1.26184,
+  "note": "games minus games started, summed over the eight field positions: every time a man took a position he did not start at (defensive replacements, pinch hitters and runners who stayed in, position switches). The only substitution count on a cached source"
+ },
+ "pitcher_batting": {
+  "pa": 5406,
+  "share_of_pa": 0.02944,
+  "k": 0.37717,
+  "bb": 0.02645,
+  "hbp": 0.0024,
+  "sac_bunt": 0.09083,
+  "babip": 0.22189,
+  "woba_on_contact": 0.22566,
+  "note": "hitting lines of players listed at P (Stats API); woba_on_contact uses fixed weights 0.88 / 1.25 / 1.58 / 2.03 over AB - K + SF"
+ },
+ "errors_by_position": {
+  "1B": {
+   "errors": 267,
+   "chances": 44635,
+   "innings": 43386.9,
+   "error_rate_per_chance": 0.006,
+   "errors_per_9_innings": 0.0554
+  },
+  "2B": {
+   "errors": 353,
+   "chances": 22935,
+   "innings": 43384.8,
+   "error_rate_per_chance": 0.0154,
+   "errors_per_9_innings": 0.0732
+  },
+  "3B": {
+   "errors": 561,
+   "chances": 12863,
+   "innings": 43386.9,
+   "error_rate_per_chance": 0.0436,
+   "errors_per_9_innings": 0.1164
+  },
+  "C": {
+   "errors": 278,
+   "chances": 40634,
+   "innings": 43388.3,
+   "error_rate_per_chance": 0.0068,
+   "errors_per_9_innings": 0.0577
+  },
+  "CF": {
+   "errors": 129,
+   "chances": 12405,
+   "innings": 43389.0,
+   "error_rate_per_chance": 0.0104,
+   "errors_per_9_innings": 0.0268
+  },
+  "LF": {
+   "errors": 138,
+   "chances": 9066,
+   "innings": 43367.3,
+   "error_rate_per_chance": 0.0152,
+   "errors_per_9_innings": 0.0286
+  },
+  "P": {
+   "errors": 374,
+   "chances": 8127,
+   "innings": 43242.7,
+   "error_rate_per_chance": 0.046,
+   "errors_per_9_innings": 0.0778
+  },
+  "RF": {
+   "errors": 161,
+   "chances": 9871,
+   "innings": 43380.6,
+   "error_rate_per_chance": 0.0163,
+   "errors_per_9_innings": 0.0334
+  },
+  "SS": {
+   "errors": 569,
+   "chances": 21276,
+   "innings": 43389.7,
+   "error_rate_per_chance": 0.0267,
+   "errors_per_9_innings": 0.118
+  }
+ },
+ "rules_hint": {
+  "dh_universal": false,
+  "dh_in_al_parks": true,
+  "extra_inning_runner": false,
+  "three_batter_minimum": false,
+  "shift_limits": false,
+  "pitch_clock": false,
+  "larger_bases": false,
+  "disengagement_limit": null,
+  "note": "informational; the game's rules toggles default to these. dh_universal false = the DH in American League parks only; disengagement_limit = pickoff throws / step-offs allowed per plate appearance without penalty (2023 on)"
+ }
+}

@@ -1,0 +1,3639 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "tbd-baseball/game-export/2.0",
+ "title": "TBD Baseball game export",
+ "description": "Schemas for the files export_game.py writes under data/game/. Pick the one matching the file's `kind`.",
+ "oneOf": [
+  {
+   "$ref": "#/$defs/players_file"
+  },
+  {
+   "$ref": "#/$defs/league_env_file"
+  },
+  {
+   "$ref": "#/$defs/teams_file"
+  },
+  {
+   "$ref": "#/$defs/rosters_file"
+  },
+  {
+   "$ref": "#/$defs/jersey_gaps_file"
+  }
+ ],
+ "$defs": {
+  "players_file": {
+   "type": "object",
+   "properties": {
+    "schema_version": {
+     "const": "2.0"
+    },
+    "kind": {
+     "const": "players"
+    },
+    "season": {
+     "type": "integer"
+    },
+    "data_through": {
+     "type": "string"
+    },
+    "generated": {
+     "type": "string"
+    },
+    "engine": {
+     "type": "object"
+    },
+    "overall_scale": {
+     "type": "object",
+     "properties": {
+      "center": {
+       "const": 70
+      },
+      "slope": {
+       "const": 12
+      },
+      "shift_from_v1": {
+       "const": 10
+      },
+      "pitcher_card": {
+       "const": {
+        "SP": {
+         "center": 76,
+         "slope": 12
+        },
+        "RP": {
+         "center": 72,
+         "slope": 10
+        }
+       }
+      }
+     },
+     "required": [
+      "center",
+      "slope",
+      "shift_from_v1"
+     ],
+     "additionalProperties": false
+    },
+    "counts": {
+     "type": "object"
+    },
+    "replacement_level": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "players": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "integer"
+       },
+       "season": {
+        "type": "integer"
+       },
+       "name": {
+        "type": "string"
+       },
+       "first_name": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "last_name": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "name_sort": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "bats": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "enum": [
+         "L",
+         "R",
+         "S",
+         null
+        ]
+       },
+       "throws": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "enum": [
+         "L",
+         "R",
+         "S",
+         null
+        ]
+       },
+       "birth_date": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "primary_position": {
+        "type": "string",
+        "enum": [
+         "C",
+         "1B",
+         "2B",
+         "3B",
+         "SS",
+         "LF",
+         "CF",
+         "RF",
+         "DH",
+         "P",
+         "TWP",
+         "OF",
+         "IF"
+        ]
+       },
+       "eligible_positions": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "pos": {
+           "type": "string"
+          },
+          "games": {
+           "type": "integer"
+          },
+          "innings": {
+           "type": "number"
+          },
+          "errors": {
+           "type": "integer"
+          },
+          "chances": {
+           "type": "integer"
+          }
+         },
+         "required": [
+          "pos",
+          "games",
+          "innings"
+         ]
+        }
+       },
+       "career_positions": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "enum": [
+          "C",
+          "1B",
+          "2B",
+          "3B",
+          "SS",
+          "LF",
+          "CF",
+          "RF"
+         ]
+        }
+       },
+       "teams": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "team_id": {
+           "type": "integer"
+          },
+          "name": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "share": {
+           "type": "number"
+          }
+         },
+         "required": [
+          "team_id",
+          "share"
+         ]
+        }
+       },
+       "two_way": {
+        "type": "boolean"
+       },
+       "jersey": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "pattern": "^[0-9]{1,2}$"
+       },
+       "rookie": {
+        "type": "boolean"
+       },
+       "hitting": {
+        "anyOf": [
+         {
+          "type": "object",
+          "properties": {
+           "data_season": {
+            "type": "integer"
+           },
+           "pa": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "g": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall_bat": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall_skill": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "award_boost": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "award_parts": {
+            "type": "array",
+            "items": {
+             "type": "object",
+             "properties": {
+              "award": {
+               "type": "string"
+              },
+              "league": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "place": {
+               "type": [
+                "integer",
+                "null"
+               ]
+              },
+              "points": {
+               "type": "number"
+              }
+             },
+             "required": [
+              "award",
+              "points"
+             ]
+            }
+           },
+           "ceiling_cut": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "tools": {
+            "type": "object",
+            "properties": {
+             "contact": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "hit_avg": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "raw_power": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "game_power": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "eye": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "speed": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "baserunning": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "range": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "arm": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "framing": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "contact",
+             "hit_avg",
+             "raw_power",
+             "game_power",
+             "eye",
+             "speed",
+             "baserunning",
+             "range",
+             "arm",
+             "framing"
+            ]
+           },
+           "rates": {
+            "type": "object",
+            "properties": {
+             "k": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "bb": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "hbp": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "skill_woba": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "skill_wobacon": {
+              "type": [
+               "number",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "k",
+             "bb",
+             "hbp",
+             "skill_woba",
+             "skill_wobacon"
+            ]
+           },
+           "batted_ball": {
+            "type": "object",
+            "properties": {
+             "avg_ev": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "avg_la": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "gb_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "fb_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "ld_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pu_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pull_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "center_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "oppo_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "hard_hit_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "barrel_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "sweet_spot_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             }
+            }
+           },
+           "discipline": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "runs": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "luck": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "actual": {
+            "type": "object"
+           },
+           "defense": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "source": {
+            "type": "string",
+            "enum": [
+             "rated",
+             "fallback_season",
+             "replacement_regressed",
+             "replacement"
+            ]
+           },
+           "fallback_season": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           }
+          },
+          "required": [
+           "data_season",
+           "overall",
+           "overall_bat",
+           "tools",
+           "rates",
+           "batted_ball",
+           "source"
+          ]
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "pitching": {
+        "anyOf": [
+         {
+          "type": "object",
+          "properties": {
+           "data_season": {
+            "type": "integer"
+           },
+           "role": {
+            "type": "string",
+            "enum": [
+             "SP",
+             "RP"
+            ]
+           },
+           "swingman": {
+            "type": "boolean"
+           },
+           "ip": {
+            "type": [
+             "number",
+             "null"
+            ]
+           },
+           "bf": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "g": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "gs": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall_stuff": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "overall_skill": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "award_boost": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "award_parts": {
+            "type": "array",
+            "items": {
+             "type": "object",
+             "properties": {
+              "award": {
+               "type": "string"
+              },
+              "league": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "place": {
+               "type": [
+                "integer",
+                "null"
+               ]
+              },
+              "points": {
+               "type": "number"
+              }
+             },
+             "required": [
+              "award",
+              "points"
+             ]
+            }
+           },
+           "ceiling_cut": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "tools": {
+            "type": "object",
+            "properties": {
+             "velocity": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "stuff": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "movement": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "control": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "command": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "contact_mgmt": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "strikeout": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "stamina": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "hold_runners": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "vs_lhb": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "vs_rhb": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "velocity",
+             "stuff",
+             "movement",
+             "control",
+             "command",
+             "contact_mgmt",
+             "strikeout",
+             "stamina",
+             "hold_runners",
+             "vs_lhb",
+             "vs_rhb"
+            ]
+           },
+           "z_role": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "rates": {
+            "type": "object",
+            "properties": {
+             "k": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "bb": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "hbp": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "skill_woba": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "skill_wobacon": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pitches_per_bf": {
+              "type": [
+               "number",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "k",
+             "bb",
+             "hbp",
+             "skill_woba",
+             "skill_wobacon"
+            ]
+           },
+           "platoon": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "batted_ball_allowed": {
+            "type": "object",
+            "properties": {
+             "avg_ev": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "avg_la": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "gb_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "fb_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "ld_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pu_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pull_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "center_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "oppo_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "hard_hit_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "barrel_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "sweet_spot_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             }
+            }
+           },
+           "arsenal": {
+            "type": "object",
+            "properties": {
+             "fb_velo": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "pitches": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "type": {
+                 "type": "string"
+                },
+                "usage_pct": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "n": {
+                 "type": [
+                  "integer",
+                  "null"
+                 ]
+                },
+                "rating": {
+                 "type": [
+                  "integer",
+                  "null"
+                 ]
+                },
+                "shape_grade": {
+                 "type": [
+                  "integer",
+                  "null"
+                 ]
+                },
+                "results_grade": {
+                 "type": [
+                  "integer",
+                  "null"
+                 ]
+                },
+                "velo": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "ivb_in": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "hb_in": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "whiff_pct": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "xwoba": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                },
+                "put_away_pct": {
+                 "type": [
+                  "number",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "type",
+                "usage_pct",
+                "rating"
+               ]
+              }
+             }
+            },
+            "required": [
+             "pitches"
+            ]
+           },
+           "hold": {
+            "type": [
+             "object",
+             "null"
+            ]
+           },
+           "actual": {
+            "type": "object"
+           },
+           "source": {
+            "type": "string",
+            "enum": [
+             "rated",
+             "fallback_season",
+             "replacement_regressed",
+             "replacement"
+            ]
+           },
+           "fallback_season": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           }
+          },
+          "required": [
+           "data_season",
+           "role",
+           "overall",
+           "tools",
+           "rates",
+           "batted_ball_allowed",
+           "arsenal",
+           "source"
+          ]
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "roster": {
+        "anyOf": [
+         {
+          "type": "object",
+          "properties": {
+           "team_id": {
+            "type": "integer"
+           },
+           "abbr": {
+            "type": "string"
+           },
+           "status": {
+            "type": "string"
+           },
+           "status_code": {
+            "type": "string"
+           },
+           "jersey": {
+            "type": [
+             "string",
+             "null"
+            ],
+            "pattern": "^[0-9]{1,2}$"
+           },
+           "position": {
+            "type": "string"
+           },
+           "note": {
+            "type": [
+             "string",
+             "null"
+            ]
+           },
+           "sources": {
+            "type": "object"
+           }
+          },
+          "required": [
+           "team_id",
+           "abbr",
+           "status",
+           "position"
+          ]
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "id",
+       "season",
+       "name",
+       "primary_position",
+       "teams",
+       "two_way",
+       "jersey",
+       "rookie",
+       "hitting",
+       "pitching"
+      ]
+     }
+    }
+   },
+   "required": [
+    "schema_version",
+    "kind",
+    "season",
+    "data_through",
+    "overall_scale",
+    "players"
+   ]
+  },
+  "league_env_file": {
+   "type": "object",
+   "properties": {
+    "schema_version": {
+     "const": "2.0"
+    },
+    "kind": {
+     "const": "league_env"
+    },
+    "season": {
+     "type": [
+      "integer",
+      "string"
+     ]
+    },
+    "definition": {
+     "type": "string"
+    },
+    "totals": {
+     "type": "object"
+    },
+    "pa_outcomes": {
+     "type": "object",
+     "properties": {
+      "k": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "bb": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hbp": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "1b": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "2b": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "3b": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hr": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "in_play_out": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "k",
+      "bb",
+      "hbp",
+      "1b",
+      "2b",
+      "3b",
+      "hr",
+      "in_play_out"
+     ]
+    },
+    "on_contact": {
+     "type": "object",
+     "properties": {
+      "babip": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hr_per_bbe": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "gb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "fb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "ld_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pu_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pull_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "center_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "oppo_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "babip",
+      "hr_per_bbe",
+      "gb_pct",
+      "fb_pct",
+      "ld_pct",
+      "pu_pct",
+      "pull_pct",
+      "center_pct",
+      "oppo_pct"
+     ]
+    },
+    "running": {
+     "type": "object",
+     "properties": {
+      "sb_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "cs_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "sb_success": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "sb_attempts_per_baserunner": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "sb_per_pa",
+      "cs_per_pa",
+      "sb_success",
+      "sb_attempts_per_baserunner"
+     ]
+    },
+    "pitch_level": {
+     "type": "object",
+     "properties": {
+      "pitches_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "swing_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "z_swing_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "o_swing_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "z_contact_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "o_contact_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "whiff_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "zone_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "pitches_per_pa",
+      "swing_pct",
+      "z_swing_pct",
+      "o_swing_pct",
+      "z_contact_pct",
+      "o_contact_pct",
+      "whiff_pct",
+      "zone_pct"
+     ]
+    },
+    "batted_ball_quality": {
+     "type": "object",
+     "properties": {
+      "avg_ev": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "avg_la": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hard_hit_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "barrel_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "sweet_spot_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "avg_ev",
+      "avg_la",
+      "hard_hit_pct",
+      "barrel_pct",
+      "sweet_spot_pct"
+     ]
+    },
+    "scoring": {
+     "type": "object",
+     "properties": {
+      "runs_per_team_game": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "league_era": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "runs_per_team_game",
+      "league_era"
+     ]
+    },
+    "battery": {
+     "type": "object",
+     "properties": {
+      "wp_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pb_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pickoff_per_pa": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "wp_per_pa",
+      "pb_per_pa",
+      "pickoff_per_pa"
+     ]
+    },
+    "substitutions": {
+     "type": "object"
+    },
+    "pitcher_batting": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "errors_by_position": {
+     "type": "object"
+    },
+    "rules_hint": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "schema_version",
+    "kind",
+    "season",
+    "definition",
+    "pa_outcomes",
+    "on_contact",
+    "running",
+    "pitch_level",
+    "batted_ball_quality",
+    "scoring",
+    "battery",
+    "errors_by_position"
+   ]
+  },
+  "teams_file": {
+   "type": "object",
+   "properties": {
+    "schema_version": {
+     "const": "2.0"
+    },
+    "kind": {
+     "const": "teams"
+    },
+    "season": {
+     "type": "integer"
+    },
+    "teams": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "team_id": {
+        "type": "integer"
+       },
+       "abbr": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string"
+       },
+       "team_name": {
+        "type": "string"
+       },
+       "location": {
+        "type": "string"
+       },
+       "league": {
+        "type": "string"
+       },
+       "division": {
+        "type": "string"
+       },
+       "venue": {
+        "type": "string"
+       },
+       "venue_id": {
+        "type": "integer"
+       },
+       "logo_folder": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "logo_files": {
+        "type": "object"
+       },
+       "colors": {
+        "type": "object",
+        "properties": {
+         "primary": {
+          "type": "string",
+          "pattern": "^#[0-9A-F]{6}$"
+         },
+         "secondary": {
+          "type": "string",
+          "pattern": "^#[0-9A-F]{6}$"
+         },
+         "text_fallback": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "required": [
+         "primary",
+         "secondary"
+        ]
+       }
+      },
+      "required": [
+       "team_id",
+       "abbr",
+       "name",
+       "venue",
+       "logo_folder",
+       "colors"
+      ]
+     },
+     "minItems": 30,
+     "maxItems": 30
+    }
+   },
+   "required": [
+    "schema_version",
+    "kind",
+    "season",
+    "teams"
+   ]
+  },
+  "rosters_file": {
+   "type": "object",
+   "properties": {
+    "schema_version": {
+     "const": "2.0"
+    },
+    "kind": {
+     "const": "rosters"
+    },
+    "season": {
+     "type": "integer"
+    },
+    "data_through": {
+     "type": "string"
+    },
+    "overall_scale": {
+     "type": "object",
+     "properties": {
+      "center": {
+       "const": 70
+      },
+      "slope": {
+       "const": 12
+      },
+      "shift_from_v1": {
+       "const": 10
+      },
+      "pitcher_card": {
+       "const": {
+        "SP": {
+         "center": 76,
+         "slope": 12
+        },
+        "RP": {
+         "center": 72,
+         "slope": 10
+        }
+       }
+      }
+     },
+     "required": [
+      "center",
+      "slope",
+      "shift_from_v1"
+     ],
+     "additionalProperties": false
+    },
+    "clubs": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "properties": {
+       "team_id": {
+        "type": "integer"
+       },
+       "abbr": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string"
+       },
+       "players": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "integer"
+          },
+          "name": {
+           "type": "string"
+          },
+          "position": {
+           "type": "string"
+          },
+          "jersey": {
+           "type": [
+            "string",
+            "null"
+           ],
+           "pattern": "^[0-9]{1,2}$"
+          },
+          "status": {
+           "type": "string"
+          },
+          "sources": {
+           "type": "object"
+          },
+          "overall": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "rookie": {
+           "type": "boolean"
+          }
+         },
+         "required": [
+          "id",
+          "name",
+          "position",
+          "status",
+          "sources"
+         ]
+        }
+       }
+      },
+      "required": [
+       "team_id",
+       "abbr",
+       "players"
+      ]
+     }
+    }
+   },
+   "required": [
+    "schema_version",
+    "kind",
+    "season",
+    "clubs"
+   ]
+  },
+  "jersey_gaps_file": {
+   "type": "object",
+   "properties": {
+    "schema_version": {
+     "const": "2.0"
+    },
+    "kind": {
+     "const": "jersey_gaps"
+    },
+    "generated": {
+     "type": "string"
+    },
+    "rule": {
+     "type": "string"
+    },
+    "seasons": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "properties": {
+       "players": {
+        "type": "integer"
+       },
+       "with_number": {
+        "type": "integer"
+       },
+       "without_number": {
+        "type": "integer"
+       },
+       "coverage": {
+        "type": "number"
+       },
+       "ids_without": {
+        "type": "array",
+        "items": {
+         "type": "integer"
+        }
+       }
+      },
+      "required": [
+       "players",
+       "with_number",
+       "without_number",
+       "ids_without"
+      ]
+     }
+    }
+   },
+   "required": [
+    "schema_version",
+    "kind",
+    "seasons"
+   ]
+  },
+  "player": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer"
+    },
+    "season": {
+     "type": "integer"
+    },
+    "name": {
+     "type": "string"
+    },
+    "first_name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "last_name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "name_sort": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "bats": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "enum": [
+      "L",
+      "R",
+      "S",
+      null
+     ]
+    },
+    "throws": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "enum": [
+      "L",
+      "R",
+      "S",
+      null
+     ]
+    },
+    "birth_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "primary_position": {
+     "type": "string",
+     "enum": [
+      "C",
+      "1B",
+      "2B",
+      "3B",
+      "SS",
+      "LF",
+      "CF",
+      "RF",
+      "DH",
+      "P",
+      "TWP",
+      "OF",
+      "IF"
+     ]
+    },
+    "eligible_positions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "pos": {
+        "type": "string"
+       },
+       "games": {
+        "type": "integer"
+       },
+       "innings": {
+        "type": "number"
+       },
+       "errors": {
+        "type": "integer"
+       },
+       "chances": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "pos",
+       "games",
+       "innings"
+      ]
+     }
+    },
+    "career_positions": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "C",
+       "1B",
+       "2B",
+       "3B",
+       "SS",
+       "LF",
+       "CF",
+       "RF"
+      ]
+     }
+    },
+    "teams": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "team_id": {
+        "type": "integer"
+       },
+       "name": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "share": {
+        "type": "number"
+       }
+      },
+      "required": [
+       "team_id",
+       "share"
+      ]
+     }
+    },
+    "two_way": {
+     "type": "boolean"
+    },
+    "jersey": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9]{1,2}$"
+    },
+    "rookie": {
+     "type": "boolean"
+    },
+    "hitting": {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "data_season": {
+         "type": "integer"
+        },
+        "pa": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "g": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall_bat": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall_skill": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "award_boost": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "award_parts": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "award": {
+            "type": "string"
+           },
+           "league": {
+            "type": [
+             "string",
+             "null"
+            ]
+           },
+           "place": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "points": {
+            "type": "number"
+           }
+          },
+          "required": [
+           "award",
+           "points"
+          ]
+         }
+        },
+        "ceiling_cut": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "tools": {
+         "type": "object",
+         "properties": {
+          "contact": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "hit_avg": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "raw_power": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "game_power": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "eye": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "speed": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "baserunning": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "range": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "arm": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "framing": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "contact",
+          "hit_avg",
+          "raw_power",
+          "game_power",
+          "eye",
+          "speed",
+          "baserunning",
+          "range",
+          "arm",
+          "framing"
+         ]
+        },
+        "rates": {
+         "type": "object",
+         "properties": {
+          "k": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "bb": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "hbp": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "skill_woba": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "skill_wobacon": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "k",
+          "bb",
+          "hbp",
+          "skill_woba",
+          "skill_wobacon"
+         ]
+        },
+        "batted_ball": {
+         "type": "object",
+         "properties": {
+          "avg_ev": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "avg_la": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "gb_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "fb_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "ld_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pu_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pull_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "center_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "oppo_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "hard_hit_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "barrel_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "sweet_spot_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         }
+        },
+        "discipline": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "runs": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "luck": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "actual": {
+         "type": "object"
+        },
+        "defense": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "rated",
+          "fallback_season",
+          "replacement_regressed",
+          "replacement"
+         ]
+        },
+        "fallback_season": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "data_season",
+        "overall",
+        "overall_bat",
+        "tools",
+        "rates",
+        "batted_ball",
+        "source"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "pitching": {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "data_season": {
+         "type": "integer"
+        },
+        "role": {
+         "type": "string",
+         "enum": [
+          "SP",
+          "RP"
+         ]
+        },
+        "swingman": {
+         "type": "boolean"
+        },
+        "ip": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "bf": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "g": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "gs": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall_stuff": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "overall_skill": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "award_boost": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "award_parts": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "award": {
+            "type": "string"
+           },
+           "league": {
+            "type": [
+             "string",
+             "null"
+            ]
+           },
+           "place": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "points": {
+            "type": "number"
+           }
+          },
+          "required": [
+           "award",
+           "points"
+          ]
+         }
+        },
+        "ceiling_cut": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "tools": {
+         "type": "object",
+         "properties": {
+          "velocity": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "stuff": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "movement": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "control": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "command": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "contact_mgmt": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "strikeout": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "stamina": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "hold_runners": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "vs_lhb": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "vs_rhb": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "velocity",
+          "stuff",
+          "movement",
+          "control",
+          "command",
+          "contact_mgmt",
+          "strikeout",
+          "stamina",
+          "hold_runners",
+          "vs_lhb",
+          "vs_rhb"
+         ]
+        },
+        "z_role": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "rates": {
+         "type": "object",
+         "properties": {
+          "k": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "bb": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "hbp": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "skill_woba": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "skill_wobacon": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pitches_per_bf": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "k",
+          "bb",
+          "hbp",
+          "skill_woba",
+          "skill_wobacon"
+         ]
+        },
+        "platoon": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "batted_ball_allowed": {
+         "type": "object",
+         "properties": {
+          "avg_ev": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "avg_la": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "gb_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "fb_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "ld_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pu_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pull_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "center_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "oppo_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "hard_hit_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "barrel_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "sweet_spot_pct": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         }
+        },
+        "arsenal": {
+         "type": "object",
+         "properties": {
+          "fb_velo": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "pitches": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "type": {
+              "type": "string"
+             },
+             "usage_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "n": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "rating": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "shape_grade": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "results_grade": {
+              "type": [
+               "integer",
+               "null"
+              ]
+             },
+             "velo": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "ivb_in": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "hb_in": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "whiff_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "xwoba": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "put_away_pct": {
+              "type": [
+               "number",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "type",
+             "usage_pct",
+             "rating"
+            ]
+           }
+          }
+         },
+         "required": [
+          "pitches"
+         ]
+        },
+        "hold": {
+         "type": [
+          "object",
+          "null"
+         ]
+        },
+        "actual": {
+         "type": "object"
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "rated",
+          "fallback_season",
+          "replacement_regressed",
+          "replacement"
+         ]
+        },
+        "fallback_season": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "data_season",
+        "role",
+        "overall",
+        "tools",
+        "rates",
+        "batted_ball_allowed",
+        "arsenal",
+        "source"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "roster": {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "team_id": {
+         "type": "integer"
+        },
+        "abbr": {
+         "type": "string"
+        },
+        "status": {
+         "type": "string"
+        },
+        "status_code": {
+         "type": "string"
+        },
+        "jersey": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "pattern": "^[0-9]{1,2}$"
+        },
+        "position": {
+         "type": "string"
+        },
+        "note": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "sources": {
+         "type": "object"
+        }
+       },
+       "required": [
+        "team_id",
+        "abbr",
+        "status",
+        "position"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "id",
+    "season",
+    "name",
+    "primary_position",
+    "teams",
+    "two_way",
+    "jersey",
+    "rookie",
+    "hitting",
+    "pitching"
+   ]
+  },
+  "hitting": {
+   "type": "object",
+   "properties": {
+    "data_season": {
+     "type": "integer"
+    },
+    "pa": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "g": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall_bat": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall_skill": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "award_boost": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "award_parts": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "award": {
+        "type": "string"
+       },
+       "league": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "place": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "points": {
+        "type": "number"
+       }
+      },
+      "required": [
+       "award",
+       "points"
+      ]
+     }
+    },
+    "ceiling_cut": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "tools": {
+     "type": "object",
+     "properties": {
+      "contact": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "hit_avg": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "raw_power": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "game_power": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "eye": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "speed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "baserunning": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "range": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "arm": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "framing": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "contact",
+      "hit_avg",
+      "raw_power",
+      "game_power",
+      "eye",
+      "speed",
+      "baserunning",
+      "range",
+      "arm",
+      "framing"
+     ]
+    },
+    "rates": {
+     "type": "object",
+     "properties": {
+      "k": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "bb": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hbp": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "skill_woba": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "skill_wobacon": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "k",
+      "bb",
+      "hbp",
+      "skill_woba",
+      "skill_wobacon"
+     ]
+    },
+    "batted_ball": {
+     "type": "object",
+     "properties": {
+      "avg_ev": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "avg_la": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "gb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "fb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "ld_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pu_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pull_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "center_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "oppo_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hard_hit_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "barrel_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "sweet_spot_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     }
+    },
+    "discipline": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "runs": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "luck": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "actual": {
+     "type": "object"
+    },
+    "defense": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "source": {
+     "type": "string",
+     "enum": [
+      "rated",
+      "fallback_season",
+      "replacement_regressed",
+      "replacement"
+     ]
+    },
+    "fallback_season": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "data_season",
+    "overall",
+    "overall_bat",
+    "tools",
+    "rates",
+    "batted_ball",
+    "source"
+   ]
+  },
+  "pitching": {
+   "type": "object",
+   "properties": {
+    "data_season": {
+     "type": "integer"
+    },
+    "role": {
+     "type": "string",
+     "enum": [
+      "SP",
+      "RP"
+     ]
+    },
+    "swingman": {
+     "type": "boolean"
+    },
+    "ip": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "bf": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "g": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "gs": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall_stuff": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "overall_skill": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "award_boost": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "award_parts": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "award": {
+        "type": "string"
+       },
+       "league": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "place": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "points": {
+        "type": "number"
+       }
+      },
+      "required": [
+       "award",
+       "points"
+      ]
+     }
+    },
+    "ceiling_cut": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "tools": {
+     "type": "object",
+     "properties": {
+      "velocity": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "stuff": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "movement": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "control": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "command": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "contact_mgmt": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "strikeout": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "stamina": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "hold_runners": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "vs_lhb": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "vs_rhb": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "velocity",
+      "stuff",
+      "movement",
+      "control",
+      "command",
+      "contact_mgmt",
+      "strikeout",
+      "stamina",
+      "hold_runners",
+      "vs_lhb",
+      "vs_rhb"
+     ]
+    },
+    "z_role": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "rates": {
+     "type": "object",
+     "properties": {
+      "k": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "bb": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hbp": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "skill_woba": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "skill_wobacon": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pitches_per_bf": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "k",
+      "bb",
+      "hbp",
+      "skill_woba",
+      "skill_wobacon"
+     ]
+    },
+    "platoon": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "batted_ball_allowed": {
+     "type": "object",
+     "properties": {
+      "avg_ev": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "avg_la": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "gb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "fb_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "ld_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pu_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pull_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "center_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "oppo_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "hard_hit_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "barrel_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "sweet_spot_pct": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     }
+    },
+    "arsenal": {
+     "type": "object",
+     "properties": {
+      "fb_velo": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "pitches": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "type": {
+          "type": "string"
+         },
+         "usage_pct": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "n": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "rating": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "shape_grade": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "results_grade": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "velo": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "ivb_in": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "hb_in": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "whiff_pct": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "xwoba": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "put_away_pct": {
+          "type": [
+           "number",
+           "null"
+          ]
+         }
+        },
+        "required": [
+         "type",
+         "usage_pct",
+         "rating"
+        ]
+       }
+      }
+     },
+     "required": [
+      "pitches"
+     ]
+    },
+    "hold": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "actual": {
+     "type": "object"
+    },
+    "source": {
+     "type": "string",
+     "enum": [
+      "rated",
+      "fallback_season",
+      "replacement_regressed",
+      "replacement"
+     ]
+    },
+    "fallback_season": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "data_season",
+    "role",
+    "overall",
+    "tools",
+    "rates",
+    "batted_ball_allowed",
+    "arsenal",
+    "source"
+   ]
+  },
+  "pitch": {
+   "type": "object",
+   "properties": {
+    "type": {
+     "type": "string"
+    },
+    "usage_pct": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "n": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "shape_grade": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "results_grade": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "velo": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "ivb_in": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "hb_in": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "whiff_pct": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "xwoba": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "put_away_pct": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "type",
+    "usage_pct",
+    "rating"
+   ]
+  }
+ }
+}

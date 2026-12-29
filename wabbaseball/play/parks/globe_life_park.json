@@ -1,0 +1,1870 @@
+{
+ "schema_version": 1,
+ "id": "globe_life_park",
+ "name": "Globe Life Park in Arlington",
+ "generic_name": "Arlington 1994-2019",
+ "team": "TEX",
+ "city": "Arlington, TX",
+ "opened": 1994,
+ "years_active": [
+  1994,
+  2019
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Bermuda).",
+ "altitude_ft": 539,
+ "orientation": {
+  "bearing_deg": 112.5,
+  "estimated": true,
+  "note": "The Rangers' Globe Life Field release: the old park ran east-southeast from home to centre (112.5 is that compass point, not a measured bearing); Clem's table says SE (135)."
+ },
+ "backstop_ft": 52,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 50 from 2012; 60 from 1994 until the 2009 seats (Clem)"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 18900,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 52,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 37.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 34.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 27.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 332.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 37.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 34.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 27.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 325.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.562,
+   "area_check_sqft": 18900
+  },
+  "lf_line_side_wall_ft": 6.0,
+  "rf_line_side_wall_ft": 6.0,
+  "side_wall_estimated": true,
+  "note": "one of the smallest foul grounds in the majors; Clem's park page and Seamheads give 19,500"
+ },
+ "bullpens": {
+  "location": "home: behind the right-centre wall between the 407 and 377 corners, parallel to the fence; visitors: behind the left-centre wall between the 390 and 404 corners, parallel to the fence since 2012",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "inferred",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 56,
+   "angle_to_deg": 64.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre wall between the 407 and 377 corners, parallel to the fence"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 26,
+   "angle_to_deg": 36,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre wall between the 390 and 404 corners, parallel to the fence since 2012"
+  },
+  "spans": [
+   [
+    26,
+    36
+   ],
+   [
+    56,
+    64.5
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "bpd-tex-2012",
+  "note": "the visitors' pen in left-centre is sourced (Ballpark Digest 2012, MLB.com 2016); the Rangers' pen in right-centre is from Clem's diagram only"
+ },
+ "air": {
+  "temp_f": 85.0,
+  "humidity_pct": 50.7,
+  "roof_closed_share": 0.0,
+  "carry": 1.0038,
+  "carry_fit": {
+   "target_hr": 107,
+   "real_hr": 109.3,
+   "seasons": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 405,
+  "seasons": [
+   2015,
+   2019
+  ],
+  "wind": {
+   "games": 405,
+   "speed_mph": 9.8,
+   "out_mph": -2.31,
+   "out_share": 0.114,
+   "in_share": 0.333,
+   "most_common": "R To L"
+  },
+  "note": "Open air (the Rangers 1994 to 2019): the hottest air of its day (85 F at first pitch over 2015 to 2019, field temperatures past 110 F on summer afternoons) and the Arlington wind swirling in the bowl; the box-score wind blows in or across in nine games of ten. Savant carry +1 to +6 ft (environment about 0).",
+  "sources": [
+   "statsapi-weather",
+   "iem-DFW",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   74,
+   81,
+   89,
+   93,
+   94,
+   87
+  ],
+  "wind_mph": 10.5,
+  "exposure": 1.15,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1994,
+    1999
+   ],
+   "status": "posted_only",
+   "note": "Original layout. Markers 334-354-388-404-400-407-377-381-349-325 (BR Bullpen); Seamheads gives 403 for the RCF corner. 14 ft LF wall with a hand-operated out-of-town scoreboard. Backstop 60.",
+   "posted": {
+    "lf_line": 334,
+    "lcf": 388,
+    "cf": 400,
+    "rcf": 381,
+    "rf_line": 325
+   },
+   "sources": [
+    "https://www.baseball-reference.com/bullpen/Globe_Life_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims",
+    "https://vault.si.com/vault/1994/04/11/a-major-step-up"
+   ]
+  },
+  {
+   "seasons": [
+    2000,
+    2000
+   ],
+   "status": "posted_only",
+   "note": "Inner fence added in left field, cutting the line from 334 to 332 (Clem). Seamheads: LF alley 390, RCF corner 403, RF 326.",
+   "posted": {
+    "lf_line": 332,
+    "lcf": 390,
+    "cf": 400,
+    "rcf": 381,
+    "rf_line": 326
+   },
+   "sources": [
+    "http://andrewclem.com/Baseball/GlobeLifePark.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims"
+   ]
+  },
+  {
+   "seasons": [
+    2001,
+    2011
+   ],
+   "status": "posted_only",
+   "note": "332/354/390/404/400/407/381/349/326 (Seamheads). Backstop 60 until two rows of seats were added in 2009 (Clem: then 52).",
+   "posted": {
+    "lf_line": 332,
+    "lcf": 390,
+    "cf": 400,
+    "rcf": 381,
+    "rf_line": 326
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims",
+    "http://andrewclem.com/Baseball/GlobeLifePark.html"
+   ]
+  },
+  {
+   "seasons": [
+    2012,
+    2019
+   ],
+   "status": "researched",
+   "note": "The final layout, 2012 to 2019 (the same wall from 2012; the visitors' pen turned parallel to the left-centre fence for 2012; new 92 ft poles in 2016). Seven corners: 332 at the pole, 354, the 390 corner where the 14 ft wall ends, the flat centre-field wall from 404 to 407 in front of Greene's Hill, then one straight wall under the home run porch down to the 349 corner and a short leg to the 325 pole.",
+   "posted": {
+    "lf_line": 332,
+    "lcf": 390,
+    "cf": 400,
+    "rcf": 381,
+    "rf_line": 325,
+    "other": [
+     {
+      "label": "straightaway LF",
+      "distance_ft": 354
+     },
+     {
+      "label": "LCF corner",
+      "distance_ft": 404
+     },
+     {
+      "label": "RCF corner (deepest)",
+      "distance_ft": 407
+     },
+     {
+      "label": "RCF",
+      "distance_ft": 388
+     },
+     {
+      "label": "RCF bullpen corner",
+      "distance_ft": 377
+     },
+     {
+      "label": "straightaway RF",
+      "distance_ft": 349
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 332.0,
+     "height_ft": 14.0,
+     "x_ft": -234.8,
+     "y_ft": 234.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / pole"
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.0,
+     "height_ft": 14.0,
+     "x_ft": -227.5,
+     "y_ft": 271.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "straightaway LF corner 354",
+     "note": "angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 9.49,
+     "distance_ft": 357.1,
+     "height_ft": 14.0,
+     "x_ft": -207.4,
+     "y_ft": 290.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 13.87,
+     "distance_ft": 362.4,
+     "height_ft": 14.0,
+     "x_ft": -187.3,
+     "y_ft": 310.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.11,
+     "distance_ft": 369.7,
+     "height_ft": 14.0,
+     "x_ft": -167.2,
+     "y_ft": 329.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.16,
+     "distance_ft": 378.9,
+     "height_ft": 14.0,
+     "x_ft": -147.1,
+     "y_ft": 349.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 26.0,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -127.0,
+     "y_ft": 368.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 390 corner: the 14 ft wall ends",
+     "note": "angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 29.41,
+     "distance_ft": 393.3,
+     "height_ft": 8.0,
+     "x_ft": -105.7,
+     "y_ft": 378.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.75,
+     "distance_ft": 398.0,
+     "height_ft": 8.0,
+     "x_ft": -84.5,
+     "y_ft": 388.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 404.0,
+     "height_ft": 8.0,
+     "x_ft": -63.2,
+     "y_ft": 399.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF corner 404, left end of the flat CF wall"
+    },
+    {
+     "angle_deg": 40.48,
+     "distance_ft": 400.8,
+     "height_ft": 8.0,
+     "x_ft": -31.6,
+     "y_ft": 399.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.7,
+     "distance_ft": 400.7,
+     "height_ft": 8.0,
+     "x_ft": 25.9,
+     "y_ft": 399.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.38,
+     "distance_ft": 403.0,
+     "height_ft": 8.0,
+     "x_ft": 51.8,
+     "y_ft": 399.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 56.0,
+     "distance_ft": 407.0,
+     "height_ft": 8.0,
+     "x_ft": 77.7,
+     "y_ft": 399.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF corner 407, the deepest point"
+    },
+    {
+     "angle_deg": 60.5,
+     "distance_ft": 388.0,
+     "height_ft": 8.0,
+     "x_ft": 103.7,
+     "y_ft": 373.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 388 (Seamheads only)",
+     "note": "on the straight wall from 407 to 349"
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 381.0,
+     "height_ft": 8.0,
+     "x_ft": 117.7,
+     "y_ft": 362.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF power alley 381",
+     "note": "on the straight wall from 407 to 349"
+    },
+    {
+     "angle_deg": 64.5,
+     "distance_ft": 377.0,
+     "height_ft": 8.0,
+     "x_ft": 125.8,
+     "y_ft": 355.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF bullpen corner 377",
+     "note": "on the straight wall from 407 to 349"
+    },
+    {
+     "angle_deg": 68.58,
+     "distance_ft": 367.2,
+     "height_ft": 8.0,
+     "x_ft": 146.9,
+     "y_ft": 336.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.87,
+     "distance_ft": 359.5,
+     "height_ft": 8.0,
+     "x_ft": 168.0,
+     "y_ft": 317.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.31,
+     "distance_ft": 353.8,
+     "height_ft": 8.0,
+     "x_ft": 189.1,
+     "y_ft": 299.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.87,
+     "distance_ft": 350.3,
+     "height_ft": 8.0,
+     "x_ft": 210.2,
+     "y_ft": 280.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.5,
+     "distance_ft": 349.0,
+     "height_ft": 8.0,
+     "x_ft": 231.3,
+     "y_ft": 261.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "straightaway RF corner 349"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 325.0,
+     "height_ft": 8.0,
+     "x_ft": 229.8,
+     "y_ft": 229.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / pole"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 332.0,
+     "height_ft": 92,
+     "height_estimated": false
+    },
+    "rf": {
+     "distance_ft": 325.0,
+     "height_ft": 92,
+     "height_estimated": false
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "14 ft wall from the LF pole to the 390 corner; the out-of-town board is set in it (hand-worked 1994 to 2008, a video board from 2009).",
+     "angle_from_deg": 0,
+     "angle_to_deg": 26
+    },
+    {
+     "type": "scoreboard_wall",
+     "note": "the left-field wall's out-of-town board (a video board from 2009)",
+     "angle_from_deg": 12,
+     "angle_to_deg": 24
+    },
+    {
+     "type": "angled_wall",
+     "note": "seven corners, each with its marker (Clem)."
+    },
+    {
+     "type": "batters_eye",
+     "note": "Greene's Hill: the grass bank behind the flat centre-field wall, the office building beyond it.",
+     "angle_from_deg": 36,
+     "angle_to_deg": 56
+    },
+    {
+     "type": "hill",
+     "note": "Greene's Hill is out of play, behind the fence.",
+     "angle_from_deg": 38,
+     "angle_to_deg": 54
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2012,
+      2014
+     ],
+     "summary": "Same wall as 2015 to 2019. Visitors' pen turned parallel to the LCF fence for 2012; Greene's Hill bleachers replaced by seats. Backstop 50 (Seamheads) or 52 (Clem, from 2009).",
+     "numbers": "posted distances only; wall points not researched",
+     "sources": [
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims",
+      "https://ballparkdigest.com/201111074315/major-league-baseball/news/rangers-sprucing-up-ballpark-for-2012"
+     ]
+    },
+    {
+     "seasons": [
+      2015,
+      2019
+     ],
+     "summary": "Final layout, unchanged 2012 to 2019 apart from the 2016 foul poles (same height). Asymmetric, seven corners. 14 ft wall in left field from the pole to the 390 corner; 8 ft everywhere else. Flat centre-field wall from the 404 corner to the 407 corner in front of Greene's Hill. Straight right-field wall from 407 down to a 349 corner, under the double-deck home run porch, then a short leg to the 325 pole.",
+     "sources": [
+      "https://www.mlb.com/press-release/playing-field-information-for-globe-life-field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "http://andrewclem.com/Baseball/GlobeLifePark.html",
+      "http://andrewclem.com/Baseball/Diag/GlobeLifePark.gif",
+      "https://www.baseball-reference.com/bullpen/Globe_Life_Park",
+      "https://vault.si.com/vault/1994/04/11/a-major-step-up",
+      "https://www.mlb.com/press-release/texas-rangers-to-add-new-left-field-video-board-for-2016-161280310"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 73.0,
+   "distance_ft": 421.3,
+   "width_ft": 120,
+   "height_ft": [
+    86.0,
+    128.0
+   ],
+   "base_ft": 76.0,
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the main board on the home run porch's roof, 120 x 42 ft (2011): the game's line score"
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 72,
+   "beyond_ft": 40,
+   "on_deck": true,
+   "width_ft": 60,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the home run porch's upper deck fascia, where the real ribbon and clock are (the big board on the porch roof is above the booth's picture)",
+   "sweet_ft": 30
+  },
+  {
+   "id": "porch-name-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 73.0,
+   "distance_ft": 420.3,
+   "width_ft": 104,
+   "height_ft": [
+    77.0,
+    85.0
+   ],
+   "base_ft": 76.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ballpark's name in a sign under the main board (2014 on)"
+  },
+  {
+   "id": "porch-fascia-signs",
+   "kind": "static-billboard",
+   "angle_deg": 77.0,
+   "distance_ft": 378.2,
+   "width_ft": 200,
+   "height_ft": [
+    69.0,
+    75.0
+   ],
+   "base_ft": 68.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lettering along the porch roof's front edge (two signs end to end)"
+  },
+  {
+   "id": "porch-ribbon",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 81,
+   "angle_to_deg": 92,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon",
+   "note": "the rest of the ribbon on the porch's upper deck fascia, past the line-score stretch (park_data's ribbon at 72 degrees)"
+  },
+  {
+   "id": "suite-ribbon-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -2,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon",
+   "note": "the ribbon on the club level's fascia, third-base half"
+  },
+  {
+   "id": "suite-ribbon-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 94,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon",
+   "note": "the ribbon on the club level's fascia, first-base half (with the porch's and left field's, over 1,200 ft in all)"
+  },
+  {
+   "id": "lf-ribbon",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 24.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon",
+   "note": "the ribbon below the club in left field, on the middle deck's fascia"
+  },
+  {
+   "id": "lf-deck-signs",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 2,
+   "angle_to_deg": 24,
+   "thick_ft": 4,
+   "content": null,
+   "size_estimated": true,
+   "note": "the row of static signs across the front of the left-field lower deck's top"
+  },
+  {
+   "id": "lcf-block-signs",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 26,
+   "angle_to_deg": 37.5,
+   "thick_ft": 3,
+   "content": null,
+   "size_estimated": true,
+   "note": "signs on the front of the left-centre seats over the visitors' bullpen"
+  },
+  {
+   "id": "rcf-block-signs",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 52.5,
+   "angle_to_deg": 63.5,
+   "thick_ft": 3,
+   "content": null,
+   "size_estimated": true,
+   "note": "signs on the front of the right-centre seats over the Rangers' bullpen"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 9,
+   "height_ft": [
+    1.5,
+    12.5
+   ],
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads on the 14 ft wall by the pole"
+  },
+  {
+   "id": "lf-wall-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 9,
+   "angle_to_deg": 21.5,
+   "height_ft": [
+    1.0,
+    13.0
+   ],
+   "panel_ft": 400,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the video board set in the 14 ft wall where the hand-worked out-of-town board was (2009; HD 2011)"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 21.5,
+   "angle_to_deg": 36,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the board to the flat centre-field wall"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 56,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 32,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the straight right-field wall under the porch"
+  },
+  {
+   "id": "pole-sign-lf",
+   "kind": "pole-sign",
+   "side": "lf",
+   "height_ft": [
+    14.0,
+    62.0
+   ],
+   "width_ft": 3,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lettering up the left-field pole (by 2019)"
+  },
+  {
+   "id": "lf-video-board",
+   "kind": "video-board",
+   "angle_deg": 31.9,
+   "distance_ft": 493.9,
+   "width_ft": 94,
+   "height_ft": [
+    64.0,
+    98.0
+   ],
+   "base_ft": 62.0,
+   "led": true,
+   "content": null,
+   "note": "the left-field video board on the office building's roof, above the visitors' bullpen, 94 x 34 ft (2016)"
+  },
+  {
+   "id": "office-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 38.6,
+   "distance_ft": 484.0,
+   "width_ft": 18,
+   "height_ft": [
+    64.0,
+    96.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard on the office building's roof (a tall narrow one)"
+  },
+  {
+   "id": "office-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 42.3,
+   "distance_ft": 481.5,
+   "width_ft": 38,
+   "height_ft": [
+    64.0,
+    96.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard on the office building's roof"
+  },
+  {
+   "id": "office-static-3",
+   "kind": "static-billboard",
+   "angle_deg": 48.4,
+   "distance_ft": 481.8,
+   "width_ft": 56,
+   "height_ft": [
+    64.0,
+    99.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the widest static billboard on the office building's roof, round the centre board"
+  },
+  {
+   "id": "cf-video-board",
+   "kind": "video-board",
+   "angle_deg": 48.4,
+   "distance_ft": 480.8,
+   "width_ft": 29,
+   "height_ft": [
+    69.0,
+    94.0
+   ],
+   "base_ft": 62.0,
+   "led": true,
+   "content": null,
+   "note": "the small HD board in centre field on the office building's roof, 29 x 25 ft (2011)"
+  },
+  {
+   "id": "office-static-4",
+   "kind": "static-billboard",
+   "angle_deg": 54.5,
+   "distance_ft": 487.7,
+   "width_ft": 38,
+   "height_ft": [
+    64.0,
+    96.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard on the office building's roof"
+  },
+  {
+   "id": "office-static-5",
+   "kind": "static-billboard",
+   "angle_deg": 59.8,
+   "distance_ft": 497.5,
+   "width_ft": 42,
+   "height_ft": [
+    64.0,
+    96.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "static billboard on the office building's roof"
+  },
+  {
+   "id": "office-static-6",
+   "kind": "static-billboard",
+   "angle_deg": 64.1,
+   "distance_ft": 509.0,
+   "width_ft": 19,
+   "height_ft": [
+    64.0,
+    92.0
+   ],
+   "base_ft": 62.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "a narrow sign at the roof's right end"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "rf-trees",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 70,
+   "angle_to": 112,
+   "beyond": 230,
+   "count": 9,
+   "height": 42,
+   "note": "the oaks beyond the right-field corner (2018 photo)",
+   "distance": 594.7
+  },
+  {
+   "id": "lf-trees",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": -30,
+   "angle_to": 8,
+   "beyond": 260,
+   "count": 7,
+   "height": 40,
+   "distance": 616.1
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Globe Life Park in Arlington (the Rangers 1994 to 2019) as it was 2016 to 2019. Sizes with a source are in `sources`; angles, deck depths and heights are read from descriptions and photographs and are estimates unless the checklist says real.",
+  "structure": "#cdbfa2",
+  "seat": "#1d4433",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the lower deck, the club seats over two suite levels, the upper deck (one of the highest in baseball) under the steel canopy, 114 ft to its top",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33"
+     },
+     {
+      "front": 56,
+      "depth": 18,
+      "bottom": 34,
+      "top": 41,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 4
+     },
+     {
+      "front": 70,
+      "depth": 74,
+      "bottom": 60,
+      "top": 106,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 114,
+     "front": 104,
+     "depth": 42,
+     "color": "#59625d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33"
+     },
+     {
+      "front": 56,
+      "depth": 18,
+      "bottom": 34,
+      "top": 41,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 4
+     },
+     {
+      "front": 70,
+      "depth": 74,
+      "bottom": 60,
+      "top": 106,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 114,
+     "front": 104,
+     "depth": 42,
+     "color": "#59625d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 0,
+    "note": "the third-base line out to the left-field pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33"
+     },
+     {
+      "front": 56,
+      "depth": 18,
+      "bottom": 34,
+      "top": 41,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 4
+     },
+     {
+      "front": 70,
+      "depth": 74,
+      "bottom": 60,
+      "top": 106,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 114,
+     "front": 104,
+     "depth": 42,
+     "color": "#59625d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 25,
+    "note": "left field: the grandstand carries on past the pole to the office building; the lower deck starts over the 14 ft wall",
+    "decks": [
+     {
+      "front": 4,
+      "depth": 50,
+      "bottom": 16,
+      "top": 36,
+      "seat": "#1d4433",
+      "fascia": "#1f4a36",
+      "fascia_ft": 2
+     },
+     {
+      "front": 44,
+      "depth": 34,
+      "bottom": 50,
+      "top": 66,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     },
+     {
+      "front": 76,
+      "depth": 58,
+      "bottom": 80,
+      "top": 106,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 114,
+     "front": 104,
+     "depth": 32,
+     "color": "#59625d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 25,
+    "angle_to": 38,
+    "note": "left-centre: a block of seats set back over the visitors' bullpen",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 32,
+      "bottom": 12,
+      "top": 26,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 38,
+    "angle_to": 52,
+    "note": "Greene's Hill: the grass bank behind the centre-field wall, the batter's eye, rising to the courtyard in front of the office building",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 8,
+      "top": 26,
+      "empty": "#5d9a45",
+      "fascia": "#1f4a36"
+     }
+    ],
+    "back": {
+     "height": 26,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 52,
+    "angle_to": 64,
+    "note": "right-centre: a block of seats set back over the Rangers' bullpen",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 32,
+      "bottom": 12,
+      "top": 26,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 64,
+    "angle_to": 92,
+    "note": "the home run porch: two decks under a roof on steel posts, the main board on its roof (a nod to Tiger Stadium)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 62,
+      "bottom": 9,
+      "top": 32,
+      "seat": "#1d4433",
+      "fascia": "#1f4a36",
+      "fascia_ft": 1
+     },
+     {
+      "front": 30,
+      "depth": 44,
+      "bottom": 44,
+      "top": 62,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 76,
+     "front": 24,
+     "depth": 62,
+     "color": "#4f6e57",
+     "style": "flat",
+     "posts": true
+    },
+    "back": {
+     "height": 74,
+     "color": "#cdbfa2"
+    }
+   },
+   {
+    "angle_from": 92,
+    "angle_to": 150,
+    "note": "the right-field corner and the first-base line",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4433",
+      "fascia": "#7c2f33"
+     },
+     {
+      "front": 56,
+      "depth": 18,
+      "bottom": 34,
+      "top": 41,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 4
+     },
+     {
+      "front": 70,
+      "depth": 74,
+      "bottom": 60,
+      "top": 106,
+      "seat": "#1d4433",
+      "fascia": "#e2d9c4",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 114,
+     "front": 104,
+     "depth": 42,
+     "color": "#59625d",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 110,
+     "color": "#cdbfa2"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1f4a36",
+    "top": "none",
+    "note": "dark green padding: 14 ft from the left-field pole to the 390 corner, 8 ft from there round to the right-field pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8b3c",
+    "#4c9a48"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 22,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 11,
+    "angle_deg": 0
+   },
+   "dirt": "#a65b3a",
+   "track": {
+    "width_ft": 15,
+    "color": "#8e4a32"
+   },
+   "note": "Bermuda grass cut in a checkerboard (2018 photo); the dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -110,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": -75,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": -42,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": -10,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": 100,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": 132,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": 165,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": 200,
+    "kind": "roof",
+    "height": 132,
+    "width": 40,
+    "rows": 3
+   },
+   {
+    "angle": 35.5,
+    "kind": "tower",
+    "height": 128,
+    "width": 52,
+    "rows": 5,
+    "back": 144.4
+   },
+   {
+    "angle": 61.4,
+    "kind": "tower",
+    "height": 128,
+    "width": 52,
+    "rows": 5,
+    "back": 177.4
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 9418460,
+    "hemiSky": 15134194,
+    "sun": 1.22,
+    "sunColor": 16773334
+   },
+   "dusk": {
+    "sky": 15249530,
+    "hemiSky": 16110248
+   }
+  },
+  "eye": null,
+  "drop_landmarks": [
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "office-building",
+    "shape": "box",
+    "angle": 45,
+    "distance": 510.0,
+    "z": 0,
+    "w": 376.0,
+    "d": 60.0,
+    "h": 62.0,
+    "color": "#ece9e1",
+    "finish": "grid",
+    "note": "the four-storey office building that closes centre field: white steel balconies over dark glass"
+   },
+   {
+    "id": "office-arcade",
+    "shape": "box",
+    "angle": 45,
+    "distance": 478.8,
+    "z": 0,
+    "w": 376.0,
+    "d": 2,
+    "h": 13,
+    "color": "#33413a",
+    "note": "the arched openings at the office building's foot"
+   },
+   {
+    "id": "office-cornice",
+    "shape": "box",
+    "angle": 45,
+    "distance": 478.5,
+    "z": 59.0,
+    "w": 380.0,
+    "d": 3,
+    "h": 3,
+    "color": "#f6f4ee",
+    "note": "the white cornice along its top"
+   },
+   {
+    "id": "hill-courtyard",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 44,
+    "z": 25.5,
+    "w": 150,
+    "d": 34,
+    "h": 0.5,
+    "color": "#b9ab8f",
+    "note": "the courtyard at the top of the hill, in front of the office building"
+   },
+   {
+    "id": "hill-club",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 50,
+    "z": 26,
+    "w": 118,
+    "d": 22,
+    "h": 12,
+    "color": "#2f3d36",
+    "finish": "windows",
+    "note": "the club at the top of Greene's Hill (2012): low, dark glass"
+   },
+   {
+    "id": "hill-club-roof",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 48,
+    "z": 38,
+    "w": 128,
+    "d": 28,
+    "h": 2,
+    "color": "#4f6e57",
+    "note": "its green roof"
+   },
+   {
+    "id": "flag-poles",
+    "shape": "box",
+    "angle": 45,
+    "distance": 494.0,
+    "z": 62.0,
+    "w": 0.6,
+    "d": 0.6,
+    "h": 46,
+    "color": "#d8d8d8",
+    "count": 28,
+    "step": 13.4,
+    "note": "the row of flag poles along the office building's roof, behind its signs"
+   },
+   {
+    "id": "flags-a",
+    "shape": "box",
+    "angle": 45,
+    "distance": 494.0,
+    "z": 101.0,
+    "w": 5,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#b5263a",
+    "count": 14,
+    "step": 26.8,
+    "note": "flags (the clubs' and the state's: plain colours)"
+   },
+   {
+    "id": "flags-b",
+    "shape": "box",
+    "angle": 46.6,
+    "distance": 494.0,
+    "z": 101.0,
+    "w": 5,
+    "d": 0.3,
+    "h": 3.4,
+    "color": "#f2f2ee",
+    "count": 14,
+    "step": 26.8,
+    "note": "flags, the other colour"
+   },
+   {
+    "id": "suite-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 150,
+    "z": 44,
+    "w": 200,
+    "d": 4,
+    "h": 14,
+    "color": "#3c4a52",
+    "finish": "windows",
+    "note": "the two suite levels between the club seats and the upper deck, behind the plate"
+   },
+   {
+    "id": "lf-club-glass",
+    "shape": "box",
+    "angle": 12,
+    "beyond": 40,
+    "z": 38,
+    "w": 180,
+    "d": 4,
+    "h": 11,
+    "color": "#3c4a52",
+    "finish": "windows",
+    "note": "the club's windows between the lower and the middle deck in left field"
+   },
+   {
+    "id": "pen-floor-l",
+    "shape": "box",
+    "angle": 31,
+    "beyond": 3,
+    "z": 0,
+    "w": 68,
+    "d": 22,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the visitors' bullpen in left-centre, parallel to the fence (since 2012)"
+   },
+   {
+    "id": "pen-floor-r",
+    "shape": "box",
+    "angle": 60.3,
+    "beyond": 3,
+    "z": 0,
+    "w": 56,
+    "d": 22,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the Rangers' bullpen in right-centre"
+   }
+  ],
+  "backstop": {
+   "padding": "#1f3d30",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "porch",
+     "title": "The home run porch: two decks under a roof on steel posts, the main board and the name sign on its roof",
+     "x": 190,
+     "y": 330,
+     "z": 60,
+     "yaw": -0.55,
+     "pitch": 0.04,
+     "distance": 320
+    },
+    {
+     "id": "office",
+     "title": "The office building closing centre field: the signs and the left-field board on its roof, the flags, the light towers",
+     "x": 0,
+     "y": 470,
+     "z": 60,
+     "yaw": 0,
+     "pitch": 0.04,
+     "distance": 380
+    },
+    {
+     "id": "hill",
+     "title": "Greene's Hill behind the flat centre-field wall, the club at its top, the bullpens either side",
+     "x": 0,
+     "y": 420,
+     "z": 14,
+     "yaw": 0,
+     "pitch": 0.22,
+     "distance": 230
+    },
+    {
+     "id": "lf_wall",
+     "title": "The 14 ft left-field wall with its video board, the left-field decks over it",
+     "x": -170,
+     "y": 320,
+     "z": 22,
+     "yaw": 0.5,
+     "pitch": 0.08,
+     "distance": 270
+    },
+    {
+     "id": "grandstand",
+     "title": "The grandstand behind the plate: the decks, the suites, the canopy and the light banks on it",
+     "x": 0,
+     "y": 40,
+     "z": 80,
+     "yaw": 3.14159,
+     "pitch": -0.1,
+     "distance": 300
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Home of the Texas Rangers 1994 to 2019; names: The Ballpark in Arlington 1994-2004, Ameriquest Field in Arlington 2004-2007, Rangers Ballpark in Arlington 2007-2013, Globe Life Park in Arlington 2014-2021, Choctaw Stadium 2021 on (wiki-glp, clem-glp)",
+     "Five configurations in the history: 1994-1999 (334 / 388 / 400 / 381 / 325), 2000 (inner LF fence, 332), 2001-2011, 2012-2014 and 2015-2019; the wall the game plays is the 2012-2019 one (seamheads-arl02, clem-glp, bpd-tex-2012)",
+     "Posted 332 / 390 / 400 / 381 / 325 with the corners 354, 404, 407 (deepest), 377 and 349 (mlb-tex-2020, seamheads-arl02, clem-glp); Seamheads' 388 kept as a wall point",
+     "Wall 14 ft from the LF pole to the 390 corner, 8 ft elsewhere (seamheads-arl02, clem-stats, si-glp-1994)",
+     "Foul poles 92 ft, new and about twice as wide in 2016 (mlb-tex-2016)",
+     "Backstop 52 ft (clem-stats; Seamheads 50); foul ground 18,900 sq ft, one of the smallest (clem-stats)",
+     "Bullpens behind the wall either side of Greene's Hill: the visitors' in left-centre, parallel to the fence since 2012 (bpd-tex-2012, mlb-tex-2016)",
+     "The home run porch: a double-deck roofed stand in right on steel posts, the main board on its roof (clem-glp)",
+     "Main board 120 x 42 ft on the porch roof (2011); the left-field board 94 x 34 ft on the office building's roof above the visitors' pen (2016); a 29 x 25 ft board in centre on the office roof (2011); a video board in the 14 ft LF wall from 2009 (SVG 2011, MLB.com 2016, LEDinside)",
+     "Ribbons on the suite level, the porch's lower fascia and below the left-field club, over 1,200 ft in all (LEDinside 2009)",
+     "The four-storey office building closing centre field, with billboards on its roof; Greene's Hill, a grass bank beyond the centre-field fence; a club at the hill's top from 2012 (wiki-glp, clem-glp)",
+     "Upper deck among the highest in baseball, two suite levels below it; 114 ft to the top of the roof (ballparksofbaseball, SAH Archipedia)",
+     "Open air, natural grass; the hottest park of its time (field temperatures past 110 F) and a swirling wind (wiki-glp, FanGraphs 2014)",
+     "Park factors 2015 to 2019 (Savant single years): HR 99 / 111 / 113 / 122 / 102, runs 114 / 112 / 114 / 123 / 114 (PARK_AUDIT section 4)",
+     "Air: 85.0 F at first pitch and 50.7 % humidity (DFW) over 405 home games 2015 to 2019, the box-score wind in or across in nine games of ten; the carry fitted to Savant's 2015-19 HR factor (target 107.0) (statsapi-weather, iem-DFW, savant-pf)"
+    ],
+    "estimated": [
+     "Every corner angle (5, 26, 36, 56, 60.5, 63, 64.5, 86.5) read off Clem's 2012 diagram",
+     "Where the 14 ft wall ends: put at the 390 corner (26 degrees), as the audit did",
+     "Deck depths and heights: lower deck 0 to 64 ft back, club 56 to 74, upper deck 70 to 144 rising to 106 ft, the canopy at 114 ft; the porch's decks and its roof at 76 ft",
+     "The office building: 480 ft out at dead centre, 376 ft wide, 62 ft tall, white panels (from the 2018 photo against the 94 ft LF board)",
+     "The billboards on the office roof: five static boards and a narrow sign, their sizes and angles from the 2018 photo; the porch's name sign and its fascia lettering",
+     "The light banks: eight on masts above the grandstand's canopy and two towers on the office building, from the 2018 and panoramic photos; counts and positions approximate",
+     "Orientation ESE (112.5): the Rangers' compass word, not a bearing (Clem says SE)",
+     "Elevation 539 ft from a USGS point reading",
+     "Rangers' pen in right-centre: from Clem's diagram only (assignment inferred)",
+     "Home dugout on the first-base side: no source found either way; first base is the game's default",
+     "Seats dark green, rails maroon, padding dark green, stone pale: from the photos; no source states them",
+     "The wall's pads and the LF wall board's extent, the ribbons' ends, the block signs over the pens"
+    ],
+    "missing": [
+     "Configurations before 2012 are listed with their posted distances (posted_only), no wall drawn: the game plays 2012-2019's wall for any earlier season (nearest researched)",
+     "The hand-worked out-of-town board in the LF wall (1994 to 2008) and the old boards before 2011/2016: slots carry pictures by season, not shapes by season, so the 2016 to 2019 boards stand in every season",
+     "The red brick and granite arched exterior: seen only from outside, behind the stands' back walls from the game's cameras",
+     "The office building's white wrought-iron balconies: drawn as a pale panelled block (no lattice shape for a facade)",
+     "The porch roof's steel truss detail: a flat roof on posts",
+     "The Texas heat haze: no heat-shimmer effect in the renderer (a setup-chat item)",
+     "Flags on the office roof are plain colour blocks (D80)",
+     "The billboards' art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "A backstop sign: none found, so no slot"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The home run porch and the main board on its roof (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "The office building in centre, its roof signs and the left-field board (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "Greene's Hill behind the centre-field wall (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "The 14 ft left-field wall and its board, the odd wall (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "Lights: the banks on masts above the grandstand canopy, both lines",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_Arlington_Panoramic_Picture.jpg"
+    },
+    {
+     "what": "Lights: the two towers on the office building",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "Billboards: the office roof's static boards, the porch name sign and its fascia lettering, the wall pads, the ribbons",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg"
+    },
+    {
+     "what": "The tall wraparound grandstand (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_Arlington_Panoramic_Picture.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons TEX 1994-2019; five names by year (to Choctaw Stadium, 2021 on); five configurations 1994 on (2012-2019 researched, older posted_only); nothing clipped; Quick Play 2015 and 2019 and Franchise 2015 and 2019 play it (globelifepark.spec)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances from the club and Seamheads, corners from Clem; heights 14 / 8 by span sourced; 92 ft poles (club); backstop, foul ground sourced; pens (visitors sourced, Rangers inferred); elevation, orientation flagged; the air measured from the 2015-19 box scores and fitted to Savant 2015-19 (target 107.0, carry 1.0038); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "porch, office building, Greene's Hill, the odd wall with the 14 ft LF wall drawn (musts); grandstand with canopy and suites; light banks on masts and towers on the office; main board 120 x 42 on the porch with the shared layout, and (as at the parks whose big board is above the booth's picture, D124) the line score on the porch ribbon; billboard slots blank where the real ones were; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (1,807 landings, 300 fouls, 140 off the wall, 32 robbed); HR index 105.9 against the target 107.0 (band 8), runs 107.9 (6,000 games against neutral); before the chat the Rangers' 2015-19 games played Globe Life Field; the wall alone (no air) 88.6"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the bottom of the 7th after Kauffman; the board frame; the photo links; the checklist and these boxes; the picker's picture"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look, hr-audit, homePark; review, boards, boardpicture, depth, parks, features, signage, slots, cost, parkpicker and the season test; then the gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 201 calls, 16,808 triangles from the booth (budget 240 / 18,000; Yankee Stadium 200, cap 220); the whole frame 273 / 17,152"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row, DECISIONS, STATE, LOG, plan/V11_BUILD_LOG_P3.md"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Choctaw_Stadium",
+   "http://andrewclem.com/Baseball/GlobeLifePark.html",
+   "https://andrewclem.com/Baseball/Stadium_statistics.html",
+   "https://www.ballparksofbaseball.com/?p=85",
+   "https://www.baseball-reference.com/bullpen/Globe_Life_Park",
+   "https://sah-archipedia.org/buildings/TX-02-AW5",
+   "https://vault.si.com/vault/1994/04/11/a-major-step-up",
+   "https://www.mlb.com/press-release/texas-rangers-to-add-new-left-field-video-board-for-2016-161280310",
+   "https://www.sportsvideo.org/2011/03/31/at-the-ballpark-rangers-win-race-against-the-clock-on-hd-upgrade/",
+   "https://www.ledinside.com/node/8746",
+   "https://ballparkdigest.com/201111074315/major-league-baseball/news/rangers-sprucing-up-ballpark-for-2012",
+   "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_2018.jpg",
+   "https://commons.wikimedia.org/wiki/File:Globe_Life_Park_in_Arlington_Panoramic_Picture.jpg"
+  ]
+ },
+ "sources": [
+  "wiki-glp",
+  "clem-glp",
+  "seamheads-arl02",
+  "mlb-tex-2020",
+  "bref-glp"
+ ],
+ "number_sources": [
+  {
+   "key": "seamheads-arl02",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=ARL02&tab=dims"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "mlb-tex-2016",
+   "url": "https://www.mlb.com/press-release/texas-rangers-to-add-new-left-field-video-board-for-2016-161280310"
+  },
+  {
+   "key": "bpd-tex-2012",
+   "url": "https://ballparkdigest.com/201111074315/major-league-baseball/news/rangers-sprucing-up-ballpark-for-2012"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "332/390/400/381/325 (the club, Seamheads); the seven corners 354 / 404 / 407 / 377 / 349 are posted, their angles read off Clem's diagram. 14 ft in left to the 390 corner, 8 ft elsewhere; 92 ft poles (the club).",
+ "home_seasons": [
+  {
+   "club": "TEX",
+   "name": "Texas Rangers",
+   "from": 1994,
+   "to": 2019
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "The Ballpark in Arlington",
+   "from": 1994,
+   "to": 2004,
+   "source": "https://en.wikipedia.org/wiki/Choctaw_Stadium"
+  },
+  {
+   "name": "Ameriquest Field in Arlington",
+   "from": 2004,
+   "to": 2007,
+   "source": "http://andrewclem.com/Baseball/GlobeLifePark.html"
+  },
+  {
+   "name": "Rangers Ballpark in Arlington",
+   "from": 2007,
+   "to": 2013,
+   "source": "https://en.wikipedia.org/wiki/Choctaw_Stadium"
+  },
+  {
+   "name": "Globe Life Park in Arlington",
+   "from": 2014,
+   "to": 2021,
+   "source": "https://en.wikipedia.org/wiki/Choctaw_Stadium"
+  },
+  {
+   "name": "Choctaw Stadium",
+   "from": 2021,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Choctaw_Stadium"
+  }
+ ]
+}

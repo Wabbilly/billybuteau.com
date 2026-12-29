@@ -1,0 +1,2777 @@
+{
+ "schema_version": 1,
+ "id": "rogers_centre",
+ "name": "Rogers Centre",
+ "generic_name": "Toronto 1989-",
+ "team": "TOR",
+ "city": "Toronto, ON",
+ "opened": 1989,
+ "years_active": [
+  1989,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "turf",
+ "surface_note": "AstroTurf 3D Xtreme (artificial turf since 1989) with an all-dirt infield since 2016 (MLB.com).",
+ "altitude_ft": 270,
+ "orientation": {
+  "bearing_deg": 337.5,
+  "estimated": true,
+  "note": "Clem's diagram data gives centre field NNW (337.5 is that compass point); Scoopy's table says N. Not a measured bearing."
+ },
+ "backstop_ft": 54,
+ "backstop": {
+  "estimated": true,
+  "source": "clem-tor",
+  "alt": "Seamheads and Baseball Data Hub 54, Wikipedia 60; all predate the 2024 lower-bowl rebuild, which took about 3,000 sq ft of foul ground (no new figure published)"
+ },
+ "foul_territory": {
+  "size": "large",
+  "area_sqft": 27500,
+  "area_estimated": true,
+  "area_source": "nen-tor-2024",
+  "outline": {
+   "backstop_ft": 54,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 54,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 55.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 51.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 42.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 30.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 328.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 54,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 55.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 51.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 42.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 30.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 328.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.743,
+   "area_check_sqft": 27500
+  },
+  "lf_line_side_wall_ft": 14.0,
+  "rf_line_side_wall_ft": 14.0,
+  "side_wall_estimated": true,
+  "note": "Clem's 30,500 (quoted by FanGraphs in 2018) less the about 3,000 sq ft the 2024 lower bowl took; his table now says 29,000"
+ },
+ "bullpens": {
+  "location": "home: raised pen behind the LF wall; visitors: raised pen behind the RF wall",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 5,
+   "angle_to_deg": 25,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "raised pen behind the LF wall"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 65,
+   "angle_to_deg": 85,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "raised",
+   "where": "raised pen behind the RF wall"
+  },
+  "spans": [
+   [
+    5,
+    25
+   ],
+   [
+    65,
+    85
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-tor-2024",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 70.2,
+  "humidity_pct": 59.6,
+  "roof_closed_share": 0.372,
+  "carry": 0.9924,
+  "carry_fit": {
+   "target_hr": 101.2,
+   "real_hr": 102.4,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 441,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 277,
+   "speed_mph": 10.0,
+   "out_mph": 1.38,
+   "out_share": 0.455,
+   "in_share": 0.202,
+   "most_common": "R To L"
+  },
+  "note": "Retractable roof, closed for 37 % of games (April, May, cold nights). Savant carry -2 ft.",
+  "sources": [
+   "statsapi-weather",
+   "iem-CYTZ",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   50,
+   62,
+   72,
+   77,
+   76,
+   69
+  ],
+  "wind_mph": 9,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_below": 60,
+  "rain": 0.15
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1989,
+    1989
+   ],
+   "status": "not_researched",
+   "note": "Opening configuration (from June 5, 1989). Seamheads lists 330 ft lines for 1989 only, 328 from 1990 on; otherwise the same symmetric 10 ft padded wall, the bullpens in foul ground down both lines. Posted distances only (one source); the game's seasons play the 1990 to 2022 field when they ask for 1989.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 330
+   },
+   "wall_heights": "10 ft all around",
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=TOR02"
+   ]
+  },
+  {
+   "seasons": [
+    1990,
+    2022
+   ],
+   "status": "researched",
+   "note": "Symmetric: 328 / 375 / 383 / 400 / 383 / 375 / 328, 10 ft walls (the same field 1990 to 2022; 1989 had 330 ft lines, Seamheads). The bullpens were in foul ground down both lines; the Blue Jays played 2020 and the first half of 2021 in Buffalo and Dunedin (the game keeps those seasons here, Billy 2026-10-19).",
+   "posted": {
+    "lf_line": 328,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 328,
+    "other": [
+     {
+      "label": "LC alley",
+      "distance_ft": 383
+     },
+     {
+      "label": "RC alley",
+      "distance_ft": 383
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 328.0,
+     "height_ft": 10.0,
+     "x_ft": -231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.5,
+     "distance_ft": 339.8,
+     "height_ft": 10.0,
+     "x_ft": -220.6,
+     "y_ft": 258.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 351.5,
+     "height_ft": 10.0,
+     "x_ft": -206.6,
+     "y_ft": 284.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 13.5,
+     "distance_ft": 363.2,
+     "height_ft": 10.0,
+     "x_ft": -189.8,
+     "y_ft": 309.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 375.0,
+     "height_ft": 10.0,
+     "x_ft": -170.2,
+     "y_ft": 334.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC 375"
+    },
+    {
+     "angle_deg": 22.0,
+     "distance_ft": 377.7,
+     "height_ft": 10.0,
+     "x_ft": -147.6,
+     "y_ft": 347.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 26.0,
+     "distance_ft": 380.3,
+     "height_ft": 10.0,
+     "x_ft": -123.8,
+     "y_ft": 359.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 383.0,
+     "height_ft": 10.0,
+     "x_ft": -99.1,
+     "y_ft": 369.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC alley"
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 388.7,
+     "height_ft": 10.0,
+     "x_ft": -67.5,
+     "y_ft": 382.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 394.3,
+     "height_ft": 10.0,
+     "x_ft": -34.4,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 394.3,
+     "height_ft": 10.0,
+     "x_ft": 34.4,
+     "y_ft": 392.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 388.7,
+     "height_ft": 10.0,
+     "x_ft": 67.5,
+     "y_ft": 382.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 383.0,
+     "height_ft": 10.0,
+     "x_ft": 99.1,
+     "y_ft": 369.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC alley"
+    },
+    {
+     "angle_deg": 64.0,
+     "distance_ft": 380.3,
+     "height_ft": 10.0,
+     "x_ft": 123.8,
+     "y_ft": 359.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 377.7,
+     "height_ft": 10.0,
+     "x_ft": 147.6,
+     "y_ft": 347.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 375.0,
+     "height_ft": 10.0,
+     "x_ft": 170.2,
+     "y_ft": 334.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC 375"
+    },
+    {
+     "angle_deg": 76.5,
+     "distance_ft": 363.2,
+     "height_ft": 10.0,
+     "x_ft": 189.8,
+     "y_ft": 309.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.0,
+     "distance_ft": 351.5,
+     "height_ft": 10.0,
+     "x_ft": 206.6,
+     "y_ft": 284.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 339.8,
+     "height_ft": 10.0,
+     "x_ft": 220.6,
+     "y_ft": 258.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 328.0,
+     "height_ft": 10.0,
+     "x_ft": 231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "turf",
+     "note": "Artificial turf."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1990,
+      2022
+     ],
+     "summary": "Symmetric multipurpose bowl: 328 lines, 375 LC and RC, 383 alley points (MLB.com; Seamheads 390), 400 CF, 10 ft padded wall everywhere; both bullpens in foul ground down the lines; the 100-level seats movable for football until 2015. Video boards replaced 2005 (110 x 33 ft) and 2022 (110.5 x 49 ft). The 2020 season and the first half of 2021 the Blue Jays played elsewhere (home_seasons note).",
+     "file_match": "matches (file uses 383 alleys, agreeing with MLB.com; Seamheads lists 390). File starts 2015, real start 1990 (1989 had 330 lines per Seamheads).",
+     "sources": [
+      "https://www.mlb.com/amp/news/rogers-centre-s-new-outfield-dimensions-announced.html",
+      "https://www.mlb.com/bluejays/ballpark/information/history",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=TOR02"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2023,
+    null
+   ],
+   "status": "researched",
+   "note": "2023 renovation: LC 368 (11 ft 2 in), LC alley 381 (12 ft 9 in), CF 400 (8 ft), RC alley 372 (10 ft 9 in), RC 359, lines 328 (14 ft 4 in LF, 12 ft 7 in RF).",
+   "posted": {
+    "lf_line": 328,
+    "lcf": 368,
+    "cf": 400,
+    "rcf": 359,
+    "rf_line": 328,
+    "other": [
+     {
+      "label": "LC alley",
+      "distance_ft": 381
+     },
+     {
+      "label": "RC alley",
+      "distance_ft": 372
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 328.0,
+     "height_ft": 14.33,
+     "x_ft": -231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.17,
+     "distance_ft": 333.6,
+     "height_ft": 14.33,
+     "x_ft": -218.1,
+     "y_ft": 252.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.18,
+     "distance_ft": 340.8,
+     "height_ft": 14.33,
+     "x_ft": -204.3,
+     "y_ft": 272.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 349.7,
+     "height_ft": 11.17,
+     "x_ft": -190.5,
+     "y_ft": 293.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 15.08,
+     "distance_ft": 358.4,
+     "height_ft": 11.17,
+     "x_ft": -178.8,
+     "y_ft": 310.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 368.0,
+     "height_ft": 11.17,
+     "x_ft": -167.1,
+     "y_ft": 327.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC 368",
+     "note": "angle inferred"
+    },
+    {
+     "angle_deg": 21.02,
+     "distance_ft": 369.6,
+     "height_ft": 11.17,
+     "x_ft": -150.2,
+     "y_ft": 337.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 24.0,
+     "distance_ft": 372.3,
+     "height_ft": 12.75,
+     "x_ft": -133.4,
+     "y_ft": 347.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 27.03,
+     "distance_ft": 376.1,
+     "height_ft": 12.75,
+     "x_ft": -116.0,
+     "y_ft": 357.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 381.0,
+     "height_ft": 12.75,
+     "x_ft": -98.6,
+     "y_ft": 368.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC alley"
+    },
+    {
+     "angle_deg": 34.03,
+     "distance_ft": 383.4,
+     "height_ft": 12.75,
+     "x_ft": -72.9,
+     "y_ft": 376.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 387.6,
+     "height_ft": 8.0,
+     "x_ft": -47.2,
+     "y_ft": 384.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 41.56,
+     "distance_ft": 393.1,
+     "height_ft": 8.0,
+     "x_ft": -23.6,
+     "y_ft": 392.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.42,
+     "distance_ft": 390.8,
+     "height_ft": 8.0,
+     "x_ft": 23.3,
+     "y_ft": 390.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.0,
+     "distance_ft": 383.1,
+     "height_ft": 10.75,
+     "x_ft": 46.7,
+     "y_ft": 380.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 55.94,
+     "distance_ft": 376.6,
+     "height_ft": 10.75,
+     "x_ft": 71.5,
+     "y_ft": 369.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 372.0,
+     "height_ft": 10.75,
+     "x_ft": 96.3,
+     "y_ft": 359.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC alley"
+    },
+    {
+     "angle_deg": 62.96,
+     "distance_ft": 367.2,
+     "height_ft": 10.75,
+     "x_ft": 113.3,
+     "y_ft": 349.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 363.4,
+     "height_ft": 14.33,
+     "x_ft": 130.2,
+     "y_ft": 339.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 68.98,
+     "distance_ft": 360.7,
+     "height_ft": 14.33,
+     "x_ft": 146.6,
+     "y_ft": 329.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 359.0,
+     "height_ft": 14.33,
+     "x_ft": 163.0,
+     "y_ft": 319.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC 359"
+    },
+    {
+     "angle_deg": 74.94,
+     "distance_ft": 351.1,
+     "height_ft": 14.33,
+     "x_ft": 175.2,
+     "y_ft": 304.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 344.2,
+     "height_ft": 12.58,
+     "x_ft": 187.5,
+     "y_ft": 288.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 81.87,
+     "distance_ft": 337.2,
+     "height_ft": 12.58,
+     "x_ft": 202.3,
+     "y_ft": 269.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.88,
+     "distance_ft": 331.8,
+     "height_ft": 12.58,
+     "x_ft": 217.1,
+     "y_ft": 250.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 328.0,
+     "height_ft": 12.58,
+     "x_ft": 231.9,
+     "y_ft": 231.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 328.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "high_wall",
+     "note": "14 ft 4 in LF line wall.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 18
+    },
+    {
+     "type": "high_wall",
+     "note": "12 ft 7 in RF line wall.",
+     "angle_from_deg": 72,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "turf",
+     "note": "Artificial turf."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2023,
+      null
+     ],
+     "summary": "2022-23 Populous renovation (the Outfield District): the outfield 100 level rebuilt, an asymmetric wall of varied height, the bullpens raised behind the walls (the Blue Jays' behind the left-field wall, the visitors' behind the right-field wall, MLB.com 2024), bars and social spaces above them, the WestJet Flight Deck in centre kept. 2024: the 100-level bowl rebuilt for baseball (no longer movable), about 3,000 sq ft less foul ground; no fence change.",
+     "file_match": "matches",
+     "sources": [
+      "https://www.mlb.com/amp/news/rogers-centre-s-new-outfield-dimensions-announced.html",
+      "https://www.mlb.com/bluejays/ballpark/information/history",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=TOR02",
+      "https://en.wikipedia.org/wiki/Rogers_Centre",
+      "https://andrewclem.com/Baseball/RogersCentre.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 45,
+   "distance_ft": 489,
+   "width_ft": 110.5,
+   "height_ft": [
+    74.0,
+    123.0
+   ],
+   "base_ft": 72,
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "the main board in the hotel's face, 110.5 x 49 ft since 2022 (Daktronics; Ballpark Digest reads 110 x 44.2): the game's line score"
+  },
+  {
+   "id": "cf-wing-l",
+   "kind": "video-board",
+   "angle_deg": 34.1,
+   "distance_ft": 489,
+   "width_ft": 75.5,
+   "height_ft": [
+    74.0,
+    89.5
+   ],
+   "base_ft": 72,
+   "led": true,
+   "content": null,
+   "content_id": "cf-wing",
+   "note": "the wing beside the main board, 75.5 x 15.5 ft, level with its bottom (Daktronics 2022)"
+  },
+  {
+   "id": "cf-wing-r",
+   "kind": "video-board",
+   "angle_deg": 55.9,
+   "distance_ft": 489,
+   "width_ft": 75.5,
+   "height_ft": [
+    74.0,
+    89.5
+   ],
+   "base_ft": 72,
+   "led": true,
+   "content": null,
+   "content_id": "cf-wing",
+   "note": "the other wing"
+  },
+  {
+   "id": "cf-ribbon-l",
+   "kind": "video-board",
+   "angle_deg": 34.1,
+   "distance_ft": 489,
+   "width_ft": 75.5,
+   "height_ft": [
+    96.0,
+    101.0
+   ],
+   "base_ft": 95.5,
+   "led": true,
+   "content": null,
+   "content_id": "cf-ribbon",
+   "note": "the ribbon off the middle of the board, 75.5 x 5 ft (Daktronics 2022)"
+  },
+  {
+   "id": "cf-ribbon-r",
+   "kind": "video-board",
+   "angle_deg": 55.9,
+   "distance_ft": 489,
+   "width_ft": 75.5,
+   "height_ft": [
+    96.0,
+    101.0
+   ],
+   "base_ft": 95.5,
+   "led": true,
+   "content": null,
+   "content_id": "cf-ribbon",
+   "note": "the other ribbon"
+  },
+  {
+   "id": "wall-led-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 9,
+   "angle_to_deg": 19.6,
+   "height_ft": [
+    0.8,
+    10.3
+   ],
+   "panel_ft": 65,
+   "led": true,
+   "content": null,
+   "note": "the 65 x 9.5 ft display in the left-field wall (Daktronics 2022; its place read off photos)"
+  },
+  {
+   "id": "wall-led-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 70,
+   "angle_to_deg": 80.8,
+   "height_ft": [
+    0.8,
+    10.3
+   ],
+   "panel_ft": 65,
+   "led": true,
+   "content": null,
+   "note": "the 65 x 9.5 ft display in the right-field wall"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 8.5,
+   "height_ft": [
+    1.0,
+    9.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads along the left-field wall by the pole"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 20,
+   "angle_to_deg": 39.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads in left-centre"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 50.5,
+   "angle_to_deg": 69.5,
+   "height_ft": [
+    1.0,
+    7.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads in right-centre"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 81.3,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.0,
+    9.0
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads along the right-field wall by the pole"
+  },
+  {
+   "id": "pole-led-lf",
+   "kind": "pole-sign",
+   "side": "lf",
+   "height_ft": [
+    6.0,
+    38.5
+   ],
+   "width_ft": 6,
+   "led": true,
+   "content": null,
+   "content_id": "pole-led",
+   "note": "the 32.5 x 6 ft display on the left-field pole (Daktronics 2022; upright, read off photos)"
+  },
+  {
+   "id": "pole-led-rf",
+   "kind": "pole-sign",
+   "side": "rf",
+   "height_ft": [
+    6.0,
+    38.5
+   ],
+   "width_ft": 6,
+   "led": true,
+   "content": null,
+   "content_id": "pole-led",
+   "note": "the display on the right-field pole"
+  },
+  {
+   "id": "ribbon-200-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -133,
+   "angle_to_deg": 0,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-200",
+   "note": "the fascia ribbon round the bowl, 1,324 x 3.5 ft (Daktronics 2022; the club says 1,334), third-base side"
+  },
+  {
+   "id": "ribbon-200-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 90,
+   "angle_to_deg": 223,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-200",
+   "note": "the fascia ribbon, first-base side"
+  },
+  {
+   "id": "ribbon-200-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 4,
+   "angle_to_deg": 22,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": "linescore",
+   "note": "the 124 ft ribbon on the outfield 200 level's fascia (2024, SNA; which stretch is not published): the game's line score, since the main board is above the booth's picture (D115)"
+  },
+  {
+   "id": "ribbon-500-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -133,
+   "angle_to_deg": 28,
+   "thick_ft": 3.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-500",
+   "note": "the ribbon on the 500 level's parapet, nearly round the bowl (2022; height not published)"
+  },
+  {
+   "id": "ribbon-500-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 62,
+   "angle_to_deg": 223,
+   "thick_ft": 3.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-500",
+   "note": "the 500 level's ribbon, first-base side"
+  },
+  {
+   "id": "rf-corner-display",
+   "kind": "video-board",
+   "mount": "fascia",
+   "tier": 0,
+   "angle_from_deg": 84.5,
+   "angle_to_deg": 88.5,
+   "thick_ft": 6.3,
+   "led": true,
+   "content": null,
+   "note": "the 21 x 6.33 ft display at the right-field corner's social space (2024, SNA)"
+  },
+  {
+   "id": "backstop-led-1",
+   "kind": "backstop-sign",
+   "width_ft": 11.5,
+   "height_ft": [
+    1.5,
+    4.0
+   ],
+   "offset_ft": -12.5,
+   "led": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "the LED backstop display, 36 x 2.5 ft in three sections (2024, SNA)"
+  },
+  {
+   "id": "backstop-led-2",
+   "kind": "backstop-sign",
+   "width_ft": 11.5,
+   "height_ft": [
+    1.5,
+    4.0
+   ],
+   "offset_ft": 0,
+   "led": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "its middle section"
+  },
+  {
+   "id": "backstop-led-3",
+   "kind": "backstop-sign",
+   "width_ft": 11.5,
+   "height_ft": [
+    1.5,
+    4.0
+   ],
+   "offset_ft": 12.5,
+   "led": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "its first-base section"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 90,
+   "tiers": 3
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown-east",
+   "kind": "skyline",
+   "angle_from": 100,
+   "angle_to": 150,
+   "beyond": 900,
+   "depth": 700,
+   "heights": [
+    220,
+    900
+   ],
+   "count": 14,
+   "seed": 19,
+   "note": "the financial district north-east of the park, over the first-base side",
+   "distance": 1228.0
+  },
+  {
+   "id": "cityplace",
+   "kind": "skyline",
+   "angle_from": -40,
+   "angle_to": 20,
+   "beyond": 700,
+   "depth": 500,
+   "heights": [
+    180,
+    520
+   ],
+   "count": 14,
+   "seed": 23,
+   "note": "the condo towers west and north of the park, over left field",
+   "distance": 1069.1
+  }
+ ],
+ "roof_display": {
+  "state": "open"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Rogers Centre (SkyDome until 2004), Toronto, the Blue Jays 1989 on, drawn as it is since the 2023 Outfield District renovation and the 2024 lower bowl, roof open (the stacked panels over centre field and the hotel). V11 P19 wrote the look from scratch; sizes with a source are in the checklist, every angle, deck depth and height is read off photographs (review.photos) and is an estimate.",
+  "structure": "#8f939a",
+  "seat": "#22468f",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -4,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 70,
+      "depth": 58,
+      "bottom": 86,
+      "top": 132,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 146,
+     "front": 120,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 146,
+     "color": "#8f939a"
+    },
+    "note": "third-base side and behind the plate: the 100 level (rebuilt 2024), the 200 level, the suite levels' glass (300, 400) under the 500 level; the left-side 500 level curves with the rotating panel's rail"
+   },
+   {
+    "angle_from": -4,
+    "angle_to": 0,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 40,
+      "bottom": 3,
+      "top": 20
+     },
+     {
+      "front": 40,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 64,
+      "depth": 58,
+      "bottom": 86,
+      "top": 132,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 146,
+     "front": 114,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 146,
+     "color": "#8f939a"
+    },
+    "note": "the left-field corner, past the 100 level's end"
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 30,
+    "decks": [
+     {
+      "front": 24,
+      "depth": 30,
+      "bottom": 16,
+      "top": 30
+     },
+     {
+      "front": 44,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 68,
+      "depth": 54,
+      "bottom": 86,
+      "top": 128,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 144,
+     "front": 114,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 144,
+     "color": "#8f939a"
+    },
+    "note": "left field (2023): the Outfield District's terraces and bars over the raised home bullpen, the 200 and 500 levels above"
+   },
+   {
+    "angle_from": 30,
+    "angle_to": 60,
+    "note": "centre field: the WestJet Flight Deck on the 200 level over the bar behind the batter's eye; the hotel and the board above it are pieces",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 58,
+      "bottom": 34,
+      "top": 37,
+      "seat": "#3a3f48",
+      "empty": "#4a4f58"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#8f939a"
+    }
+   },
+   {
+    "angle_from": 60,
+    "angle_to": 90,
+    "decks": [
+     {
+      "front": 24,
+      "depth": 30,
+      "bottom": 16,
+      "top": 30
+     },
+     {
+      "front": 44,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 68,
+      "depth": 54,
+      "bottom": 86,
+      "top": 128,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 144,
+     "front": 114,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 144,
+     "color": "#8f939a"
+    },
+    "note": "right field (2023): the retro bleachers and the bar over the raised visitors' bullpen, the 200 and 500 levels above"
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 175,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 70,
+      "depth": 70,
+      "bottom": 86,
+      "top": 138,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 150,
+     "front": 132,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 150,
+     "color": "#8f939a"
+    },
+    "note": "first-base side: the right-side 500 level runs straight and about 15 rows deeper (Clem)"
+   },
+   {
+    "angle_from": 175,
+    "angle_to": 225.01,
+    "decks": [
+     {
+      "front": 0,
+      "depth": 64,
+      "bottom": 3,
+      "top": 28
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 36,
+      "top": 50,
+      "fascia": "#24272e",
+      "fascia_ft": 5
+     },
+     {
+      "front": 70,
+      "depth": 58,
+      "bottom": 86,
+      "top": 132,
+      "fascia": "#2a323d",
+      "fascia_ft": 20
+     }
+    ],
+    "roof": {
+     "height": 146,
+     "front": 120,
+     "depth": 26,
+     "color": "#9aa0a8",
+     "style": "flat"
+    },
+    "back": {
+     "height": 146,
+     "color": "#8f939a"
+    },
+    "note": "behind the plate, first-base half"
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 40,
+    "material": "pad",
+    "color": "#17233d",
+    "top": "none",
+    "note": "left field to left-centre: navy pads, 14 ft 4 in at the line stepping to 11 ft 2 in and 12 ft 9 in (2023)"
+   },
+   {
+    "angle_from": 40,
+    "angle_to": 50,
+    "material": "pad",
+    "color": "#0f1524",
+    "top": "none",
+    "note": "the 8 ft centre-field wall under the batter's eye"
+   },
+   {
+    "angle_from": 50,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#17233d",
+    "top": "none",
+    "note": "right-centre to the right-field line: 10 ft 9 in, 14 ft 4 in, 12 ft 7 in (2023)"
+   }
+  ],
+  "eye": {
+   "angle_from": 40,
+   "angle_to": 50,
+   "height": 22,
+   "depth": 18,
+   "color": "#121a2c"
+  },
+  "surface": {
+   "grass": [
+    "#3c8a45",
+    "#47984f"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 24,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 12,
+    "angle_deg": 45
+   },
+   "dirt": "#9b5d3f",
+   "track": {
+    "width_ft": 16,
+    "color": "#8a5a40"
+   },
+   "note": "artificial turf (AstroTurf 3D Xtreme) with an all-dirt infield since 2016; the woven stripes, dirt and track colours are estimates"
+  },
+  "backstop": {
+   "padding": "#17233d",
+   "height": 6
+  },
+  "drop_landmarks": [
+   "needle-tower",
+   "downtown",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "hotel-windows-0",
+    "shape": "box",
+    "angle": 29.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows",
+    "note": "the hotel's field-view rooms (348 rooms; 70 face the field, 15 of them behind the board) and the restaurant floors under the board"
+   },
+   {
+    "id": "hotel-windows-1",
+    "shape": "box",
+    "angle": 34.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-windows-2",
+    "shape": "box",
+    "angle": 39.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-windows-3",
+    "shape": "box",
+    "angle": 45.0,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-windows-4",
+    "shape": "box",
+    "angle": 50.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-windows-5",
+    "shape": "box",
+    "angle": 55.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-windows-6",
+    "shape": "box",
+    "angle": 60.5,
+    "distance": 497,
+    "z": 40,
+    "w": 48.7,
+    "d": 6,
+    "h": 104,
+    "color": "#b7b2a6",
+    "finish": "windows"
+   },
+   {
+    "id": "hotel-block",
+    "shape": "box",
+    "angle": 45,
+    "distance": 545,
+    "z": 0,
+    "w": 330,
+    "d": 90,
+    "h": 150,
+    "color": "#8f939a",
+    "note": "the hotel block in the stadium's north end, under the fixed roof panel"
+   },
+   {
+    "id": "hotel-cornice",
+    "shape": "box",
+    "angle": 45,
+    "distance": 495,
+    "z": 144,
+    "w": 330,
+    "d": 10,
+    "h": 4,
+    "color": "#9aa0a8",
+    "note": "the roof ring's edge over the hotel windows"
+   },
+   {
+    "id": "hotel-end-0",
+    "shape": "box",
+    "angle": 26.5,
+    "distance": 507,
+    "z": 0,
+    "w": 22,
+    "d": 40,
+    "h": 148,
+    "color": "#8f939a",
+    "note": "where the 500 level meets the hotel block"
+   },
+   {
+    "id": "hotel-end-1",
+    "shape": "box",
+    "angle": 63.5,
+    "distance": 507,
+    "z": 0,
+    "w": 22,
+    "d": 40,
+    "h": 148,
+    "color": "#8f939a"
+   },
+   {
+    "id": "board-backing",
+    "shape": "box",
+    "angle": 45,
+    "distance": 491,
+    "z": 72,
+    "w": 270,
+    "d": 4,
+    "h": 32,
+    "color": "#1a1d22",
+    "note": "the dark backing of the board and its wings (2022)"
+   },
+   {
+    "id": "roof-front-0",
+    "shape": "box",
+    "angle": 23.44,
+    "distance": 543.0,
+    "z": 172.7,
+    "w": 79.1,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": 43.12,
+    "note": "the stack's lowest panel (the rotating south panel tucked under), its front edge over the board (open)"
+   },
+   {
+    "id": "roof-front-edge-0",
+    "shape": "box",
+    "angle": 19.05,
+    "distance": 456.0,
+    "z": 166.7,
+    "w": 79.1,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 43.12
+   },
+   {
+    "id": "roof-front-1",
+    "shape": "box",
+    "angle": 29.24,
+    "distance": 524.7,
+    "z": 218.4,
+    "w": 69.6,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": 33.78
+   },
+   {
+    "id": "roof-front-edge-1",
+    "shape": "box",
+    "angle": 25.83,
+    "distance": 434.1,
+    "z": 212.4,
+    "w": 69.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 33.78
+   },
+   {
+    "id": "roof-front-2",
+    "shape": "box",
+    "angle": 35.39,
+    "distance": 512.2,
+    "z": 248.9,
+    "w": 62.4,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": 21.87
+   },
+   {
+    "id": "roof-front-edge-2",
+    "shape": "box",
+    "angle": 33.22,
+    "distance": 418.8,
+    "z": 242.9,
+    "w": 62.4,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 21.87
+   },
+   {
+    "id": "roof-front-3",
+    "shape": "box",
+    "angle": 41.77,
+    "distance": 505.8,
+    "z": 264.2,
+    "w": 58.5,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": 7.62
+   },
+   {
+    "id": "roof-front-edge-3",
+    "shape": "box",
+    "angle": 41.02,
+    "distance": 411.0,
+    "z": 258.2,
+    "w": 58.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 7.62
+   },
+   {
+    "id": "roof-front-4",
+    "shape": "box",
+    "angle": 48.23,
+    "distance": 505.8,
+    "z": 264.2,
+    "w": 58.5,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": -7.62
+   },
+   {
+    "id": "roof-front-edge-4",
+    "shape": "box",
+    "angle": 48.98,
+    "distance": 411.0,
+    "z": 258.2,
+    "w": 58.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -7.62
+   },
+   {
+    "id": "roof-front-5",
+    "shape": "box",
+    "angle": 54.61,
+    "distance": 512.2,
+    "z": 248.9,
+    "w": 62.4,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": -21.87
+   },
+   {
+    "id": "roof-front-edge-5",
+    "shape": "box",
+    "angle": 56.78,
+    "distance": 418.8,
+    "z": 242.9,
+    "w": 62.4,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -21.87
+   },
+   {
+    "id": "roof-front-6",
+    "shape": "box",
+    "angle": 60.76,
+    "distance": 524.7,
+    "z": 218.4,
+    "w": 69.6,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": -33.78
+   },
+   {
+    "id": "roof-front-edge-6",
+    "shape": "box",
+    "angle": 64.17,
+    "distance": 434.1,
+    "z": 212.4,
+    "w": 69.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -33.78
+   },
+   {
+    "id": "roof-front-7",
+    "shape": "box",
+    "angle": 66.56,
+    "distance": 543.0,
+    "z": 172.7,
+    "w": 79.1,
+    "d": 190,
+    "h": 3,
+    "color": "#dfe2e6",
+    "face_deg": 225,
+    "roll_deg": -43.12
+   },
+   {
+    "id": "roof-front-edge-7",
+    "shape": "box",
+    "angle": 70.95,
+    "distance": 456.0,
+    "z": 166.7,
+    "w": 79.1,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -43.12
+   },
+   {
+    "id": "roof-mid-0",
+    "shape": "box",
+    "angle": 24.16,
+    "distance": 551.0,
+    "z": 174.2,
+    "w": 80.5,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": 45.22,
+    "note": "the two barrel panels slid north over the fixed panel"
+   },
+   {
+    "id": "roof-mid-edge-0",
+    "shape": "box",
+    "angle": 19.98,
+    "distance": 463.5,
+    "z": 168.2,
+    "w": 80.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 45.22
+   },
+   {
+    "id": "roof-mid-1",
+    "shape": "box",
+    "angle": 29.79,
+    "distance": 533.7,
+    "z": 222.6,
+    "w": 70.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": 35.75
+   },
+   {
+    "id": "roof-mid-edge-1",
+    "shape": "box",
+    "angle": 26.57,
+    "distance": 442.7,
+    "z": 216.6,
+    "w": 70.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 35.75
+   },
+   {
+    "id": "roof-mid-2",
+    "shape": "box",
+    "angle": 35.74,
+    "distance": 521.8,
+    "z": 254.8,
+    "w": 62.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": 23.36
+   },
+   {
+    "id": "roof-mid-edge-2",
+    "shape": "box",
+    "angle": 33.69,
+    "distance": 428.3,
+    "z": 248.8,
+    "w": 62.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 23.36
+   },
+   {
+    "id": "roof-mid-3",
+    "shape": "box",
+    "angle": 41.89,
+    "distance": 515.8,
+    "z": 271.0,
+    "w": 57.6,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": 8.19
+   },
+   {
+    "id": "roof-mid-edge-3",
+    "shape": "box",
+    "angle": 41.19,
+    "distance": 420.9,
+    "z": 265.0,
+    "w": 57.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 8.19
+   },
+   {
+    "id": "roof-mid-4",
+    "shape": "box",
+    "angle": 48.11,
+    "distance": 515.8,
+    "z": 271.0,
+    "w": 57.6,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": -8.19
+   },
+   {
+    "id": "roof-mid-edge-4",
+    "shape": "box",
+    "angle": 48.81,
+    "distance": 420.9,
+    "z": 265.0,
+    "w": 57.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -8.19
+   },
+   {
+    "id": "roof-mid-5",
+    "shape": "box",
+    "angle": 54.26,
+    "distance": 521.8,
+    "z": 254.8,
+    "w": 62.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": -23.36
+   },
+   {
+    "id": "roof-mid-edge-5",
+    "shape": "box",
+    "angle": 56.31,
+    "distance": 428.3,
+    "z": 248.8,
+    "w": 62.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -23.36
+   },
+   {
+    "id": "roof-mid-6",
+    "shape": "box",
+    "angle": 60.21,
+    "distance": 533.7,
+    "z": 222.6,
+    "w": 70.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": -35.75
+   },
+   {
+    "id": "roof-mid-edge-6",
+    "shape": "box",
+    "angle": 63.43,
+    "distance": 442.7,
+    "z": 216.6,
+    "w": 70.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -35.75
+   },
+   {
+    "id": "roof-mid-7",
+    "shape": "box",
+    "angle": 65.84,
+    "distance": 551.0,
+    "z": 174.2,
+    "w": 80.5,
+    "d": 190,
+    "h": 3,
+    "color": "#e6e8eb",
+    "face_deg": 225,
+    "roll_deg": -45.22
+   },
+   {
+    "id": "roof-mid-edge-7",
+    "shape": "box",
+    "angle": 70.02,
+    "distance": 463.5,
+    "z": 168.2,
+    "w": 80.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -45.22
+   },
+   {
+    "id": "roof-top-0",
+    "shape": "box",
+    "angle": 24.86,
+    "distance": 559.2,
+    "z": 175.8,
+    "w": 82.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": 47.25,
+    "note": "the top of the stack, the crown 282 ft over the field (the club)"
+   },
+   {
+    "id": "roof-top-edge-0",
+    "shape": "box",
+    "angle": 20.88,
+    "distance": 471.1,
+    "z": 169.8,
+    "w": 82.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 47.25
+   },
+   {
+    "id": "roof-top-1",
+    "shape": "box",
+    "angle": 30.32,
+    "distance": 542.7,
+    "z": 226.8,
+    "w": 70.5,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": 37.69
+   },
+   {
+    "id": "roof-top-edge-1",
+    "shape": "box",
+    "angle": 27.27,
+    "distance": 451.4,
+    "z": 220.8,
+    "w": 70.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 37.69
+   },
+   {
+    "id": "roof-top-2",
+    "shape": "box",
+    "angle": 36.07,
+    "distance": 531.4,
+    "z": 260.8,
+    "w": 61.6,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": 24.87
+   },
+   {
+    "id": "roof-top-edge-2",
+    "shape": "box",
+    "angle": 34.14,
+    "distance": 437.8,
+    "z": 254.8,
+    "w": 61.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 24.87
+   },
+   {
+    "id": "roof-top-3",
+    "shape": "box",
+    "angle": 42.0,
+    "distance": 525.7,
+    "z": 277.8,
+    "w": 56.7,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": 8.79
+   },
+   {
+    "id": "roof-top-edge-3",
+    "shape": "box",
+    "angle": 41.34,
+    "distance": 430.9,
+    "z": 271.8,
+    "w": 56.7,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": 8.79
+   },
+   {
+    "id": "roof-top-4",
+    "shape": "box",
+    "angle": 48.0,
+    "distance": 525.7,
+    "z": 277.8,
+    "w": 56.7,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": -8.79
+   },
+   {
+    "id": "roof-top-edge-4",
+    "shape": "box",
+    "angle": 48.66,
+    "distance": 430.9,
+    "z": 271.8,
+    "w": 56.7,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -8.79
+   },
+   {
+    "id": "roof-top-5",
+    "shape": "box",
+    "angle": 53.93,
+    "distance": 531.4,
+    "z": 260.8,
+    "w": 61.6,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": -24.87
+   },
+   {
+    "id": "roof-top-edge-5",
+    "shape": "box",
+    "angle": 55.86,
+    "distance": 437.8,
+    "z": 254.8,
+    "w": 61.6,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -24.87
+   },
+   {
+    "id": "roof-top-6",
+    "shape": "box",
+    "angle": 59.68,
+    "distance": 542.7,
+    "z": 226.8,
+    "w": 70.5,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": -37.69
+   },
+   {
+    "id": "roof-top-edge-6",
+    "shape": "box",
+    "angle": 62.73,
+    "distance": 451.4,
+    "z": 220.8,
+    "w": 70.5,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -37.69
+   },
+   {
+    "id": "roof-top-7",
+    "shape": "box",
+    "angle": 65.14,
+    "distance": 559.2,
+    "z": 175.8,
+    "w": 82.0,
+    "d": 190,
+    "h": 3,
+    "color": "#e3e5e8",
+    "face_deg": 225,
+    "roll_deg": -47.25
+   },
+   {
+    "id": "roof-top-edge-7",
+    "shape": "box",
+    "angle": 69.12,
+    "distance": 471.1,
+    "z": 169.8,
+    "w": 82.0,
+    "d": 2,
+    "h": 9,
+    "color": "#a9aeb6",
+    "face_deg": 225,
+    "roll_deg": -47.25
+   },
+   {
+    "id": "roof-back-0",
+    "shape": "box",
+    "angle": 27.08,
+    "distance": 636.9,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 60.9,
+    "color": "#c7cbd1",
+    "face_deg": 225,
+    "note": "the fixed north panel closing the stack's back, seen from inside"
+   },
+   {
+    "id": "roof-back-1",
+    "shape": "box",
+    "angle": 31.99,
+    "distance": 622.0,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 101.5,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-2",
+    "shape": "box",
+    "angle": 37.11,
+    "distance": 611.8,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 125.9,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-3",
+    "shape": "box",
+    "angle": 42.35,
+    "distance": 606.6,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 134.0,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-4",
+    "shape": "box",
+    "angle": 47.65,
+    "distance": 606.6,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 134.0,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-5",
+    "shape": "box",
+    "angle": 52.89,
+    "distance": 611.8,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 125.9,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-6",
+    "shape": "box",
+    "angle": 58.01,
+    "distance": 622.0,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 101.5,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-back-7",
+    "shape": "box",
+    "angle": 62.92,
+    "distance": 636.9,
+    "z": 144,
+    "w": 57.0,
+    "d": 4,
+    "h": 60.9,
+    "color": "#c7cbd1",
+    "face_deg": 225
+   },
+   {
+    "id": "roof-rail-0",
+    "shape": "box",
+    "angle": 21.51,
+    "distance": 567.0,
+    "z": 140,
+    "w": 8,
+    "d": 230,
+    "h": 6,
+    "color": "#6d727a",
+    "face_deg": 225,
+    "note": "the rails the panels slide on"
+   },
+   {
+    "id": "roof-rail-1",
+    "shape": "box",
+    "angle": 68.49,
+    "distance": 567.0,
+    "z": 140,
+    "w": 8,
+    "d": 230,
+    "h": 6,
+    "color": "#6d727a",
+    "face_deg": 225
+   },
+   {
+    "id": "cn-base",
+    "shape": "cone",
+    "angle": 98,
+    "distance": 780,
+    "z": 0,
+    "w": 110,
+    "d": 110,
+    "h": 420,
+    "color": "#bdb8ae",
+    "note": "the CN Tower (553 m): its flared base"
+   },
+   {
+    "id": "cn-shaft",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 0,
+    "w": 44,
+    "d": 44,
+    "h": 1140,
+    "color": "#bdb8ae"
+   },
+   {
+    "id": "cn-pod",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 1085,
+    "w": 118,
+    "d": 118,
+    "h": 64,
+    "color": "#c9c4ba",
+    "note": "the main pod, about 346 m up"
+   },
+   {
+    "id": "cn-pod-glass",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 1105,
+    "w": 122,
+    "d": 122,
+    "h": 22,
+    "color": "#3a4250"
+   },
+   {
+    "id": "cn-upper",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 1140,
+    "w": 26,
+    "d": 26,
+    "h": 330,
+    "color": "#bdb8ae"
+   },
+   {
+    "id": "cn-skypod",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 1452,
+    "w": 40,
+    "d": 40,
+    "h": 28,
+    "color": "#c9c4ba",
+    "note": "the SkyPod, 447 m"
+   },
+   {
+    "id": "cn-mast",
+    "shape": "cylinder",
+    "angle": 98,
+    "distance": 780,
+    "z": 1470,
+    "w": 12,
+    "d": 12,
+    "h": 345,
+    "color": "#d8d4cc",
+    "note": "the mast to 553 m"
+   }
+  ],
+  "lights": [],
+  "shapes": [
+   {
+    "id": "rim-lights-3b",
+    "kind": "rim_lights",
+    "angle_from": -135,
+    "angle_to": 30,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "step_deg": 7.5,
+    "lamps": "housing",
+    "note": "the LED fixtures on the angled trusses at the top of the 500 level, third-base side round to left-centre (532 fixtures since 2022)"
+   },
+   {
+    "id": "rim-lights-1b",
+    "kind": "rim_lights",
+    "angle_from": 60,
+    "angle_to": 225,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "step_deg": 7.5,
+    "lamps": "housing",
+    "note": "the row from right-centre round the first-base side behind the plate"
+   },
+   {
+    "id": "rim-lights-hotel",
+    "kind": "rim_lights",
+    "angle_from": 30,
+    "angle_to": 60,
+    "back": 96,
+    "height": 141,
+    "color": "#3a3d46",
+    "lamp_color": "#fff8e6",
+    "step_deg": 7.5,
+    "lamps": "housing",
+    "note": "the row under the roof's edge over the hotel windows"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "roof",
+     "title": "The roof open: the panels stacked over centre field and the hotel, 282 ft at the crown",
+     "x": 0,
+     "y": 470,
+     "z": 200,
+     "yaw": 0,
+     "pitch": -0.05,
+     "distance": 700
+    },
+    {
+     "id": "hotel",
+     "title": "The hotel's windows round and above the 110.5 x 49 ft board, its wings and ribbons; the Flight Deck below",
+     "x": 0,
+     "y": 480,
+     "z": 95,
+     "yaw": 0,
+     "pitch": 0.03,
+     "distance": 330
+    },
+    {
+     "id": "cn_tower",
+     "title": "The CN Tower over the first-base side's upper deck, seen from behind the third-base stands",
+     "x": 623,
+     "y": 469,
+     "z": 1100,
+     "yaw": -0.885,
+     "pitch": -0.6,
+     "distance": 1350
+    },
+    {
+     "id": "outfield",
+     "title": "The 2023 outfield: the walls by height, the raised bullpens, the wall displays, the decks above",
+     "x": 0,
+     "y": 360,
+     "z": 30,
+     "yaw": 0,
+     "pitch": 0.12,
+     "distance": 420
+    },
+    {
+     "id": "grandstand",
+     "title": "Behind the plate: the 100 and 200 levels, the suites' glass, the 500 level, the light row on the ring",
+     "x": 0,
+     "y": -20,
+     "z": 80,
+     "yaw": 3.14159,
+     "pitch": 0.12,
+     "distance": 420
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Its whole life: the Blue Jays 1989 on (first game June 5, 1989); SkyDome 1989-2004, Rogers Centre from 2005 (Wikipedia, MLB.com); the 2020 and early 2021 fill-in homes (Sahlen Field, TD Ballpark) are in the history only, the game keeps those seasons here (Billy)",
+     "Configurations: 1989 (330 ft lines, posted only, Seamheads), 1990-2022 (328 / 375 / 383 / 400 / 383 / 375 / 328, 10 ft all round; MLB.com, Seamheads 390 alleys kept as the alternate), 2023 on (MLB.com)",
+     "The 2023 wall: LF 328 (14 ft 4 in), LC 368 (11 ft 2 in), LC alley 381 (12 ft 9 in), CF 400 (8 ft), RC alley 372 (10 ft 9 in), RC 359 (14 ft 4 in), RF 328 (12 ft 7 in) (MLB.com 2023, SI 2023)",
+     "The bullpens raised behind the walls since 2023, the Blue Jays' in left, the visitors' in right (the club's 2024 release); 1989-2022 both in foul ground down the lines",
+     "Foul ground: Clem's 30,500 sq ft less the about 3,000 the 2024 lower bowl took (club, TSN); backstop 54 ft (Clem, Seamheads; Wikipedia 60); home dugout on the third-base side (The Ballpark Guide)",
+     "The retractable roof: four panels, the north one fixed over centre field, two slide on parallel rails and stack over it, the south one turns 180 degrees round the rim and tucks under; 282 ft at the crown; more than 91 % of the seats open to the sky with the roof open (MLB.com, PBS, Clem, Wikipedia)",
+     "The hotel in the north end: 348 rooms, 70 facing the field (15 of them behind the board), round and above the main board (NBC, blogTO)",
+     "The boards (Daktronics 2022): the main board 110.5 x 49 ft (Ballpark Digest reads 110 x 44.2), two wings 75.5 x 15.5 level with its bottom, two ribbons 75.5 x 5 off its middle, the fascia ribbon 1,324 x 3.5 (the club says 1,334), two 65 x 9.5 outfield wall displays, two 32.5 x 6 foul-pole displays; SNA 2024: the 36 x 2.5 ft backstop display in three sections, the 124 ft outfield 200-level ribbon, the 21 x 6.33 ft right-field corner display",
+     "Lights: 532 LED fixtures since 2022, on beams angled inward round the top of the upper deck and under the roof's edge over the hotel; no towers; the right side's hang lower, in front of the deck's back rows (CTV, MLB.com, Clem)",
+     "Five levels: 100, 200, the suite levels 300 and 400, 500; the right-side upper deck straight and about 15 rows deeper than the curved left side (Clem, MLB.com)",
+     "Artificial turf with an all-dirt infield since 2016; blue seats; navy wall padding; yellow foul poles (MLB.com; photos)",
+     "The CN Tower (553.3 m) just south-east of the stadium, over the first-base side's upper deck from the plate (Wikipedia coordinates, 2025 photo)",
+     "Centre field faces north-north-west (Clem; Scoopy says north)"
+    ],
+    "estimated": [
+     "Every angle: the ends of the stands, the hotel's arc (29 to 61 deg), the boards' places, the ribbons' ends, the wall displays (9 to 20 and 70 to 81 deg), where each wall height steps",
+     "Deck depths, rakes and heights (none published): the 500 level to 132 ft (138 on the first-base side), the roof ring at 146 ft, the suites drawn as the glass band under the 500 level",
+     "The open stack's shape: three arched panels from rail to rail about 450 ft wide, their front edges staggered over the board at 410 to 430 ft from the plate, the fixed panel closing the back; read off the 2024 photos",
+     "The hotel's window band (40 to 144 ft up, about 330 ft of arc) and the block behind it; the board's height (74 to 123 ft)",
+     "The light rows drawn as continuous rows at the roof ring's front (the rim_lights shape), the hotel row at 141 ft",
+     "The CN Tower drawn from plain pieces at about 780 ft from the plate: the flared base, the shaft, the pod at about 1,085 ft, the SkyPod at 1,452, the mast to 1,815",
+     "The skylines: the financial district over the first-base side, the condo towers over left field",
+     "The orientation drawn as 337.5 (NNW); the backstop after the 2024 rebuild (no new figure)",
+     "The wall pads' layout; the 500 level's parapet ribbon height; the turf's stripes, dirt and track colours"
+    ],
+    "missing": [
+     "The roof shut is the builders' shared dome (`roof:closed`), which sits lower than the real one (its rim at 44 ft, so it cuts through the 500 level, seen from the bench cams and the overview), and the open stack's pieces still stand above it: a roof_display option for a shut dome's height and for hiding a look's open-roof pieces is a shared change (setup chat, D79). About 37 % of games are played shut",
+     "Under the shut roof the light rows are not drawn (the builders leave a look's lights out under a closed roof); the real ones stay on (setup chat)",
+     "The light trusses angled inward and the row hanging lower on the first-base side: rim_lights draws a low row at a fixed size (no truss or angle option)",
+     "Wording: every billboard slot blank until Billy picks a style for real signage (CLAUDE.md rule 6); the plate logo and the baseline lettering are the shared ones",
+     "The dugout fascia ribbons (2024, 68 x 0.83 ft): no slot mount on a dugout (setup chat)",
+     "The 1989-2022 field's look (the bullpens in foul ground, the old outfield 100 level, the 2005 board): looks and slots have no seasons, so 2015-2022 games show the 2023 stands and boards on the 1990 wall",
+     "The 1990-2022 field's home-run rate: the park has one air (one fitted carry), set for the 2023 field (HR 102.2 against 101.2); with it the 1990 field plays HR 85.9 where the real park was homer-friendly (Savant 2021-22: 101 and 117). An `air` per configuration is a shared sim change (setup chat)",
+     "The open stack's real structure (the barrel panels' ribs and the rotating panel's edge): plain slabs",
+     "The Outfield District's bars and social spaces (The Catch, Rogers Landing, Park Social on the 500 level in left, the rooftop patio in right): drawn as terraces and decks, no furniture",
+     "The WestJet Flight Deck's railings and the restaurant under the board: a plain deck and the window band"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The roof open: the stack over centre field and the hotel (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Rogers_Centre_(Roof_Open)_2024.jpg"
+    },
+    {
+     "what": "The roof closed, from the upper deck behind the plate (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Rogers_Centre_(Roof_Closed)_2024.jpg"
+    },
+    {
+     "what": "The hotel's windows round the main board, the Flight Deck (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Rogers_Centre_(500_Level)_-_Toronto,_ON.jpg"
+    },
+    {
+     "what": "The CN Tower over the first-base side's stands (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Rogers_Centre_August_16_2025.jpg"
+    },
+    {
+     "what": "The 2023 outfield: the walls, the raised bullpen in left (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Fisheye_view_from_the_Corona_Rooftop_Patio_-_Rogers_Centre.jpg"
+    },
+    {
+     "what": "Lights: the rows on the angled beams round the top of the 500 level and over the hotel",
+     "url": "https://commons.wikimedia.org/wiki/File:Rogers_Centre_(500_Level)_-_Toronto,_ON.jpg"
+    },
+    {
+     "what": "Lights: where they hang, the right side lower (text)",
+     "url": "https://andrewclem.com/Baseball/RogersCentre.html"
+    },
+    {
+     "what": "Billboards: the main board, its wings and ribbons, the wall and pole displays, the fascia ribbon (sizes)",
+     "url": "https://www.daktronics.com/news/toronto-blue-jays-improve-home-field-advantage-with-new-led-displays-from-daktronics"
+    },
+    {
+     "what": "Billboards: the main board and the wings in the hotel's face",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Rogers_Centre_(Roof_Open)_2024.jpg"
+    },
+    {
+     "what": "Billboards: the fascia ribbons round the bowl",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Rogers_Centre_(Roof_Closed)_2024.jpg"
+    },
+    {
+     "what": "Billboards: the left-field wall display and pads",
+     "url": "https://commons.wikimedia.org/wiki/File:Fisheye_view_from_the_Corona_Rooftop_Patio_-_Rogers_Centre.jpg"
+    },
+    {
+     "what": "Billboards: the backstop display, the 200-level ribbon, the corner display (2024 release, no photo)",
+     "url": "https://www.nsca.org/integrator-manufacturer-partner-releases/sna-displays-ajp-provide-video-display-upgrades-throughout-blue-jays-rogers-centre"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons TOR 1989 on (the 2020 and early 2021 fill-in homes in Buffalo and Dunedin in the history only, Billy's rule); names SkyDome 1989-2004, Rogers Centre 2005 on; configurations 1989 (posted only: 330 lines), 1990-2022 and 2023 on (researched); nothing clipped to 2015 (park_data's years and configurations start 1989 and 1990); Quick Play 2015, 2020, 2021 (1990 field), 2023, 2026 (2023 field) and Franchise 2015 and 2026 play Rogers Centre in that season's configuration; 1989 resolves to it, 2004 is named SkyDome (shots/rogerscentre.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "2023 on: 328 / 368 / 381 / 400 / 372 / 359 / 328 and the seven heights from the club (MLB.com 2023, SI 2023 the same); 1990-2022: 328 / 375 / 383 / 400 at 10 ft (MLB.com, Seamheads; Seamheads' 390 alleys in alt); section 3 settled (the alleys); where the heights step and the markers' angles read off photos, flagged; poles 40 ft flagged; foul ground 27,500 (Clem's 30,500 less the 2024 bowl's 3,000, flagged) and backstop 54 (Clem, Seamheads; Wikipedia 60 in alt); pens sourced (the Blue Jays' in left, the visitors' in right, the club 2024); elevation 270; orientation NNW drawn as 337.5 (Clem, flagged); the air as fitted (carry 0.992, target 101.2, Savant 2023-26); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the roof open as the stacked panels over centre field and the hotel (282 ft crown), shut as the builders' dome; the CN Tower over the first-base side's upper deck at its real height; the hotel's windows round and above the 110.5 x 49 ft main board with its wings and ribbons; the shoulds: turf with an all-dirt infield, the 2023 walls by height with the raised pens, the Flight Deck, the ribbons; five levels with the suites' glass, blue seats, navy pads; lights as the real ones are: continuous rows round the top of the 500 level and under the roof's edge over the hotel, no towers, lit by night; blank billboard slots where the real ones are; what is not drawn (the shut dome's height, the lights under the shut roof, the trusses) is under missing for the setup chat"
+    },
+    "D": {
+     "state": "open",
+     "why": "open on one point, needing a shared change: the 1990-2022 field's HR index is outside the band. TBD_FULL hr-audit clean at every degree in both configurations (2026: 91 wall rows, 1,780 sweep balls, 300 fouls, 154 off the wall, 34 robbed, 0 misses; 2015: 91 / 1,644 / 300 / 151 / 37, 0 misses); 2023 on: HR index 102.2 against the target 101.2 (6,000 games; 104.3 before in 3,000), runs 100.5 (Savant 3-year 100 to 102); 1990-2022 (2019 players, 6,000 games): HR 85.9, runs 95.5, below the old park's real HR factor (Savant 2021-22: 101 and 117): one carry per park cannot hold both fields (the sim plays the 2023 fences 16 points more homer-friendly than the 1990 ones), a per-configuration air is listed for the setup chat; booth dots Screenshots/hr_wall/rogers_centre_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after another park; the park's close views (the roof, the hotel and board, the CN Tower, the 2023 outfield, behind the plate); the photo links; the checklist and these boxes; the picker's picture replaced; the roof shut and open from the booth, the broadcast camera, the bench cam and the overview in Screenshots/v11p19/season/"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Rogers Centre on the look list, the third-base dugout), lookshapes, homePark, park, parkHistory, the franchise park suites; the TBD_FULL hr-audit both configurations; the pinned suites (the Rogers Centre game only, re-pinned in runner-moves-only and throws-only); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, review, parkseason, parkpicker, homeparks, cost; the season spec rogerscentre.spec.ts; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 191 calls, 17,036 triangles from the booth (budget 240 / 18,000, Yankee Stadium's cap 220; before 189 / 13,036); the whole frame 263 / 17,380 (before 261 / 13,380)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows and section, plan/V11_BUILD_LOG_P19.md, DECISIONS, STATE, LOG"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rogers_Centre",
+   "https://www.mlb.com/bluejays/ballpark/information/history",
+   "https://www.mlb.com/amp/news/rogers-centre-s-new-outfield-dimensions-announced.html",
+   "https://www.mlb.com/bluejays/press-release/press-release-blue-jays-unveil-completed-outfield-district-of-rogers-centre-reno",
+   "https://andrewclem.com/Baseball/RogersCentre.html",
+   "https://www.pbs.org/wgbh/buildingbig/wonder/structure/sky.html",
+   "https://www.daktronics.com/news/toronto-blue-jays-improve-home-field-advantage-with-new-led-displays-from-daktronics",
+   "https://ballparkdigest.com/2022/03/31/rogers-centre-renovations-begin-with-display-overhaul/",
+   "https://www.nsca.org/integrator-manufacturer-partner-releases/sna-displays-ajp-provide-video-display-upgrades-throughout-blue-jays-rogers-centre",
+   "https://toronto.ctvnews.ca/blue-jays-revamp-rogers-centre-for-2022-with-new-scoreboard-lights-and-concessions-1.5851590",
+   "https://www.nbcconnecticut.com/news/sports/mlb/rogers-centre-hotel-room-world-series-blue-jays-dodgers/3656188/",
+   "https://www.theballparkguide.com/?p=3805",
+   "https://scoopyballpark.blogspot.com/2016/02/park-orientation-and-other-physical.html",
+   "https://commons.wikimedia.org/wiki/Category:Interior_of_Rogers_Centre"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "mlbtr-tor-2023",
+  "mlb-tor-2023",
+  "clem-tor"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-tor-2023",
+   "url": "https://www.mlb.com/amp/news/rogers-centre-s-new-outfield-dimensions-announced.html"
+  },
+  {
+   "key": "clem-tor",
+   "url": "https://andrewclem.com/Baseball/RogersCentre.html"
+  },
+  {
+   "key": "mlb-tor-2024",
+   "url": "https://www.mlb.com/bluejays/press-release/press-release-blue-jays-unveil-completed-outfield-district-of-rogers-centre-reno"
+  },
+  {
+   "key": "nen-tor-2024",
+   "url": "https://northeastnow.com/2024/05/02/new-rogers-centre-dimensions-following-renovations-have-changed-how-it-plays/"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "2023 distances and heights announced by the club (MLB.com); the markers' angles and where the height steps are read off photos (no 2023 diagram published).",
+ "home_seasons": [
+  {
+   "club": "TOR",
+   "name": "Toronto Blue Jays",
+   "from": 1989,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "SkyDome",
+   "from": 1989,
+   "to": 2004,
+   "source": "https://en.wikipedia.org/wiki/Rogers_Centre"
+  },
+  {
+   "name": "Rogers Centre",
+   "from": 2005,
+   "to": null,
+   "source": "https://www.mlb.com/bluejays/ballpark/information/history"
+  }
+ ]
+}

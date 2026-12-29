@@ -1,0 +1,2137 @@
+{
+ "schema_version": 1,
+ "id": "oakland_coliseum",
+ "name": "Oakland Coliseum",
+ "generic_name": "Oakland 1968-2024",
+ "team": "ATH",
+ "city": "Oakland, CA",
+ "opened": 1966,
+ "years_active": [
+  1968,
+  2024
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": -22,
+ "orientation": {
+  "bearing_deg": 45,
+  "estimated": true,
+  "note": "Clem (andrewclem.com/Baseball/Stadium_statistics.html): home to centre NE, a compass point, not a measured bearing."
+ },
+ "backstop_ft": 53,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 53 from 2013 (60 before); Wikipedia 60; 90 in 1968"
+ },
+ "foul_territory": {
+  "size": "large",
+  "area_sqft": 40700,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 53,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 53,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 67.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 65.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 61.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 55.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 48,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 53,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 67.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 65.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 61.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 55.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 48,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.343,
+   "area_check_sqft": 40700
+  },
+  "lf_line_side_wall_ft": 48,
+  "rf_line_side_wall_ft": 48,
+  "side_wall_estimated": true,
+  "note": "the stands stay far off the lines nearly to the poles (48 ft at the pole, an estimate from the 2024 overhead photo, which also keeps the foul-ground pens clear of the seats); the largest of any big-league park (Clem; Seamheads 40.7 too); it could never shrink, the field being about 20 ft below sea level in a concrete bowl (NBC Sports Bay Area); the Coliseum led the majors in foul outs in 8 of 9 seasons to 2021"
+ },
+ "bullpens": {
+  "location": "home: in foul ground down the LF line, in play, under a small wooden roof; visitors: in foul ground down the RF line, in play, under a small wooden roof",
+  "in_play": true,
+  "visible": true,
+  "layout": "foul",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "3B line",
+   "angle_from_deg": null,
+   "angle_to_deg": null,
+   "behind_wall": false,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in foul ground down the LF line, in play, under a small wooden roof"
+  },
+  "visitor": {
+   "side": "1B line",
+   "angle_from_deg": null,
+   "angle_to_deg": null,
+   "behind_wall": false,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in foul ground down the RF line, in play, under a small wooden roof"
+  },
+  "spans": [],
+  "angles_estimated": true,
+  "source": "abc7-doolittle",
+  "note": "the A's pen down the left-field line (Sean Doolittle); the visitors' down the right-field line, as on Clem's diagram; the mounds about 100 ft beyond the bases (A's media guide)"
+ },
+ "air": {
+  "temp_f": 67.6,
+  "humidity_pct": 63.9,
+  "roof_closed_share": 0.0,
+  "carry": 0.9922,
+  "carry_fit": {
+   "target_hr": 85.9,
+   "real_hr": 85.2,
+   "seasons": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 756,
+  "seasons": [
+   2015,
+   2024
+  ],
+  "wind": {
+   "games": 756,
+   "speed_mph": 11.4,
+   "out_mph": 9.64,
+   "out_share": 0.853,
+   "in_share": 0.021,
+   "most_common": "Out To RF"
+  },
+  "note": "Open air by the bay (the A's home games 2015 to 2024): cool nights, 67.6 F at first pitch, humid (64 %), and a breeze off the water blowing out to right in 85 % of games. Savant carry -2.6 ft (temperature -2.1, elevation -2.4, environment +1.9): the low home-run factor is the deep alleys and the air together, the foul ground takes the outs.",
+  "sources": [
+   "statsapi-weather",
+   "iem-OAK",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   63,
+   65,
+   68,
+   69,
+   70,
+   70
+  ],
+  "wind_mph": 11.5,
+  "exposure": 1.1,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1968,
+    1968
+   ],
+   "status": "posted_only",
+   "note": "First A's season. Seamheads 330/378/410/378/330; the 1968 A's press guide (quoted by BR Bullpen) says 330/385/410. Backstop 90 ft (Wikipedia, Seamheads) or about 74 ft (Clem).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 378,
+    "cf": 410,
+    "rcf": 378,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims",
+    "https://www.baseball-reference.com/bullpen/Oakland-Alameda_County_Coliseum",
+    "https://en.wikipedia.org/wiki/Oakland_Coliseum",
+    "http://andrewclem.com/Baseball/OaklandColiseum.html"
+   ]
+  },
+  {
+   "seasons": [
+    1969,
+    1980
+   ],
+   "status": "posted_only",
+   "note": "Fences brought in about 10 ft and backstop cut to 60 ft after 1968. 330/375/400/375/330, 8 ft walls.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims",
+    "http://andrewclem.com/Baseball/OaklandColiseum.html",
+    "https://www.baseball-reference.com/bullpen/Oakland-Alameda_County_Coliseum"
+   ]
+  },
+  {
+   "seasons": [
+    1981,
+    1985
+   ],
+   "status": "posted_only",
+   "note": "330/372/396 (1981) or 397 (1982 to 1985)/372/330, 10 ft walls (Seamheads).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 372,
+    "cf": 397,
+    "rcf": 372,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims"
+   ]
+  },
+  {
+   "seasons": [
+    1986,
+    1989
+   ],
+   "status": "posted_only",
+   "note": "330/372/397/372/330, 8 ft walls (Seamheads).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 372,
+    "cf": 397,
+    "rcf": 372,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims"
+   ]
+  },
+  {
+   "seasons": [
+    1990,
+    1995
+   ],
+   "status": "posted_only",
+   "note": "Pre-Mount Davis round outfield with bleachers and a view of the Oakland hills. 330/372/400/372/330, 8 ft walls (Seamheads). BR Bullpen and Clem give 330/375/400 for the whole 1969 to 1995 period.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 372,
+    "cf": 400,
+    "rcf": 372,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims",
+    "https://www.baseball-reference.com/bullpen/Oakland-Alameda_County_Coliseum",
+    "http://andrewclem.com/Baseball/OaklandColiseum.html"
+   ]
+  },
+  {
+   "seasons": [
+    1996,
+    2002
+   ],
+   "status": "posted_only",
+   "note": "Mount Davis layout, same distances; the alley sections were 18 ft (Seamheads).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 388,
+    "cf": 400,
+    "rcf": 388,
+    "rf_line": 330
+   },
+   "sources": [
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims"
+   ]
+  },
+  {
+   "seasons": [
+    2003,
+    2024
+   ],
+   "status": "researched",
+   "note": "The Mount Davis field: from each pole straight out to the 367 corner, a 15 ft section (the out-of-town scoreboards in the A's day) angling in to 362, out to 388 in the power alleys and a flat centre-field wall at 400. 8 ft elsewhere. Unchanged 2003 to 2024 (the alley sections were 18 ft 1996 to 2002).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 388,
+    "cf": 400,
+    "rcf": 388,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF corner",
+      "distance_ft": 367
+     },
+     {
+      "label": "LC jog",
+      "distance_ft": 362
+     },
+     {
+      "label": "RC jog",
+      "distance_ft": 362
+     },
+     {
+      "label": "RF corner",
+      "distance_ft": 367
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.28,
+     "distance_ft": 340.6,
+     "height_ft": 8.0,
+     "x_ft": -222.2,
+     "y_ft": 258.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.29,
+     "distance_ft": 353.0,
+     "height_ft": 8.0,
+     "x_ft": -211.0,
+     "y_ft": 283.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 367.0,
+     "height_ft": 15.0,
+     "x_ft": -199.9,
+     "y_ft": 307.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner 367",
+     "note": "angle read off Clem's diagram; the 15 ft section starts"
+    },
+    {
+     "angle_deg": 15.3,
+     "distance_ft": 364.1,
+     "height_ft": 15.0,
+     "x_ft": -180.4,
+     "y_ft": 316.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.64,
+     "distance_ft": 362.4,
+     "height_ft": 15.0,
+     "x_ft": -160.9,
+     "y_ft": 324.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.0,
+     "distance_ft": 362.0,
+     "height_ft": 8.0,
+     "x_ft": -141.4,
+     "y_ft": 333.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC jog 362",
+     "note": "angle read off Clem's diagram; the 15 ft section ends"
+    },
+    {
+     "angle_deg": 26.53,
+     "distance_ft": 368.5,
+     "height_ft": 8.0,
+     "x_ft": -116.8,
+     "y_ft": 349.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.87,
+     "distance_ft": 377.2,
+     "height_ft": 8.0,
+     "x_ft": -92.1,
+     "y_ft": 365.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 388.0,
+     "height_ft": 8.0,
+     "x_ft": -67.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 388",
+     "note": "the power-alley marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 39.0,
+     "distance_ft": 402.0,
+     "height_ft": 8.0,
+     "x_ft": -42.0,
+     "y_ft": 399.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, left end",
+     "note": "the flat centre-field wall, from Clem's diagram"
+    },
+    {
+     "angle_deg": 41.99,
+     "distance_ft": 400.5,
+     "height_ft": 8.0,
+     "x_ft": -21.0,
+     "y_ft": 399.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.01,
+     "distance_ft": 400.5,
+     "height_ft": 8.0,
+     "x_ft": 21.0,
+     "y_ft": 399.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 51.0,
+     "distance_ft": 402.0,
+     "height_ft": 8.0,
+     "x_ft": 42.0,
+     "y_ft": 399.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF wall, right end",
+     "note": "the flat centre-field wall, from Clem's diagram"
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 388.0,
+     "height_ft": 8.0,
+     "x_ft": 67.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 388",
+     "note": "the power-alley marker; angle read off Clem's diagram"
+    },
+    {
+     "angle_deg": 59.13,
+     "distance_ft": 377.2,
+     "height_ft": 8.0,
+     "x_ft": 92.1,
+     "y_ft": 365.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.47,
+     "distance_ft": 368.5,
+     "height_ft": 8.0,
+     "x_ft": 116.8,
+     "y_ft": 349.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 362.0,
+     "height_ft": 15.0,
+     "x_ft": 141.4,
+     "y_ft": 333.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC jog 362",
+     "note": "angle read off Clem's diagram; the 15 ft section starts"
+    },
+    {
+     "angle_deg": 71.36,
+     "distance_ft": 362.4,
+     "height_ft": 15.0,
+     "x_ft": 160.9,
+     "y_ft": 324.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 74.7,
+     "distance_ft": 364.1,
+     "height_ft": 15.0,
+     "x_ft": 180.4,
+     "y_ft": 316.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 367.0,
+     "height_ft": 8.0,
+     "x_ft": 199.9,
+     "y_ft": 307.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner 367",
+     "note": "angle read off Clem's diagram; the 15 ft section ends"
+    },
+    {
+     "angle_deg": 81.71,
+     "distance_ft": 353.0,
+     "height_ft": 8.0,
+     "x_ft": 211.0,
+     "y_ft": 283.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.72,
+     "distance_ft": 340.6,
+     "height_ft": 8.0,
+     "x_ft": 222.2,
+     "y_ft": 258.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "15 ft angled sections in both alleys (the out-of-town scoreboards in the media guide's day).",
+     "angle_from_deg": 12,
+     "angle_to_deg": 22
+    },
+    {
+     "type": "scoreboard_wall",
+     "note": "The right-field alley's 15 ft section.",
+     "angle_from_deg": 68,
+     "angle_to_deg": 78
+    },
+    {
+     "type": "bullpen_in_play",
+     "note": "Both bullpens in foul ground down the lines, in play, the mounds about 100 ft beyond the bases (A's media guide ground rules)."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2003,
+      2014
+     ],
+     "summary": "Same distances as 2015 to 2024 (330/367/362/388/400). Alley sections 15 ft. Backstop 60 to 2012, 53 from 2013 (Seamheads). Third deck tarped from 2006.",
+     "file_match": "matches: the park file's Mount Davis wall (2003 to 2024) is this configuration (V11 P2)",
+     "numbers": "posted distances only; wall points not researched",
+     "sources": [
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims",
+      "https://pressbox.athletics.com/Archives/Media%20Guide%20Archive/2009/403-422_Misc.pdf"
+     ]
+    },
+    {
+     "seasons": [
+      2015,
+      2024
+     ],
+     "summary": "Post-1996 (Mount Davis) layout, unchanged 2015 to 2024. Symmetric. Wall runs from the pole to a corner at 367, then a 15 ft section (the out-of-town scoreboard) angles in to 362, then the wall runs out to 388 in the power alley and a flat centre-field section at 400. Only the 15 ft sections are tall; the rest is 8 ft.",
+     "file_match": "matches: the park file's Mount Davis wall (2003 to 2024) is this configuration (V11 P2)",
+     "sources": [
+      "https://pressbox.athletics.com/Archives/Media%20Guide%20Archive/2009/403-422_Misc.pdf",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=OAK01&tab=dims",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "http://andrewclem.com/Baseball/OaklandColiseum.html",
+      "http://andrewclem.com/Baseball/Diag/OaklandColiseum.gif",
+      "https://www.baseball-reference.com/bullpen/Oakland-Alameda_County_Coliseum"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": -9,
+   "distance_ft": 422.6,
+   "width_ft": 145,
+   "height_ft": [
+    110,
+    146
+   ],
+   "base_ft": 104,
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the left-field board on the rim of the bowl in the left-field corner, 145 x 36 ft (2015): the game's line score"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 99,
+   "distance_ft": 422.6,
+   "width_ft": 145,
+   "height_ft": [
+    110,
+    146
+   ],
+   "base_ft": 104,
+   "led": true,
+   "content": null,
+   "note": "the right-field board, the mirror of the left one, 145 x 36 ft (2015)"
+  },
+  {
+   "id": "ribbon-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -95.2,
+   "angle_to_deg": -12,
+   "thick_ft": 4,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-3b",
+   "note": "the third-base ribbon (2015), 415 x 4 ft on the plaza level's fascia from the left-field corner toward the plate; it carries the line score, since the two boards stand in the corners outside the booth's picture (D115)"
+  },
+  {
+   "id": "ribbon-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 102,
+   "angle_to_deg": 185.2,
+   "thick_ft": 4,
+   "led": true,
+   "content": "linescore",
+   "content_id": "ribbon-1b",
+   "note": "the first-base ribbon (2015), 415 x 4 ft, the mirror of the third-base one; the line score"
+  },
+  {
+   "id": "md-ribbon",
+   "kind": "board",
+   "angle_deg": 45,
+   "beyond_ft": 40,
+   "on_deck": true,
+   "width_ft": 120,
+   "height_ft": [
+    0.0,
+    5.0
+   ],
+   "default": "#14181c",
+   "palette": [
+    "#14181c",
+    "#14181c"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 40,
+   "note": "the LED ribbon on Mount Davis's fascia in centre field, where the booth sees it: the two big boards stand in the corners outside the booth's picture, so the line score rides here as well as on the two plaza-level ribbons (D115); its exact length and height are estimated"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 12,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the left-field wall"
+  },
+  {
+   "id": "wall-pad-lcf-low",
+   "kind": "wall-pad",
+   "angle_from_deg": 12,
+   "angle_to_deg": 22,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the foot of the left-centre 15 ft section"
+  },
+  {
+   "id": "wall-sign-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 12,
+   "angle_to_deg": 22,
+   "height_ft": [
+    8.5,
+    14.0
+   ],
+   "panel_ft": 38,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big signs on the left-centre 15 ft section (the out-of-town scoreboard's place in the media guide's day)"
+  },
+  {
+   "id": "wall-pad-lc",
+   "kind": "wall-pad",
+   "angle_from_deg": 22,
+   "angle_to_deg": 38.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the jog to the batter's eye"
+  },
+  {
+   "id": "wall-pad-rc",
+   "kind": "wall-pad",
+   "angle_from_deg": 51.5,
+   "angle_to_deg": 68,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the batter's eye to the right-centre jog"
+  },
+  {
+   "id": "wall-pad-rcf-low",
+   "kind": "wall-pad",
+   "angle_from_deg": 68,
+   "angle_to_deg": 78,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the foot of the right-centre 15 ft section"
+  },
+  {
+   "id": "wall-sign-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 68,
+   "angle_to_deg": 78,
+   "height_ft": [
+    8.5,
+    14.0
+   ],
+   "panel_ft": 38,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big signs on the right-centre 15 ft section"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 78,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads along the right-field wall"
+  },
+  {
+   "id": "md-number-l1",
+   "kind": "static-billboard",
+   "angle_deg": 24.5,
+   "distance_ft": 505.6,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, left of centre (blank: no wording)"
+  },
+  {
+   "id": "md-number-l2",
+   "kind": "static-billboard",
+   "angle_deg": 29.0,
+   "distance_ft": 513.2,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, left of centre (blank: no wording)"
+  },
+  {
+   "id": "md-number-l3",
+   "kind": "static-billboard",
+   "angle_deg": 33.5,
+   "distance_ft": 524.1,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, left of centre (blank: no wording)"
+  },
+  {
+   "id": "md-number-r1",
+   "kind": "static-billboard",
+   "angle_deg": 56.5,
+   "distance_ft": 524.1,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, right of centre (blank: no wording)"
+  },
+  {
+   "id": "md-number-r2",
+   "kind": "static-billboard",
+   "angle_deg": 61.0,
+   "distance_ft": 513.2,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, right of centre (blank: no wording)"
+  },
+  {
+   "id": "md-number-r3",
+   "kind": "static-billboard",
+   "angle_deg": 65.5,
+   "distance_ft": 505.6,
+   "width_ft": 30,
+   "height_ft": [
+    119,
+    139
+   ],
+   "base_ft": 119,
+   "size_estimated": true,
+   "content": null,
+   "note": "a retired number on Mount Davis's tarp, right of centre (blank: no wording)"
+  },
+  {
+   "id": "md-script",
+   "kind": "static-billboard",
+   "angle_deg": 45,
+   "distance_ft": 540.0,
+   "width_ft": 80,
+   "height_ft": [
+    121,
+    137
+   ],
+   "base_ft": 121,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club's script in the middle of Mount Davis's tarp (blank: no wording)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 90,
+   "tiers": 4
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Oakland Coliseum as the A's played it 2017 to 2024 (the Mount Davis field, the bowl's upper deck open, Mount Davis tarped). Sizes with a source are in `sources`; angles, deck depths and heights are read from the 2024 photographs (an overhead, the upper deck) and are estimates unless the checklist says real.",
+  "structure": "#bdbbb2",
+  "seat": "#2b5545",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -95,
+    "note": "behind the plate, third-base side: the field level, the plaza level over it, the upper deck over the suites; the round concrete bowl, no roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 88,
+      "bottom": 3,
+      "top": 33,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 76,
+      "depth": 44,
+      "bottom": 40,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 116,
+      "depth": 56,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 185,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 88,
+      "bottom": 3,
+      "top": 33,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 76,
+      "depth": 44,
+      "bottom": 40,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 116,
+      "depth": 56,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": -95,
+    "angle_to": -60,
+    "note": "third-base side: the bowl deepens as the foul ground widens",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 104,
+      "bottom": 3,
+      "top": 36,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 92,
+      "depth": 46,
+      "bottom": 43,
+      "top": 61,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 136,
+      "depth": 62,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 150,
+    "angle_to": 185,
+    "note": "first-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 104,
+      "bottom": 3,
+      "top": 36,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 92,
+      "depth": 46,
+      "bottom": 43,
+      "top": 61,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 136,
+      "depth": 62,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -12,
+    "note": "down the third-base line: the deep football sideline stands",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 126,
+      "bottom": 3,
+      "top": 40,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 112,
+      "depth": 50,
+      "bottom": 47,
+      "top": 66,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 160,
+      "depth": 70,
+      "bottom": 76,
+      "top": 104,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 102,
+    "angle_to": 150,
+    "note": "down the first-base line",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 126,
+      "bottom": 3,
+      "top": 40,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 112,
+      "depth": 50,
+      "bottom": 47,
+      "top": 66,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 160,
+      "depth": 70,
+      "bottom": 76,
+      "top": 104,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": -12,
+    "angle_to": 0,
+    "note": "the left-field corner, foul of the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 33,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 40,
+      "bottom": 41,
+      "top": 57,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 118,
+      "depth": 54,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 102,
+    "note": "the right-field corner, foul of the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 33,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 40,
+      "bottom": 41,
+      "top": 57,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 118,
+      "depth": 54,
+      "bottom": 74,
+      "top": 103,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 12,
+    "note": "left field: the outfield seats behind the 8 ft wall, the bowl's plaza and upper decks running on to Mount Davis",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 74,
+      "bottom": 9,
+      "top": 34,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 64,
+      "depth": 36,
+      "bottom": 42,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 96,
+      "depth": 50,
+      "bottom": 72,
+      "top": 100,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 78,
+    "angle_to": 90,
+    "note": "right field",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 74,
+      "bottom": 9,
+      "top": 34,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 64,
+      "depth": 36,
+      "bottom": 42,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 96,
+      "depth": 50,
+      "bottom": 72,
+      "top": 100,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 12,
+    "angle_to": 18,
+    "note": "the left-field jog: the seats over the 15 ft section",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 70,
+      "bottom": 16,
+      "top": 34,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 64,
+      "depth": 36,
+      "bottom": 42,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 96,
+      "depth": 50,
+      "bottom": 72,
+      "top": 100,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 72,
+    "angle_to": 78,
+    "note": "the right-field jog",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 70,
+      "bottom": 16,
+      "top": 34,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 64,
+      "depth": 36,
+      "bottom": 42,
+      "top": 58,
+      "seat": "#2b5545",
+      "fascia": "#9a9c95",
+      "fascia_ft": 7
+     },
+     {
+      "front": 96,
+      "depth": 50,
+      "bottom": 72,
+      "top": 100,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 8
+     }
+    ],
+    "back": {
+     "height": 105,
+     "color": "#a9a79e"
+    }
+   },
+   {
+    "angle_from": 18,
+    "angle_to": 22,
+    "note": "Mount Davis's left end over the 15 ft section: the outfield seats, its lower tier, the white club band, the tarped top tier",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 34,
+      "bottom": 16,
+      "top": 28,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 6
+     },
+     {
+      "front": 92,
+      "depth": 90,
+      "bottom": 86,
+      "top": 148,
+      "empty": "#2d6146",
+      "fascia": "#d9dbd5",
+      "fascia_ft": 15
+     }
+    ],
+    "back": {
+     "height": 152,
+     "color": "#c9c8c1"
+    }
+   },
+   {
+    "angle_from": 68,
+    "angle_to": 72,
+    "note": "Mount Davis's right end over the 15 ft section",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 34,
+      "bottom": 16,
+      "top": 28,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 6
+     },
+     {
+      "front": 92,
+      "depth": 90,
+      "bottom": 86,
+      "top": 148,
+      "empty": "#2d6146",
+      "fascia": "#d9dbd5",
+      "fascia_ft": 15
+     }
+    ],
+    "back": {
+     "height": 152,
+     "color": "#c9c8c1"
+    }
+   },
+   {
+    "angle_from": 22,
+    "angle_to": 39.5,
+    "note": "Mount Davis, left: the outfield seats behind the wall, its lower tier, the white club band, the top tier under green tarps (tarped for A's games)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 34,
+      "bottom": 9,
+      "top": 28,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 6
+     },
+     {
+      "front": 92,
+      "depth": 90,
+      "bottom": 86,
+      "top": 148,
+      "empty": "#2d6146",
+      "fascia": "#d9dbd5",
+      "fascia_ft": 15
+     }
+    ],
+    "back": {
+     "height": 152,
+     "color": "#c9c8c1"
+    }
+   },
+   {
+    "angle_from": 50.5,
+    "angle_to": 68,
+    "note": "Mount Davis, right",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 34,
+      "bottom": 9,
+      "top": 28,
+      "seat": "#2b5545",
+      "fascia": "#21463a",
+      "fascia_ft": 1
+     },
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 6
+     },
+     {
+      "front": 92,
+      "depth": 90,
+      "bottom": 86,
+      "top": 148,
+      "empty": "#2d6146",
+      "fascia": "#d9dbd5",
+      "fascia_ft": 15
+     }
+    ],
+    "back": {
+     "height": 152,
+     "color": "#c9c8c1"
+    }
+   },
+   {
+    "angle_from": 39.5,
+    "angle_to": 50.5,
+    "note": "Mount Davis in dead centre over the batter's eye",
+    "decks": [
+     {
+      "front": 40,
+      "depth": 46,
+      "bottom": 36,
+      "top": 62,
+      "seat": "#2b5545",
+      "fascia": "#3a4a44",
+      "fascia_ft": 6
+     },
+     {
+      "front": 92,
+      "depth": 90,
+      "bottom": 86,
+      "top": 148,
+      "empty": "#2d6146",
+      "fascia": "#d9dbd5",
+      "fascia_ft": 15
+     }
+    ],
+    "back": {
+     "height": 152,
+     "color": "#c9c8c1"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1d4a3a",
+    "top": "none",
+    "note": "dark green padding, 8 ft with the two 15 ft sections in the alleys; no yellow line (photos 2024)"
+   }
+  ],
+  "pole_color": "#e2702a",
+  "surface": {
+   "grass": [
+    "#3a883d",
+    "#46974a"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 28,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#a35d3c",
+   "track": {
+    "width_ft": 15,
+    "color": "#8e4632"
+   },
+   "note": "Grass mown in a diagonal check (photos 2024); the reddish dirt and track run all round the wide foul ground; colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -83,
+    "kind": "tower",
+    "height": 176,
+    "width": 52,
+    "rows": 5
+   },
+   {
+    "angle": -41,
+    "kind": "tower",
+    "height": 176,
+    "width": 52,
+    "rows": 5
+   },
+   {
+    "angle": 20,
+    "kind": "tower",
+    "height": 204,
+    "width": 50,
+    "rows": 5
+   },
+   {
+    "angle": 70,
+    "kind": "tower",
+    "height": 204,
+    "width": 50,
+    "rows": 5
+   },
+   {
+    "angle": 131,
+    "kind": "tower",
+    "height": 176,
+    "width": 52,
+    "rows": 5
+   },
+   {
+    "angle": 173,
+    "kind": "tower",
+    "height": 176,
+    "width": 52,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10928862,
+    "hemiSky": 14542575,
+    "sun": 1.1
+   },
+   "dusk": {
+    "sky": 14590862,
+    "hemiSky": 15910576
+   },
+   "night": {
+    "sky": 857380,
+    "hemiSky": 9214656,
+    "hemi": 0.8
+   }
+  },
+  "eye": {
+   "angle_from": 39.5,
+   "angle_to": 50.5,
+   "height": 24,
+   "depth": 30,
+   "color": "#1f3d30"
+  },
+  "backstop": {
+   "padding": "#1d3f33",
+   "height": 6
+  },
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "suite-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 165,
+    "z": 62,
+    "w": 150,
+    "d": 3,
+    "h": 10,
+    "color": "#2f3b40",
+    "finish": "windows",
+    "note": "the suites and press boxes between the plaza level and the upper deck, behind the plate"
+   },
+   {
+    "id": "board-housing-l",
+    "shape": "box",
+    "angle": -9,
+    "distance": 436.6,
+    "z": 104,
+    "w": 118,
+    "d": 22,
+    "h": 30,
+    "color": "#d6d7d2",
+    "note": "the pale housing behind the left-field board (the old board's structure, arched on top)"
+   },
+   {
+    "id": "board-housing-r",
+    "shape": "box",
+    "angle": 99,
+    "distance": 436.6,
+    "z": 104,
+    "w": 118,
+    "d": 22,
+    "h": 30,
+    "color": "#d6d7d2",
+    "note": "the pale housing behind the right-field board"
+   },
+   {
+    "id": "board-legs-l",
+    "shape": "box",
+    "angle": -9,
+    "distance": 423.6,
+    "z": 104,
+    "w": 3,
+    "d": 3,
+    "h": 6.5,
+    "color": "#8c3b26",
+    "count": 4,
+    "step": 44,
+    "note": "the board's red legs on the rim"
+   },
+   {
+    "id": "board-legs-r",
+    "shape": "box",
+    "angle": 99,
+    "distance": 423.6,
+    "z": 104,
+    "w": 3,
+    "d": 3,
+    "h": 6.5,
+    "color": "#8c3b26",
+    "count": 4,
+    "step": 44,
+    "note": "the right board's red legs"
+   },
+   {
+    "id": "pen-roof-l",
+    "shape": "box",
+    "angle": -20.1,
+    "distance": 186.0,
+    "z": 8,
+    "w": 32,
+    "d": 9,
+    "h": 1.2,
+    "color": "#7a5a3c",
+    "face_deg": 90,
+    "note": "the small wooden roof over the A's bullpen bench against the stands, down the left-field line"
+   },
+   {
+    "id": "pen-roof-r",
+    "shape": "box",
+    "angle": 110.1,
+    "distance": 186.0,
+    "z": 8,
+    "w": 32,
+    "d": 9,
+    "h": 1.2,
+    "color": "#7a5a3c",
+    "face_deg": 0,
+    "note": "the visitors' bullpen roof down the right-field line"
+   },
+   {
+    "id": "pen-posts-l",
+    "shape": "box",
+    "angle": -20.1,
+    "distance": 186.0,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 8,
+    "color": "#5d4630",
+    "face_deg": 90,
+    "count": 2,
+    "step": 28,
+    "note": "its posts"
+   },
+   {
+    "id": "pen-posts-r",
+    "shape": "box",
+    "angle": 110.1,
+    "distance": 186.0,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 8,
+    "color": "#5d4630",
+    "face_deg": 0,
+    "count": 2,
+    "step": 28,
+    "note": "its posts"
+   }
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "mount_davis",
+     "title": "Mount Davis in centre: the outfield seats, its lower tier, the white club band, the tarped top tier with the retired-number and script panels, the towers on its corners",
+     "x": 0,
+     "y": 420,
+     "z": 70,
+     "yaw": 0,
+     "pitch": 0.04,
+     "distance": 430
+    },
+    {
+     "id": "foul_ground",
+     "title": "The huge foul ground down the left-field line: the A's bullpen in play under its small roof, the stands far off the line",
+     "x": -110,
+     "y": 120,
+     "z": 6,
+     "yaw": 0.79,
+     "pitch": 0.32,
+     "distance": 230
+    },
+    {
+     "id": "alley_lf",
+     "title": "The left-field jog: the 15 ft section angling in from 367 to 362, its signs, the outfield seats over it",
+     "x": -185,
+     "y": 300,
+     "z": 10,
+     "yaw": 0.55,
+     "pitch": 0.12,
+     "distance": 210
+    },
+    {
+     "id": "lf_board",
+     "title": "The left-field board (145 x 36 ft) on its red legs on the bowl's rim, the housing behind it, a light tower",
+     "x": -340,
+     "y": 245,
+     "z": 120,
+     "yaw": 0.94,
+     "pitch": -0.1,
+     "distance": 380
+    },
+    {
+     "id": "bowl",
+     "title": "The round bowl behind the plate from centre field: field, plaza and upper levels, the suites, the ribbons, the towers",
+     "x": 0,
+     "y": 40,
+     "z": 60,
+     "yaw": 3.14159,
+     "pitch": -0.04,
+     "distance": 340
+    },
+    {
+     "id": "rf_pen",
+     "title": "The visitors' bullpen in foul ground down the right-field line and the right-field corner",
+     "x": 110,
+     "y": 120,
+     "z": 6,
+     "yaw": -0.79,
+     "pitch": 0.32,
+     "distance": 230
+    }
+   ],
+   "photos": [
+    {
+     "what": "Huge foul ground (must): the whole bowl and both pens from above, 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_overhead_angle,_September_2024.jpg"
+    },
+    {
+     "what": "Mount Davis (must): the tarped top tier, the club band, the numbers and the script",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_view_from_upper_deck.jpg"
+    },
+    {
+     "what": "Bullpens on foul ground (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_overhead_angle,_September_2024.jpg"
+    },
+    {
+     "what": "The alley jogs with the 15 ft sections (must): Clem's diagram",
+     "url": "http://andrewclem.com/Baseball/Diag/OaklandColiseum.gif"
+    },
+    {
+     "what": "Light towers: the four on the bowl's rim and the two on Mount Davis's corners",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_view_from_upper_deck.jpg"
+    },
+    {
+     "what": "Light towers from Mount Davis (football layout)",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_field_from_Mt._Davis.JPG"
+    },
+    {
+     "what": "Billboards: the two corner boards on the rim (2015)",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_view_from_upper_deck.jpg"
+    },
+    {
+     "what": "Billboards: the wall's pads and the big signs on the 15 ft sections",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_view_from_upper_deck.jpg"
+    },
+    {
+     "what": "Billboards: the ribbons on the plaza level's fascia and the stands' decks",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_field_from_Mt._Davis.JPG"
+    },
+    {
+     "what": "Billboards: Mount Davis's retired numbers and script",
+     "url": "https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_overhead_angle,_September_2024.jpg"
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 330 / 367 / 362 / 388 / 400 / 388 / 362 / 367 / 330, the Mount Davis field 2003 to 2024 (ath-mg-2009, seamheads-oak, clem-oak; Savant's park pages)",
+     "Wall 8 ft, 15 ft on the two angled sections in the alleys from the 367 corner to the 362 jog (ath-mg-2009; 18 ft 1996 to 2002, Seamheads)",
+     "Foul ground 40,700 sq ft, the largest in the majors (clem-stats, Seamheads); backstop 53 ft since 2013 (60 before; clem-stats, Seamheads)",
+     "Both bullpens in foul ground down the lines, in play: the A's down the left-field line (abc7-doolittle), the visitors' down the right-field line, small wooden roofs over the benches",
+     "The full life: the A's home 1968 to 2024 (six games of 1996 at Cashman Field); every name 1966 to 2024 (Oakland-Alameda County, Network Associates, McAfee, Overstock.com, O.co, RingCentral, Oakland Coliseum); seven configurations since 1968",
+     "Mount Davis (1996) closes the outfield: a four-tier block of about 20,000 seats, its top tier under green tarps for A's games, the retired numbers and the club's script on the tarp (Wikipedia; photos 2024)",
+     "Two video boards 145 x 36 ft on the bowl's rim in the corners, and two 415 ft ribbon boards along the lines, all 2015 (the A's release 2015-04-01, Daktronics)",
+     "Light towers, not roof lights: four on the bowl and two on Mount Davis's top corners (photos 2024; audit part 2)",
+     "Orange foul poles, dark green padding with no yellow line, dark green seats (photos 2024)",
+     "Air: the A's 756 home games 2015 to 2024, 67.6 F at first pitch, 64 % humidity at Oakland airport, the wind out to right in 85 % of games (Stats API box scores, IEM); Savant HR index 85.2 (2015 to 2024, PA-weighted), runs 92.6"
+    ],
+    "estimated": [
+     "Every corner angle of the wall (12, 22, 35, 39, 51, 55, 68, 78) read off Clem's 2019 diagram, as the audit traced them",
+     "Foul poles 40 ft (no published height); orientation NE drawn as 45 degrees (Clem's compass point)",
+     "The bowl's decks, from the 2024 overhead photo scaled to the field: field level 0 to 88 ft back behind the plate (126 down the lines), the plaza level over it, the upper deck to a level rim at about 104 ft; the stands deeper down the lines, where the football sideline seats were",
+     "Mount Davis: outfield seats behind the wall, its lower tier (36 to 62 ft), the white club band (72 to 86 ft), the tarped top tier (86 to 148 ft), its back at about 152 ft and some 580 ft from the plate (the overhead photo)",
+     "The towers' places (-83, -41, 20, 70, 131, 173 degrees) from the overhead photo; their heights (176 ft on the bowl, 204 on Mount Davis) and banks (about 50 ft, five rows) from photos",
+     "The boards' places in the corners (-9 and 99 degrees, on the rim, on red legs, a pale housing behind each), drawn facing the plate (the real ones face across the field a little)",
+     "The ribbons on the plaza level's fascia from the corners toward the plate, their ends set so each runs 415 ft; they carry the line score because the boards stand outside the booth's picture (D115); and a line-score ribbon on Mount Davis's fascia in centre (120 ft, where the booth sees it): the real ribbons there are not pinned by a source opened, so its length and height are ours",
+     "Wall pads (about 30 ft) and the big signs on the 15 ft sections (about 38 ft); the retired-number panels (30 x 20 ft) and the script panel (80 x 16 ft) on the tarp: sizes from photos",
+     "The A's dugout on the third-base side, with their pen (not stated by a source opened)",
+     "The pens' roofs (32 x 9 ft at 8 ft) and where they stand; the mowing pattern, the dirt and track colours, the concrete; the hazy bay sky by day and dusk"
+    ],
+    "missing": [
+     "The bowl's upper deck under olive tarps in 2015 and 2016: the look shows 2017 to 2024 (a look carries no seasons)",
+     "Mount Davis's tarps' wording (the numbers, the names, the script) and the wall's ads: no wording (D80); the panels are blank slots",
+     "The Treehouse bar (2018), the Stomping Ground (2019) and Oak Landing (2020) in the corners: small, not seen from the game's cameras",
+     "The Oakland hills and the BART footbridge beyond centre: behind Mount Davis, not seen from the game's cameras",
+     "The towers drawn as one grey pole under each bank (the builder's tower); the real ones are pale twin poles",
+     "The billboards' art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6, settle pass 21)",
+     "A backstop sign: none found on the real park, so no slot"
+    ]
+   },
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons ATH 1968 to 2024 (six 1996 games at Cashman Field noted), names_by_year 1966 to 2024 (Oakland-Alameda County Coliseum, Network Associates, McAfee, Overstock.com, O.co, RingCentral, Oakland Coliseum), configurations 1968 on (six posted-only, 2003 to 2024 researched); Quick Play 2015 and 2024 and a 2015 Franchise game play the Coliseum, 2025 goes to Sutter Health Park"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 330/367/362/388/400 and mirror (two sources); wall 8 ft, 15 ft on the alley jogs (A's media guide, Seamheads); foul ground 40,700 sq ft and backstop 53 ft (Clem, Seamheads); both pens in foul ground, in play; poles 40 ft and orientation NE (45 deg) flagged as estimates; air from the A's 756 home games 2015 to 2024 (Stats API, IEM); carry 0.992 fitted to HR target 85.9; SOURCES.md row"
+    },
+    "C": {
+     "state": "done",
+     "why": "Mount Davis (bleachers, lower tier, club band, tarped top tier, panels), the round bowl with its plaza level and upper deck, the huge foul ground with both pens, the 15 ft alley jogs (musts); six light towers, the two corner boards on red legs, two plaza ribbons and a Mount Davis ribbon, wall pads and signs, every billboard slot blank (D214 finish); day, dusk and night; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,640 sweep, 0 misses; 1,473 landing dots on the booth frame); HR index 87.1 in 2024, 86.0 in 2019, 86.5 in 2015 against the target 85.9; runs 93.7 / 92.7 / 94.3 against the real 92.6; band 8"
+    },
+    "E": {
+     "state": "done",
+     "why": "Screenshots/v11d/sheets/oakland_coliseum.png taken in a game (ATH v BOS, seed 1) at the first pitch of the bottom of the 7th after Kauffman; booth, broadcast and overview by day, dusk and night in Screenshots/review_oak/frames; the photo links; the picker's picture"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; the app and sim tests read a retired park in its own seasons; hr-landing-only, throws-only and runner-moves-only gain the Coliseum's game; boards (the Mount Davis ribbon 89 % from the booth), signage, slots, depth, parks, features, look, review, cost, parkseason, parkpicker, homeparks; then the gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 105 calls, 12,697 triangles from the booth (budget 240 / 18,000); whole frame 173 / 13,033"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md row, DECISIONS, STATE, LOG, plan/V11_BUILD_LOG_P2.md; merged, Billy looks at the review sheet afterwards"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_Coliseum",
+   "http://andrewclem.com/Baseball/OaklandColiseum.html",
+   "https://www.ballparksofbaseball.com/ballparks/oakland-coliseum/"
+  ]
+ },
+ "sources": [
+  "wiki-oak",
+  "clem-oak",
+  "seamheads-oak",
+  "ath-mg-2009"
+ ],
+ "number_sources": [
+  {
+   "key": "ath-mg-2009",
+   "url": "https://pressbox.athletics.com/Archives/Media%20Guide%20Archive/2009/403-422_Misc.pdf"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "abc7-doolittle",
+   "url": "https://abc7news.com/post/sean-doolittle-my-eight-favorite-mlb-bullpens/1471875/"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "330/367/362/388/400 from the A's media guide, 8 ft with 15 ft alley sections; every corner angle read off Clem's 2019 diagram; foul ground 40,700 sq ft, the largest.",
+ "home_seasons": [
+  {
+   "club": "ATH",
+   "name": "Oakland Athletics",
+   "from": 1968,
+   "to": 2024
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Oakland-Alameda County Coliseum",
+   "from": 1966,
+   "to": 1997,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "Network Associates Coliseum",
+   "from": 1998,
+   "to": 2004,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "McAfee Coliseum",
+   "from": 2004,
+   "to": 2008,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "Oakland-Alameda County Coliseum",
+   "from": 2008,
+   "to": 2011,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "Overstock.com Coliseum",
+   "from": 2011,
+   "to": 2011,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "O.co Coliseum",
+   "from": 2011,
+   "to": 2016,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "Oakland-Alameda County Coliseum (Oakland Coliseum)",
+   "from": 2016,
+   "to": 2019,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "RingCentral Coliseum",
+   "from": 2019,
+   "to": 2023,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  },
+  {
+   "name": "Oakland-Alameda County Coliseum (Oakland Coliseum)",
+   "from": 2023,
+   "to": 2024,
+   "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+  }
+ ]
+}

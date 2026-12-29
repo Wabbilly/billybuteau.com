@@ -1,0 +1,6138 @@
+{
+ "built": "2026-11-28",
+ "seasons": [
+  {
+   "season": 2015,
+   "players": 1083,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 69.65,
+      "lineup": 73,
+      "contact": 76.4,
+      "power": 69.6,
+      "rotation": 66.4,
+      "bullpen": 74,
+      "rank": 187
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 62.62,
+      "lineup": 68.9,
+      "contact": 74.7,
+      "power": 63.1,
+      "rotation": 60.2,
+      "bullpen": 74.6,
+      "rank": 288
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 73.92,
+      "lineup": 76.5,
+      "contact": 78,
+      "power": 75,
+      "rotation": 67.2,
+      "bullpen": 76.4,
+      "rank": 116
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 73.11,
+      "lineup": 71.3,
+      "contact": 66.7,
+      "power": 75.8,
+      "rotation": 67,
+      "bullpen": 85.8,
+      "rank": 131
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 67.58,
+      "lineup": 67.7,
+      "contact": 70.3,
+      "power": 65.1,
+      "rotation": 68.6,
+      "bullpen": 76.6,
+      "rank": 228
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 81.6,
+      "lineup": 74.1,
+      "contact": 66.3,
+      "power": 81.8,
+      "rotation": 81.6,
+      "bullpen": 78.4,
+      "rank": 35
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 67.2,
+      "lineup": 68.5,
+      "contact": 70.4,
+      "power": 66.5,
+      "rotation": 66.2,
+      "bullpen": 77.8,
+      "rank": 230
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 78.27,
+      "lineup": 72.6,
+      "contact": 73.3,
+      "power": 72,
+      "rotation": 77.4,
+      "bullpen": 79.6,
+      "rank": 61
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 59.85,
+      "lineup": 68.7,
+      "contact": 65.9,
+      "power": 71.5,
+      "rotation": 56.4,
+      "bullpen": 74,
+      "rank": 319
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 69.33,
+      "lineup": 65.3,
+      "contact": 69.7,
+      "power": 61,
+      "rotation": 72.6,
+      "bullpen": 79.8,
+      "rank": 193
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 71.12,
+      "lineup": 75.5,
+      "contact": 73.7,
+      "power": 77.3,
+      "rotation": 68.8,
+      "bullpen": 68.6,
+      "rank": 159
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 75.35,
+      "lineup": 72.7,
+      "contact": 65.6,
+      "power": 79.7,
+      "rotation": 71.4,
+      "bullpen": 81.6,
+      "rank": 90
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 66.29,
+      "lineup": 71.2,
+      "contact": 76.8,
+      "power": 65.7,
+      "rotation": 61.4,
+      "bullpen": 77.2,
+      "rank": 250
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 69.66,
+      "lineup": 70.5,
+      "contact": 70.6,
+      "power": 70.4,
+      "rotation": 67.8,
+      "bullpen": 77.2,
+      "rank": 186
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 85.1,
+      "lineup": 75.7,
+      "contact": 73.6,
+      "power": 77.7,
+      "rotation": 79,
+      "bullpen": 88.2,
+      "rank": 17
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 73.5,
+      "lineup": 75.9,
+      "contact": 78.2,
+      "power": 73.5,
+      "rotation": 60.4,
+      "bullpen": 87.6,
+      "rank": 122
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 66.41,
+      "lineup": 67.7,
+      "contact": 66.2,
+      "power": 69.1,
+      "rotation": 64,
+      "bullpen": 81,
+      "rank": 246
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 61.39,
+      "lineup": 69.8,
+      "contact": 66.2,
+      "power": 73.4,
+      "rotation": 59.2,
+      "bullpen": 71,
+      "rank": 300
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 78.12,
+      "lineup": 70.2,
+      "contact": 71.9,
+      "power": 68.6,
+      "rotation": 80.6,
+      "bullpen": 79.2,
+      "rank": 63
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 71.51,
+      "lineup": 67.3,
+      "contact": 67.4,
+      "power": 67.1,
+      "rotation": 70.8,
+      "bullpen": 84.2,
+      "rank": 153
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 62.49,
+      "lineup": 66,
+      "contact": 70.6,
+      "power": 61.4,
+      "rotation": 63,
+      "bullpen": 76,
+      "rank": 290
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 27,
+     "full": true,
+     "rating": {
+      "overall": 75.19,
+      "lineup": 76.5,
+      "contact": 75.1,
+      "power": 77.9,
+      "rotation": 71.2,
+      "bullpen": 73.2,
+      "rank": 94
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 66.67,
+      "lineup": 63.5,
+      "contact": 63.2,
+      "power": 63.9,
+      "rotation": 69.6,
+      "bullpen": 81.6,
+      "rank": 240
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 75.94,
+      "lineup": 73.4,
+      "contact": 69.1,
+      "power": 77.6,
+      "rotation": 72.4,
+      "bullpen": 80,
+      "rank": 83
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 75.35,
+      "lineup": 78.6,
+      "contact": 82.7,
+      "power": 74.4,
+      "rotation": 65.6,
+      "bullpen": 78.2,
+      "rank": 91
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 73.19,
+      "lineup": 70.9,
+      "contact": 71.4,
+      "power": 70.3,
+      "rotation": 73.8,
+      "bullpen": 76,
+      "rank": 129
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 71.55,
+      "lineup": 67.8,
+      "contact": 67.1,
+      "power": 68.5,
+      "rotation": 76,
+      "bullpen": 74.8,
+      "rank": 152
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 65.14,
+      "lineup": 74.1,
+      "contact": 74,
+      "power": 74.1,
+      "rotation": 58.6,
+      "bullpen": 72.6,
+      "rank": 267
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 72.14,
+      "lineup": 74.6,
+      "contact": 72.6,
+      "power": 76.5,
+      "rotation": 64,
+      "bullpen": 81,
+      "rank": 147
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 79.18,
+      "lineup": 72.3,
+      "contact": 70.5,
+      "power": 74.2,
+      "rotation": 79,
+      "bullpen": 80,
+      "rank": 52
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2016,
+   "players": 1079,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 64.03,
+      "lineup": 61.3,
+      "contact": 64.8,
+      "power": 57.8,
+      "rotation": 69.2,
+      "bullpen": 80.2,
+      "rank": 274
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 68.52,
+      "lineup": 70.1,
+      "contact": 73.6,
+      "power": 66.5,
+      "rotation": 65.6,
+      "bullpen": 78.8,
+      "rank": 207
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 64.95,
+      "lineup": 69.2,
+      "contact": 66.9,
+      "power": 71.4,
+      "rotation": 64,
+      "bullpen": 74,
+      "rank": 268
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 66.89,
+      "lineup": 68.7,
+      "contact": 64,
+      "power": 73.3,
+      "rotation": 62.6,
+      "bullpen": 82.4,
+      "rank": 238
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 75.82,
+      "lineup": 72.6,
+      "contact": 74.7,
+      "power": 70.4,
+      "rotation": 74.4,
+      "bullpen": 78.2,
+      "rank": 85
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 87.62,
+      "lineup": 80.1,
+      "contact": 77.6,
+      "power": 82.5,
+      "rotation": 80.4,
+      "bullpen": 83,
+      "rank": 8
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 60.89,
+      "lineup": 65.4,
+      "contact": 69,
+      "power": 61.9,
+      "rotation": 63.4,
+      "bullpen": 72.4,
+      "rank": 307
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 74.66,
+      "lineup": 70.7,
+      "contact": 70.9,
+      "power": 70.6,
+      "rotation": 76.8,
+      "bullpen": 75.2,
+      "rank": 105
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 70.34,
+      "lineup": 72.8,
+      "contact": 72.3,
+      "power": 73.2,
+      "rotation": 68,
+      "bullpen": 73.8,
+      "rank": 170
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 64.4,
+      "lineup": 62.2,
+      "contact": 65,
+      "power": 59.4,
+      "rotation": 71.6,
+      "bullpen": 75.4,
+      "rank": 272
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 70.65,
+      "lineup": 72.3,
+      "contact": 70.8,
+      "power": 73.9,
+      "rotation": 67.6,
+      "bullpen": 76.2,
+      "rank": 164
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 75.6,
+      "lineup": 70.3,
+      "contact": 64.6,
+      "power": 76.1,
+      "rotation": 71.8,
+      "bullpen": 86.6,
+      "rank": 88
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 62.73,
+      "lineup": 65,
+      "contact": 66.4,
+      "power": 63.6,
+      "rotation": 62.8,
+      "bullpen": 79.2,
+      "rank": 285
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 61.92,
+      "lineup": 67.6,
+      "contact": 77.2,
+      "power": 58,
+      "rotation": 61.8,
+      "bullpen": 73,
+      "rank": 294
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 82,
+      "lineup": 68.1,
+      "contact": 67,
+      "power": 69.2,
+      "rotation": 83,
+      "bullpen": 90,
+      "rank": 32
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 72.17,
+      "lineup": 72.9,
+      "contact": 77.9,
+      "power": 67.8,
+      "rotation": 68.2,
+      "bullpen": 78,
+      "rank": 146
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 59.97,
+      "lineup": 61.2,
+      "contact": 57.2,
+      "power": 65.2,
+      "rotation": 64.6,
+      "bullpen": 77.2,
+      "rank": 317
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 66.04,
+      "lineup": 71,
+      "contact": 69.3,
+      "power": 72.7,
+      "rotation": 62.8,
+      "bullpen": 74.8,
+      "rank": 252
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 75.2,
+      "lineup": 66.4,
+      "contact": 68.5,
+      "power": 64.3,
+      "rotation": 79.2,
+      "bullpen": 82.2,
+      "rank": 93
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 76.59,
+      "lineup": 66.1,
+      "contact": 68.6,
+      "power": 63.7,
+      "rotation": 73.6,
+      "bullpen": 95.4,
+      "rank": 78
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 66.47,
+      "lineup": 62.5,
+      "contact": 64.3,
+      "power": 60.7,
+      "rotation": 74.4,
+      "bullpen": 75.6,
+      "rank": 244
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 66.81,
+      "lineup": 71.1,
+      "contact": 72.6,
+      "power": 69.6,
+      "rotation": 64.2,
+      "bullpen": 74.4,
+      "rank": 239
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 59.68,
+      "lineup": 61.1,
+      "contact": 59.5,
+      "power": 62.7,
+      "rotation": 65,
+      "bullpen": 76,
+      "rank": 321
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 68.46,
+      "lineup": 66.5,
+      "contact": 68.8,
+      "power": 64.2,
+      "rotation": 67.2,
+      "bullpen": 83.8,
+      "rank": 211
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 76.05,
+      "lineup": 74.6,
+      "contact": 80.3,
+      "power": 68.8,
+      "rotation": 73.8,
+      "bullpen": 75.4,
+      "rank": 81
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 70.3,
+      "lineup": 69.2,
+      "contact": 68.4,
+      "power": 70.1,
+      "rotation": 68.8,
+      "bullpen": 80,
+      "rank": 172
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 73.93,
+      "lineup": 69.9,
+      "contact": 63,
+      "power": 76.8,
+      "rotation": 75.4,
+      "bullpen": 77.4,
+      "rank": 115
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 63.53,
+      "lineup": 67.7,
+      "contact": 67.4,
+      "power": 68,
+      "rotation": 60.8,
+      "bullpen": 78.6,
+      "rank": 281
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 70.06,
+      "lineup": 69.4,
+      "contact": 64.7,
+      "power": 74,
+      "rotation": 69.6,
+      "bullpen": 77.8,
+      "rank": 177
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 78.9,
+      "lineup": 69.8,
+      "contact": 71.8,
+      "power": 67.8,
+      "rotation": 82.2,
+      "bullpen": 79.6,
+      "rank": 56
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2017,
+   "players": 1096,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 66.32,
+      "lineup": 72.3,
+      "contact": 66,
+      "power": 78.6,
+      "rotation": 62.6,
+      "bullpen": 73,
+      "rank": 248
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 58.75,
+      "lineup": 60.2,
+      "contact": 66.3,
+      "power": 54.1,
+      "rotation": 63.6,
+      "bullpen": 77.8,
+      "rank": 324
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 78.68,
+      "lineup": 75.1,
+      "contact": 72.4,
+      "power": 77.9,
+      "rotation": 78,
+      "bullpen": 74.2,
+      "rank": 57
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 55.17,
+      "lineup": 61.9,
+      "contact": 59.2,
+      "power": 64.7,
+      "rotation": 58,
+      "bullpen": 73.8,
+      "rank": 348
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 76.79,
+      "lineup": 70,
+      "contact": 74.2,
+      "power": 65.7,
+      "rotation": 77.2,
+      "bullpen": 81.8,
+      "rank": 74
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 29,
+     "full": true,
+     "rating": {
+      "overall": 75.99,
+      "lineup": 78.9,
+      "contact": 79.4,
+      "power": 78.4,
+      "rotation": 66.6,
+      "bullpen": 77.4,
+      "rank": 82
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 68.07,
+      "lineup": 71.3,
+      "contact": 72.2,
+      "power": 70.4,
+      "rotation": 65.4,
+      "bullpen": 75.2,
+      "rank": 217
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 86.58,
+      "lineup": 77.8,
+      "contact": 78.4,
+      "power": 77.3,
+      "rotation": 80.6,
+      "bullpen": 84.8,
+      "rank": 10
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 66.18,
+      "lineup": 69.6,
+      "contact": 71.3,
+      "power": 67.9,
+      "rotation": 66,
+      "bullpen": 73,
+      "rank": 251
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 65.99,
+      "lineup": 71.1,
+      "contact": 73.2,
+      "power": 69,
+      "rotation": 57.2,
+      "bullpen": 83.4,
+      "rank": 253
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 65.69,
+      "lineup": 71.3,
+      "contact": 70.7,
+      "power": 72,
+      "rotation": 64.6,
+      "bullpen": 70.2,
+      "rank": 259
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 82,
+      "lineup": 75.6,
+      "contact": 84.2,
+      "power": 67,
+      "rotation": 77.2,
+      "bullpen": 83.2,
+      "rank": 31
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 65.94,
+      "lineup": 70.7,
+      "contact": 70.4,
+      "power": 71,
+      "rotation": 63.4,
+      "bullpen": 74.2,
+      "rank": 254
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 63.57,
+      "lineup": 68.1,
+      "contact": 69.6,
+      "power": 66.7,
+      "rotation": 59.2,
+      "bullpen": 80.4,
+      "rank": 280
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 82.85,
+      "lineup": 73.1,
+      "contact": 71.3,
+      "power": 75,
+      "rotation": 82,
+      "bullpen": 83,
+      "rank": 25
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 67.19,
+      "lineup": 74.3,
+      "contact": 77.7,
+      "power": 71,
+      "rotation": 61.8,
+      "bullpen": 72.2,
+      "rank": 231
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 69.32,
+      "lineup": 68.1,
+      "contact": 64.8,
+      "power": 71.4,
+      "rotation": 70.6,
+      "bullpen": 77,
+      "rank": 194
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 72.45,
+      "lineup": 81.1,
+      "contact": 79.7,
+      "power": 82.4,
+      "rotation": 63,
+      "bullpen": 69.4,
+      "rank": 142
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 61.73,
+      "lineup": 63.4,
+      "contact": 62.2,
+      "power": 64.6,
+      "rotation": 65,
+      "bullpen": 76.4,
+      "rank": 296
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 86.77,
+      "lineup": 80,
+      "contact": 78.6,
+      "power": 81.5,
+      "rotation": 76.6,
+      "bullpen": 87,
+      "rank": 9
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 62.35,
+      "lineup": 64.1,
+      "contact": 61.9,
+      "power": 66.4,
+      "rotation": 65.4,
+      "bullpen": 75.8,
+      "rank": 291
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 64.17,
+      "lineup": 67.9,
+      "contact": 73.1,
+      "power": 62.6,
+      "rotation": 66.2,
+      "bullpen": 71.2,
+      "rank": 273
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 61.63,
+      "lineup": 60.5,
+      "contact": 58.1,
+      "power": 62.8,
+      "rotation": 66.8,
+      "bullpen": 79.6,
+      "rank": 297
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 66.56,
+      "lineup": 69.3,
+      "contact": 70.1,
+      "power": 68.5,
+      "rotation": 65.4,
+      "bullpen": 75.6,
+      "rank": 242
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 55.13,
+      "lineup": 61.7,
+      "contact": 64.3,
+      "power": 59.2,
+      "rotation": 59.8,
+      "bullpen": 71.2,
+      "rank": 349
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 74.48,
+      "lineup": 74.2,
+      "contact": 73.4,
+      "power": 74.9,
+      "rotation": 69.2,
+      "bullpen": 79.6,
+      "rank": 109
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 72.71,
+      "lineup": 72.4,
+      "contact": 65.9,
+      "power": 78.9,
+      "rotation": 70.4,
+      "bullpen": 76.8,
+      "rank": 136
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 61.1,
+      "lineup": 67.5,
+      "contact": 61.1,
+      "power": 73.9,
+      "rotation": 61.6,
+      "bullpen": 71.4,
+      "rank": 304
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 59.99,
+      "lineup": 58.2,
+      "contact": 57.1,
+      "power": 59.3,
+      "rotation": 65.2,
+      "bullpen": 82.8,
+      "rank": 315
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 79.28,
+      "lineup": 73.9,
+      "contact": 74.7,
+      "power": 73.1,
+      "rotation": 79.4,
+      "bullpen": 76.2,
+      "rank": 51
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2018,
+   "players": 1108,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 68.75,
+      "lineup": 74.8,
+      "contact": 71.9,
+      "power": 77.8,
+      "rotation": 60.6,
+      "bullpen": 77,
+      "rank": 202
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 79.17,
+      "lineup": 80,
+      "contact": 84.3,
+      "power": 75.6,
+      "rotation": 71.8,
+      "bullpen": 75,
+      "rank": 53
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 75.02,
+      "lineup": 73.7,
+      "contact": 71.2,
+      "power": 76.1,
+      "rotation": 75,
+      "bullpen": 72.6,
+      "rank": 97
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 50.5,
+      "lineup": 56,
+      "contact": 54.7,
+      "power": 57.4,
+      "rotation": 58.4,
+      "bullpen": 73.6,
+      "rank": 355
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 84.88,
+      "lineup": 76.5,
+      "contact": 75.4,
+      "power": 77.7,
+      "rotation": 81.4,
+      "bullpen": 81.8,
+      "rank": 19
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 29,
+     "full": true,
+     "rating": {
+      "overall": 68.68,
+      "lineup": 76.3,
+      "contact": 79.6,
+      "power": 73,
+      "rotation": 59.4,
+      "bullpen": 75.6,
+      "rank": 204
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 68.41,
+      "lineup": 73.2,
+      "contact": 76.7,
+      "power": 69.7,
+      "rotation": 64.4,
+      "bullpen": 73.4,
+      "rank": 213
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 80.59,
+      "lineup": 71.2,
+      "contact": 75,
+      "power": 67.3,
+      "rotation": 83.4,
+      "bullpen": 79,
+      "rank": 39
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 69.2,
+      "lineup": 67.1,
+      "contact": 68.1,
+      "power": 66,
+      "rotation": 70.6,
+      "bullpen": 78.8,
+      "rank": 196
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 59.42,
+      "lineup": 66.7,
+      "contact": 67,
+      "power": 66.5,
+      "rotation": 56,
+      "bullpen": 77.6,
+      "rank": 322
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 55.92,
+      "lineup": 59.3,
+      "contact": 60.1,
+      "power": 58.6,
+      "rotation": 63.6,
+      "bullpen": 72.2,
+      "rank": 343
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 87.9,
+      "lineup": 76.5,
+      "contact": 79.7,
+      "power": 73.3,
+      "rotation": 85.2,
+      "bullpen": 83.6,
+      "rank": 6
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 56.6,
+      "lineup": 64.3,
+      "contact": 63,
+      "power": 65.5,
+      "rotation": 60.6,
+      "bullpen": 68.2,
+      "rank": 337
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 68.04,
+      "lineup": 67.5,
+      "contact": 64.8,
+      "power": 70.3,
+      "rotation": 70.2,
+      "bullpen": 75.4,
+      "rank": 219
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 85.2,
+      "lineup": 76.6,
+      "contact": 73.5,
+      "power": 79.7,
+      "rotation": 79.8,
+      "bullpen": 85,
+      "rank": 16
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 61.39,
+      "lineup": 65.7,
+      "contact": 65.4,
+      "power": 66.1,
+      "rotation": 65.6,
+      "bullpen": 69.4,
+      "rank": 299
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 74.87,
+      "lineup": 74.4,
+      "contact": 75,
+      "power": 73.7,
+      "rotation": 64.4,
+      "bullpen": 87.8,
+      "rank": 100
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 67.04,
+      "lineup": 66.7,
+      "contact": 68.5,
+      "power": 64.8,
+      "rotation": 66.8,
+      "bullpen": 80.2,
+      "rank": 235
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 68,
+      "lineup": 62.3,
+      "contact": 62.1,
+      "power": 62.5,
+      "rotation": 79,
+      "bullpen": 72.4,
+      "rank": 222
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 78.35,
+      "lineup": 70.5,
+      "contact": 66.7,
+      "power": 74.3,
+      "rotation": 74.2,
+      "bullpen": 89.4,
+      "rank": 60
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 67.98,
+      "lineup": 61.4,
+      "contact": 59.6,
+      "power": 63.2,
+      "rotation": 76,
+      "bullpen": 79.2,
+      "rank": 223
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 70.5,
+      "lineup": 71.9,
+      "contact": 73.3,
+      "power": 70.4,
+      "rotation": 67,
+      "bullpen": 77.6,
+      "rank": 168
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 59.98,
+      "lineup": 62.1,
+      "contact": 60.5,
+      "power": 63.7,
+      "rotation": 57.4,
+      "bullpen": 86.8,
+      "rank": 316
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 68.02,
+      "lineup": 65.6,
+      "contact": 70.2,
+      "power": 61.1,
+      "rotation": 67.4,
+      "bullpen": 84,
+      "rank": 221
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 62.59,
+      "lineup": 63.8,
+      "contact": 65.5,
+      "power": 62,
+      "rotation": 63,
+      "bullpen": 81,
+      "rank": 289
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 66.4,
+      "lineup": 67.1,
+      "contact": 66.9,
+      "power": 67.3,
+      "rotation": 69.6,
+      "bullpen": 73,
+      "rank": 247
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 64.58,
+      "lineup": 63,
+      "contact": 65.2,
+      "power": 60.7,
+      "rotation": 68.4,
+      "bullpen": 79.2,
+      "rank": 270
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 60.06,
+      "lineup": 66.6,
+      "contact": 61.7,
+      "power": 71.5,
+      "rotation": 55.4,
+      "bullpen": 80.6,
+      "rank": 313
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 58.92,
+      "lineup": 61.7,
+      "contact": 59,
+      "power": 64.4,
+      "rotation": 62.2,
+      "bullpen": 77.2,
+      "rank": 323
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 79.71,
+      "lineup": 77.3,
+      "contact": 79.2,
+      "power": 75.5,
+      "rotation": 73.6,
+      "bullpen": 79.2,
+      "rank": 44
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2019,
+   "players": 1145,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 71.56,
+      "lineup": 74.6,
+      "contact": 74.2,
+      "power": 74.9,
+      "rotation": 62.6,
+      "bullpen": 81.8,
+      "rank": 151
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 70.33,
+      "lineup": 74.6,
+      "contact": 72,
+      "power": 77.1,
+      "rotation": 65.8,
+      "bullpen": 73.4,
+      "rank": 171
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 68.46,
+      "lineup": 70.3,
+      "contact": 71,
+      "power": 69.5,
+      "rotation": 66.8,
+      "bullpen": 76.2,
+      "rank": 210
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 48.12,
+      "lineup": 51.7,
+      "contact": 50.7,
+      "power": 52.7,
+      "rotation": 62.2,
+      "bullpen": 70.8,
+      "rank": 358
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 79.31,
+      "lineup": 74.7,
+      "contact": 75.8,
+      "power": 73.6,
+      "rotation": 74.4,
+      "bullpen": 82.6,
+      "rank": 50
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 75.34,
+      "lineup": 79,
+      "contact": 76.7,
+      "power": 81.3,
+      "rotation": 69.4,
+      "bullpen": 71,
+      "rank": 92
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 70.76,
+      "lineup": 66.4,
+      "contact": 69.4,
+      "power": 63.4,
+      "rotation": 73.4,
+      "bullpen": 80,
+      "rank": 162
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 74.6,
+      "lineup": 71.3,
+      "contact": 72.8,
+      "power": 69.8,
+      "rotation": 73.4,
+      "bullpen": 79.4,
+      "rank": 106
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 57.13,
+      "lineup": 67,
+      "contact": 69.4,
+      "power": 64.6,
+      "rotation": 56.2,
+      "bullpen": 70.8,
+      "rank": 331
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 60.45,
+      "lineup": 66.4,
+      "contact": 64,
+      "power": 68.8,
+      "rotation": 62.4,
+      "bullpen": 70.8,
+      "rank": 310
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 53.87,
+      "lineup": 57.9,
+      "contact": 53.8,
+      "power": 62,
+      "rotation": 60.8,
+      "bullpen": 74.6,
+      "rank": 350
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 90.48,
+      "lineup": 80.8,
+      "contact": 84.9,
+      "power": 76.7,
+      "rotation": 84,
+      "bullpen": 83,
+      "rank": 3
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 57.52,
+      "lineup": 65.7,
+      "contact": 63.9,
+      "power": 67.4,
+      "rotation": 57.8,
+      "bullpen": 72.2,
+      "rank": 328
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 68.03,
+      "lineup": 70.4,
+      "contact": 76.9,
+      "power": 64,
+      "rotation": 66.4,
+      "bullpen": 75.4,
+      "rank": 220
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 82.8,
+      "lineup": 74.6,
+      "contact": 73.3,
+      "power": 76,
+      "rotation": 82,
+      "bullpen": 79.6,
+      "rank": 26
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 60.88,
+      "lineup": 63.5,
+      "contact": 65.4,
+      "power": 61.5,
+      "rotation": 63.2,
+      "bullpen": 77,
+      "rank": 308
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 68.88,
+      "lineup": 67.3,
+      "contact": 66.3,
+      "power": 68.4,
+      "rotation": 67.2,
+      "bullpen": 83,
+      "rank": 200
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 74.14,
+      "lineup": 72.5,
+      "contact": 65.9,
+      "power": 79.1,
+      "rotation": 69.8,
+      "bullpen": 81.4,
+      "rank": 112
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 68.71,
+      "lineup": 63.2,
+      "contact": 66,
+      "power": 60.4,
+      "rotation": 74.2,
+      "bullpen": 80.2,
+      "rank": 203
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 74.87,
+      "lineup": 72.6,
+      "contact": 70.3,
+      "power": 74.9,
+      "rotation": 69.8,
+      "bullpen": 83,
+      "rank": 101
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 65.5,
+      "lineup": 70.8,
+      "contact": 71.1,
+      "power": 70.6,
+      "rotation": 64,
+      "bullpen": 71.8,
+      "rank": 262
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 63.26,
+      "lineup": 65,
+      "contact": 73.1,
+      "power": 56.9,
+      "rotation": 63.8,
+      "bullpen": 78.8,
+      "rank": 282
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 65.18,
+      "lineup": 57.3,
+      "contact": 52.1,
+      "power": 62.5,
+      "rotation": 73.8,
+      "bullpen": 84.4,
+      "rank": 266
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 55.91,
+      "lineup": 63,
+      "contact": 62,
+      "power": 64.1,
+      "rotation": 57.6,
+      "bullpen": 74,
+      "rank": 344
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 60.04,
+      "lineup": 64.8,
+      "contact": 66.5,
+      "power": 63.1,
+      "rotation": 59.4,
+      "bullpen": 78,
+      "rank": 314
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 70.09,
+      "lineup": 73.7,
+      "contact": 72.9,
+      "power": 74.5,
+      "rotation": 63,
+      "bullpen": 79.2,
+      "rank": 176
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 82.29,
+      "lineup": 71.7,
+      "contact": 68,
+      "power": 75.4,
+      "rotation": 81.6,
+      "bullpen": 85.2,
+      "rank": 29
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 58.63,
+      "lineup": 61.1,
+      "contact": 56.5,
+      "power": 65.7,
+      "rotation": 62.8,
+      "bullpen": 76.8,
+      "rank": 325
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 56.51,
+      "lineup": 60.9,
+      "contact": 55.9,
+      "power": 65.9,
+      "rotation": 60.2,
+      "bullpen": 76,
+      "rank": 338
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 80.89,
+      "lineup": 81.4,
+      "contact": 81.8,
+      "power": 80.9,
+      "rotation": 74.2,
+      "bullpen": 72.6,
+      "rank": 37
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2020,
+   "players": 995,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 27,
+     "full": true,
+     "rating": {
+      "overall": 67.1,
+      "lineup": 70.6,
+      "contact": 66.3,
+      "power": 74.9,
+      "rotation": 62.1,
+      "bullpen": 79.5,
+      "rank": 233
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 75.09,
+      "lineup": 82.8,
+      "contact": 81.5,
+      "power": 84.1,
+      "rotation": 60.5,
+      "bullpen": 76.5,
+      "rank": 95
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 66.46,
+      "lineup": 75.9,
+      "contact": 81.1,
+      "power": 70.7,
+      "rotation": 61.5,
+      "bullpen": 67.3,
+      "rank": 245
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 61.63,
+      "lineup": 69.9,
+      "contact": 71.8,
+      "power": 68,
+      "rotation": 58.5,
+      "bullpen": 72.5,
+      "rank": 298
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 61.84,
+      "lineup": 69.3,
+      "contact": 67,
+      "power": 71.6,
+      "rotation": 61.5,
+      "bullpen": 69.5,
+      "rank": 295
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 69.61,
+      "lineup": 71.6,
+      "contact": 68.7,
+      "power": 74.5,
+      "rotation": 66.9,
+      "bullpen": 76.1,
+      "rank": 188
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 29,
+     "full": true,
+     "rating": {
+      "overall": 70.26,
+      "lineup": 65.6,
+      "contact": 63.7,
+      "power": 67.4,
+      "rotation": 74.3,
+      "bullpen": 78.9,
+      "rank": 173
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 77.79,
+      "lineup": 71.3,
+      "contact": 73.4,
+      "power": 69.3,
+      "rotation": 75.9,
+      "bullpen": 83.5,
+      "rank": 65
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 46.61,
+      "lineup": 61.8,
+      "contact": 64.8,
+      "power": 58.9,
+      "rotation": 50.5,
+      "bullpen": 63.7,
+      "rank": 359
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 69.81,
+      "lineup": 76.7,
+      "contact": 75.2,
+      "power": 78.2,
+      "rotation": 61.3,
+      "bullpen": 74.5,
+      "rank": 183
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 56.33,
+      "lineup": 67.2,
+      "contact": 64.6,
+      "power": 69.9,
+      "rotation": 56.5,
+      "bullpen": 67.7,
+      "rank": 340
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 67.16,
+      "lineup": 71.4,
+      "contact": 76.2,
+      "power": 66.5,
+      "rotation": 66.7,
+      "bullpen": 70.5,
+      "rank": 232
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 65.74,
+      "lineup": 71.6,
+      "contact": 71.4,
+      "power": 71.7,
+      "rotation": 59.3,
+      "bullpen": 78.3,
+      "rank": 258
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 65.58,
+      "lineup": 68.2,
+      "contact": 70.5,
+      "power": 65.9,
+      "rotation": 65.9,
+      "bullpen": 74.5,
+      "rank": 260
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 85.97,
+      "lineup": 89.2,
+      "contact": 88.6,
+      "power": 89.9,
+      "rotation": 65.7,
+      "bullpen": 82.5,
+      "rank": 13
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 55.86,
+      "lineup": 60.1,
+      "contact": 60.5,
+      "power": 59.7,
+      "rotation": 63.7,
+      "bullpen": 70.3,
+      "rank": 345
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 67.61,
+      "lineup": 60.5,
+      "contact": 58.8,
+      "power": 62.2,
+      "rotation": 70.1,
+      "bullpen": 89.7,
+      "rank": 227
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 70.49,
+      "lineup": 71.9,
+      "contact": 70.4,
+      "power": 73.5,
+      "rotation": 65.9,
+      "bullpen": 79.3,
+      "rank": 169
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 67.75,
+      "lineup": 68.2,
+      "contact": 71.9,
+      "power": 64.6,
+      "rotation": 67.9,
+      "bullpen": 76.9,
+      "rank": 225
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 71.83,
+      "lineup": 71.8,
+      "contact": 71.7,
+      "power": 71.8,
+      "rotation": 70.1,
+      "bullpen": 76.3,
+      "rank": 149
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 74.51,
+      "lineup": 78.4,
+      "contact": 78.7,
+      "power": 78.1,
+      "rotation": 68.7,
+      "bullpen": 71.3,
+      "rank": 108
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 61,
+      "lineup": 65.9,
+      "contact": 65,
+      "power": 66.8,
+      "rotation": 62.1,
+      "bullpen": 73.7,
+      "rank": 306
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 27,
+     "full": true,
+     "rating": {
+      "overall": 86.42,
+      "lineup": 91.8,
+      "contact": 92.6,
+      "power": 91.1,
+      "rotation": 67.9,
+      "bullpen": 74.5,
+      "rank": 11
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 63.88,
+      "lineup": 72.5,
+      "contact": 72.6,
+      "power": 72.5,
+      "rotation": 61.7,
+      "bullpen": 67.5,
+      "rank": 276
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 67.05,
+      "lineup": 74,
+      "contact": 72.9,
+      "power": 75.2,
+      "rotation": 65.3,
+      "bullpen": 66.7,
+      "rank": 234
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 68.26,
+      "lineup": 73.5,
+      "contact": 71.2,
+      "power": 75.8,
+      "rotation": 63.9,
+      "bullpen": 73.3,
+      "rank": 215
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 72.23,
+      "lineup": 70.5,
+      "contact": 66.2,
+      "power": 74.9,
+      "rotation": 71.3,
+      "bullpen": 78.1,
+      "rank": 144
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 56.83,
+      "lineup": 64.6,
+      "contact": 64.3,
+      "power": 65,
+      "rotation": 59.3,
+      "bullpen": 70.1,
+      "rank": 335
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 63.71,
+      "lineup": 70.4,
+      "contact": 68.9,
+      "power": 71.9,
+      "rotation": 62.3,
+      "bullpen": 70.7,
+      "rank": 278
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 60.54,
+      "lineup": 68.7,
+      "contact": 73.8,
+      "power": 63.5,
+      "rotation": 57.3,
+      "bullpen": 74.3,
+      "rank": 309
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2021,
+   "players": 1168,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 30,
+     "full": true,
+     "rating": {
+      "overall": 68.46,
+      "lineup": 71.9,
+      "contact": 70.3,
+      "power": 73.4,
+      "rotation": 69.5,
+      "bullpen": 68.3,
+      "rank": 209
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 77.79,
+      "lineup": 78.9,
+      "contact": 76.2,
+      "power": 81.6,
+      "rotation": 71.3,
+      "bullpen": 74.5,
+      "rank": 64
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 48,
+     "full": true,
+     "rating": {
+      "overall": 57.23,
+      "lineup": 63.9,
+      "contact": 65.7,
+      "power": 62.1,
+      "rotation": 63.9,
+      "bullpen": 65.3,
+      "rank": 330
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 49.58,
+      "lineup": 56.7,
+      "contact": 56.3,
+      "power": 57,
+      "rotation": 57.3,
+      "bullpen": 71.7,
+      "rank": 357
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 66.53,
+      "lineup": 65.3,
+      "contact": 63.8,
+      "power": 66.8,
+      "rotation": 67.3,
+      "bullpen": 81.1,
+      "rank": 243
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 46,
+     "full": true,
+     "rating": {
+      "overall": 62.67,
+      "lineup": 69.1,
+      "contact": 64.2,
+      "power": 74.1,
+      "rotation": 53.9,
+      "bullpen": 84.3,
+      "rank": 287
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 69.19,
+      "lineup": 64.7,
+      "contact": 63.8,
+      "power": 65.7,
+      "rotation": 69.1,
+      "bullpen": 86.3,
+      "rank": 197
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Indians",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 67.03,
+      "lineup": 67.9,
+      "contact": 66.4,
+      "power": 69.4,
+      "rotation": 67.5,
+      "bullpen": 76.3,
+      "rank": 236
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 61.22,
+      "lineup": 66.9,
+      "contact": 69.9,
+      "power": 63.9,
+      "rotation": 65.5,
+      "bullpen": 66.7,
+      "rank": 303
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 80.21,
+      "lineup": 72,
+      "contact": 74.9,
+      "power": 69.1,
+      "rotation": 76.9,
+      "bullpen": 86.7,
+      "rank": 42
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 56.22,
+      "lineup": 69.2,
+      "contact": 65.4,
+      "power": 73,
+      "rotation": 53.7,
+      "bullpen": 67.7,
+      "rank": 342
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 73.95,
+      "lineup": 75,
+      "contact": 82.9,
+      "power": 67.2,
+      "rotation": 69.3,
+      "bullpen": 76.1,
+      "rank": 114
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 62.17,
+      "lineup": 71.9,
+      "contact": 73.9,
+      "power": 69.9,
+      "rotation": 56.5,
+      "bullpen": 72.9,
+      "rank": 292
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 69.5,
+      "lineup": 67.6,
+      "contact": 66,
+      "power": 69.2,
+      "rotation": 69.1,
+      "bullpen": 80.9,
+      "rank": 189
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 84.18,
+      "lineup": 75.1,
+      "contact": 72.3,
+      "power": 77.9,
+      "rotation": 80.9,
+      "bullpen": 83.9,
+      "rank": 23
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 46,
+     "full": true,
+     "rating": {
+      "overall": 67.52,
+      "lineup": 67.2,
+      "contact": 66.8,
+      "power": 67.5,
+      "rotation": 71.7,
+      "bullpen": 72.5,
+      "rank": 229
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 72.8,
+      "lineup": 59.2,
+      "contact": 57.9,
+      "power": 60.4,
+      "rotation": 81.9,
+      "bullpen": 87.1,
+      "rank": 134
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 46,
+     "full": true,
+     "rating": {
+      "overall": 72.73,
+      "lineup": 73.9,
+      "contact": 66,
+      "power": 81.7,
+      "rotation": 66.3,
+      "bullpen": 80.3,
+      "rank": 135
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 76.71,
+      "lineup": 71.7,
+      "contact": 72.4,
+      "power": 71,
+      "rotation": 76.5,
+      "bullpen": 78.9,
+      "rank": 75
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 69.4,
+      "lineup": 62,
+      "contact": 61.3,
+      "power": 62.6,
+      "rotation": 76.5,
+      "bullpen": 80.9,
+      "rank": 191
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 69.92,
+      "lineup": 68.6,
+      "contact": 68.1,
+      "power": 69.2,
+      "rotation": 72.1,
+      "bullpen": 74.9,
+      "rank": 180
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 47,
+     "full": true,
+     "rating": {
+      "overall": 56.78,
+      "lineup": 64.2,
+      "contact": 71.1,
+      "power": 57.4,
+      "rotation": 57.5,
+      "bullpen": 73.7,
+      "rank": 336
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 72.53,
+      "lineup": 73.9,
+      "contact": 75.5,
+      "power": 72.2,
+      "rotation": 69.7,
+      "bullpen": 74.3,
+      "rank": 141
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 57.04,
+      "lineup": 61,
+      "contact": 59.8,
+      "power": 62.3,
+      "rotation": 58.9,
+      "bullpen": 79.1,
+      "rank": 333
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 73.65,
+      "lineup": 71.8,
+      "contact": 67.2,
+      "power": 76.4,
+      "rotation": 73.3,
+      "bullpen": 75.9,
+      "rank": 120
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 72.55,
+      "lineup": 82.5,
+      "contact": 82.4,
+      "power": 82.5,
+      "rotation": 58.7,
+      "bullpen": 73.5,
+      "rank": 140
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 77.39,
+      "lineup": 73.5,
+      "contact": 73.4,
+      "power": 73.5,
+      "rotation": 70.9,
+      "bullpen": 85.9,
+      "rank": 67
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 55.32,
+      "lineup": 62.6,
+      "contact": 65.1,
+      "power": 60,
+      "rotation": 58.9,
+      "bullpen": 71.3,
+      "rank": 347
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 75.77,
+      "lineup": 75.4,
+      "contact": 76.8,
+      "power": 74,
+      "rotation": 71.7,
+      "bullpen": 76.1,
+      "rank": 86
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 69.97,
+      "lineup": 76.6,
+      "contact": 80.3,
+      "power": 72.9,
+      "rotation": 63.5,
+      "bullpen": 71.7,
+      "rank": 178
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2022,
+   "players": 1174,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 50,
+     "full": true,
+     "rating": {
+      "overall": 53.82,
+      "lineup": 60.5,
+      "contact": 61.8,
+      "power": 59.2,
+      "rotation": 58.9,
+      "bullpen": 71.7,
+      "rank": 351
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 86.26,
+      "lineup": 79.5,
+      "contact": 74.1,
+      "power": 84.8,
+      "rotation": 78.1,
+      "bullpen": 84.3,
+      "rank": 12
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 70.12,
+      "lineup": 76.5,
+      "contact": 78.7,
+      "power": 74.3,
+      "rotation": 63.7,
+      "bullpen": 71.9,
+      "rank": 175
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 68.44,
+      "lineup": 75.7,
+      "contact": 74,
+      "power": 77.5,
+      "rotation": 59.5,
+      "bullpen": 75.9,
+      "rank": 212
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 68.51,
+      "lineup": 71.6,
+      "contact": 72,
+      "power": 71.2,
+      "rotation": 65.9,
+      "bullpen": 74.7,
+      "rank": 208
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 47,
+     "full": true,
+     "rating": {
+      "overall": 70.92,
+      "lineup": 70.3,
+      "contact": 70.3,
+      "power": 70.3,
+      "rotation": 66.9,
+      "bullpen": 82.3,
+      "rank": 161
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 49,
+     "full": true,
+     "rating": {
+      "overall": 64.92,
+      "lineup": 61.3,
+      "contact": 60.7,
+      "power": 62,
+      "rotation": 74.1,
+      "bullpen": 74.3,
+      "rank": 269
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Guardians",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 80.33,
+      "lineup": 77.8,
+      "contact": 87,
+      "power": 68.5,
+      "rotation": 69.3,
+      "bullpen": 86.7,
+      "rank": 41
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 56.4,
+      "lineup": 64.7,
+      "contact": 69.5,
+      "power": 59.9,
+      "rotation": 57.1,
+      "bullpen": 72.3,
+      "rank": 339
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 70.72,
+      "lineup": 68.5,
+      "contact": 71.6,
+      "power": 65.4,
+      "rotation": 71.9,
+      "bullpen": 77.5,
+      "rank": 163
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 57.03,
+      "lineup": 63,
+      "contact": 63.6,
+      "power": 62.4,
+      "rotation": 58.5,
+      "bullpen": 75.3,
+      "rank": 334
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 87.78,
+      "lineup": 80.7,
+      "contact": 81.9,
+      "power": 79.6,
+      "rotation": 79.7,
+      "bullpen": 82.9,
+      "rank": 7
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 62.11,
+      "lineup": 71.9,
+      "contact": 70.9,
+      "power": 72.9,
+      "rotation": 58.3,
+      "bullpen": 69.7,
+      "rank": 293
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 47,
+     "full": true,
+     "rating": {
+      "overall": 74.59,
+      "lineup": 72.9,
+      "contact": 66.4,
+      "power": 79.3,
+      "rotation": 72.9,
+      "bullpen": 76.5,
+      "rank": 107
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 89.6,
+      "lineup": 83.5,
+      "contact": 77.8,
+      "power": 89.2,
+      "rotation": 77.1,
+      "bullpen": 85.9,
+      "rank": 4
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 66.61,
+      "lineup": 64.1,
+      "contact": 62,
+      "power": 66.2,
+      "rotation": 73.9,
+      "bullpen": 73.1,
+      "rank": 241
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 76.95,
+      "lineup": 71.7,
+      "contact": 69.9,
+      "power": 73.6,
+      "rotation": 73.9,
+      "bullpen": 83.5,
+      "rank": 71
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 73.38,
+      "lineup": 74.2,
+      "contact": 71.6,
+      "power": 76.8,
+      "rotation": 64.3,
+      "bullpen": 84.3,
+      "rank": 124
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 85.67,
+      "lineup": 77,
+      "contact": 78.1,
+      "power": 75.8,
+      "rotation": 74.9,
+      "bullpen": 93.3,
+      "rank": 14
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 77.33,
+      "lineup": 71.6,
+      "contact": 66.5,
+      "power": 76.8,
+      "rotation": 78.9,
+      "bullpen": 76.7,
+      "rank": 68
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 75.86,
+      "lineup": 71.6,
+      "contact": 72.3,
+      "power": 70.8,
+      "rotation": 74.5,
+      "bullpen": 80.1,
+      "rank": 84
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 56.32,
+      "lineup": 63.5,
+      "contact": 65.6,
+      "power": 61.5,
+      "rotation": 59.5,
+      "bullpen": 70.7,
+      "rank": 341
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 76.86,
+      "lineup": 74.3,
+      "contact": 76.6,
+      "power": 72.1,
+      "rotation": 74.5,
+      "bullpen": 76.7,
+      "rank": 73
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 73.55,
+      "lineup": 71.1,
+      "contact": 70.8,
+      "power": 71.5,
+      "rotation": 66.5,
+      "bullpen": 87.9,
+      "rank": 121
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 67.86,
+      "lineup": 64.4,
+      "contact": 59.8,
+      "power": 69.1,
+      "rotation": 76.7,
+      "bullpen": 71.1,
+      "rank": 224
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 74.95,
+      "lineup": 81.5,
+      "contact": 79.7,
+      "power": 83.4,
+      "rotation": 61.9,
+      "bullpen": 76.5,
+      "rank": 99
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 46,
+     "full": true,
+     "rating": {
+      "overall": 79.32,
+      "lineup": 70.7,
+      "contact": 73.8,
+      "power": 67.7,
+      "rotation": 77.5,
+      "bullpen": 86.1,
+      "rank": 49
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 69.26,
+      "lineup": 73.5,
+      "contact": 72.9,
+      "power": 74.1,
+      "rotation": 63.3,
+      "bullpen": 76.7,
+      "rank": 195
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 74.99,
+      "lineup": 76.7,
+      "contact": 78.2,
+      "power": 75.2,
+      "rotation": 70.9,
+      "bullpen": 72.5,
+      "rank": 98
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 50.28,
+      "lineup": 59.5,
+      "contact": 65.1,
+      "power": 53.9,
+      "rotation": 53.3,
+      "bullpen": 73.7,
+      "rank": 356
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2023,
+   "players": 1173,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 50,
+     "full": true,
+     "rating": {
+      "overall": 57.41,
+      "lineup": 64.1,
+      "contact": 62.3,
+      "power": 65.8,
+      "rotation": 58.5,
+      "bullpen": 74.1,
+      "rank": 329
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 85.28,
+      "lineup": 82.9,
+      "contact": 80.5,
+      "power": 85.3,
+      "rotation": 73.3,
+      "bullpen": 82.1,
+      "rank": 15
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 72.08,
+      "lineup": 74.3,
+      "contact": 81,
+      "power": 67.5,
+      "rotation": 67.3,
+      "bullpen": 76.1,
+      "rank": 148
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 71.25,
+      "lineup": 65.3,
+      "contact": 66.3,
+      "power": 64.3,
+      "rotation": 72.1,
+      "bullpen": 85.5,
+      "rank": 155
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 62.67,
+      "lineup": 55.9,
+      "contact": 56.7,
+      "power": 55.1,
+      "rotation": 76.3,
+      "bullpen": 76.7,
+      "rank": 286
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 76.22,
+      "lineup": 76.6,
+      "contact": 80.8,
+      "power": 72.3,
+      "rotation": 70.5,
+      "bullpen": 76.7,
+      "rank": 80
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 68.56,
+      "lineup": 68.7,
+      "contact": 67.9,
+      "power": 69.5,
+      "rotation": 67.9,
+      "bullpen": 77.9,
+      "rank": 206
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Guardians",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 70.64,
+      "lineup": 74.7,
+      "contact": 86.7,
+      "power": 62.8,
+      "rotation": 66.3,
+      "bullpen": 72.9,
+      "rank": 165
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 45.25,
+      "lineup": 57.9,
+      "contact": 54,
+      "power": 61.7,
+      "rotation": 48.9,
+      "bullpen": 71.3,
+      "rank": 360
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 57.71,
+      "lineup": 56,
+      "contact": 58.6,
+      "power": 53.3,
+      "rotation": 66.5,
+      "bullpen": 79.5,
+      "rank": 327
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 69.47,
+      "lineup": 65.6,
+      "contact": 61.6,
+      "power": 69.7,
+      "rotation": 72.9,
+      "bullpen": 78.9,
+      "rank": 190
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 68.04,
+      "lineup": 67.9,
+      "contact": 69.1,
+      "power": 66.7,
+      "rotation": 66.3,
+      "bullpen": 80.9,
+      "rank": 218
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 49,
+     "full": true,
+     "rating": {
+      "overall": 61.37,
+      "lineup": 70.8,
+      "contact": 67.6,
+      "power": 74,
+      "rotation": 54.5,
+      "bullpen": 76.3,
+      "rank": 301
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 69.77,
+      "lineup": 70,
+      "contact": 66.8,
+      "power": 73.2,
+      "rotation": 70.5,
+      "bullpen": 74.1,
+      "rank": 184
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 73.3,
+      "lineup": 74.1,
+      "contact": 73.8,
+      "power": 74.3,
+      "rotation": 67.9,
+      "bullpen": 78.7,
+      "rank": 126
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 67.64,
+      "lineup": 58.2,
+      "contact": 63.3,
+      "power": 53.1,
+      "rotation": 76.1,
+      "bullpen": 85.1,
+      "rank": 226
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 75.75,
+      "lineup": 68.3,
+      "contact": 67.1,
+      "power": 69.5,
+      "rotation": 74.1,
+      "bullpen": 87.5,
+      "rank": 87
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 82.4,
+      "lineup": 69,
+      "contact": 63.3,
+      "power": 74.6,
+      "rotation": 85.7,
+      "bullpen": 84.7,
+      "rank": 28
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 69.08,
+      "lineup": 68.3,
+      "contact": 69.9,
+      "power": 66.6,
+      "rotation": 72.7,
+      "bullpen": 72.5,
+      "rank": 198
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 69.96,
+      "lineup": 67.7,
+      "contact": 66.8,
+      "power": 68.6,
+      "rotation": 70.3,
+      "bullpen": 79.9,
+      "rank": 179
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 80.66,
+      "lineup": 71.7,
+      "contact": 69.6,
+      "power": 73.9,
+      "rotation": 76.7,
+      "bullpen": 88.7,
+      "rank": 38
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 60.32,
+      "lineup": 64.2,
+      "contact": 65.8,
+      "power": 62.7,
+      "rotation": 57.9,
+      "bullpen": 82.3,
+      "rank": 311
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 81.97,
+      "lineup": 78.3,
+      "contact": 79.7,
+      "power": 76.9,
+      "rotation": 77.3,
+      "bullpen": 76.9,
+      "rank": 33
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 77.71,
+      "lineup": 68.6,
+      "contact": 65,
+      "power": 72.2,
+      "rotation": 78.5,
+      "bullpen": 84.9,
+      "rank": 66
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 65.5,
+      "lineup": 63.5,
+      "contact": 63.2,
+      "power": 63.7,
+      "rotation": 67.9,
+      "bullpen": 81.3,
+      "rank": 263
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 65.9,
+      "lineup": 71,
+      "contact": 68.8,
+      "power": 73.2,
+      "rotation": 59.1,
+      "bullpen": 80.3,
+      "rank": 255
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 88.58,
+      "lineup": 76.3,
+      "contact": 72.8,
+      "power": 79.8,
+      "rotation": 82.3,
+      "bullpen": 90.5,
+      "rank": 5
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 82.13,
+      "lineup": 81.9,
+      "contact": 82.6,
+      "power": 81.2,
+      "rotation": 65.7,
+      "bullpen": 88.3,
+      "rank": 30
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 73.25,
+      "lineup": 70.3,
+      "contact": 72.6,
+      "power": 68,
+      "rotation": 71.3,
+      "bullpen": 81.3,
+      "rank": 128
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 55.64,
+      "lineup": 65.5,
+      "contact": 70,
+      "power": 61,
+      "rotation": 55.9,
+      "bullpen": 70.5,
+      "rank": 346
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2024,
+   "players": 1141,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Oakland Athletics",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 64.49,
+      "lineup": 66.1,
+      "contact": 62.6,
+      "power": 69.6,
+      "rotation": 59.4,
+      "bullpen": 86.8,
+      "rank": 271
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 78.27,
+      "lineup": 68.7,
+      "contact": 63.8,
+      "power": 73.6,
+      "rotation": 79.2,
+      "bullpen": 85.2,
+      "rank": 62
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 76.26,
+      "lineup": 81.3,
+      "contact": 81.6,
+      "power": 81,
+      "rotation": 66,
+      "bullpen": 74,
+      "rank": 79
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 74.78,
+      "lineup": 74.6,
+      "contact": 73.3,
+      "power": 75.8,
+      "rotation": 67.2,
+      "bullpen": 82.8,
+      "rank": 103
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 69.04,
+      "lineup": 68.4,
+      "contact": 61,
+      "power": 75.7,
+      "rotation": 69.8,
+      "bullpen": 77,
+      "rank": 199
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 75.35,
+      "lineup": 75.5,
+      "contact": 74.6,
+      "power": 76.4,
+      "rotation": 68.6,
+      "bullpen": 80,
+      "rank": 89
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 72.2,
+      "lineup": 71.3,
+      "contact": 73.6,
+      "power": 69,
+      "rotation": 67.4,
+      "bullpen": 82.8,
+      "rank": 145
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Guardians",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 70.62,
+      "lineup": 70.3,
+      "contact": 77.4,
+      "power": 63.2,
+      "rotation": 64.4,
+      "bullpen": 85.6,
+      "rank": 166
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 52.17,
+      "lineup": 64.9,
+      "contact": 60.3,
+      "power": 69.6,
+      "rotation": 52,
+      "bullpen": 69.2,
+      "rank": 353
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 47,
+     "full": true,
+     "rating": {
+      "overall": 57.79,
+      "lineup": 55.3,
+      "contact": 55,
+      "power": 55.6,
+      "rotation": 69.4,
+      "bullpen": 76.6,
+      "rank": 326
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 72.68,
+      "lineup": 69.6,
+      "contact": 66.8,
+      "power": 72.4,
+      "rotation": 75.8,
+      "bullpen": 74.2,
+      "rank": 137
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 79.52,
+      "lineup": 75.7,
+      "contact": 80.1,
+      "power": 71.4,
+      "rotation": 73.4,
+      "bullpen": 82.6,
+      "rank": 47
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 31,
+     "full": true,
+     "rating": {
+      "overall": 73.92,
+      "lineup": 75.9,
+      "contact": 77.8,
+      "power": 73.9,
+      "rotation": 71,
+      "bullpen": 71.6,
+      "rank": 117
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 49,
+     "full": true,
+     "rating": {
+      "overall": 61.27,
+      "lineup": 65,
+      "contact": 62.9,
+      "power": 67.2,
+      "rotation": 63.6,
+      "bullpen": 74,
+      "rank": 302
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 79.67,
+      "lineup": 77.9,
+      "contact": 76.1,
+      "power": 79.7,
+      "rotation": 72.2,
+      "bullpen": 80.2,
+      "rank": 45
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 51,
+     "full": true,
+     "rating": {
+      "overall": 60.3,
+      "lineup": 65.6,
+      "contact": 68.7,
+      "power": 62.6,
+      "rotation": 57,
+      "bullpen": 80.8,
+      "rank": 312
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 79.63,
+      "lineup": 81,
+      "contact": 85.7,
+      "power": 76.3,
+      "rotation": 67,
+      "bullpen": 81.8,
+      "rank": 46
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 78.58,
+      "lineup": 71,
+      "contact": 67.4,
+      "power": 74.6,
+      "rotation": 77.2,
+      "bullpen": 84.2,
+      "rank": 58
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 71.21,
+      "lineup": 68.4,
+      "contact": 65.9,
+      "power": 71,
+      "rotation": 67.4,
+      "bullpen": 86.4,
+      "rank": 158
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 73.66,
+      "lineup": 72.7,
+      "contact": 73.4,
+      "power": 72,
+      "rotation": 70.6,
+      "bullpen": 78.4,
+      "rank": 119
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 79.88,
+      "lineup": 76.7,
+      "contact": 78,
+      "power": 75.4,
+      "rotation": 71.8,
+      "bullpen": 84,
+      "rank": 43
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 64.01,
+      "lineup": 63.7,
+      "contact": 62.9,
+      "power": 64.6,
+      "rotation": 69.6,
+      "bullpen": 74.2,
+      "rank": 275
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 79.16,
+      "lineup": 77.8,
+      "contact": 86.4,
+      "power": 69.3,
+      "rotation": 70.6,
+      "bullpen": 81.6,
+      "rank": 54
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 74.76,
+      "lineup": 64.9,
+      "contact": 60.6,
+      "power": 69.2,
+      "rotation": 81.2,
+      "bullpen": 81,
+      "rank": 104
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 72.6,
+      "lineup": 70.3,
+      "contact": 65.3,
+      "power": 75.3,
+      "rotation": 70.6,
+      "bullpen": 80.8,
+      "rank": 139
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 65.8,
+      "lineup": 68.3,
+      "contact": 68.6,
+      "power": 68,
+      "rotation": 66.4,
+      "bullpen": 74.2,
+      "rank": 257
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 41,
+     "full": true,
+     "rating": {
+      "overall": 71.38,
+      "lineup": 66.1,
+      "contact": 61.5,
+      "power": 70.7,
+      "rotation": 71.8,
+      "bullpen": 84.8,
+      "rank": 154
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 69.68,
+      "lineup": 70.6,
+      "contact": 71,
+      "power": 70.2,
+      "rotation": 64.4,
+      "bullpen": 82.6,
+      "rank": 185
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 66.9,
+      "lineup": 67.4,
+      "contact": 71.8,
+      "power": 63,
+      "rotation": 67,
+      "bullpen": 78,
+      "rank": 237
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 39,
+     "full": true,
+     "rating": {
+      "overall": 63.64,
+      "lineup": 65.8,
+      "contact": 68.5,
+      "power": 63.1,
+      "rotation": 66.4,
+      "bullpen": 74,
+      "rank": 279
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2025,
+   "players": 1158,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Athletics",
+     "players": 45,
+     "full": true,
+     "rating": {
+      "overall": 65.42,
+      "lineup": 63.3,
+      "contact": 63.9,
+      "power": 62.8,
+      "rotation": 69.8,
+      "bullpen": 78.3,
+      "rank": 264
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 73.19,
+      "lineup": 69.8,
+      "contact": 69.8,
+      "power": 69.8,
+      "rotation": 74.7,
+      "bullpen": 76.8,
+      "rank": 130
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 44,
+     "full": true,
+     "rating": {
+      "overall": 72.37,
+      "lineup": 76.2,
+      "contact": 77.5,
+      "power": 74.9,
+      "rotation": 66.8,
+      "bullpen": 73.5,
+      "rank": 143
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 49,
+     "full": true,
+     "rating": {
+      "overall": 70.23,
+      "lineup": 68.7,
+      "contact": 67,
+      "power": 70.5,
+      "rotation": 66,
+      "bullpen": 85.3,
+      "rank": 174
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 72.94,
+      "lineup": 71.5,
+      "contact": 70.8,
+      "power": 72.1,
+      "rotation": 67,
+      "bullpen": 84.8,
+      "rank": 133
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 84.28,
+      "lineup": 85.4,
+      "contact": 84.1,
+      "power": 86.7,
+      "rotation": 70.3,
+      "bullpen": 79,
+      "rank": 22
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 70.54,
+      "lineup": 64.2,
+      "contact": 67,
+      "power": 61.4,
+      "rotation": 76.3,
+      "bullpen": 79.5,
+      "rank": 167
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Guardians",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 65.35,
+      "lineup": 64.1,
+      "contact": 64,
+      "power": 64.2,
+      "rotation": 67,
+      "bullpen": 81,
+      "rank": 265
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 47,
+     "full": true,
+     "rating": {
+      "overall": 51.9,
+      "lineup": 63,
+      "contact": 54.9,
+      "power": 71,
+      "rotation": 52.5,
+      "bullpen": 71.8,
+      "rank": 354
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 57.08,
+      "lineup": 60.6,
+      "contact": 60.3,
+      "power": 60.9,
+      "rotation": 62,
+      "bullpen": 75,
+      "rank": 332
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 72.66,
+      "lineup": 70.5,
+      "contact": 67.4,
+      "power": 73.5,
+      "rotation": 76.8,
+      "bullpen": 70.5,
+      "rank": 138
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 77.21,
+      "lineup": 72,
+      "contact": 73.3,
+      "power": 70.7,
+      "rotation": 70.7,
+      "bullpen": 89,
+      "rank": 70
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 69.88,
+      "lineup": 70.5,
+      "contact": 75.6,
+      "power": 65.4,
+      "rotation": 67.8,
+      "bullpen": 77.7,
+      "rank": 181
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 53.67,
+      "lineup": 59.8,
+      "contact": 53.6,
+      "power": 65.9,
+      "rotation": 59.6,
+      "bullpen": 71.8,
+      "rank": 352
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 36,
+     "full": true,
+     "rating": {
+      "overall": 83.35,
+      "lineup": 76.8,
+      "contact": 75.1,
+      "power": 78.4,
+      "rotation": 77.3,
+      "bullpen": 84,
+      "rank": 24
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 68.08,
+      "lineup": 70.5,
+      "contact": 73.2,
+      "power": 67.9,
+      "rotation": 67.8,
+      "bullpen": 72.8,
+      "rank": 216
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 82.68,
+      "lineup": 77.8,
+      "contact": 86.1,
+      "power": 69.5,
+      "rotation": 73.7,
+      "bullpen": 85.8,
+      "rank": 27
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 74.36,
+      "lineup": 72.2,
+      "contact": 73,
+      "power": 71.4,
+      "rotation": 70.8,
+      "bullpen": 80.8,
+      "rank": 110
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 73.34,
+      "lineup": 72.6,
+      "contact": 72.7,
+      "power": 72.6,
+      "rotation": 67.3,
+      "bullpen": 83,
+      "rank": 125
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 34,
+     "full": true,
+     "rating": {
+      "overall": 79.47,
+      "lineup": 73.4,
+      "contact": 66.8,
+      "power": 79.9,
+      "rotation": 76.3,
+      "bullpen": 82.8,
+      "rank": 48
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 84.4,
+      "lineup": 77.1,
+      "contact": 78.4,
+      "power": 75.8,
+      "rotation": 83,
+      "bullpen": 76.7,
+      "rank": 20
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 40,
+     "full": true,
+     "rating": {
+      "overall": 68.4,
+      "lineup": 67.4,
+      "contact": 69.8,
+      "power": 65,
+      "rotation": 68,
+      "bullpen": 80.3,
+      "rank": 214
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 32,
+     "full": true,
+     "rating": {
+      "overall": 73.45,
+      "lineup": 71.9,
+      "contact": 76.7,
+      "power": 67.1,
+      "rotation": 69.3,
+      "bullpen": 81.7,
+      "rank": 123
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 35,
+     "full": true,
+     "rating": {
+      "overall": 75.06,
+      "lineup": 67.1,
+      "contact": 66.1,
+      "power": 68.1,
+      "rotation": 78.3,
+      "bullpen": 81.7,
+      "rank": 96
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 42,
+     "full": true,
+     "rating": {
+      "overall": 66.32,
+      "lineup": 63.3,
+      "contact": 62.5,
+      "power": 64.1,
+      "rotation": 72.3,
+      "bullpen": 76.8,
+      "rank": 249
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 65.89,
+      "lineup": 72.4,
+      "contact": 74.6,
+      "power": 70.2,
+      "rotation": 60.5,
+      "bullpen": 75,
+      "rank": 256
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 38,
+     "full": true,
+     "rating": {
+      "overall": 65.52,
+      "lineup": 62.3,
+      "contact": 62.5,
+      "power": 62.2,
+      "rotation": 70.8,
+      "bullpen": 79,
+      "rank": 261
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 33,
+     "full": true,
+     "rating": {
+      "overall": 74.15,
+      "lineup": 73.3,
+      "contact": 72.2,
+      "power": 74.5,
+      "rotation": 73.7,
+      "bullpen": 73.3,
+      "rank": 111
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 37,
+     "full": true,
+     "rating": {
+      "overall": 76.89,
+      "lineup": 76.9,
+      "contact": 78.4,
+      "power": 75.4,
+      "rotation": 71,
+      "bullpen": 76.8,
+      "rank": 72
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 43,
+     "full": true,
+     "rating": {
+      "overall": 59.9,
+      "lineup": 65.7,
+      "contact": 66.7,
+      "power": 64.6,
+      "rotation": 62,
+      "bullpen": 71.5,
+      "rank": 318
+     }
+    }
+   ],
+   "quality": true
+  },
+  {
+   "season": 2026,
+   "players": 1443,
+   "clubs": [
+    {
+     "id": 133,
+     "abbr": "ATH",
+     "name": "Athletics",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 63.86,
+      "lineup": 63.3,
+      "contact": 66,
+      "power": 60.6,
+      "rotation": 72.1,
+      "bullpen": 70.5,
+      "rank": 277
+     }
+    },
+    {
+     "id": 144,
+     "abbr": "ATL",
+     "name": "Atlanta Braves",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 74.07,
+      "lineup": 68.8,
+      "contact": 67.7,
+      "power": 70,
+      "rotation": 71.9,
+      "bullpen": 85.5,
+      "rank": 113
+     }
+    },
+    {
+     "id": 109,
+     "abbr": "AZ",
+     "name": "Arizona Diamondbacks",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 77.23,
+      "lineup": 79.8,
+      "contact": 82.8,
+      "power": 76.9,
+      "rotation": 62.9,
+      "bullpen": 84.5,
+      "rank": 69
+     }
+    },
+    {
+     "id": 110,
+     "abbr": "BAL",
+     "name": "Baltimore Orioles",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 69.35,
+      "lineup": 65.4,
+      "contact": 57.2,
+      "power": 73.6,
+      "rotation": 72.1,
+      "bullpen": 80.3,
+      "rank": 192
+     }
+    },
+    {
+     "id": 111,
+     "abbr": "BOS",
+     "name": "Boston Red Sox",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 84.97,
+      "lineup": 76.2,
+      "contact": 76.1,
+      "power": 76.2,
+      "rotation": 79.7,
+      "bullpen": 85.5,
+      "rank": 18
+     }
+    },
+    {
+     "id": 112,
+     "abbr": "CHC",
+     "name": "Chicago Cubs",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 84.29,
+      "lineup": 86.2,
+      "contact": 85.5,
+      "power": 86.9,
+      "rotation": 70.1,
+      "bullpen": 77.5,
+      "rank": 21
+     }
+    },
+    {
+     "id": 113,
+     "abbr": "CIN",
+     "name": "Cincinnati Reds",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 63.06,
+      "lineup": 72.8,
+      "contact": 68.7,
+      "power": 76.8,
+      "rotation": 54.9,
+      "bullpen": 75.7,
+      "rank": 284
+     }
+    },
+    {
+     "id": 114,
+     "abbr": "CLE",
+     "name": "Cleveland Guardians",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 80.52,
+      "lineup": 70.8,
+      "contact": 78.1,
+      "power": 63.5,
+      "rotation": 79.1,
+      "bullpen": 86.5,
+      "rank": 40
+     }
+    },
+    {
+     "id": 115,
+     "abbr": "COL",
+     "name": "Colorado Rockies",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 59.8,
+      "lineup": 68.4,
+      "contact": 68.9,
+      "power": 67.9,
+      "rotation": 57.7,
+      "bullpen": 72.1,
+      "rank": 320
+     }
+    },
+    {
+     "id": 145,
+     "abbr": "CWS",
+     "name": "Chicago White Sox",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 76.61,
+      "lineup": 75.4,
+      "contact": 71.5,
+      "power": 79.3,
+      "rotation": 69.3,
+      "bullpen": 82.1,
+      "rank": 76
+     }
+    },
+    {
+     "id": 116,
+     "abbr": "DET",
+     "name": "Detroit Tigers",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 72.96,
+      "lineup": 68.6,
+      "contact": 68,
+      "power": 69.2,
+      "rotation": 72.7,
+      "bullpen": 81.9,
+      "rank": 132
+     }
+    },
+    {
+     "id": 117,
+     "abbr": "HOU",
+     "name": "Houston Astros",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 71.05,
+      "lineup": 68,
+      "contact": 66.6,
+      "power": 69.4,
+      "rotation": 73.1,
+      "bullpen": 77.5,
+      "rank": 160
+     }
+    },
+    {
+     "id": 118,
+     "abbr": "KC",
+     "name": "Kansas City Royals",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 68.6,
+      "lineup": 76.3,
+      "contact": 77.5,
+      "power": 75.1,
+      "rotation": 65.1,
+      "bullpen": 66.1,
+      "rank": 205
+     }
+    },
+    {
+     "id": 108,
+     "abbr": "LAA",
+     "name": "Los Angeles Angels",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 63.1,
+      "lineup": 61.5,
+      "contact": 59.1,
+      "power": 64,
+      "rotation": 71.3,
+      "bullpen": 73.7,
+      "rank": 283
+     }
+    },
+    {
+     "id": 119,
+     "abbr": "LAD",
+     "name": "Los Angeles Dodgers",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 91.77,
+      "lineup": 78.4,
+      "contact": 78.6,
+      "power": 78.3,
+      "rotation": 84.3,
+      "bullpen": 90.9,
+      "rank": 2
+     }
+    },
+    {
+     "id": 146,
+     "abbr": "MIA",
+     "name": "Miami Marlins",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 74.79,
+      "lineup": 76.7,
+      "contact": 76.2,
+      "power": 77.2,
+      "rotation": 68.9,
+      "bullpen": 75.3,
+      "rank": 102
+     }
+    },
+    {
+     "id": 158,
+     "abbr": "MIL",
+     "name": "Milwaukee Brewers",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 93.15,
+      "lineup": 82.3,
+      "contact": 84.7,
+      "power": 79.9,
+      "rotation": 83.7,
+      "bullpen": 87.1,
+      "rank": 1
+     }
+    },
+    {
+     "id": 142,
+     "abbr": "MIN",
+     "name": "Minnesota Twins",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 71.21,
+      "lineup": 67.8,
+      "contact": 70,
+      "power": 65.6,
+      "rotation": 75.1,
+      "bullpen": 75.1,
+      "rank": 157
+     }
+    },
+    {
+     "id": 121,
+     "abbr": "NYM",
+     "name": "New York Mets",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 71.66,
+      "lineup": 67.4,
+      "contact": 66,
+      "power": 68.7,
+      "rotation": 73.1,
+      "bullpen": 80.5,
+      "rank": 150
+     }
+    },
+    {
+     "id": 147,
+     "abbr": "NYY",
+     "name": "New York Yankees",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 79.09,
+      "lineup": 68.8,
+      "contact": 62.5,
+      "power": 75.1,
+      "rotation": 84.3,
+      "bullpen": 78.7,
+      "rank": 55
+     }
+    },
+    {
+     "id": 143,
+     "abbr": "PHI",
+     "name": "Philadelphia Phillies",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 81.6,
+      "lineup": 67.8,
+      "contact": 72.8,
+      "power": 62.7,
+      "rotation": 84.5,
+      "bullpen": 87.1,
+      "rank": 34
+     }
+    },
+    {
+     "id": 134,
+     "abbr": "PIT",
+     "name": "Pittsburgh Pirates",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 80.98,
+      "lineup": 72.9,
+      "contact": 70.3,
+      "power": 75.5,
+      "rotation": 76.9,
+      "bullpen": 86.7,
+      "rank": 36
+     }
+    },
+    {
+     "id": 135,
+     "abbr": "SD",
+     "name": "San Diego Padres",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 78.43,
+      "lineup": 74,
+      "contact": 75.5,
+      "power": 72.4,
+      "rotation": 68.7,
+      "bullpen": 90.9,
+      "rank": 59
+     }
+    },
+    {
+     "id": 136,
+     "abbr": "SEA",
+     "name": "Seattle Mariners",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 68.75,
+      "lineup": 61.7,
+      "contact": 63.2,
+      "power": 60.1,
+      "rotation": 78.5,
+      "bullpen": 76.5,
+      "rank": 201
+     }
+    },
+    {
+     "id": 137,
+     "abbr": "SF",
+     "name": "San Francisco Giants",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 61.09,
+      "lineup": 62.9,
+      "contact": 62.3,
+      "power": 63.6,
+      "rotation": 69.5,
+      "bullpen": 68.3,
+      "rank": 305
+     }
+    },
+    {
+     "id": 138,
+     "abbr": "STL",
+     "name": "St. Louis Cardinals",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 69.86,
+      "lineup": 73.3,
+      "contact": 73.5,
+      "power": 73.1,
+      "rotation": 66.9,
+      "bullpen": 72.9,
+      "rank": 182
+     }
+    },
+    {
+     "id": 139,
+     "abbr": "TB",
+     "name": "Tampa Bay Rays",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 76.6,
+      "lineup": 68.2,
+      "contact": 75,
+      "power": 61.5,
+      "rotation": 79.9,
+      "bullpen": 80.5,
+      "rank": 77
+     }
+    },
+    {
+     "id": 140,
+     "abbr": "TEX",
+     "name": "Texas Rangers",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 71.25,
+      "lineup": 67.7,
+      "contact": 66.4,
+      "power": 68.9,
+      "rotation": 72.9,
+      "bullpen": 79.1,
+      "rank": 156
+     }
+    },
+    {
+     "id": 141,
+     "abbr": "TOR",
+     "name": "Toronto Blue Jays",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 73.69,
+      "lineup": 66.9,
+      "contact": 72.8,
+      "power": 61,
+      "rotation": 79.3,
+      "bullpen": 76.7,
+      "rank": 118
+     }
+    },
+    {
+     "id": 120,
+     "abbr": "WSH",
+     "name": "Washington Nationals",
+     "players": 28,
+     "full": true,
+     "rating": {
+      "overall": 73.27,
+      "lineup": 72.6,
+      "contact": 71.4,
+      "power": 73.8,
+      "rotation": 71.9,
+      "bullpen": 75.3,
+      "rank": 127
+     }
+    }
+   ],
+   "quality": true
+  }
+ ],
+ "rated": 360,
+ "allStars": [
+  {
+   "season": 2015,
+   "abbr": "AL",
+   "rating": {
+    "overall": 97.26,
+    "lineup": 82.9,
+    "contact": 84.5,
+    "power": 81.4,
+    "rotation": 87.8,
+    "bullpen": 90,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2015,
+   "abbr": "NL",
+   "rating": {
+    "overall": 100.43,
+    "lineup": 87.1,
+    "contact": 84.4,
+    "power": 89.8,
+    "rotation": 88.8,
+    "bullpen": 87.6,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2016,
+   "abbr": "AL",
+   "rating": {
+    "overall": 95.21,
+    "lineup": 82.4,
+    "contact": 82.8,
+    "power": 82,
+    "rotation": 79.8,
+    "bullpen": 98.8,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2016,
+   "abbr": "NL",
+   "rating": {
+    "overall": 94.15,
+    "lineup": 81.4,
+    "contact": 80.2,
+    "power": 82.5,
+    "rotation": 83.8,
+    "bullpen": 91.8,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2017,
+   "abbr": "AL",
+   "rating": {
+    "overall": 103.7,
+    "lineup": 92.1,
+    "contact": 91.9,
+    "power": 92.3,
+    "rotation": 83.2,
+    "bullpen": 94.4,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2017,
+   "abbr": "NL",
+   "rating": {
+    "overall": 94.84,
+    "lineup": 77.4,
+    "contact": 77.8,
+    "power": 77.1,
+    "rotation": 89.4,
+    "bullpen": 93,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2018,
+   "abbr": "AL",
+   "rating": {
+    "overall": 111.38,
+    "lineup": 97,
+    "contact": 94.5,
+    "power": 99.5,
+    "rotation": 89.4,
+    "bullpen": 93.6,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2018,
+   "abbr": "NL",
+   "rating": {
+    "overall": 95.54,
+    "lineup": 79,
+    "contact": 76.8,
+    "power": 81.2,
+    "rotation": 90.2,
+    "bullpen": 90,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2019,
+   "abbr": "AL",
+   "rating": {
+    "overall": 99.35,
+    "lineup": 86.3,
+    "contact": 87.9,
+    "power": 84.7,
+    "rotation": 86.4,
+    "bullpen": 90.4,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2019,
+   "abbr": "NL",
+   "rating": {
+    "overall": 105.7,
+    "lineup": 98,
+    "contact": 94.2,
+    "power": 101.8,
+    "rotation": 80.4,
+    "bullpen": 91.4,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2021,
+   "abbr": "AL",
+   "rating": {
+    "overall": 96.61,
+    "lineup": 86.7,
+    "contact": 80.9,
+    "power": 92.4,
+    "rotation": 77.9,
+    "bullpen": 96.1,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2021,
+   "abbr": "NL",
+   "rating": {
+    "overall": 100.77,
+    "lineup": 86.9,
+    "contact": 88.1,
+    "power": 85.6,
+    "rotation": 88.1,
+    "bullpen": 90.1,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2022,
+   "abbr": "AL",
+   "rating": {
+    "overall": 97.22,
+    "lineup": 89.5,
+    "contact": 86,
+    "power": 93,
+    "rotation": 81.9,
+    "bullpen": 85.1,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2022,
+   "abbr": "NL",
+   "rating": {
+    "overall": 94.31,
+    "lineup": 83,
+    "contact": 81.8,
+    "power": 84.1,
+    "rotation": 78.7,
+    "bullpen": 96.7,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2023,
+   "abbr": "AL",
+   "rating": {
+    "overall": 93.6,
+    "lineup": 82,
+    "contact": 78.6,
+    "power": 85.3,
+    "rotation": 84.9,
+    "bullpen": 87.1,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2023,
+   "abbr": "NL",
+   "rating": {
+    "overall": 91.51,
+    "lineup": 83,
+    "contact": 86.4,
+    "power": 79.7,
+    "rotation": 80.7,
+    "bullpen": 86.1,
+    "rank": 3
+   }
+  },
+  {
+   "season": 2024,
+   "abbr": "AL",
+   "rating": {
+    "overall": 102.28,
+    "lineup": 92.5,
+    "contact": 95.6,
+    "power": 89.5,
+    "rotation": 79.6,
+    "bullpen": 95.6,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2024,
+   "abbr": "NL",
+   "rating": {
+    "overall": 93.83,
+    "lineup": 86.9,
+    "contact": 87.3,
+    "power": 86.5,
+    "rotation": 79.4,
+    "bullpen": 86,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2025,
+   "abbr": "AL",
+   "rating": {
+    "overall": 91.51,
+    "lineup": 77.7,
+    "contact": 76.6,
+    "power": 78.8,
+    "rotation": 86,
+    "bullpen": 89,
+    "rank": 3
+   }
+  },
+  {
+   "season": 2025,
+   "abbr": "NL",
+   "rating": {
+    "overall": 95.05,
+    "lineup": 86.8,
+    "contact": 82.8,
+    "power": 90.9,
+    "rotation": 78,
+    "bullpen": 91.5,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2026,
+   "abbr": "AL",
+   "rating": {
+    "overall": 101.16,
+    "lineup": 86.7,
+    "contact": 84.9,
+    "power": 88.4,
+    "rotation": 85.7,
+    "bullpen": 95.3,
+    "rank": 1
+   }
+  },
+  {
+   "season": 2026,
+   "abbr": "NL",
+   "rating": {
+    "overall": 90.67,
+    "lineup": 74.7,
+    "contact": 71.4,
+    "power": 78.1,
+    "rotation": 83.5,
+    "bullpen": 97.3,
+    "rank": 3
+   }
+  }
+ ]
+}

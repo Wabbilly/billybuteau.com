@@ -1,0 +1,2930 @@
+{
+ "schema_version": 1,
+ "id": "loandepot_park",
+ "name": "loanDepot park",
+ "generic_name": "Miami 2012-",
+ "team": "MIA",
+ "city": "Miami, FL",
+ "opened": 2012,
+ "years_active": [
+  2012,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "turf",
+ "surface_note": "Shaw Sports B1K synthetic turf since 2020 (the club, Wikipedia); Bermuda grass 2012-2013, Platinum TE Paspalum 2014-2019.",
+ "altitude_ft": 10,
+ "orientation": {
+  "bearing_deg": 128,
+  "estimated": false,
+  "note": "Home plate to centre field 128 (ESE): the MLB Stats API's venue card (azimuthAngle 128, every season 2012 to 2026). Checked against the building: Clem's roof diagrams put the two roof track beams along park 6 to 186 deg with their west ends at park 157 and 212, which at 128 fall at true bearings 245 and 297, where OpenStreetMap draws the stadium's two arms on the west side (relation 8736190); the roof parks to the west (the club, AISC); the left-field glass wall (park 0 to 30) then faces 83 to 118, where downtown and Brickell stand. Clem's table says ESE and his compass reads about 112; the four named garages around the park (OpenStreetMap) average about 136."
+ },
+ "backstop_ft": 47,
+ "backstop": {
+  "estimated": false,
+  "source": "seamheads-mia",
+  "alt": "Wikipedia 47; Clem 50"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 21000,
+  "area_estimated": false,
+  "area_source": "seamheads-mia",
+  "outline": {
+   "backstop_ft": 47,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 47,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 44.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 40.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 32.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 344.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 47,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 44.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 40.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 32.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 21.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.688,
+   "area_check_sqft": 21000
+  },
+  "lf_line_side_wall_ft": 6.0,
+  "rf_line_side_wall_ft": 6.0,
+  "side_wall_estimated": true,
+  "note": "Seamheads 21,000 every season; Clem's table 19,100"
+ },
+ "bullpens": {
+  "location": "home: behind the left-field wall from near the pole, under the left-field seats, the Bullpen Bar beside it; visitors: behind the right-field wall under the right-field seats, the Bullpen Zone over it",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 2,
+   "angle_to_deg": 14,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field wall from near the pole, under the left-field seats, the Bullpen Bar beside it"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 68,
+   "angle_to_deg": 79,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-field wall under the right-field seats, the Bullpen Zone over it"
+  },
+  "spans": [
+   [
+    2,
+    14
+   ],
+   [
+    68,
+    79
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-mia-guide",
+  "note": "the club: the Bullpen Bar & Grill in left field beside the Marlins' bullpen (MLB.com's guide), the Bullpen Zone in right field looking into the visitors' (the club's seating page); before 2020 the Clevelander's guests watched the visitors warm up in left and the Marlins' pen was in right (Clem, TickPick, In the Ballparks); the spans read off Clem's 2020 diagram"
+ },
+ "air": {
+  "temp_f": 72.7,
+  "humidity_pct": 50.7,
+  "roof_closed_share": 0.914,
+  "carry": 1.002,
+  "carry_fit": {
+   "target_hr": 87.3,
+   "real_hr": 85.9,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 42,
+   "speed_mph": 10.7,
+   "out_mph": -6.6,
+   "out_share": 0.119,
+   "in_share": 0.69,
+   "most_common": "In From LF"
+  },
+  "note": "Retractable roof, closed for 91 % of games and held near 72 F. Savant carry about average.",
+  "sources": [
+   "statsapi-weather",
+   "iem-MIA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   80,
+   83,
+   86,
+   88,
+   88,
+   86
+  ],
+  "wind_mph": 8.5,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_above": 79,
+  "rain": 0.25
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2012,
+    2015
+   ],
+   "status": "researched",
+   "note": "The opening field: the wall curves out from the 344 pole to the 386 marker, the 100 ft out-of-town board from there to the base of the home run sculpture, where the wall curls back into the 'Bermuda Triangle' nook (422 at its corner, Stats API and Clem), then 418 in centre and the long run in to the 392 corner and the right-field wall. Walls 11.5 to 13 ft (the club); Clem: 15 ft in front of the sculpture tapering to 11.5 by the right-field bullpen. Traced off Clem's 2012 diagram (500 x 480 px, home where his poles meet at 45 deg, 1.663 ft a pixel from both poles and centre), pinned to the posted markers.",
+   "posted": {
+    "lf_line": 344,
+    "lcf": 386,
+    "cf": 418,
+    "rcf": 392,
+    "rf_line": 335,
+    "other": [
+     {
+      "label": "Bermuda Triangle corner",
+      "distance_ft": 422
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 344.0,
+     "height_ft": 11.5,
+     "x_ft": -243.2,
+     "y_ft": 243.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "344: Wikipedia, Clem, Seamheads, the MLB Stats API and the club agree; Clem's diagram puts his pole there"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 348.6,
+     "height_ft": 11.5,
+     "x_ft": -235.5,
+     "y_ft": 257.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.1,
+     "height_ft": 11.5,
+     "x_ft": -227.6,
+     "y_ft": 271.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 359.5,
+     "height_ft": 11.5,
+     "x_ft": -218.8,
+     "y_ft": 285.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 364.7,
+     "height_ft": 11.5,
+     "x_ft": -209.2,
+     "y_ft": 298.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.5,
+     "distance_ft": 369.0,
+     "height_ft": 11.5,
+     "x_ft": -198.3,
+     "y_ft": 311.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 373.8,
+     "height_ft": 11.5,
+     "x_ft": -186.9,
+     "y_ft": 323.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.5,
+     "distance_ft": 378.3,
+     "height_ft": 11.5,
+     "x_ft": -174.7,
+     "y_ft": 335.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 382.2,
+     "height_ft": 11.5,
+     "x_ft": -161.5,
+     "y_ft": 346.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 386.0,
+     "height_ft": 11.5,
+     "x_ft": -147.7,
+     "y_ft": 356.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the posted 386 where Clem's 386 label stands (22.7 deg); his traced wall reads 385.6 at 22.5"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 389.4,
+     "height_ft": 11.5,
+     "x_ft": -133.2,
+     "y_ft": 365.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 392.5,
+     "height_ft": 11.5,
+     "x_ft": -118.0,
+     "y_ft": 374.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 395.6,
+     "height_ft": 11.5,
+     "x_ft": -102.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 397.9,
+     "height_ft": 11.5,
+     "x_ft": -86.1,
+     "y_ft": 388.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.0,
+     "distance_ft": 400.5,
+     "height_ft": 11.5,
+     "x_ft": -76.4,
+     "y_ft": 393.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 403.5,
+     "height_ft": 11.5,
+     "x_ft": -70.1,
+     "y_ft": 397.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 406.8,
+     "height_ft": 11.5,
+     "x_ft": -63.6,
+     "y_ft": 401.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 37.0,
+     "distance_ft": 411.7,
+     "height_ft": 13.0,
+     "x_ft": -57.3,
+     "y_ft": 407.7,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 418.0,
+     "height_ft": 13.0,
+     "x_ft": -50.9,
+     "y_ft": 414.9,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 39.3,
+     "distance_ft": 422.0,
+     "height_ft": 13.0,
+     "x_ft": -41.9,
+     "y_ft": 419.9,
+     "estimated": false,
+     "height_estimated": true,
+     "label": "the Bermuda Triangle's deep corner 422",
+     "note": "the 422 corner of the 'Bermuda Triangle' nook in front of the home run sculpture (the MLB Stats API's centre 422 for 2012 to 2016; Clem's 2012 diagram)"
+    },
+    {
+     "angle_deg": 41.0,
+     "distance_ft": 420.6,
+     "height_ft": 13.0,
+     "x_ft": -29.3,
+     "y_ft": 419.6,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 43.0,
+     "distance_ft": 419.8,
+     "height_ft": 13.0,
+     "x_ft": -14.7,
+     "y_ft": 419.5,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 418.0,
+     "height_ft": 13.0,
+     "x_ft": 0.0,
+     "y_ft": 418.0,
+     "estimated": false,
+     "height_estimated": true,
+     "label": "CF",
+     "note": "the posted 418 (the club, Wikipedia; the MLB Stats API 422 is the deep corner); Clem's 2012 diagram reads 418.6"
+    },
+    {
+     "angle_deg": 47.0,
+     "distance_ft": 416.8,
+     "height_ft": 13.0,
+     "x_ft": 14.5,
+     "y_ft": 416.5,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 413.7,
+     "height_ft": 12.0,
+     "x_ft": 36.1,
+     "y_ft": 412.1,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 411.6,
+     "height_ft": 12.0,
+     "x_ft": 53.7,
+     "y_ft": 408.1,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 408.3,
+     "height_ft": 12.0,
+     "x_ft": 70.9,
+     "y_ft": 402.1,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 405.2,
+     "height_ft": 12.0,
+     "x_ft": 87.7,
+     "y_ft": 395.6,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 401.2,
+     "height_ft": 12.0,
+     "x_ft": 103.8,
+     "y_ft": 387.5,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 62.0,
+     "distance_ft": 397.9,
+     "height_ft": 12.0,
+     "x_ft": 116.3,
+     "y_ft": 380.5,
+     "estimated": true,
+     "height_estimated": true
+    },
+    {
+     "angle_deg": 64.5,
+     "distance_ft": 392.0,
+     "height_ft": 11.5,
+     "x_ft": 130.9,
+     "y_ft": 369.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the posted 392 where Clem's 392 label stands (63.8 deg); the wall there reads 392 to 393"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 384.7,
+     "height_ft": 11.5,
+     "x_ft": 137.9,
+     "y_ft": 359.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 379.4,
+     "height_ft": 11.5,
+     "x_ft": 148.2,
+     "y_ft": 349.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 372.4,
+     "height_ft": 11.5,
+     "x_ft": 157.4,
+     "y_ft": 337.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 364.6,
+     "height_ft": 11.5,
+     "x_ft": 168.4,
+     "y_ft": 323.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 357.8,
+     "height_ft": 11.5,
+     "x_ft": 178.9,
+     "y_ft": 309.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 352.3,
+     "height_ft": 11.5,
+     "x_ft": 189.3,
+     "y_ft": 297.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 347.0,
+     "height_ft": 11.5,
+     "x_ft": 199.0,
+     "y_ft": 284.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 342.9,
+     "height_ft": 11.5,
+     "x_ft": 208.7,
+     "y_ft": 272.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 339.2,
+     "height_ft": 11.5,
+     "x_ft": 218.0,
+     "y_ft": 259.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 336.6,
+     "height_ft": 11.5,
+     "x_ft": 227.4,
+     "y_ft": 248.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 11.5,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "335 in every source but ballparksofbaseball (340 / 335)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 344.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "triangle",
+     "note": "The 'Bermuda Triangle': the nook left of centre in front of the home run sculpture, 422 at its corner (2012 to 2015).",
+     "angle_from_deg": 33.5,
+     "angle_to_deg": 45
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2012,
+      2015
+     ],
+     "summary": "Opening layout with the deep 'Bermuda Triangle' notch in centre, 418 ft. Walls 11.5 to 13 ft. Bermuda grass, then Paspalum by 2014. Red Grooms home run sculpture behind left-centre, aquariums behind home, Clevelander pool behind LF.",
+     "file_match": "matches (V11 P30: the wall traced off Clem's 2012 diagram, the 422 nook corner at 39.3 deg, 11.5 / 13 / 12 ft)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/Diag/MarlinsPark2012.gif",
+      "https://en.wikipedia.org/wiki/LoanDepot_Park",
+      "https://statsapi.mlb.com/api/v1/venues/4169?hydrate=location,fieldInfo&season=2015",
+      "https://www.mlb.com/marlins/news/marlins-think-ballpark-new-dimensions-will-help",
+      "https://www.mlb.com/news/fences-being-moved-in-lowered-at-marlins-park-c162809448",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=MIA02&tab=dims"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2016,
+    2019
+   ],
+   "status": "researched",
+   "note": "2016: a new centre-field fence in front of the old nook, 418 to 407; the gap behind it shrinks toward the 392 corner and was planted; lines and alleys unchanged. The walls lowered to 7 ft in left, centre and right; the 100 ft out-of-town board in left-centre stays 11.5 (the club's 2016 release; Clem: centre 8.5, Ballpark Digest: 5.5 in spots). Traced off Clem's 2016 diagram.",
+   "posted": {
+    "lf_line": 344,
+    "lcf": 386,
+    "cf": 407,
+    "rcf": 392,
+    "rf_line": 335
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 344.0,
+     "height_ft": 7.0,
+     "x_ft": -243.2,
+     "y_ft": 243.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "344: Wikipedia, Clem, Seamheads, the MLB Stats API and the club agree; Clem's diagram puts his pole there"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 348.6,
+     "height_ft": 7.0,
+     "x_ft": -235.5,
+     "y_ft": 257.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.1,
+     "height_ft": 7.0,
+     "x_ft": -227.6,
+     "y_ft": 271.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 359.5,
+     "height_ft": 7.0,
+     "x_ft": -218.8,
+     "y_ft": 285.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 364.7,
+     "height_ft": 7.0,
+     "x_ft": -209.2,
+     "y_ft": 298.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.5,
+     "distance_ft": 369.0,
+     "height_ft": 7.0,
+     "x_ft": -198.3,
+     "y_ft": 311.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 373.8,
+     "height_ft": 7.0,
+     "x_ft": -186.9,
+     "y_ft": 323.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.5,
+     "distance_ft": 378.3,
+     "height_ft": 7.0,
+     "x_ft": -174.7,
+     "y_ft": 335.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 382.2,
+     "height_ft": 7.0,
+     "x_ft": -161.5,
+     "y_ft": 346.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 386.0,
+     "height_ft": 11.5,
+     "x_ft": -147.7,
+     "y_ft": 356.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the posted 386 where Clem's 386 label stands (22.7 deg); his traced wall reads 385.6 at 22.5"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 389.4,
+     "height_ft": 11.5,
+     "x_ft": -133.2,
+     "y_ft": 365.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 392.5,
+     "height_ft": 11.5,
+     "x_ft": -118.0,
+     "y_ft": 374.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 395.6,
+     "height_ft": 11.5,
+     "x_ft": -102.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 397.9,
+     "height_ft": 11.5,
+     "x_ft": -86.1,
+     "y_ft": 388.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.0,
+     "distance_ft": 400.5,
+     "height_ft": 11.5,
+     "x_ft": -76.4,
+     "y_ft": 393.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 403.5,
+     "height_ft": 11.5,
+     "x_ft": -70.1,
+     "y_ft": 397.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 406.9,
+     "height_ft": 11.5,
+     "x_ft": -63.7,
+     "y_ft": 401.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 37.0,
+     "distance_ft": 410.8,
+     "height_ft": 11.5,
+     "x_ft": -57.2,
+     "y_ft": 406.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the 2016 fence leaves the old nook here (Clem's 2016 diagram: the gap behind it shrinks toward the 392 corner, planted)"
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 411.1,
+     "height_ft": 7.0,
+     "x_ft": -50.1,
+     "y_ft": 408.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 409.7,
+     "height_ft": 7.0,
+     "x_ft": -35.7,
+     "y_ft": 408.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 42.0,
+     "distance_ft": 408.8,
+     "height_ft": 7.0,
+     "x_ft": -21.4,
+     "y_ft": 408.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 407.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 407.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "the posted 407 (the club's 2016 release); Clem's 2016 diagram reads 406.9"
+    },
+    {
+     "angle_deg": 47.5,
+     "distance_ft": 405.4,
+     "height_ft": 7.0,
+     "x_ft": 17.7,
+     "y_ft": 405.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 405.1,
+     "height_ft": 7.0,
+     "x_ft": 35.3,
+     "y_ft": 403.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 402.3,
+     "height_ft": 7.0,
+     "x_ft": 52.5,
+     "y_ft": 398.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 399.9,
+     "height_ft": 7.0,
+     "x_ft": 69.4,
+     "y_ft": 393.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 397.7,
+     "height_ft": 7.0,
+     "x_ft": 86.1,
+     "y_ft": 388.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 395.6,
+     "height_ft": 7.0,
+     "x_ft": 102.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.0,
+     "distance_ft": 393.7,
+     "height_ft": 7.0,
+     "x_ft": 115.1,
+     "y_ft": 376.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 64.5,
+     "distance_ft": 392.0,
+     "height_ft": 7.0,
+     "x_ft": 130.9,
+     "y_ft": 369.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the posted 392 (unchanged in 2016); Clem's label at 63.8 deg"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 384.7,
+     "height_ft": 7.0,
+     "x_ft": 137.9,
+     "y_ft": 359.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 379.4,
+     "height_ft": 7.0,
+     "x_ft": 148.2,
+     "y_ft": 349.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 372.4,
+     "height_ft": 7.0,
+     "x_ft": 157.4,
+     "y_ft": 337.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 364.6,
+     "height_ft": 7.0,
+     "x_ft": 168.4,
+     "y_ft": 323.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 357.8,
+     "height_ft": 7.0,
+     "x_ft": 178.9,
+     "y_ft": 309.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 352.3,
+     "height_ft": 7.0,
+     "x_ft": 189.3,
+     "y_ft": 297.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 347.0,
+     "height_ft": 7.0,
+     "x_ft": 199.0,
+     "y_ft": 284.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 342.9,
+     "height_ft": 7.0,
+     "x_ft": 208.7,
+     "y_ft": 272.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 339.2,
+     "height_ft": 7.0,
+     "x_ft": 218.0,
+     "y_ft": 259.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 336.6,
+     "height_ft": 7.0,
+     "x_ft": 227.4,
+     "y_ft": 248.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 7.0,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "335 in every source but ballparksofbaseball (340 / 335)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 344.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "angled_wall",
+     "note": "The 2016 centre-field fence in front of the old Bermuda Triangle nook, planted behind.",
+     "angle_from_deg": 37,
+     "angle_to_deg": 64.5
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2016,
+      2019
+     ],
+     "summary": "New centre-field fence in front of the old Bermuda Triangle nook: centre 418 to 407, the gap behind it planted and shrinking toward the 392 corner; lines and alleys unchanged. Walls lowered to 7 ft in left, centre and right; the 100 ft out-of-town board in left-centre stays 11.5. Grass. The home run sculpture behind left-centre until 2018; 2019 the Center Field Zone (standing room) in its place.",
+     "file_match": "matches (V11 P30: the file had 8 / 8 / 6 / 8 / 11; now the club's 7 ft with the 11.5 ft board; the wall traced off Clem's 2016 diagram)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/Diag/MarlinsPark2016.gif",
+      "http://www.andrewclem.com/Baseball/MarlinsPark.html",
+      "https://ballparkdigest.com/2015/12/11/marlins-to-move-in-fences-for-2016/",
+      "https://www.mlb.com/marlins/news/marlins-think-ballpark-new-dimensions-will-help",
+      "https://www.mlb.com/news/fences-being-moved-in-lowered-at-marlins-park-c162809448"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2020,
+    null
+   ],
+   "status": "researched",
+   "note": "2020: the fence through centre and right-centre moved in about 7 ft (Clem; the club: centre 407 to 400, right-centre to 387), synthetic turf. 7 ft walls, 11.5 along the out-of-town board in left-centre (the club's 2016 figures; no source gives 2020 heights; Seamheads and Baseball Data Hub still list the 2016 field). The MLB Stats API still posts 407 / 392. Traced off Clem's 2020 diagram.",
+   "posted": {
+    "lf_line": 344,
+    "lcf": 386,
+    "cf": 400,
+    "rcf": 387,
+    "rf_line": 335
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 344.0,
+     "height_ft": 7.0,
+     "x_ft": -243.2,
+     "y_ft": 243.2,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "344: Wikipedia, Clem, Seamheads, the MLB Stats API and the club agree; Clem's diagram puts his pole there"
+    },
+    {
+     "angle_deg": 2.5,
+     "distance_ft": 348.6,
+     "height_ft": 7.0,
+     "x_ft": -235.5,
+     "y_ft": 257.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 5.0,
+     "distance_ft": 354.1,
+     "height_ft": 7.0,
+     "x_ft": -227.6,
+     "y_ft": 271.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 359.5,
+     "height_ft": 7.0,
+     "x_ft": -218.8,
+     "y_ft": 285.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 364.7,
+     "height_ft": 7.0,
+     "x_ft": -209.2,
+     "y_ft": 298.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.5,
+     "distance_ft": 369.0,
+     "height_ft": 7.0,
+     "x_ft": -198.3,
+     "y_ft": 311.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 373.8,
+     "height_ft": 7.0,
+     "x_ft": -186.9,
+     "y_ft": 323.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.5,
+     "distance_ft": 378.3,
+     "height_ft": 7.0,
+     "x_ft": -174.7,
+     "y_ft": 335.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 382.2,
+     "height_ft": 7.0,
+     "x_ft": -161.5,
+     "y_ft": 346.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 386.0,
+     "height_ft": 11.5,
+     "x_ft": -147.7,
+     "y_ft": 356.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the posted 386 where Clem's 386 label stands (22.7 deg); his traced wall reads 385.6 at 22.5"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 389.4,
+     "height_ft": 11.5,
+     "x_ft": -133.2,
+     "y_ft": 365.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 392.5,
+     "height_ft": 11.5,
+     "x_ft": -118.0,
+     "y_ft": 374.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 395.6,
+     "height_ft": 11.5,
+     "x_ft": -102.4,
+     "y_ft": 382.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 397.9,
+     "height_ft": 11.5,
+     "x_ft": -86.1,
+     "y_ft": 388.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.0,
+     "distance_ft": 398.0,
+     "height_ft": 11.5,
+     "x_ft": -75.9,
+     "y_ft": 390.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the 2020 fence leaves the old wall here (Clem's 2020 diagram: in about 7 ft through centre and right-centre)"
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 398.5,
+     "height_ft": 11.5,
+     "x_ft": -69.2,
+     "y_ft": 392.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 399.3,
+     "height_ft": 11.5,
+     "x_ft": -62.5,
+     "y_ft": 394.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 400.3,
+     "height_ft": 7.0,
+     "x_ft": -52.2,
+     "y_ft": 396.9,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 401.3,
+     "height_ft": 7.0,
+     "x_ft": -35.0,
+     "y_ft": 399.8,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 42.5,
+     "distance_ft": 400.3,
+     "height_ft": 7.0,
+     "x_ft": -17.5,
+     "y_ft": 399.9,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": true,
+     "label": "CF",
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 47.5,
+     "distance_ft": 399.0,
+     "height_ft": 7.0,
+     "x_ft": 17.4,
+     "y_ft": 398.6,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 397.7,
+     "height_ft": 7.0,
+     "x_ft": 34.7,
+     "y_ft": 396.2,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 396.5,
+     "height_ft": 7.0,
+     "x_ft": 51.8,
+     "y_ft": 393.1,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 394.4,
+     "height_ft": 7.0,
+     "x_ft": 68.5,
+     "y_ft": 388.4,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 392.5,
+     "height_ft": 7.0,
+     "x_ft": 85.0,
+     "y_ft": 383.2,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 390.7,
+     "height_ft": 7.0,
+     "x_ft": 101.1,
+     "y_ft": 377.4,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 62.0,
+     "distance_ft": 389.0,
+     "height_ft": 7.0,
+     "x_ft": 113.7,
+     "y_ft": 372.0,
+     "estimated": true,
+     "height_estimated": true,
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 64.5,
+     "distance_ft": 387.0,
+     "height_ft": 7.0,
+     "x_ft": 129.2,
+     "y_ft": 364.8,
+     "estimated": false,
+     "height_estimated": true,
+     "label": "RCF",
+     "note": "the 2020 fence through centre and right-centre (moved in about 7 ft): no source gives its height, the club's 2016 7 ft kept (Clem 8.5 in centre 2016, Ballpark Digest 5.5 in spots; Seamheads 20 / 11, section tops)"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 384.7,
+     "height_ft": 7.0,
+     "x_ft": 137.9,
+     "y_ft": 359.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 379.4,
+     "height_ft": 7.0,
+     "x_ft": 148.2,
+     "y_ft": 349.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 372.4,
+     "height_ft": 7.0,
+     "x_ft": 157.4,
+     "y_ft": 337.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 364.6,
+     "height_ft": 7.0,
+     "x_ft": 168.4,
+     "y_ft": 323.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 357.8,
+     "height_ft": 7.0,
+     "x_ft": 178.9,
+     "y_ft": 309.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 352.3,
+     "height_ft": 7.0,
+     "x_ft": 189.3,
+     "y_ft": 297.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 347.0,
+     "height_ft": 7.0,
+     "x_ft": 199.0,
+     "y_ft": 284.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 342.9,
+     "height_ft": 7.0,
+     "x_ft": 208.7,
+     "y_ft": 272.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 339.2,
+     "height_ft": 7.0,
+     "x_ft": 218.0,
+     "y_ft": 259.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 87.5,
+     "distance_ft": 336.6,
+     "height_ft": 7.0,
+     "x_ft": 227.4,
+     "y_ft": 248.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 7.0,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "335 in every source but ballparksofbaseball (340 / 335)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 344.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "angled_wall",
+     "note": "The 2020 centre and right-centre fence, 7 ft, the Center Field Zone recessed behind the left-centre wall (the ground rules).",
+     "angle_from_deg": 34,
+     "angle_to_deg": 64.5
+    },
+    {
+     "type": "turf",
+     "note": "Synthetic turf since 2020."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2020,
+      null
+     ],
+     "summary": "CF moved in from 407 to 400 and RCF to 387. Grass replaced by Shaw B1K synthetic turf. Home run sculpture had already left (moved outside before 2019, replaced by a tiered social space); Clevelander pool replaced by a bar (2020).",
+     "file_match": "matches (V11 P30: traced off Clem's 2020 diagram; the fence leaves the old wall at about 34 deg and runs about 7 ft in through centre and right-centre)",
+     "sources": [
+      "http://www.andrewclem.com/Baseball/Diag/MarlinsPark.gif",
+      "http://www.andrewclem.com/Baseball/MarlinsPark.html",
+      "https://ballparkdigest.com/2019/12/04/2020-marlins-park-changes-shorter-dimensions-synthetic-turf/",
+      "https://baseballdatahub.com/ballparks/mia02",
+      "https://en.wikipedia.org/wiki/LoanDepot_Park",
+      "https://www.mlb.com/marlins/ballpark/ground-rules",
+      "https://www.mlb.com/marlins/news/marlins-think-ballpark-new-dimensions-will-help"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "main-board",
+   "kind": "main-board",
+   "angle_deg": 56.0,
+   "distance_ft": 425.5,
+   "width_ft": 101.0,
+   "height_ft": [
+    60.0,
+    111.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "main-board",
+   "note": "the main board, 101 x 51 ft (Sports Video Group 2012, Ballparks of Baseball), over the right-centre stands, tilted toward the field in its grey housing: the game's line score"
+  },
+  {
+   "id": "board-wing-left",
+   "kind": "rooftop-sign",
+   "angle_deg": 47.2,
+   "distance_ft": 428.5,
+   "width_ft": 26,
+   "height_ft": [
+    66.0,
+    104.0
+   ],
+   "base_ft": 64.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "board-wing",
+   "note": "the sign panels on the housing's wings (the photos)"
+  },
+  {
+   "id": "board-wing-right",
+   "kind": "rooftop-sign",
+   "angle_deg": 64.8,
+   "distance_ft": 428.5,
+   "width_ft": 26,
+   "height_ft": [
+    66.0,
+    104.0
+   ],
+   "base_ft": 64.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "board-wing"
+  },
+  {
+   "id": "lf-corner-board",
+   "kind": "video-board",
+   "angle_deg": -7.0,
+   "distance_ft": 392.0,
+   "width_ft": 44,
+   "height_ft": [
+    54.0,
+    80.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lf-corner-board",
+   "note": "the second board hung over the left-field corner's seats in foul ground (the 2021 photos; In the Ballparks); its size is not published"
+  },
+  {
+   "id": "oot-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 22.6,
+   "angle_to_deg": 37.4,
+   "height_ft": [
+    0.8,
+    10.8
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "content": "linescore",
+   "content_id": "oot-board",
+   "note": "the out-of-town board, 96 x 10 ft at field level (Sports Video Group), the 100 ft, 11.5 ft stretch of wall from the 386 marker to the old sculpture's base (the club): it carries this game's line score where the booth sees it (D115)"
+  },
+  {
+   "id": "wall-led-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.6,
+   "angle_to_deg": 22.3,
+   "height_ft": [
+    0.6,
+    6.2
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "wall-led",
+   "note": "the LED ad panels in the left-field wall (every ad digital: Wikipedia; the 2021 to 2025 photos)"
+  },
+  {
+   "id": "wall-led-cf",
+   "kind": "wall-pad",
+   "angle_from_deg": 37.8,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    0.6,
+    6.2
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "wall-led",
+   "note": "the LED ad panels in the centre, right-centre and right-field wall"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -128,
+   "angle_to_deg": -12,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "note": "the club deck's fascia ribbon, 935 x 3.5 ft round the bowl (Sports Video Group 2012): the third-base half"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 102,
+   "angle_to_deg": 218,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "note": "the club deck's ribbon, the first-base half"
+  },
+  {
+   "id": "ribbon-up-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -126,
+   "angle_to_deg": -14,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the upper deck's fascia ribbon (one of the five other ribbons: Ballpark Digest 2010)"
+  },
+  {
+   "id": "ribbon-up-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 104,
+   "angle_to_deg": 216,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the upper deck's ribbon, the first-base side"
+  },
+  {
+   "id": "ribbon-porch",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 51,
+   "angle_to_deg": 89.5,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the Home Run Porch's fascia ribbon in right field (the 2021 photos)"
+  },
+  {
+   "id": "ribbon-rf-upper",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 51,
+   "angle_to_deg": 89.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the right-field third level's ribbon"
+  },
+  {
+   "id": "ribbon-lf-balcony",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 1,
+   "angle_to_deg": 33,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the left-field balcony's ribbon"
+  },
+  {
+   "id": "ribbon-dugout-3b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -70,
+   "angle_to_deg": -22,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the LED ribbon along the front of the seats over the third-base dugout (the 2025 photos)"
+  },
+  {
+   "id": "ribbon-dugout-1b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 112,
+   "angle_to_deg": 160,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the same over the first-base dugout"
+  },
+  {
+   "id": "rf-upper-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 79.0,
+   "distance_ft": 447.0,
+   "width_ft": 66,
+   "height_ft": [
+    97.0,
+    109.0
+   ],
+   "base_ft": 96.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big lit sign along the right-field third level's top under the roof (the 2021 photos)"
+  },
+  {
+   "id": "lf-balcony-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 16.0,
+   "distance_ft": 433.5,
+   "width_ft": 54,
+   "height_ft": [
+    53.0,
+    61.0
+   ],
+   "base_ft": 51.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit script sign on the left-field balcony's top (2012 to 2025 photos)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": -3,
+   "angle_to": 37,
+   "distance": 2900,
+   "depth": 1100,
+   "heights": [
+    260,
+    780
+   ],
+   "count": 10,
+   "seed": 305,
+   "palette": [
+    "#d7dde3",
+    "#a9b7c4",
+    "#eef0f1",
+    "#7f97ad"
+   ],
+   "note": "downtown Miami and Brickell beyond the glass wall (true bearings 83 to 118 from the park, about 2 to 3 miles: their towers 600 to 1,000 ft, drawn nearer and lower)"
+  }
+ ],
+ "roof_display": {
+  "state": "closed"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "loanDepot park (the Marlins 2012 on) as it stands in 2020 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's diagrams and profile and from photographs, and are estimates unless the checklist says real. The roof is shut in 91 % of games (2021-26): the builders draw any shut roof as their shared dome (review.checklist.missing).",
+  "structure": "#c6cacf",
+  "seat": "#2451b8",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -17,
+    "note": "behind the plate and the third-base side: the lower deck of 42 rows, the club deck of 12, the upper (Vista) deck of 22 under the roof's fixed edge (Clem's profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 114,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#2451b8"
+     },
+     {
+      "front": 85,
+      "depth": 28,
+      "bottom": 36,
+      "top": 48,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 65,
+      "bottom": 59,
+      "top": 101,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 140,
+     "front": 116,
+     "depth": 46,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -17,
+    "angle_to": 0,
+    "note": "the third-base side's last stretch to the left-field corner: the upper deck four rows shorter where it tapers past the giant pillar (Clem)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 25,
+      "seat": "#2451b8"
+     },
+     {
+      "front": 85,
+      "depth": 28,
+      "bottom": 36,
+      "top": 48,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 50,
+      "bottom": 59,
+      "top": 90,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 140,
+     "front": 116,
+     "depth": 46,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 22.5,
+    "note": "left field: the seats behind the Marlins' bullpen (the pen under them by the corner), the balcony level over them, the plaza and the six sliding glass panels behind (pieces)",
+    "decks": [
+     {
+      "front": 20,
+      "depth": 34,
+      "bottom": 6,
+      "top": 24,
+      "seat": "#2451b8"
+     },
+     {
+      "front": 32,
+      "depth": 22,
+      "bottom": 40,
+      "top": 50,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 56,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 124,
+     "front": 60,
+     "depth": 70,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 22.5,
+    "angle_to": 33.5,
+    "note": "left-centre: the Bullpen Bar at field level behind the out-of-town board (the Clevelander and its pool 2012 to 2019), the balcony over it",
+    "decks": [
+     {
+      "front": 6,
+      "depth": 22,
+      "bottom": 2,
+      "top": 7,
+      "seat": "#3a4252"
+     },
+     {
+      "front": 34,
+      "depth": 22,
+      "bottom": 40,
+      "top": 50,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 56,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 124,
+     "front": 60,
+     "depth": 70,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 33.5,
+    "angle_to": 37.6,
+    "note": "the Center Field Zone (2019; the home run sculpture's spot 2012 to 2018): the tiered standing room recessed behind the left-centre wall (the ground rules)",
+    "decks": [
+     {
+      "front": 14,
+      "depth": 30,
+      "bottom": 10,
+      "top": 26,
+      "seat": "#3a4252"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#5f646c"
+    }
+   },
+   {
+    "angle_from": 37.6,
+    "angle_to": 50.0,
+    "note": "centre field: the planted batter's eye sloping up behind the 7 ft wall, no seats",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#c6cacf"
+    }
+   },
+   {
+    "angle_from": 50.0,
+    "angle_to": 90,
+    "note": "right-centre and right: the bleachers over the visitors' bullpen, the Home Run Porch (the second level of outfield seats), the third level and its fascia sign under the roof's south edge, the main board above the right-centre stands",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 46,
+      "bottom": 8,
+      "top": 32,
+      "seat": "#2451b8",
+      "fascia": "#1c2a48",
+      "fascia_ft": 1
+     },
+     {
+      "front": 42,
+      "depth": 32,
+      "bottom": 42,
+      "top": 62,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     },
+     {
+      "front": 70,
+      "depth": 26,
+      "bottom": 74,
+      "top": 92,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 100,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 132,
+     "front": 72,
+     "depth": 46,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 102,
+    "note": "the right-field corner on the foul side: the upper deck tapering past the pillar at the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 96,
+      "bottom": 3,
+      "top": 25,
+      "seat": "#2451b8"
+     },
+     {
+      "front": 85,
+      "depth": 28,
+      "bottom": 36,
+      "top": 48,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 50,
+      "bottom": 59,
+      "top": 90,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 140,
+     "front": 116,
+     "depth": 46,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 102,
+    "angle_to": 225.01,
+    "note": "the first-base side and behind the plate: the lower deck, the club deck, the upper deck under the roof's fixed edge",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 114,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#2451b8"
+     },
+     {
+      "front": 85,
+      "depth": 28,
+      "bottom": 36,
+      "top": 48,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 65,
+      "bottom": 59,
+      "top": 101,
+      "seat": "#2451b8",
+      "fascia": "#1b2540",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#5f646c"
+    },
+    "roof": {
+     "height": 140,
+     "front": 116,
+     "depth": 46,
+     "color": "#dfe2e6",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1c2a48",
+    "top": "none",
+    "note": "navy padding since 2019 with its LED panels (lime green 2012 to 2018), 7 ft with the 11.5 ft out-of-town board in left-centre; yellow poles"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3c9a47",
+    "#46a751"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 15,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#b5714a",
+   "track": {
+    "width_ft": 15,
+    "color": "#a7663f"
+   },
+   "note": "Shaw B1K synthetic turf since 2020 with painted stripes (the club; the 2021 to 2025 photos); grass 2012 to 2019"
+  },
+  "lights": [],
+  "lighting": {
+   "day": {
+    "sky": 11127784,
+    "hemiSky": 15331059,
+    "sun": 1.15,
+    "sunColor": 16774366
+   },
+   "dusk": {
+    "sky": 14921094,
+    "hemiSky": 15785163
+   },
+   "night": {
+    "sky": 660516,
+    "hemiSky": 8425648
+   }
+  },
+  "eye": {
+   "angle_from": 37.7,
+   "angle_to": 49.9,
+   "height": 30,
+   "depth": 34,
+   "color": "#2e4f2c"
+  },
+  "drop_landmarks": [
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "lights-3b-0",
+    "kind": "rim_lights",
+    "angle_from": -131,
+    "angle_to": -2,
+    "height": 136.5,
+    "color": "#9da3aa",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the roof's fixed edge over the third-base upper deck and behind the plate: a row of LED fixtures (the photos), no towers or legs"
+   },
+   {
+    "id": "lights-1b-0",
+    "kind": "rim_lights",
+    "angle_from": 92,
+    "angle_to": 221,
+    "height": 136.5,
+    "color": "#9da3aa",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the roof's fixed edge over the first-base upper deck and behind the plate: a row of LED fixtures (the photos), no towers or legs"
+   },
+   {
+    "id": "lights-rf-0",
+    "kind": "rim_lights",
+    "angle_from": 51,
+    "angle_to": 89,
+    "height": 128.5,
+    "color": "#9da3aa",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row under the south track beam's edge over the right-field stands: a row of LED fixtures (the photos), no towers or legs"
+   },
+   {
+    "id": "lights-lf-0",
+    "kind": "rim_lights",
+    "angle_from": 1,
+    "angle_to": 33,
+    "height": 120.5,
+    "color": "#9da3aa",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 6.0,
+    "note": "the row along the fixed east roof's edge over the left-field seats and the glass wall: a row of LED fixtures (the photos), no towers or legs"
+   },
+   {
+    "id": "roof",
+    "kind": "retractable_roof",
+    "axis_deg": 186,
+    "panels": 3,
+    "height": 222,
+    "rise": 86,
+    "radius": 283,
+    "center_ft": 146,
+    "color": "#eceef0",
+    "track_color": "#b9bdc2",
+    "state": "parked",
+    "note": "the three panels (5.27 acres, white membrane on steel; the club): shut over the field (the game draws the builders' shared dome for a shut roof), open stacked to the west behind the plate"
+   }
+  ],
+  "pieces": [
+   {
+    "id": "track-north-0",
+    "shape": "box",
+    "angle": -35.3,
+    "distance": 269.2,
+    "z": 120,
+    "w": 256.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96,
+    "note": "the north track beam, concrete, higher than the south one (the club; Clem): its line 178 ft from the plate on the third-base side"
+   },
+   {
+    "id": "track-north-1",
+    "shape": "box",
+    "angle": -100.6,
+    "distance": 185.3,
+    "z": 120,
+    "w": 256.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96
+   },
+   {
+    "id": "track-north-2",
+    "shape": "box",
+    "angle": 215.9,
+    "distance": 355.8,
+    "z": 120,
+    "w": 256.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96
+   },
+   {
+    "id": "track-south-0",
+    "shape": "box",
+    "angle": 61.8,
+    "distance": 436.5,
+    "z": 116,
+    "w": 260.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96,
+    "note": "the south track beam over the right-field stands and beyond centre field"
+   },
+   {
+    "id": "track-south-1",
+    "shape": "box",
+    "angle": 98.2,
+    "distance": 361.3,
+    "z": 116,
+    "w": 260.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96
+   },
+   {
+    "id": "track-south-2",
+    "shape": "box",
+    "angle": 133.1,
+    "distance": 452.8,
+    "z": 116,
+    "w": 260.3,
+    "d": 10,
+    "h": 14,
+    "color": "#c9ccd0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-0",
+    "shape": "box",
+    "angle": -21.4,
+    "distance": 385,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96,
+    "note": "the super-columns, 15 x 8 ft elliptical, 130 ft tall, that carry the track beams (ENR: twelve); placed where Clem's plans draw them on the two beams' lines; four carry the LED lighting scheme (Snarkitecture)"
+   },
+   {
+    "id": "super-column-1",
+    "shape": "box",
+    "angle": -37.7,
+    "distance": 252,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-2",
+    "shape": "box",
+    "angle": -81.5,
+    "distance": 177,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-3",
+    "shape": "box",
+    "angle": 51.3,
+    "distance": 507,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-4",
+    "shape": "box",
+    "angle": 67.2,
+    "distance": 412,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-5",
+    "shape": "box",
+    "angle": 89.6,
+    "distance": 360,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "super-column-6",
+    "shape": "box",
+    "angle": 114.1,
+    "distance": 380,
+    "z": 0,
+    "w": 15,
+    "d": 8,
+    "h": 128,
+    "color": "#eceef0",
+    "face_deg": 96
+   },
+   {
+    "id": "glass-mullion-0",
+    "shape": "box",
+    "angle": 1.6,
+    "distance": 449.5,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0",
+    "note": "the six sliding glass panels' frame, 40 x 60 ft each, 240 ft in all (the club, Wikipedia): the glass itself left clear"
+   },
+   {
+    "id": "glass-mullion-1",
+    "shape": "box",
+    "angle": 6.7,
+    "distance": 457.3,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-mullion-2",
+    "shape": "box",
+    "angle": 11.6,
+    "distance": 465.0,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-mullion-3",
+    "shape": "box",
+    "angle": 16.5,
+    "distance": 472.6,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-mullion-4",
+    "shape": "box",
+    "angle": 21.3,
+    "distance": 480.1,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-mullion-5",
+    "shape": "box",
+    "angle": 26.1,
+    "distance": 487.4,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-mullion-6",
+    "shape": "box",
+    "angle": 30.7,
+    "distance": 494.6,
+    "z": 0,
+    "w": 2.5,
+    "d": 3,
+    "h": 64,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-header-0",
+    "shape": "box",
+    "angle": 6.6,
+    "distance": 456.3,
+    "z": 60,
+    "w": 81,
+    "d": 4,
+    "h": 5,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-header-1",
+    "shape": "box",
+    "angle": 16.5,
+    "distance": 471.5,
+    "z": 60,
+    "w": 81,
+    "d": 4,
+    "h": 5,
+    "color": "#eceef0"
+   },
+   {
+    "id": "glass-header-2",
+    "shape": "box",
+    "angle": 26.0,
+    "distance": 486.3,
+    "z": 60,
+    "w": 81,
+    "d": 4,
+    "h": 5,
+    "color": "#eceef0"
+   },
+   {
+    "id": "east-column-0",
+    "shape": "box",
+    "angle": -4.0,
+    "distance": 426.8,
+    "z": 0,
+    "w": 4,
+    "d": 4,
+    "h": 120,
+    "color": "#eceef0",
+    "note": "the slender white columns along the glass that carry the fixed east roof (the 2012 opening-night photos)"
+   },
+   {
+    "id": "east-column-1",
+    "shape": "box",
+    "angle": 5.2,
+    "distance": 441.1,
+    "z": 0,
+    "w": 4,
+    "d": 4,
+    "h": 120,
+    "color": "#eceef0"
+   },
+   {
+    "id": "east-column-2",
+    "shape": "box",
+    "angle": 14.4,
+    "distance": 455.3,
+    "z": 0,
+    "w": 4,
+    "d": 4,
+    "h": 120,
+    "color": "#eceef0"
+   },
+   {
+    "id": "east-column-3",
+    "shape": "box",
+    "angle": 23.6,
+    "distance": 469.6,
+    "z": 0,
+    "w": 4,
+    "d": 4,
+    "h": 120,
+    "color": "#eceef0"
+   },
+   {
+    "id": "east-column-4",
+    "shape": "box",
+    "angle": 32.8,
+    "distance": 483.8,
+    "z": 0,
+    "w": 4,
+    "d": 4,
+    "h": 120,
+    "color": "#eceef0"
+   },
+   {
+    "id": "cfz-deck",
+    "shape": "box",
+    "angle": 35.0,
+    "distance": 429.0,
+    "z": 0,
+    "w": 36,
+    "d": 26,
+    "h": 16,
+    "color": "#e4e7ea",
+    "finish": "windows",
+    "note": "the Center Field Zone (2019): the two-level standing-room structure where the home run sculpture stood, recessed behind the left-centre wall (the ground rules, the 2021 photos); its front behind the 2012 nook's wall (416 ft), where the sculpture's base was"
+   },
+   {
+    "id": "cfz-upper",
+    "shape": "box",
+    "angle": 35.0,
+    "distance": 432.0,
+    "z": 16,
+    "w": 32,
+    "d": 22,
+    "h": 14,
+    "color": "#e9ecef",
+    "finish": "windows"
+   },
+   {
+    "id": "cf-tower",
+    "shape": "box",
+    "angle": 42.0,
+    "beyond": 92,
+    "z": 0,
+    "w": 44,
+    "d": 40,
+    "h": 104,
+    "color": "#4c535c",
+    "finish": "grid",
+    "note": "the dark glass and steel tower behind left-centre (2012 to 2025 photos): stairs and the broadcast set; estimated size"
+   },
+   {
+    "id": "bullpen-bar",
+    "shape": "box",
+    "angle": 24.8,
+    "beyond": 11,
+    "z": 0,
+    "w": 30,
+    "d": 18,
+    "h": 11,
+    "color": "#2b3442",
+    "finish": "windows",
+    "note": "the Bullpen Bar & Grill at field level behind the left-centre wall (2020; the Clevelander and its pool 2012 to 2019), in two pieces along the wall's curve"
+   },
+   {
+    "id": "bullpen-bar-2",
+    "shape": "box",
+    "angle": 29.4,
+    "beyond": 11,
+    "z": 0,
+    "w": 30,
+    "d": 18,
+    "h": 11,
+    "color": "#2b3442",
+    "finish": "windows"
+   },
+   {
+    "id": "board-housing",
+    "shape": "box",
+    "angle": 56.0,
+    "distance": 432.5,
+    "z": 54.0,
+    "w": 150,
+    "d": 10,
+    "h": 63.0,
+    "color": "#9ba1a8",
+    "note": "the angled grey housing round the main board, its wings either side (the 2012 to 2021 photos; the sign panels on its wings are slots)"
+   }
+  ],
+  "backstop": {
+   "padding": "#1c2a48",
+   "height": 5
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/LoanDepot_Park",
+   "http://www.andrewclem.com/Baseball/MarlinsPark.html",
+   "http://www.andrewclem.com/Baseball/Diag/MarlinsPark.gif",
+   "http://www.andrewclem.com/Baseball/Diag/MarlinsPark_roof_open.gif",
+   "http://www.andrewclem.com/Baseball/Diag/MarlinsPark_roof_closed.gif",
+   "https://www.mlb.com/marlins/ballpark/roof",
+   "https://www.mlb.com/news/fences-being-moved-in-lowered-at-marlins-park-c162809448",
+   "https://www.mlb.com/marlins/news/marlins-think-ballpark-new-dimensions-will-help",
+   "https://www.mlb.com/marlins/ballpark/ground-rules",
+   "https://www.mlb.com/news/marlins-unveil-led-sports-lighting-system",
+   "https://www.sportsvideo.org/2012/03/02/alpha-video-makes-marlins-entertainment-destination-vision-a-reality/",
+   "https://ballparkdigest.com/201005182774/major-league-baseball/news/daktronics-lands-marlins-display-deal",
+   "https://enr.com/articles/22926-game-changer",
+   "https://www.aisc.org/globalassets/modern-steel/archives/2011/09/2011v09_roof_thats_ready.pdf",
+   "https://www.ballparksofbaseball.com/ballparks/loandepot-park/",
+   "https://sites.google.com/view/intheballparks/national/marlins",
+   "https://www.openstreetmap.org/relation/8736190",
+   "https://commons.wikimedia.org/wiki/Category:Interior_of_LoanDepot_Park"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "The main board over the right-centre stands in its grey housing, the Home Run Porch and the third level, the super-column",
+     "x": 89.7,
+     "y": 461.4,
+     "z": 80,
+     "yaw": -0.2,
+     "pitch": 0.03,
+     "distance": 330
+    },
+    {
+     "id": "glass",
+     "title": "Left field: the six glass panels' frame, the white columns, the balcony; downtown beyond (shut, the dome hides it: see the roof-open frames)",
+     "x": -242.1,
+     "y": 402.9,
+     "z": 55,
+     "yaw": 0.55,
+     "pitch": 0.03,
+     "distance": 360
+    },
+    {
+     "id": "cfzone",
+     "title": "Left-centre and centre: the out-of-town board, the Bullpen Bar, the Center Field Zone, the planted batter's eye and the tower",
+     "x": -65.7,
+     "y": 414.8,
+     "z": 30,
+     "yaw": 0.15,
+     "pitch": 0.04,
+     "distance": 300
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the bleachers, the Home Run Porch, the third level, the super-column at the pole and the south track beam",
+     "x": 218.0,
+     "y": 311.3,
+     "z": 60,
+     "yaw": -0.65,
+     "pitch": 0.05,
+     "distance": 300
+    },
+    {
+     "id": "grandstand",
+     "title": "The grandstand from centre field: the lower deck, the club deck, the upper (Vista) deck under the roof's fixed edge, the ribbons",
+     "x": -0.0,
+     "y": -60.0,
+     "z": 70,
+     "yaw": 3.14159,
+     "pitch": 0.02,
+     "distance": 380
+    },
+    {
+     "id": "lfcorner",
+     "title": "The left-field corner: the board hung over the corner's seats, the super-column, the upper deck tapering",
+     "x": -308.9,
+     "y": 241.3,
+     "z": 60,
+     "yaw": 0.95,
+     "pitch": 0.04,
+     "distance": 300
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 344 / 386 / 400 / 387 / 335 since 2020 (the club, Ballpark Digest); 344 / 386 / 407 / 392 / 335 2016 to 2019 and 344 / 386 / 418 / 392 / 335 2012 to 2015 (the club's 2016 release, Wikipedia, Clem); the 'Bermuda Triangle' corner 422 (the MLB Stats API's centre 2012 to 2016, Clem's 2012 diagram). The Stats API still posts 407 / 392",
+     "Heights (the club, 2016): 11.5 to 13 ft before 2016; then 7 ft in left, centre and right with the 100 ft out-of-town board from the 386 marker to the base of the home run sculpture kept at 11.5",
+     "The roof: three panels, 5.27 acres, the centre panel 216 ft clear over second base, on two concrete track beams 566 ft apart and 750 ft long, the south one lower; the panels park to the west (the club, AISC, Clem); twelve elliptical concrete super-columns 15 x 8 ft, 130 ft tall (ENR)",
+     "The left-field glass wall: six sliding panels, 240 ft long and 60 ft high, downtown beyond (the club, Wikipedia); every ad digital, no static panels (Wikipedia)",
+     "The main board 101 x 51 ft over the right-centre stands, the out-of-town board 96 x 10 ft in the left-centre wall, the club deck's ribbon 935 x 3.5 ft (Sports Video Group 2012, Ballparks of Baseball); the field lights 414 LED fixtures since 2022 (the club)",
+     "The home run sculpture behind left-centre 2012 to 2018, moved to a plaza outside (opened there February 2020; out of view from the bowl); the Center Field Zone recessed behind the left-centre wall in its place (the ground rules)",
+     "Cobalt blue seats (Wikipedia, every photo); navy padding with LED panels since 2019, yellow poles (the 2021 to 2025 photos); synthetic turf since 2020 (the club)",
+     "The Marlins' bullpen behind the left-field wall by the Bullpen Bar, the visitors' in right under the Bullpen Zone (MLB.com's guide, the club's seating page); the home dugout on the first-base side (Rate Your Seats: the Marlins' dugout side)",
+     "Orientation 128 (the MLB Stats API), checked on the roof's track beams: their west ends at park 157 and 212 fall at true 245 and 297, OpenStreetMap's two arms on the west side; elevation 10 (the Stats API)",
+     "Backstop 47 (Seamheads, Wikipedia; Clem 50), foul ground 21,000 (Seamheads; Clem 19,100); three decks behind the plate and down the lines, two levels of outfield seats in right, little seating in left (Ballparks of Baseball, Clem)"
+    ],
+    "estimated": [
+     "Every angle of the three walls: traced off Clem's 2012, 2016 and 2020 diagrams (home where his poles sit at 45 deg, 1.663 ft a pixel from both poles and centre; the 386 and 392 / 387 labels at 22.7 and about 64 deg) and pinned to the posted markers; the 2012 to 2016 fair area falls 1,640 sq ft (Clem: 1,700)",
+     "The heights by stretch: 13 ft in front of the sculpture and 12 toward the right-field bullpen 2012 to 2015 (the club's range 11.5 to 13; Clem 15 tapering to 11.5); the 2020 fence's 7 ft (no 2020 figure published)",
+     "The decks: read off Clem's grandstand profile at the plan's scale (the lower deck 114 ft deep to 28 ft, the club deck 85 to 113 ft back at 36 to 48, the upper deck 94 to 159 ft back at 59 to 101, the roof's fixed edge 116 ft back at 140 ft); the outfield stands from the photos",
+     "The roof's place: the track beams' lines traced off Clem's roof diagrams (178 ft from the plate on the third-base side, 361 ft on the right-field side), the panels' crown 222 ft, the tracks 134 ft; the super-columns where Clem's plans draw them",
+     "The main board's place (56 deg, 32 ft past the wall, 60 to 111 ft) and its grey housing; the left-field corner board (44 x 26 ft, unpublished); the glass wall's line (447 to 493 ft, Clem's outer edge); the Center Field Zone, the Bullpen Bar and the centre-field tower from the photos",
+     "The light rows: along the roof's fixed edges over the upper decks, the south track beam over the right-field stands and the fixed east roof over left field (the photos), as rim lights",
+     "Downtown and Brickell beyond the glass wall, drawn nearer and lower than the real two to three miles; Little Havana's low blocks between",
+     "Colours: the seats, the padding, the concrete, the turf and the clay read off the photos"
+    ],
+    "missing": [
+     "The roof shut, the state of 91 % of games (2021-26): the builders draw any shut roof as their shared dome (44 ft at its edge, 194 at its crown over the field's outline plus 110 ft), not this roof (216 ft clear over second, white membrane on trusses over the whole building). Shut, the dome comes down to about 63 to 90 ft over the outfield stands and the decks behind the plate, hides the glass wall's skyline, the roof's edges, the super-columns' tops and the track beams; needs a shut roof sized by data or a look-drawn shut roof with no dome (a shared shape, for the setup chat, D79). Open, the look's roof, beams, columns and light rows show",
+     "The lights under the shut roof: the builders leave rim lights out under a closed roof (and the dome would hide them); open, they burn",
+     "The main board's real height: it stands over the right-centre stands with its bottom near the top of the Home Run Porch; under the dome it would be hidden, so it hangs 32 ft past the wall at 60 to 111 ft (one number to change when a shut roof is drawn by data). Its forward tilt: a slot cannot tilt",
+     "The home run sculpture (2012 to 2018), the Clevelander and its pool (2012 to 2019), the aquariums in the backstop (2012 to 2020), the lime-green padding (2012 to 2018) and the grass (2012 to 2019): a look's pieces, slots, colours and surface carry no seasons, so every season shows the bowl as it is since 2020 (the Center Field Zone, the Bullpen Bar, navy padding, turf); a piece by season is for the setup chat. The sculpture's 2019 home on a plaza outside is out of view from the bowl",
+     "The super-columns' LED lighting (Snarkitecture) and the roof's light show (2022): a look piece cannot change colour on cue",
+     "The glass itself: left clear so the skyline is seen through the frame (a piece has no transparency)",
+     "Wording and logos: the boards', signs' and ribbons' words, the club's marks (D80). The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The second track beam's different height (the south one lower): the shape draws both tracks at one height"
+    ]
+   },
+   "photos": [
+    {
+     "what": "Opening night 2012 from behind the plate, roof open: the glass wall and downtown, the home run sculpture, the main board in its housing, the fixed east roof with its light row, the super-column (must: glass wall, sculpture, roof; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Marlins_First_Pitch_at_Marlins_Park,_April_4,_2012.jpg"
+    },
+    {
+     "what": "2021 by night from the third-base side, roof shut: the glass wall's columns, the Center Field Zone, the planted batter's eye, the main board, the left-field corner board, the light rows along the roof's edges, the LED wall panels (must: glass wall; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:LoanDepot_Park.jpg"
+    },
+    {
+     "what": "2023 from behind the plate, roof shut: the light bar along the south track beam over right field, the super-column at the right-field pole, the Home Run Porch and third level, the wall's panels (must: roof; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:2023_world_baseball_classic_final_practice.jpg"
+    },
+    {
+     "what": "The roof's underside and trusses shut, the light rows, the boards from the left-field side (must: roof; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:LOAN_DEPOT_PARK.jpg"
+    },
+    {
+     "what": "A panorama from the upper deck with the roof shut: the whole bowl, the boards, the ribbons (should: blue seats; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Marlins_Park_(HDR_Pano).jpg"
+    },
+    {
+     "what": "The Clevelander and its sign in left-centre, 2012 to 2019, the glass wall behind (nice; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:BudClevelander.jpg"
+    },
+    {
+     "what": "2025 at field level: the navy padding, the LED wall panels and the ribbons over the dugout (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Fleet_Week_Fort_Lauderdale_service_members_attend_Miami_Marlins_MLB_baseball_game_(250422-N-AW702-1006).jpg"
+    },
+    {
+     "what": "Clem's diagrams: 2012, 2016, 2020, the roof open and shut, the profile (must: roof; the walls)",
+     "url": "http://www.andrewclem.com/Baseball/MarlinsPark.html"
+    },
+    {
+     "what": "The club's roof facts (must: roof)",
+     "url": "https://www.mlb.com/marlins/ballpark/roof"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons MIA 2012 on (the WBC, the 2017 All-Star Game, the Miami Beach Bowl and the 2026 Winter Classic noted); two names, Marlins Park 2012-2020 and loanDepot park 2021 on; three configurations, all researched (2012-15, 2016-19, 2020 on); park_data's 2015 start gone, nothing clipped; Quick Play 2015, 2017, 2021, 2026 and Franchise 2015 and 2026 play the season's configuration under its name, every season 2012 to 2026 resolves here (shots/loandepotpark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in two sources each, the 422 corner (the Stats API, Clem); every angle traced off Clem's diagram of each configuration; heights by stretch (the club 2016) on every configuration, the audit's 2016-19 difference settled (7 ft with the 11.5 board, not 8 / 8 / 6 / 8 / 11), the 2020 height flagged; poles 40 ft flagged; foul ground 21,000 (Seamheads; Clem 19,100) and backstop 47 (Seamheads, Wikipedia; Clem 50); pens sourced (the club's guide and seating page), spans traced; elevation 10; orientation 128 (the Stats API, checked on OpenStreetMap; was none); air refitted, carry 1.002, target 87.3; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "the musts: the glass wall's frame in left with downtown beyond, the white roof (open: the panels parked west, the track beams and the super-columns; shut: the builders' dome, listed as missing), the home run sculpture's spot as it is since 2019 (the Center Field Zone; the sculpture 2012-18 listed as missing: no pieces by season); the shoulds: cobalt seats, the main board over right-centre with the shared layout, the 2015 nook as its own configuration; lights as rows along the roof's edges (rim lights), lit along their length by night when open; boards and blank LED slots where the real ones are (the D214 finish; no static panels: every ad digital); the backstop's padding navy; the home dugout first base"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL=1 hr-audit clean at every degree in all three configurations (TBD_HR_SEASON 2015, 2019 and the latest); HR index 86.2 against 87.3 (2020 on, 6,000 games), 83.9 against 80.6 (2016-19, real 76.5), 69.5 against 84.4 (2012-15: the one real season, 2015, 70.0; one air per park); runs 98.1 / 97.0 / 95.6; the booth dots picture"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game (MIA v BOS, held at the first pitch of the bottom of the 7th, pens staffed), the board frame after another park, the photo links, the checklist and these boxes; the roof-open frames in Screenshots/v11p30/frames/; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build_parks and validate_parks --strict; look.test, the HR audit, review, boards, depth, parks, features, signage, cost, the board-picture test, the season test (shots/loandepotpark.spec.ts); the pinned suites move only loanDepot park's line; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share from the booth at the bottom of the 7th, pens staffed: 202 calls, 17,844 triangles with the roof shut (the shared dome and the closed panels), 201 / 15,840 open (the parked panels and the light rows); before 196 / 11,244; budget 240 / 18,000"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision at the merge (rule 9), STATE, LOG, the build log plan/V11_BUILD_LOG_P30.md, the report with the sheet's path"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "mlb-mia-2016",
+  "bpd-mia-2016",
+  "ballparkdigest-mia-2020",
+  "mlb-mia-2020",
+  "statsapi-venue-4169",
+  "seamheads-mia",
+  "mlb-mia-roof"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-mia-2016",
+   "url": "https://www.mlb.com/news/fences-being-moved-in-lowered-at-marlins-park-c162809448"
+  },
+  {
+   "key": "seamheads-mia",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=MIA02&tab=dims"
+  },
+  {
+   "key": "mlb-mia-guide",
+   "url": "https://www.mlb.com/news/featured/loandepot-park-guide-capacity-seating-chart-parking-and-more"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Three walls traced off Clem's 2012, 2016 and 2020 diagrams, pinned to the posted markers; heights from the club (2016): 7 ft with the 11.5 ft out-of-town board, 11.5 to 13 ft before; 2020's fence assumed the same height (no source).",
+ "home_seasons": [
+  {
+   "club": "MIA",
+   "name": "Miami Marlins",
+   "from": 2012,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Marlins Park",
+   "from": 2012,
+   "to": 2020,
+   "source": "https://en.wikipedia.org/wiki/LoanDepot_Park"
+  },
+  {
+   "name": "loanDepot park",
+   "from": 2021,
+   "to": null,
+   "source": "https://www.ballparksofbaseball.com/ballparks/loandepot-park/"
+  }
+ ]
+}

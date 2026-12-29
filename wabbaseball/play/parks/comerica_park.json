@@ -1,0 +1,2664 @@
+{
+ "schema_version": 1,
+ "id": "comerica_park",
+ "name": "Comerica Park",
+ "generic_name": "Detroit 2000-",
+ "team": "DET",
+ "city": "Detroit, MI",
+ "opened": 2000,
+ "years_active": [
+  2000,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Kentucky bluegrass); the home-plate-shaped dirt round the plate and the dirt path to the mound (Clem). The field sits about 25 ft below the street.",
+ "altitude_ft": 600,
+ "orientation": {
+  "bearing_deg": 150,
+  "estimated": false,
+  "note": "MLB Stats API venue 2394: azimuth 150 (home plate to centre field, SSE); Clem's table says SSE (157.5), Wikipedia the most southward-facing park in MLB."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 52 every season 2000 to 2025"
+ },
+ "foul_territory": {
+  "size": "large",
+  "area_sqft": 26500,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 51.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 47.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 39.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 28.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 342.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 51.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 47.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 39.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 28.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 14.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.666,
+   "area_check_sqft": 26500
+  },
+  "lf_line_side_wall_ft": 14.0,
+  "rf_line_side_wall_ft": 14.0,
+  "side_wall_estimated": true,
+  "note": "Seamheads 26.5 thousand sq ft too (2018 on); the grandstand's two wings square to each other (Clem)"
+ },
+ "bullpens": {
+  "location": "home: behind the left-field wall nearer the line, in front of the pavilion seats under the big board; visitors: behind the left-field wall on to the centre-field wall, the flagpole at its back",
+  "in_play": false,
+  "visible": true,
+  "layout": "side-by-side",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 1,
+   "angle_to_deg": 15,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field wall nearer the line, in front of the pavilion seats under the big board"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 24,
+   "angle_to_deg": 35,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field wall on to the centre-field wall, the flagpole at its back"
+  },
+  "spans": [
+   [
+    1,
+    15
+   ],
+   [
+    24,
+    35
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-det-2023",
+  "note": "both pens behind the left-field wall since 2005 (in right field 2000 to 2004), in front of sections 143-151 (TickPick); the visitors' meets the centre-field wall (BYB 2023) with the old flagpole at its back (MLB.com 2023); the spans and the building between the pens read off Clem's 2023 diagram"
+ },
+ "air": {
+  "temp_f": 72.7,
+  "humidity_pct": 51.4,
+  "roof_closed_share": 0.0,
+  "carry": 0.9778,
+  "carry_fit": {
+   "target_hr": 97.4,
+   "real_hr": 97.7,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 8.6,
+   "out_mph": 0.14,
+   "out_share": 0.321,
+   "in_share": 0.36,
+   "most_common": "In From LF"
+  },
+  "note": "Open air, cool springs. Savant's environment term has drifted from -7 ft (2021-22) to +4 ft (2026), with no steady cause on record.",
+  "sources": [
+   "statsapi-weather",
+   "iem-DET",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   55,
+   67,
+   76,
+   80,
+   78,
+   71
+  ],
+  "wind_mph": 9,
+  "exposure": 0.9,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2000,
+    2002
+   ],
+   "status": "posted_only",
+   "note": "The original field: the left-field wall far back to a deep left-centre corner with the flagpole in play (as at Tiger Stadium), 345 / 395 / 420 / 365 / 330 (Wikipedia; Seamheads 398 in the alley); the bullpens in right field behind the 365 to 330 wall. About 8 ft, the right-centre wall 11 (Seamheads). Posted only: the game's seasons start in 2015.",
+   "posted": {
+    "lf_line": 345,
+    "lcf": 395,
+    "cf": 420,
+    "rcf": 365,
+    "rf_line": 330
+   },
+   "wall_heights": "About 8 ft, the right-centre wall 11 ft (Seamheads)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Comerica_Park",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=DET05&tab=dims",
+    "http://andrewclem.com/Baseball/Diag/ComericaPark2000.gif",
+    "https://www.mlb.com/tigers/news/tigers-changing-outfield-dimensions-at-comerica-park"
+   ]
+  },
+  {
+   "seasons": [
+    2003,
+    2022
+   ],
+   "status": "researched",
+   "note": "The left-field wall brought in (2003: Wikipedia, Seamheads, MLB.com; Clem says before 2002): straight from the left-field pole, square to the line, through the 370 marker to centre field, taking the flagpole out of play; the pens moved behind it in 2005. Centre field 422 by the club's 2023 laser measure (posted 420), the right-centre wall with the out-of-town board 13 ft, the jog and the right-field wall 8.5 ft (MLB.com); the left-field wall 7 ft (Clem; the club's 2023 work left it as it was).",
+   "posted": {
+    "lf_line": 342,
+    "lcf": 370,
+    "cf": 420,
+    "rcf": 365,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF line as painted",
+      "distance_ft": 345
+     },
+     {
+      "label": "CF measured (the club, 2023)",
+      "distance_ft": 422
+     },
+     {
+      "label": "RF alley (Seamheads)",
+      "distance_ft": 356
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 342.0,
+     "height_ft": 7.0,
+     "x_ft": -241.8,
+     "y_ft": 241.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "the club's laser measure (2023): 342, the painted 345 to 2022 (no move)"
+    },
+    {
+     "angle_deg": 3.77,
+     "distance_ft": 342.8,
+     "height_ft": 7.0,
+     "x_ft": -225.9,
+     "y_ft": 257.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 345.0,
+     "height_ft": 7.0,
+     "x_ft": -210.0,
+     "y_ft": 273.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.3,
+     "distance_ft": 348.8,
+     "height_ft": 7.0,
+     "x_ft": -193.5,
+     "y_ft": 290.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 354.1,
+     "height_ft": 7.0,
+     "x_ft": -177.0,
+     "y_ft": 306.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.8,
+     "distance_ft": 361.3,
+     "height_ft": 7.0,
+     "x_ft": -159.5,
+     "y_ft": 324.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.43,
+     "distance_ft": 370.0,
+     "height_ft": 7.0,
+     "x_ft": -142.0,
+     "y_ft": 341.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF (370)",
+     "note": "the 370 marker on the straight left-field wall, perpendicular to the line (Clem)"
+    },
+    {
+     "angle_deg": 26.34,
+     "distance_ft": 381.6,
+     "height_ft": 7.0,
+     "x_ft": -122.1,
+     "y_ft": 361.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 394.9,
+     "height_ft": 7.0,
+     "x_ft": -102.2,
+     "y_ft": 381.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Seamheads' left-centre 398 (alt): its 398 lies a degree further on"
+    },
+    {
+     "angle_deg": 33.47,
+     "distance_ft": 410.0,
+     "height_ft": 7.0,
+     "x_ft": -81.9,
+     "y_ft": 401.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.69,
+     "distance_ft": 426.5,
+     "height_ft": 8.5,
+     "x_ft": -61.6,
+     "y_ft": 422.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC corner",
+     "note": "where the left-field wall meets the centre-field wall, by the visitors' pen"
+    },
+    {
+     "angle_deg": 40.82,
+     "distance_ft": 423.1,
+     "height_ft": 8.5,
+     "x_ft": -30.8,
+     "y_ft": 422.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 422.0,
+     "height_ft": 8.5,
+     "x_ft": 0.0,
+     "y_ft": 422.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.32,
+     "distance_ft": 423.2,
+     "height_ft": 8.5,
+     "x_ft": 31.9,
+     "y_ft": 422.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 53.59,
+     "distance_ft": 426.8,
+     "height_ft": 13.0,
+     "x_ft": 63.7,
+     "y_ft": 422.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC corner",
+     "note": "where the centre-field wall meets the right-centre wall"
+    },
+    {
+     "angle_deg": 56.68,
+     "distance_ft": 411.1,
+     "height_ft": 13.0,
+     "x_ft": 83.2,
+     "y_ft": 402.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 396.6,
+     "height_ft": 13.0,
+     "x_ft": 102.6,
+     "y_ft": 383.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.36,
+     "distance_ft": 384.3,
+     "height_ft": 13.0,
+     "x_ft": 121.1,
+     "y_ft": 364.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.93,
+     "distance_ft": 373.4,
+     "height_ft": 8.5,
+     "x_ft": 139.5,
+     "y_ft": 346.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's top",
+     "note": "the right-centre wall ends; a short angled wall steps in to the right-field wall"
+    },
+    {
+     "angle_deg": 67.46,
+     "distance_ft": 365.0,
+     "height_ft": 8.5,
+     "x_ft": 139.4,
+     "y_ft": 337.3,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF (365)",
+     "note": "the 365 marker, on the jog (Clem's diagrams)"
+    },
+    {
+     "angle_deg": 68.08,
+     "distance_ft": 355.7,
+     "height_ft": 8.5,
+     "x_ft": 139.4,
+     "y_ft": 327.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's foot",
+     "note": "the right-field wall begins (Seamheads' right-field alley 356)"
+    },
+    {
+     "angle_deg": 71.47,
+     "distance_ft": 348.0,
+     "height_ft": 8.5,
+     "x_ft": 155.1,
+     "y_ft": 311.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 341.6,
+     "height_ft": 8.5,
+     "x_ft": 170.8,
+     "y_ft": 295.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.7,
+     "distance_ft": 336.5,
+     "height_ft": 8.5,
+     "x_ft": 186.7,
+     "y_ft": 279.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 332.8,
+     "height_ft": 8.5,
+     "x_ft": 202.6,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.23,
+     "distance_ft": 330.7,
+     "height_ft": 8.5,
+     "x_ft": 218.0,
+     "y_ft": 248.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.5,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 342.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "scoreboard_wall",
+     "note": "The right-centre wall above the out-of-town scoreboard, 13 ft (MLB.com; Seamheads 11.5 to 2012, 14 from 2013).",
+     "angle_from_deg": 53.59,
+     "angle_to_deg": 66.93
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2003,
+      2022
+     ],
+     "summary": "The left-field wall brought in to 370 in the alley (2003: Wikipedia, Seamheads, MLB.com 2023; Clem dates it before 2002), straight from the pole and square to the line to centre field, taking the flagpole out of play; the pens moved behind it in 2005 and seats filled the old pens in right. The game plays it for 2015 to 2022: every wall straight on Clem's 2014 diagram, pinned to the club's 2023 laser figures (the left-field line 342, painted 345; centre 422, posted 420); the left-field wall 7 ft, centre and right 8.5, the right-centre wall over the out-of-town board 13 (MLB.com; Seamheads 7 / 8.5 / 8 / 11.5 to 14 / 8).",
+     "file_match": "matches (V11 P28: the file started 2015 with eight points on a guess; now 2003 and the traced walls)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Comerica_Park",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=DET05&tab=dims",
+      "https://www.mlb.com/tigers/news/tigers-changing-outfield-dimensions-at-comerica-park",
+      "http://andrewclem.com/Baseball/ComericaPark.html",
+      "http://andrewclem.com/Baseball/Diag/ComericaPark2014.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2023,
+    null
+   ],
+   "status": "researched",
+   "note": "2023: the centre-field wall moved in 10 ft (422 to 412, the club; Clem: 8 ft), its ends curling in to the old walls; a 7 ft fence put up in front of the 13 ft right-centre wall; centre, right-centre and right field lowered to 7 ft, every wall 7 ft but the right-field corner's camera well (MLB.com); the left-field line measured 342 (painted 345 before, no move). The left-field wall and the right-field wall stand where they stood.",
+   "posted": {
+    "lf_line": 342,
+    "lcf": 370,
+    "cf": 412,
+    "rcf": 365,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "RF alley (Seamheads)",
+      "distance_ft": 356
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 342.0,
+     "height_ft": 7.0,
+     "x_ft": -241.8,
+     "y_ft": 241.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "the club's laser measure (2023): 342, the painted 345 to 2022 (no move)"
+    },
+    {
+     "angle_deg": 3.77,
+     "distance_ft": 342.8,
+     "height_ft": 7.0,
+     "x_ft": -225.9,
+     "y_ft": 257.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 345.0,
+     "height_ft": 7.0,
+     "x_ft": -210.0,
+     "y_ft": 273.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.3,
+     "distance_ft": 348.8,
+     "height_ft": 7.0,
+     "x_ft": -193.5,
+     "y_ft": 290.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 354.1,
+     "height_ft": 7.0,
+     "x_ft": -177.0,
+     "y_ft": 306.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.8,
+     "distance_ft": 361.3,
+     "height_ft": 7.0,
+     "x_ft": -159.5,
+     "y_ft": 324.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.43,
+     "distance_ft": 370.0,
+     "height_ft": 7.0,
+     "x_ft": -142.0,
+     "y_ft": 341.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF (370)",
+     "note": "the 370 marker on the straight left-field wall, perpendicular to the line (Clem)"
+    },
+    {
+     "angle_deg": 26.34,
+     "distance_ft": 381.6,
+     "height_ft": 7.0,
+     "x_ft": -122.1,
+     "y_ft": 361.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 394.9,
+     "height_ft": 7.0,
+     "x_ft": -102.2,
+     "y_ft": 381.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Seamheads' left-centre 398 (alt): its 398 lies a degree further on"
+    },
+    {
+     "angle_deg": 32.64,
+     "distance_ft": 406.1,
+     "height_ft": 7.0,
+     "x_ft": -86.9,
+     "y_ft": 396.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.13,
+     "distance_ft": 418.2,
+     "height_ft": 7.0,
+     "x_ft": -71.7,
+     "y_ft": 412.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC corner",
+     "note": "where the left-field wall meets the centre-field wall, by the visitors' pen"
+    },
+    {
+     "angle_deg": 40.03,
+     "distance_ft": 413.6,
+     "height_ft": 7.0,
+     "x_ft": -35.8,
+     "y_ft": 412.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 412.0,
+     "height_ft": 7.0,
+     "x_ft": 0.0,
+     "y_ft": 412.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.36,
+     "distance_ft": 412.7,
+     "height_ft": 7.0,
+     "x_ft": 24.2,
+     "y_ft": 412.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 51.7,
+     "distance_ft": 414.9,
+     "height_ft": 7.0,
+     "x_ft": 48.4,
+     "y_ft": 412.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 418.4,
+     "height_ft": 7.0,
+     "x_ft": 72.7,
+     "y_ft": 412.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC corner",
+     "note": "where the centre-field wall meets the right-centre wall"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 395.7,
+     "height_ft": 7.0,
+     "x_ft": 102.4,
+     "y_ft": 382.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.34,
+     "distance_ft": 383.5,
+     "height_ft": 7.0,
+     "x_ft": 120.6,
+     "y_ft": 364.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.88,
+     "distance_ft": 372.6,
+     "height_ft": 7.0,
+     "x_ft": 138.9,
+     "y_ft": 345.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's top",
+     "note": "the right-centre wall ends; a short angled wall steps in to the right-field wall"
+    },
+    {
+     "angle_deg": 67.36,
+     "distance_ft": 365.0,
+     "height_ft": 7.0,
+     "x_ft": 138.9,
+     "y_ft": 337.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF (365)",
+     "note": "the 365 marker, on the jog (Clem's diagrams)"
+    },
+    {
+     "angle_deg": 67.96,
+     "distance_ft": 356.0,
+     "height_ft": 7.0,
+     "x_ft": 138.9,
+     "y_ft": 327.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog's foot",
+     "note": "the right-field wall begins (Seamheads' right-field alley 356)"
+    },
+    {
+     "angle_deg": 71.41,
+     "distance_ft": 348.1,
+     "height_ft": 7.0,
+     "x_ft": 154.8,
+     "y_ft": 311.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 341.6,
+     "height_ft": 7.0,
+     "x_ft": 170.8,
+     "y_ft": 295.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.7,
+     "distance_ft": 336.5,
+     "height_ft": 7.0,
+     "x_ft": 186.7,
+     "y_ft": 279.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 332.8,
+     "height_ft": 7.0,
+     "x_ft": 202.6,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.23,
+     "distance_ft": 330.7,
+     "height_ft": 7.0,
+     "x_ft": 218.0,
+     "y_ft": 248.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 7.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 342.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [],
+   "history": [
+    {
+     "seasons": [
+      2023,
+      null
+     ],
+     "summary": "The centre-field wall moved in 10 ft (422 to 412, the club; Clem 8 ft), its ends meeting the old walls at about 418; a 7 ft fence in front of the 13 ft right-centre wall; centre, right-centre and right lowered to 7 ft, every wall 7 ft but the right-field corner's camera well; the left-field corner measured 342 (painted 345 before, no move). The MLB Stats API's venue card still lists 345 / 370 / 420 / 365 / 330 in 2026.",
+     "file_match": "matches (V11 P28: traced off Clem's 2023 diagram)",
+     "sources": [
+      "https://www.mlb.com/tigers/news/tigers-changing-outfield-dimensions-at-comerica-park",
+      "https://ballparkdigest.com/2023/01/11/tigers-announce-new-comerica-park-outfield-dimensions/",
+      "https://www.blessyouboys.com/2023/1/11/23550266/detroit-tigers-comerica-park-ilitch-dimensions-center-field-wall",
+      "http://andrewclem.com/Baseball/Diag/ComericaPark.gif",
+      "https://en.wikipedia.org/wiki/Comerica_Park",
+      "https://statsapi.mlb.com/api/v1/venues/2394?hydrate=location,fieldInfo"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 10.2,
+   "distance_ft": 459.9,
+   "width_ft": 185.0,
+   "height_ft": [
+    79.5,
+    146.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the main board beyond left field, about 185 x 67 ft since 2024 (Daktronics, Ballpark Digest; 15,688 sq ft with the lower displays, Wikipedia): the game's line score"
+  },
+  {
+   "id": "lf-board-lower",
+   "kind": "video-board",
+   "angle_deg": 10.2,
+   "distance_ft": 459.9,
+   "width_ft": 96,
+   "height_ft": [
+    42.5,
+    77.5
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "lf-board-lower",
+   "note": "the lower display under the main face, about 96 x 35 ft (2024)"
+  },
+  {
+   "id": "lf-board-strip",
+   "kind": "video-board",
+   "angle_deg": 10.2,
+   "distance_ft": 459.9,
+   "width_ft": 96,
+   "height_ft": [
+    36.0,
+    41.0
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "lf-board-strip",
+   "note": "the strip under the lower display, about 96 x 5 ft (2024: pitch data)"
+  },
+  {
+   "id": "lf-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 10.2,
+   "distance_ft": 460.9,
+   "width_ft": 90,
+   "height_ft": [
+    148.5,
+    158.5
+   ],
+   "base_ft": 147.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's letters along the board's top since 2025 (the club's script before, Wikipedia; size estimated, the audit)"
+  },
+  {
+   "id": "lf-board-side-0",
+   "kind": "static-billboard",
+   "angle_deg": 1.5,
+   "distance_ft": 465.3,
+   "width_ft": 40,
+   "height_ft": [
+    36.0,
+    77.5
+   ],
+   "base_ft": 35.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lf-board-side",
+   "note": "the static panels either side of the lower display (the 2015 photographs show the board ringed with signs)"
+  },
+  {
+   "id": "lf-board-side-1",
+   "kind": "static-billboard",
+   "angle_deg": 18.9,
+   "distance_ft": 465.3,
+   "width_ft": 40,
+   "height_ft": [
+    36.0,
+    77.5
+   ],
+   "base_ft": 35.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lf-board-side"
+  },
+  {
+   "id": "rcf-oot-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 56.0,
+   "angle_to_deg": 66.2,
+   "height_ft": [
+    1.2,
+    6.2
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "content": "linescore",
+   "content_id": "rcf-oot-board",
+   "note": "the out-of-town board in the right-centre wall (LED since 2007; reworked into the 7 ft fence in 2023): it carries this game's line score where the booth sees it, the big board standing far out in left field (D115)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.8,
+   "angle_to_deg": 34.6,
+   "height_ft": [
+    0.8,
+    6.3
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the left-field wall in front of the pens (the 2015 photographs)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 68.4,
+   "angle_to_deg": 88.6,
+   "height_ft": [
+    0.8,
+    6.3
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the right-field wall (the 2015 photographs)"
+  },
+  {
+   "id": "cf-fountain-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 45,
+   "distance_ft": 436.0,
+   "width_ft": 80,
+   "height_ft": [
+    33.0,
+    43.0
+   ],
+   "base_ft": 32.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sponsor's letters over the fountain on the centre-field building (since 2010; the audit's estimate 80 x 20)"
+  },
+  {
+   "id": "landing-sign",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 68,
+   "angle_to_deg": 89,
+   "thick_ft": 3,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign band along the picnic deck's front in right field (the 2015 photographs show the signs over it)"
+  },
+  {
+   "id": "ribbon-up-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -130,
+   "angle_to_deg": -6,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the LED ribbon on the upper deck's fascia, third-base side (2007, Wikipedia; the 2024 ribbons 75 x 3.5 along each line, Ballpark Digest)"
+  },
+  {
+   "id": "ribbon-up-1b-a",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 98,
+   "angle_to_deg": 140,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the same on the detached first-base deck"
+  },
+  {
+   "id": "ribbon-up-1b-b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 148,
+   "angle_to_deg": 220,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-up",
+   "size_estimated": true,
+   "note": "the same behind the plate on the first-base side"
+  },
+  {
+   "id": "ribbon-dugout-3b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -72,
+   "angle_to_deg": -28,
+   "thick_ft": 1.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the LED strip along the front of the Tigers' dugout roof, 92.5 ft (2024, Ballpark Digest)"
+  },
+  {
+   "id": "ribbon-dugout-1b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 118,
+   "angle_to_deg": 162,
+   "thick_ft": 1.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-dugout",
+   "size_estimated": true,
+   "note": "the same along the visitors' dugout roof"
+  },
+  {
+   "id": "ribbon-pens",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 1,
+   "angle_to_deg": 34,
+   "thick_ft": 2.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign band on the front of the pavilion seats over the pens"
+  },
+  {
+   "id": "backstop-sign",
+   "kind": "backstop-sign",
+   "width_ft": 24,
+   "height_ft": [
+    1.2,
+    5.0
+   ],
+   "offset_ft": 0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the backstop behind the plate (the audit: unverified; slots allowed since 2022)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "fountain",
+   "kind": "fountains",
+   "angle_from": 38.0,
+   "angle_to": 52.0,
+   "beyond": 20,
+   "count": 7,
+   "height": 64,
+   "note": "the centre-field fountain's jets rising over the ivy and the building (the liquid fireworks; they run all game here: the cue hook cannot fire a water show)",
+   "distance": 435.5
+  },
+  {
+   "id": "ford-field",
+   "kind": "building",
+   "angle": -40.0,
+   "distance": 1050,
+   "width": 760,
+   "height": 170,
+   "color": "#c9cccd",
+   "note": "Ford Field across Brush Street beyond the third-base side and the left-field corner, its white roof over the stands (the photographs)"
+  },
+  {
+   "id": "broderick-tower",
+   "kind": "building",
+   "angle": 87.5,
+   "distance": 1120,
+   "width": 70,
+   "height": 322,
+   "color": "#4d7fa6",
+   "note": "the Broderick Tower beyond the right-field pole, its whole face a mural of whales (drawn in its blues; 322 ft)"
+  },
+  {
+   "id": "book-tower",
+   "kind": "building",
+   "angle": 93.0,
+   "distance": 2500,
+   "width": 90,
+   "height": 472,
+   "color": "#b9a98e",
+   "note": "the Book Tower (472 ft) beyond the right-field corner"
+  },
+  {
+   "id": "stott-building",
+   "kind": "building",
+   "angle": 76.6,
+   "distance": 2600,
+   "width": 70,
+   "height": 436,
+   "color": "#c8b38c",
+   "note": "the David Stott Building (436 ft) beyond right field"
+  },
+  {
+   "id": "one-detroit-center",
+   "kind": "building",
+   "angle": 67.7,
+   "distance": 2870,
+   "width": 110,
+   "height": 619,
+   "color": "#6e6a66",
+   "note": "One Detroit Center (619 ft, its gothic spires) beyond right-centre"
+  },
+  {
+   "id": "penobscot",
+   "kind": "building",
+   "angle": 65.0,
+   "distance": 3460,
+   "width": 90,
+   "height": 565,
+   "color": "#b7a58a",
+   "note": "the Penobscot Building (565 ft) beyond right-centre"
+  },
+  {
+   "id": "guardian",
+   "kind": "building",
+   "angle": 63.4,
+   "distance": 3480,
+   "width": 90,
+   "height": 485,
+   "color": "#b4643e",
+   "note": "the Guardian Building (485 ft, orange brick) beyond right-centre"
+  },
+  {
+   "id": "cf-stone-building",
+   "kind": "building",
+   "angle": 39.0,
+   "distance": 1250,
+   "width": 170,
+   "height": 85,
+   "color": "#cdbb98",
+   "note": "the stone club building and the garage across Adams and Madison beyond centre field (the 2015 photographs)"
+  },
+  {
+   "id": "downtown-near",
+   "kind": "skyline",
+   "angle_from": 20,
+   "angle_to": 98,
+   "distance": 1300,
+   "depth": 900,
+   "heights": [
+    70,
+    260
+   ],
+   "count": 14,
+   "seed": 128,
+   "width": 80,
+   "palette": [
+    "#a39a8c",
+    "#8f96a0",
+    "#b7ab95",
+    "#7f7468",
+    "#9da7b1"
+   ],
+   "note": "the nearer downtown blocks beyond left-centre, centre and right field"
+  },
+  {
+   "id": "downtown-far",
+   "kind": "skyline",
+   "angle_from": 48,
+   "angle_to": 100,
+   "distance": 2500,
+   "depth": 1500,
+   "heights": [
+    180,
+    420
+   ],
+   "count": 10,
+   "seed": 228,
+   "width": 90,
+   "palette": [
+    "#8c949e",
+    "#a8a092",
+    "#6f7b88",
+    "#b1aa9c"
+   ],
+   "note": "the office towers of the central business district beyond right-centre and right field"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Comerica Park (the Tigers 2000 on) as it stands in 2024 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2023 diagram and profile and from photographs, and are estimates unless the checklist says real.",
+  "structure": "#8f8a80",
+  "seat": "#1d4a35",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -45,
+    "note": "behind the plate and the third-base side: the lower deck (the Tiger Den's wooden seats in its back rows), two suite levels under the upper deck, the upper deck and the canopy over its back rows (Clem's profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#1d4a35"
+     },
+     {
+      "front": 95,
+      "depth": 62,
+      "bottom": 60,
+      "top": 103,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#6f675d"
+    },
+    "roof": {
+     "height": 121,
+     "front": 135,
+     "depth": 26,
+     "color": "#2f4a3b",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -45,
+    "angle_to": -8,
+    "note": "the third-base side on to the left-field corner: the lower deck deepens as the wing runs square to the plate's other wing (Clem: more foul ground), the upper deck and its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 112,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1d4a35"
+     },
+     {
+      "front": 95,
+      "depth": 62,
+      "bottom": 60,
+      "top": 103,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#6f675d"
+    },
+    "roof": {
+     "height": 121,
+     "front": 135,
+     "depth": 26,
+     "color": "#2f4a3b",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -8,
+    "angle_to": -3,
+    "note": "the upper deck's oblique end at the left-field corner (Clem: it ends at a point over the crease in the deck below), no canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 112,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1d4a35"
+     },
+     {
+      "front": 108,
+      "depth": 40,
+      "bottom": 60,
+      "top": 88,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 96,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": -3,
+    "angle_to": 0,
+    "note": "the left-field corner by the pole: the lower deck alone",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4a35"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 15.5,
+    "note": "left field behind the Tigers' pen: the pavilion seats rising from the pen's back (sections 146-151), a cross aisle, the rows under the big board",
+    "decks": [
+     {
+      "front": 24,
+      "depth": 44,
+      "bottom": 6,
+      "top": 24,
+      "seat": "#1d4a35",
+      "fascia": "#24503a",
+      "fascia_ft": 3
+     },
+     {
+      "front": 76,
+      "depth": 20,
+      "bottom": 27,
+      "top": 34,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 15.5,
+    "angle_to": 23.5,
+    "note": "between the pens: the pens' building against the wall (pieces), the seats rising behind it",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 64,
+      "bottom": 9,
+      "top": 32,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 38,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 23.5,
+    "angle_to": 35.2,
+    "note": "left-centre behind the visitors' pen: a few rows of seats over it, the concourse with the statues of the club's greats behind",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 30,
+      "bottom": 6,
+      "top": 18,
+      "seat": "#1d4a35",
+      "fascia": "#24503a",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 22,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 35.2,
+    "angle_to": 55.0,
+    "note": "centre field: the ivy-covered batter's eye behind the wall (since 2023 a strip of grass between), the dark building behind it carrying the fountain and its sign",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#8f8a80"
+    }
+   },
+   {
+    "angle_from": 55.0,
+    "angle_to": 67.0,
+    "note": "right-centre: the bleachers behind the old 13 ft wall that carried the out-of-town board (since 2023 a 7 ft fence stands in front of it)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 48,
+      "bottom": 14,
+      "top": 36,
+      "seat": "#1d4a35",
+      "fascia": "#24503a",
+      "fascia_ft": 14
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 67.0,
+    "angle_to": 90,
+    "note": "right field: the seats from the wall (where the pens were to 2004), the picnic deck at their top with its tables (the Landing, 2014; a sponsor's porch before)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 60,
+      "bottom": 9,
+      "top": 31,
+      "seat": "#1d4a35",
+      "fascia": "#24503a",
+      "fascia_ft": 3
+     },
+     {
+      "front": 62,
+      "depth": 26,
+      "bottom": 33,
+      "top": 35,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 48,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 96,
+    "note": "the right-field corner on the foul side: the lower deck",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 95,
+      "bottom": 3,
+      "top": 30,
+      "seat": "#1d4a35"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 141,
+    "note": "the first-base side's detached upper deck: about 15 ft lower than the rest, one suite level under it (Clem), its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 108,
+      "bottom": 3,
+      "top": 33,
+      "seat": "#1d4a35"
+     },
+     {
+      "front": 88,
+      "depth": 58,
+      "bottom": 45,
+      "top": 86,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 96,
+     "color": "#6f675d"
+    },
+    "roof": {
+     "height": 104,
+     "front": 126,
+     "depth": 22,
+     "color": "#2f4a3b",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 141,
+    "angle_to": 147,
+    "note": "the gap between the first-base upper decks (Clem: the detached second deck)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#1d4a35"
+     }
+    ],
+    "back": {
+     "height": 40,
+     "color": "#6f675d"
+    }
+   },
+   {
+    "angle_from": 147,
+    "angle_to": 225.01,
+    "note": "behind the plate on the first-base side: the lower deck, the suites, the upper deck and its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#1d4a35"
+     },
+     {
+      "front": 95,
+      "depth": 62,
+      "bottom": 60,
+      "top": 103,
+      "seat": "#1d4a35",
+      "fascia": "#1e2a26",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#6f675d"
+    },
+    "roof": {
+     "height": 121,
+     "front": 135,
+     "depth": 26,
+     "color": "#2f4a3b",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 55.0,
+    "material": "pad",
+    "color": "#24503a",
+    "top": "none",
+    "note": "green padding from the left-field pole to right-centre, the pens behind it in left field (7 ft; centre 8.5 to 2022)"
+   },
+   {
+    "angle_from": 55.0,
+    "angle_to": 67.0,
+    "material": "pad",
+    "color": "#24503a",
+    "top": "yellow",
+    "note": "the 7 ft fence put up in front of the old 13 ft right-centre wall in 2023, a yellow line on its top (MLB.com 2023, the audit)"
+   },
+   {
+    "angle_from": 67.0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#24503a",
+    "top": "none",
+    "note": "green padding to the right-field pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8a3c",
+    "#4b9a48"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#b07a4c",
+   "track": {
+    "width_ft": 15,
+    "color": "#a06d45"
+   },
+   "note": "Kentucky bluegrass cut in straight stripes toward centre (the 2015 photographs); colours estimated. The home-plate-shaped dirt round the plate and the path to the mound are not drawn (no shape for them)"
+  },
+  "lights": [
+   {
+    "angle": -33.3,
+    "kind": "tower",
+    "height": 166,
+    "back": 229.3,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": -38.9,
+    "kind": "tower",
+    "height": 166,
+    "back": 213.7,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": -45.5,
+    "kind": "tower",
+    "height": 166,
+    "back": 198.7,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": -61.9,
+    "kind": "tower",
+    "height": 166,
+    "back": 177.3,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": -71.5,
+    "kind": "tower",
+    "height": 166,
+    "back": 163.6,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": -82.5,
+    "kind": "tower",
+    "height": 166,
+    "back": 156.1,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 125.1,
+    "kind": "tower",
+    "height": 151,
+    "back": 230.6,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 131.2,
+    "kind": "tower",
+    "height": 151,
+    "back": 212.8,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 138.4,
+    "kind": "tower",
+    "height": 151,
+    "back": 196.5,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 151.9,
+    "kind": "tower",
+    "height": 166,
+    "back": 176.3,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 161.5,
+    "kind": "tower",
+    "height": 166,
+    "back": 163.6,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 172.6,
+    "kind": "tower",
+    "height": 166,
+    "back": 155.1,
+    "width": 14,
+    "rows": 4
+   },
+   {
+    "angle": 83.6,
+    "kind": "tower",
+    "height": 160,
+    "back": 87.0,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 88.8,
+    "kind": "tower",
+    "height": 160,
+    "back": 85.9,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 2.8,
+    "kind": "tower",
+    "height": 182,
+    "back": 128.3,
+    "width": 16,
+    "rows": 5
+   },
+   {
+    "angle": 17.6,
+    "kind": "tower",
+    "height": 182,
+    "back": 112.0,
+    "width": 16,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10470371,
+    "hemiSky": 15265265,
+    "sun": 1.22,
+    "sunColor": 16773594
+   },
+   "dusk": {
+    "sky": 14461830,
+    "hemiSky": 15718855
+   }
+  },
+  "eye": {
+   "angle_from": 35.3,
+   "angle_to": 54.9,
+   "height": 28,
+   "depth": 10,
+   "color": "#3d6b33"
+  },
+  "drop_landmarks": [
+   "cf-fountain",
+   "downtown",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "std0-frame",
+    "shape": "box",
+    "angle": -38.9,
+    "distance": 292.3,
+    "z": 148,
+    "w": 82.6,
+    "d": 2,
+    "h": 2.5,
+    "color": "#2c3a33",
+    "note": "the light standard third-base side, toward left field: the frame tying its three lattice masts under the heads (Clem's diagram, the 2004 and 2015 photographs)"
+   },
+   {
+    "id": "std1-frame",
+    "shape": "box",
+    "angle": -71.6,
+    "distance": 220.4,
+    "z": 148,
+    "w": 88.1,
+    "d": 2,
+    "h": 2.5,
+    "color": "#2c3a33",
+    "note": "the light standard third-base side, nearer the plate: the frame tying its three lattice masts under the heads (Clem's diagram, the 2004 and 2015 photographs)"
+   },
+   {
+    "id": "std2-frame",
+    "shape": "box",
+    "angle": 131.2,
+    "distance": 288.6,
+    "z": 133,
+    "w": 88.2,
+    "d": 2,
+    "h": 2.5,
+    "color": "#2c3a33",
+    "note": "the light standard first-base side, on the detached upper deck: the frame tying its three lattice masts under the heads (Clem's diagram, the 2004 and 2015 photographs)"
+   },
+   {
+    "id": "std3-frame",
+    "shape": "box",
+    "angle": 161.6,
+    "distance": 219.4,
+    "z": 148,
+    "w": 88.1,
+    "d": 2,
+    "h": 2.5,
+    "color": "#2c3a33",
+    "note": "the light standard first-base side, nearer the plate: the frame tying its three lattice masts under the heads (Clem's diagram, the 2004 and 2015 photographs)"
+   },
+   {
+    "id": "lf-board-frame",
+    "shape": "box",
+    "angle": 10.2,
+    "distance": 464.9,
+    "z": 30,
+    "w": 193.0,
+    "d": 8,
+    "h": 119.5,
+    "color": "#2c3a33",
+    "note": "the board's dark green steel frame behind its faces (the photographs)"
+   },
+   {
+    "id": "lf-board-base",
+    "shape": "box",
+    "angle": 10.2,
+    "distance": 465.9,
+    "z": 0,
+    "w": 120,
+    "d": 14,
+    "h": 30,
+    "color": "#9a5a3f",
+    "finish": "brick",
+    "note": "the brick and steel base under the board behind the rows beneath it (the 2015 photograph from the bullpens)"
+   },
+   {
+    "id": "tiger-0-body",
+    "shape": "box",
+    "angle": 1.5,
+    "distance": 468.2,
+    "z": 155.5,
+    "w": 24,
+    "d": 8,
+    "h": 8,
+    "color": "#d9782b",
+    "note": "the two tiger statues on top of the board, each walking toward its own end (plain shapes: an orange body, black stripes, a head, legs and a tail)"
+   },
+   {
+    "id": "tiger-0-head",
+    "shape": "box",
+    "angle": -0.3,
+    "distance": 468.2,
+    "z": 159.5,
+    "w": 7,
+    "d": 7,
+    "h": 7,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-0-tail",
+    "shape": "box",
+    "angle": 3.4,
+    "distance": 468.2,
+    "z": 159.5,
+    "w": 9,
+    "d": 1.4,
+    "h": 1.4,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-0-stripe0",
+    "shape": "box",
+    "angle": 0.5,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-0-stripe1",
+    "shape": "box",
+    "angle": 1.2,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-0-stripe2",
+    "shape": "box",
+    "angle": 1.9,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-0-stripe3",
+    "shape": "box",
+    "angle": 2.6,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-0-legs0",
+    "shape": "box",
+    "angle": 0.5,
+    "distance": 468.2,
+    "z": 149.5,
+    "w": 3,
+    "d": 7,
+    "h": 6,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-0-legs1",
+    "shape": "box",
+    "angle": 2.6,
+    "distance": 468.2,
+    "z": 149.5,
+    "w": 3,
+    "d": 7,
+    "h": 6,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-1-body",
+    "shape": "box",
+    "angle": 18.9,
+    "distance": 468.2,
+    "z": 155.5,
+    "w": 24,
+    "d": 8,
+    "h": 8,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-1-head",
+    "shape": "box",
+    "angle": 20.7,
+    "distance": 468.2,
+    "z": 159.5,
+    "w": 7,
+    "d": 7,
+    "h": 7,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-1-tail",
+    "shape": "box",
+    "angle": 17.0,
+    "distance": 468.2,
+    "z": 159.5,
+    "w": 9,
+    "d": 1.4,
+    "h": 1.4,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-1-stripe0",
+    "shape": "box",
+    "angle": 17.8,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-1-stripe1",
+    "shape": "box",
+    "angle": 18.5,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-1-stripe2",
+    "shape": "box",
+    "angle": 19.2,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-1-stripe3",
+    "shape": "box",
+    "angle": 19.9,
+    "distance": 464.0,
+    "z": 156.5,
+    "w": 1.6,
+    "d": 0.4,
+    "h": 6.5,
+    "color": "#1b1b1b"
+   },
+   {
+    "id": "tiger-1-legs0",
+    "shape": "box",
+    "angle": 17.8,
+    "distance": 468.2,
+    "z": 149.5,
+    "w": 3,
+    "d": 7,
+    "h": 6,
+    "color": "#d9782b"
+   },
+   {
+    "id": "tiger-1-legs1",
+    "shape": "box",
+    "angle": 19.9,
+    "distance": 468.2,
+    "z": 149.5,
+    "w": 3,
+    "d": 7,
+    "h": 6,
+    "color": "#d9782b"
+   },
+   {
+    "id": "pen-house",
+    "shape": "box",
+    "angle": 19.5,
+    "beyond": 20,
+    "z": 0,
+    "w": 30,
+    "d": 18,
+    "h": 6,
+    "face_deg": 0,
+    "color": "#3c4a44",
+    "note": "the pens' climate-controlled building between the two bullpens against the left-field wall (Clem's text and 2023 diagram)"
+   },
+   {
+    "id": "pen-house-roof",
+    "shape": "box",
+    "angle": 19.5,
+    "beyond": 20,
+    "z": 6,
+    "w": 32,
+    "d": 20,
+    "h": 0.8,
+    "face_deg": 0,
+    "color": "#2f4a3b"
+   },
+   {
+    "id": "flagpole",
+    "shape": "cylinder",
+    "angle": 34.2,
+    "distance": 435.5,
+    "z": 0,
+    "w": 1.6,
+    "d": 1.6,
+    "h": 100,
+    "color": "#d8dbde",
+    "note": "the flagpole in deep left-centre, in play from 2000 to 2002 (as at Tiger Stadium), now at the back of the visitors' pen (MLB.com 2023); its height estimated"
+   },
+   {
+    "id": "flagpole-flag",
+    "shape": "face",
+    "angle": 35.1,
+    "distance": 435.5,
+    "z": 82,
+    "w": 12,
+    "d": 0.2,
+    "h": 7,
+    "color": "#b22234",
+    "note": "the flag (plain colours)"
+   },
+   {
+    "id": "flagpole-flag-canton",
+    "shape": "face",
+    "angle": 34.6,
+    "distance": 435.3,
+    "z": 85.2,
+    "w": 5,
+    "d": 0.2,
+    "h": 3.8,
+    "color": "#3c3b6e"
+   },
+   {
+    "id": "statue-0-base",
+    "shape": "box",
+    "angle": 24.5,
+    "distance": 437.8,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78",
+    "note": "the steel statues of the club's greats on granite bases along the left-centre concourse (13 ft; plain figures, no likeness)"
+   },
+   {
+    "id": "statue-0",
+    "shape": "box",
+    "angle": 24.5,
+    "distance": 437.8,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "statue-1-base",
+    "shape": "box",
+    "angle": 26.5,
+    "distance": 444.1,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78"
+   },
+   {
+    "id": "statue-1",
+    "shape": "box",
+    "angle": 26.5,
+    "distance": 444.1,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "statue-2-base",
+    "shape": "box",
+    "angle": 28.5,
+    "distance": 451.1,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78"
+   },
+   {
+    "id": "statue-2",
+    "shape": "box",
+    "angle": 28.5,
+    "distance": 451.1,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "statue-3-base",
+    "shape": "box",
+    "angle": 30.5,
+    "distance": 458.9,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78"
+   },
+   {
+    "id": "statue-3",
+    "shape": "box",
+    "angle": 30.5,
+    "distance": 458.9,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "statue-4-base",
+    "shape": "box",
+    "angle": 32.5,
+    "distance": 467.5,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78"
+   },
+   {
+    "id": "statue-4",
+    "shape": "box",
+    "angle": 32.5,
+    "distance": 467.5,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "statue-5-base",
+    "shape": "box",
+    "angle": 34.0,
+    "distance": 474.5,
+    "z": 22,
+    "w": 5,
+    "d": 5,
+    "h": 4,
+    "color": "#7a7a78"
+   },
+   {
+    "id": "statue-5",
+    "shape": "box",
+    "angle": 34.0,
+    "distance": 474.5,
+    "z": 26,
+    "w": 3.4,
+    "d": 2.4,
+    "h": 13,
+    "color": "#9aa0a4"
+   },
+   {
+    "id": "cf-building",
+    "shape": "box",
+    "angle": 45,
+    "distance": 446.0,
+    "z": 0,
+    "w": 128,
+    "d": 22,
+    "h": 30,
+    "color": "#232a2d",
+    "finish": "windows",
+    "note": "the enclosed centre-field building with darkened windows behind the ivy (Clem; his diagram, 425 to 450 ft)"
+   },
+   {
+    "id": "cf-building-top",
+    "shape": "box",
+    "angle": 45,
+    "distance": 446.0,
+    "z": 30,
+    "w": 130,
+    "d": 24,
+    "h": 2,
+    "color": "#55595b",
+    "note": "its roof, the fountain's nozzles along it"
+   },
+   {
+    "id": "cf-booth",
+    "shape": "box",
+    "angle": 45,
+    "distance": 424.0,
+    "z": 28,
+    "w": 16,
+    "d": 10,
+    "h": 8,
+    "color": "#2b3236",
+    "note": "the small camera house on top of the ivy at its middle (the 2015 photograph)"
+   },
+   {
+    "id": "rencen-0",
+    "shape": "cylinder",
+    "angle": 41.0,
+    "distance": 4300.0,
+    "z": 0,
+    "w": 140,
+    "d": 140,
+    "h": 727,
+    "color": "#5d6f80",
+    "note": "the Renaissance Center's round glass towers beyond left-centre (the central one 727 ft, four 522 ft round it; 1.3 km off)"
+   },
+   {
+    "id": "rencen-1",
+    "shape": "cylinder",
+    "angle": 38.8,
+    "distance": 4163.9,
+    "z": 0,
+    "w": 95,
+    "d": 95,
+    "h": 522,
+    "color": "#6c7d8d"
+   },
+   {
+    "id": "rencen-2",
+    "shape": "cylinder",
+    "angle": 42.93,
+    "distance": 4142.2,
+    "z": 0,
+    "w": 95,
+    "d": 95,
+    "h": 522,
+    "color": "#6c7d8d"
+   },
+   {
+    "id": "rencen-3",
+    "shape": "cylinder",
+    "angle": 39.21,
+    "distance": 4462.3,
+    "z": 0,
+    "w": 95,
+    "d": 95,
+    "h": 522,
+    "color": "#6c7d8d"
+   },
+   {
+    "id": "rencen-4",
+    "shape": "cylinder",
+    "angle": 43.07,
+    "distance": 4442.1,
+    "z": 0,
+    "w": 95,
+    "d": 95,
+    "h": 522,
+    "color": "#6c7d8d"
+   },
+   {
+    "id": "rencen-crown",
+    "shape": "cylinder",
+    "angle": 41.0,
+    "distance": 4300.0,
+    "z": 727,
+    "w": 60,
+    "d": 60,
+    "h": 14,
+    "color": "#3c4a57"
+   }
+  ],
+  "backstop": {
+   "padding": "#1f3d30",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comerica_Park",
+   "http://andrewclem.com/Baseball/ComericaPark.html",
+   "http://andrewclem.com/Baseball/Diag/ComericaPark.gif",
+   "http://andrewclem.com/Baseball/Diag/ComericaPark2014.gif",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=DET05&tab=dims",
+   "https://statsapi.mlb.com/api/v1/venues/2394?hydrate=location,fieldInfo",
+   "https://www.mlb.com/tigers/news/tigers-changing-outfield-dimensions-at-comerica-park",
+   "https://ballparkdigest.com/2023/01/11/tigers-announce-new-comerica-park-outfield-dimensions/",
+   "https://www.blessyouboys.com/2023/1/11/23550266/detroit-tigers-comerica-park-ilitch-dimensions-center-field-wall",
+   "https://ballparkdigest.com/2023/12/18/tigers-to-install-mlbs-second-largest-main-video-display-at-comerica-park/",
+   "https://www.tickpick.com/blog/detroit-tigers-seating-chart-with-seat-views",
+   "https://www.rateyourseats.com/comerica-park/seating/sections/135",
+   "https://www.ballparksofbaseball.com/ballparks/comerica-park/",
+   "https://commons.wikimedia.org/wiki/Category:Comerica_Park"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "lfboard",
+     "title": "The big board beyond left field: its 2024 faces, the two tiger statues on top, its light masts, the letters, the pavilion and the pens under it",
+     "x": -259.7,
+     "y": 373.6,
+     "z": 105,
+     "yaw": 0.5,
+     "pitch": -0.02,
+     "distance": 430
+    },
+    {
+     "id": "cf",
+     "title": "Centre field: the ivy batter's eye, the dark building behind it, the fountain's jets and its sign",
+     "x": 0.0,
+     "y": 440.0,
+     "z": 30,
+     "yaw": 0.0,
+     "pitch": 0.05,
+     "distance": 320
+    },
+    {
+     "id": "lcf",
+     "title": "Left-centre: the two pens behind the left-field wall, their building, the flagpole and the statues on the concourse",
+     "x": -122.8,
+     "y": 401.6,
+     "z": 25,
+     "yaw": 0.28,
+     "pitch": 0.08,
+     "distance": 300
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the right-centre fence with its yellow line and the out-of-town board, the seats, the picnic deck's roof, the two light masts",
+     "x": 223.7,
+     "y": 319.5,
+     "z": 45,
+     "yaw": -0.6,
+     "pitch": 0.06,
+     "distance": 330
+    },
+    {
+     "id": "lights3b",
+     "title": "The third-base upper deck, its canopy and the two light standards of three masts on its back",
+     "x": -241.5,
+     "y": -64.7,
+     "z": 140,
+     "yaw": 1.9,
+     "pitch": 0.06,
+     "distance": 380
+    },
+    {
+     "id": "skyline",
+     "title": "Downtown Detroit over the outfield: the Renaissance Center beyond left-centre, the towers beyond right-centre, the whale mural beyond the right-field pole",
+     "x": 382.4,
+     "y": 1656.4,
+     "z": 260,
+     "yaw": -0.1,
+     "pitch": -0.04,
+     "distance": 2200
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances, 2023 on: 342 / 370 / 412 / 365 / 330 (the club, MLB.com, Ballpark Digest, BYB; the MLB Stats API's venue card still lists 345 / 370 / 420 / 365 / 330); 2003-2022: 345 painted (342 by the club's 2023 laser measure, no move) / 370 / 420 posted (422 measured, MLB.com) / 365 / 330 (Seamheads every season, Wikipedia); 2000-2002: 345 / 395 / 420 / 365 / 330 (Wikipedia; Seamheads 398), posted only",
+     "Every wall straight, square to a foul line or to centre field (Clem's text and his 2014 and 2023 diagrams): the left-field wall square to the line from the pole through the 370 marker to centre field, the centre-field wall square to centre, the right-centre wall square to the right-field line, a short angled jog with the 365 marker, the right-field wall square to the line; Seamheads' right-field alley 356 at the jog's foot",
+     "Heights: 2023 on 7 ft all round but the right-field corner's camera well (MLB.com, BYB: a uniform 7 ft from the right-field corner to where the centre-field wall meets the visitors' pen; the left-field wall left as it was); 2003-2022 centre and right 8.5 and the right-centre wall over the out-of-town board 13 (MLB.com), the left-field wall 7 (Clem); Seamheads' 6 / 8.5 / 8 / 11.5 to 14 / 8 as the alternates",
+     "The 2023 move: centre field in 10 ft to 412 (the club; Clem 8), a 7 ft fence in front of the 13 ft right-centre wall (Clem), the yellow line on the right-centre fence (the audit)",
+     "Both bullpens behind the left-field wall since 2005 (Clem, Wikipedia), in front of sections 143-151 (TickPick); the visitors' meets the centre-field wall (BYB 2023) with the flagpole at its back (MLB.com 2023); the pens' climate-controlled building between them (Clem)",
+     "The flagpole in deep left-centre, in play 2000 to 2002 (Clem, Wikipedia, MLB.com)",
+     "The home dugout on the third-base side (RateYourSeats: sections 131-136; TickPick; Clem's diagram)",
+     "The HR targets: Savant's 2023-2026 index 97.7 for the 2023 wall (the fit's target 97.4, carry 0.978); Savant's 1-year indexes for the 2003 wall's game seasons 2015-2022 (87, 113, 104, 84, 94, 97, 72, 74: 90.1 weighted by plate appearances, runs 100.3)",
+     "Orientation SSE, 150 (the MLB Stats API's azimuth; Clem SSE; Wikipedia: the most southward-facing park); elevation 600 ft (the Stats API); foul ground 26,500 sq ft (Clem; Seamheads 26.5 thousand); backstop 55 (Clem; Seamheads 52)",
+     "Two main decks (Clem: the first neoclassical park with only two), the first-base side's upper deck detached and about 15 ft lower with one suite level (Clem), the upper deck ending at a point near the left-field corner (Clem); no upper deck in the outfield",
+     "The light standards: four of three lamp heads on the upper deck's back edge, two masts on the big board, two beyond the right-field corner (Clem's 2023 diagram, the photographs)",
+     "The big board beyond left field: the 2024 displays about 185 x 67 ft, 96 x 35 and 96 x 5 (Daktronics via Ballpark Digest; 15,688 sq ft, Wikipedia), raised 16 ft in 2012 (Wikipedia), two tiger statues on top (Wikipedia), the park's letters on top since 2025 (Wikipedia); its line on Clem's 2023 diagram",
+     "The 2024 ribbons (about 75 x 3.5 ft along each line) and the dugout roofs' strips (92.5 ft) (Ballpark Digest); the out-of-town board in the right-centre wall (LED since 2007; reworked in 2023)",
+     "The centre-field fountain (a car maker's from 2000, its sponsor's name on it again from 2010, Wikipedia), the ivy batter's eye and the enclosed centre-field building with darkened windows (Clem)",
+     "The statues of the club's greats on the left-centre concourse (Wikipedia; the audit: six 13 ft figures on granite bases)",
+     "The Landing, the picnic deck between the 100 and 200 levels in right field (a soft-drink sponsor's porch before 2014, Wikipedia, Clem)",
+     "Downtown over the outfield, placed from the buildings' map coordinates: the Renaissance Center (727 ft and four 522 ft towers) beyond left-centre, One Detroit Center, the Penobscot, Guardian and David Stott buildings beyond right-centre, the Book Tower and the Broderick Tower with its whale mural beyond the right-field pole (Clem's photographs), Ford Field beyond the third-base side"
+    ],
+    "estimated": [
+     "Every angle of the walls: Clem's 2014 and 2023 diagrams traced along rays each quarter degree (1.67 ft a pixel from both poles), the five straight walls fitted to the traced points (each within a pixel) and pinned to the club's figures; the corners where the walls meet (36.7 and 53.6 deg before 2023, 35.1 and 55.0 after), the jog 66.9 to 68.1 deg",
+     "Where the 13 ft wall ended before 2023: at the jog's top (the 2015 photograph shows the step down there)",
+     "The decks: Clem's profile read at his scale (the lower deck about 100 ft deep to 31 ft, the upper deck's front 95 ft back at 60 ft rising to 103, the canopy at 121); the first-base detached deck 15 ft lower (Clem's figure); the outfield seats' depths off his diagram, their heights from the photographs",
+     "The light heads' height (166 ft on the main deck, 151 on the detached deck: Clem's profile's 176 ft top), the board's masts 182 ft, the right-field masts 160 ft (the photographs); the roof standards drawn as masts standing behind the decks' back wall at Clem's places, tied by a frame",
+     "The board's heights (the strip's foot at 36 ft, the main face 79.5 to 146.5 ft), its frame, the side panels; the letters 90 x 10 (the audit's estimate); the tiger statues about 30 ft long (the photographs)",
+     "The ivy batter's eye 28 ft high and the centre-field building 30 ft (the photographs), the fountain's jets to 64 ft, its sign 80 x 10",
+     "The flagpole 100 ft; the pens' building 34 x 22 x 11 ft; the statues' places along the concourse",
+     "The out-of-town board's span and size (the audit: no published size), the wall pads, the ribbons' extents, the picnic deck's roof and its sign band, the backstop sign",
+     "Colours: dark green seats and padding, tan concrete, dark green steel, the tan-red brick (the photographs); the mowing in straight stripes",
+     "The far buildings' footprints and colours; the skyline bands filling downtown between them"
+    ],
+    "missing": [
+     "Wording and logos: the board's and signs' words, the park's letters, the sponsor's letters over the fountain, the retired numbers, the flags' stars (D80). The billboards' art: Billy's style call (CLAUDE.md rule 6); every slot blank",
+     "The tigers' eyes lighting and the growl after a Tigers home run, and the fountain's show on a home run: the cue hook finds a piece by name, a look's pieces are merged into batches, and it has no water show (for the setup chat); the jets run all game",
+     "The home-plate-shaped dirt round the plate and the dirt path from the plate to the mound: no surface shape for them (for the setup chat, D79; Chase Field has the same path)",
+     "The light standards' lattice masts drawn as the builder's two legs a head with a frame between: no lattice shape",
+     "The Ferris wheel with its baseball cars behind the third-base stands and the carousel behind the first-base stands (nice): inside the concourses behind the grandstand, out of every game camera",
+     "The tiger heads with lit baseballs on the brick exterior, the tiger statues at the gates: outside the bowl",
+     "The 2012 to 2023 board (and the bulb board of 2000 to 2011): look pieces and slots carry no seasons; every season shows the 2024 board",
+     "The right-field corner's camera well (no published height or shape): the wall there is the 7 ft wall",
+     "The 2000 to 2002 field and the pens in right field: posted only (the game plays 2015 on)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The whole park from behind the plate: the board with its masts and tigers, the ivy and the fountain's sign, the right-field masts, downtown (must; lights; billboards)",
+     "url": "http://andrewclem.com/Baseball/Photos/Michigan/ComericaPark_grand_view.jpg"
+    },
+    {
+     "what": "The board from the first-base side by day, its masts, the tigers, the pavilion under it (must; lights; billboards)",
+     "url": "http://andrewclem.com/Baseball/Photos/ComericaPark_1B_low_pan.jpg"
+    },
+    {
+     "what": "The board and the pens from the bullpen, close (must; billboards)",
+     "url": "http://andrewclem.com/Baseball/Photos/ComericaPark_scoreboard,bullpens.jpg"
+    },
+    {
+     "what": "The 2024 board (must)",
+     "url": "https://ballparkdigest.com/2023/12/18/tigers-to-install-mlbs-second-largest-main-video-display-at-comerica-park/"
+    },
+    {
+     "what": "The upper deck's light standards and canopy, the first-base side, the right-field masts (lights)",
+     "url": "http://andrewclem.com/Baseball/Photos/ComericaPark_UD_RF.jpg"
+    },
+    {
+     "what": "The third-base side's standards and the detached first-base deck from field level (lights)",
+     "url": "http://andrewclem.com/Baseball/Photos/ComericaPark_3B_low_pan.jpg"
+    },
+    {
+     "what": "The park by night from the first-base upper deck: the lit board, the ribbons, the standards (lights; billboards)",
+     "url": "http://andrewclem.com/Baseball/Photos/ComericaPark_UD_1B_night.jpg"
+    },
+    {
+     "what": "The centre-field fountain and the ivy batter's eye (must)",
+     "url": "https://www.ballparksofbaseball.com/ballparks/comerica-park/"
+    },
+    {
+     "what": "Downtown over the outfield from the upper deck (must)",
+     "url": "http://andrewclem.com/Baseball/ComericaPark.html"
+    },
+    {
+     "what": "The 2023 walls: the 7 ft centre-field wall and the fence in front of the old right-centre wall (should; billboards)",
+     "url": "https://www.mlb.com/tigers/news/tigers-feel-out-comerica-park-s-new-outfield-dimensions"
+    },
+    {
+     "what": "Photos of every part of the park (the statues, the flagpole, the Landing)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Comerica_Park"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons DET 2000 on; names: Comerica Park 2000 to 2026, Fifth Third Park from 2027 (announced 21 September 2026); three configurations: 2000-2002 posted only, 2003-2022 and 2023 on researched, each played in its own seasons; park_data's 2015 start gone (years_active 2000), nothing clipped; Quick Play and Franchise in 2015 and 2022 play the 2003 wall and in 2023 and 2026 the 2023 wall (shots/comericapark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in two sources each (the club / MLB.com, Seamheads, Wikipedia, the Stats API, Clem); heights by stretch for both played walls (MLB.com, BYB, Clem; Seamheads as alt; audit #11's LF 7 / 6 / 8.5 conflict settled at 7, the club's 2023 'every wall 7 ft' with the left-field wall unchanged); every corner and the jog on the polyline (Clem's diagrams); poles 40 ft flagged; foul ground 26,500 (Clem) and backstop 55 (Clem, Seamheads 52 alt); pens sourced (TickPick, BYB, MLB.com); elevation 600 and orientation 150 (the Stats API); air refitted on the 2023 wall; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the board beyond left field with the two tigers on top and its masts, the centre-field fountain over the ivy and the dark building, downtown Detroit over the outfield (the Renaissance Center, the right-field towers, the whale mural); the shoulds: the statues on the left-centre concourse, the deep flagpole, the low green wall with its yellow line in right-centre; the nice: the Ferris wheel and carousel and the exterior's tiger heads listed missing (behind the stands); lights as the real ones are (four three-head standards on the upper deck's back, the board's two masts, the right-field pair; the six sample towers gone); the two decks, the detached first-base deck, the canopy; blank slots for every billboard; home dugout third base"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree on both played walls (91 wall rows, 1,579 sweep balls, 300 fouls, 137 off the wall, 30 robbed on the 2023 wall; 0 misses); the HR index on the 2023 wall 97.4 against the target 97.4 (Savant 2023-26, 6,000 games, band 8), runs 100.9 (Savant 99.1, home / road 102.6); the 2003 wall 91.4 against Savant's 2015-2022 index 90.1 (regressed 91.2), runs 98.5 (Savant 100.3), one carry for both; the booth dots in Screenshots/hr_wall/comerica_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after another park; the look's views (the board and tigers, centre field and the fountain, the pens and flagpole, right field, the third-base standards, downtown); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, the HR audit, review, boards, depth, parks, features, signage, cost, the season spec (comericapark.spec.ts); the three pinned suites moved only Comerica Park's line; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 203 calls / 14,690 triangles from the booth at the bottom of the 7th (before 200 / 11,980; budget 240 / 18,000)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision at the merge (rule 9), STATE, LOG, the build log plan/V11_BUILD_LOG_P28.md"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "mlb-det-2023",
+  "bpd-det-2023",
+  "byb-det-2023",
+  "clem-det",
+  "clem-det-diag",
+  "seamheads-det",
+  "statsapi-venue-2394"
+ ],
+ "number_sources": [
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "mlb-det-2023",
+   "url": "https://www.mlb.com/tigers/news/tigers-changing-outfield-dimensions-at-comerica-park"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "2023 on: 342 / 370 / 412 / 365 / 330 (the club, MLB.com; the MLB Stats API still lists 345 / 370 / 420 / 365 / 330), 7 ft all round (MLB.com, BYB); 2003-2022: 345 painted (342 measured) / 370 / 420 posted (422 measured) / 365 / 330, the left-field wall 7, centre and right 8.5, right-centre 13 (MLB.com; Seamheads and Clem the alternates); every wall straight and square to a line or to centre on Clem's 2014 and 2023 diagrams.",
+ "home_seasons": [
+  {
+   "club": "DET",
+   "name": "Detroit Tigers",
+   "from": 2000,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Comerica Park",
+   "from": 2000,
+   "to": 2026,
+   "source": "https://en.wikipedia.org/wiki/Comerica_Park"
+  },
+  {
+   "name": "Fifth Third Park",
+   "from": 2027,
+   "to": null,
+   "announced": true,
+   "source": "https://en.wikipedia.org/wiki/Comerica_Park"
+  }
+ ]
+}

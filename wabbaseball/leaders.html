@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leaderboards · Wabbaseball</title>
+<meta name="description" content="Who plays Wabbaseball best: Quick Play, the Home Run Derby, the Daily Derby, Battleworld and Franchise, every run checked by playing it again.">
+<meta property="og:title" content="Wabbaseball leaderboards">
+<meta property="og:description" content="Who plays Wabbaseball best, every run checked by playing it again.">
+<meta property="og:url" content="https://wabbilly.com/wabbaseball/leaders">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wabbilly.com/wabbaseball/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://wabb-events.billybuteau.workers.dev https://xsabfmklevincildflnb.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="canonical" href="https://wabbilly.com/wabbaseball/leaders">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face { font-family: "Press Start 2P"; src: url("play/assets/fonts/PressStart2P-Regular.ttf"); font-display: swap; }
+@font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("play/assets/fonts/ChakraPetch-SemiBold.ttf"); font-display: swap; }
+:root { color-scheme: dark; --bg: #0b0b12; --panel: #14141f; --panel2: #1c1c2c; --line: #e8e8f0; --line2: #4a4a6a; --ink: #e8e8f0; --dim: #b4b4c8; --gold: #ffd75e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 600 16px/24px "Chakra Petch", "Arial Narrow", sans-serif; }
+main { max-width: 1200px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-right)) 64px max(16px, env(safe-area-inset-left)); }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-bottom: 24px; }
+h1 { font: 24px/32px "Press Start 2P", monospace; color: var(--gold); text-shadow: 3px 3px 0 #000; margin: 0; flex: 1 1 auto; }
+h2 { font: 16px/24px "Press Start 2P", monospace; color: var(--gold); margin: 0 0 12px; }
+.btn, nav button { font: 600 16px/24px "Chakra Petch", sans-serif; color: var(--ink); background: var(--panel2); border: 2px solid var(--line2); box-shadow: 2px 2px 0 #000; padding: 8px 14px; min-height: 44px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.btn.go { font: 12px/24px "Press Start 2P", monospace; color: var(--bg); background: var(--gold); border-color: var(--line); }
+.btn:hover:not(.go), nav button:hover { color: var(--gold); }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+nav button[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+label { display: flex; flex-direction: column; font-size: 14px; line-height: 20px; color: var(--dim); text-transform: uppercase; }
+select { font: 600 16px/24px "Chakra Petch", sans-serif; color: var(--ink); background: var(--panel); border: 2px solid var(--line2); border-radius: 0; padding: 8px; min-height: 44px; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.box { background: var(--panel); border: 2px solid var(--line); box-shadow: 4px 4px 0 #000; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 10px; white-space: nowrap; text-align: right; }
+th:nth-child(2), td:nth-child(2) { text-align: left; }
+thead th { border-bottom: 2px solid var(--line2); padding: 0; }
+thead th.plain { padding: 6px 10px; color: var(--dim); font-size: 14px; }
+th button { font: 600 14px/20px "Chakra Petch", sans-serif; color: var(--dim); background: none; border: 0; padding: 12px 10px; cursor: pointer; width: 100%; text-align: right; }
+th button:hover, th[aria-sort] button { color: var(--gold); }
+th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: 10px; } th[aria-sort="descending"] button::after { content: " \25BC"; font-size: 10px; }
+tbody tr + tr td { border-top: 1px solid #26263a; }
+td a { color: inherit; display: inline-block; padding: 4px 0; } td a:hover { color: var(--gold); }
+td.by { color: var(--gold); }
+.say { padding: 32px 16px; text-align: center; color: var(--dim); text-wrap: balance; }
+.small { font-size: 14px; line-height: 20px; color: var(--dim); }
+.cards { display: grid; gap: 24px; padding: 20px 16px; }
+.nums { display: flex; flex-wrap: wrap; gap: 8px; }
+.num { min-width: 96px; border: 2px solid var(--line2); padding: 6px 10px; display: flex; flex-direction: column; }
+.num b { font: 14px/24px "Press Start 2P", monospace; }
+.top3 { color: var(--gold); }
+footer { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+footer a { color: var(--dim); }
+@media (max-width: 640px) { h1 { font-size: 18px; } th, td { padding: 6px 8px; } }
+</style>
+</head>
+<body>
+<main>
+  <header><h1 id="title">LEADERBOARDS</h1><a class="btn" id="home" href="./">WABBASEBALL HOME</a><a class="btn go" href="play/">PLAY</a></header>
+  <div id="all" hidden>
+    <nav id="tabs" aria-label="Boards"></nav>
+    <div class="filters" id="filters"></div>
+  </div>
+  <div class="box" id="box" aria-live="polite"><p class="say">Loading.</p></div>
+  <footer class="small"><span id="count"></span><span>Every run here was checked by playing it again on the server.</span><a href="privacy">Privacy</a></footer>
+</main>
+<script src="boards.js"></script>
+<script>
+(() => {
+'use strict';
+const { ask, show, place, el, open, local } = Wabb, $ = id => document.getElementById(id);
+const WHEN = [['all', 'All time'], ['month', 'This month'], ['week', 'This week'], ['today', 'Today']];
+const SEASONS = [['', 'Any season'], ...Array.from({ length: 12 }, (_, i) => [String(2026 - i), String(2026 - i)]), ['mixed', 'Mixed seasons']];
+// the clubs, the parks, the Derby's rules and the challenges by name: boards.json, written from the game (scripts/web-site.mjs)
+let boards = [], names = {}, turn = 0;
+// what is looked at is in the address, so a board can be shared
+const q = () => new URLSearchParams(location.search);
+const go = (change, replace) => {
+  const p = q();
+  for (const [k, v] of Object.entries(change)) v ? p.set(k, v) : p.delete(k);
+  history[replace ? 'replaceState' : 'pushState'](null, '', location.pathname + (String(p) ? '?' + p : ''));
+  draw();
+};
+const say = t => $('box').replaceChildren(el('p', 'say', t));
+const link = name => { const a = el('a', '', name); const p = q(); p.set('player', name); a.href = '?' + p; a.onclick = e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); go({ player: name }); scrollTo(0, 0); }; return a; };
+
+function filters(b) {
+  const p = q(), one = (key, name, list) => {
+    const s = el('select'); s.id = 'f-' + key;
+    for (const [v, t] of list) { const o = el('option', '', t); o.value = v; s.append(o); }
+    s.value = p.get(key) || list[0][0];
+    s.onchange = () => go({ [key]: s.value === list[0][0] ? '' : s.value });
+    return el('label', '', name, s);
+  };
+  const derby = b.id === 'derby' || b.id === 'daily';
+  $('filters').replaceChildren(one('when', 'When', WHEN), one('season', 'Season', SEASONS), ...(derby ? [] : [one('club', 'Club', [['', 'Any club'], ...names.clubs])]), one('park', 'Park', [['', 'Any park'], ...names.parks]), ...(names[b.kinds] ? [one('kind', b.kinds === 'rules' ? 'Rules' : 'Challenge', [['', 'Any'], ...names[b.kinds]])] : []));
+}
+async function draw() {
+  const mine = ++turn, p = q(), name = p.get('player');
+  $('all').hidden = !!name;
+  $('count').textContent = '';
+  $('title').textContent = name ? 'PLAYER' : 'LEADERBOARDS';
+  try {
+    if (name) return player(await ask('player', { p_name: name }), mine);
+    const b = boards.find(x => x.id === p.get('board')) || boards[0];
+    for (const t of $('tabs').children) t.setAttribute('aria-pressed', String(t.dataset.id === b.id));
+    filters(b);
+    const args = { p_board: b.id, p_window: p.get('when') || 'all' };
+    for (const [k, a] of [['season', 'p_season'], ['club', 'p_club'], ['park', 'p_park'], ['kind', 'p_kind'], ['sort', 'p_sort']]) if (p.get(k)) args[a] = p.get(k);
+    if (p.get('up')) args.p_up = p.get('up') === '1';
+    const r = await ask('board', args);
+    if (mine === turn) table(r);
+  } catch (e) { if (mine === turn) say('The leaderboards cannot be reached right now. Try again in a minute.'); }
+}
+function table(b) {
+  const th = c => {
+    const x = el('button', '', c.name); x.type = 'button'; x.title = c.about; x.setAttribute('aria-label', c.about);
+    x.onclick = () => go({ sort: c.key, up: (b.sort === c.key ? !b.up : c.up) ? '1' : '0' });
+    const h = el('th', '', x); h.scope = 'col'; if (b.sort === c.key) h.setAttribute('aria-sort', b.up ? 'ascending' : 'descending'); return h;
+  };
+  // on a phone the column it is sorted by comes first: the rest are a swipe away
+  if (innerWidth < 640) b.cols.sort((x, y) => (y.key === b.sort) - (x.key === b.sort));
+  if (!b.rows.length) return say('Nobody yet. The first game here takes first place.');
+  $('box').replaceChildren(el('table', '',
+    el('thead', '', el('tr', '', el('th', 'plain', '#'), el('th', 'plain', 'PLAYER'), ...b.cols.map(th))),
+    el('tbody', '', ...b.rows.map(r => el('tr', '', el('td', '', r.rank), el('td', '', link(r.name)), ...b.cols.map(c => el('td', c.key === b.sort ? 'by' : '', show(c, r.v[c.key]))))))));
+  $('count').textContent = b.total + (b.total === 1 ? ' player' : ' players') + (b.total > b.rows.length ? ', the first ' + b.rows.length + ' shown' : '') + '.';
+}
+function player(p, mine) {
+  if (mine !== turn) return;
+  const back = el('button', 'btn', 'ALL LEADERBOARDS'); back.type = 'button'; back.onclick = () => go({ player: '' });
+  const top = el('div', '', back);
+  if (!p) return $('box').replaceChildren(el('div', 'cards', top, el('p', 'say', 'No player by that name.')));
+  $('box').replaceChildren(el('div', 'cards', top,
+    el('div', '', el('h2', '', p.name), el('span', 'small', 'Playing since ' + new Date(p.since).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' }))),
+    ...(p.boards.length ? [] : [el('p', '', 'No games on the boards yet.')]),
+    ...p.boards.map(b => el('div', '', el('h2', '', b.name), el('div', 'nums', ...b.cols.filter(c => b.v[c.key] !== null && b.v[c.key] !== undefined).map(c => {
+      const n = el('div', 'num', el('span', 'small', c.name), el('b', '', show(c, b.v[c.key])), el('span', 'small' + (b.ranks[c.key] <= 3 ? ' top3' : ''), place(b.ranks[c.key]))); n.title = c.about; return n;
+    }))))));
+}
+addEventListener('popstate', draw);
+(async () => {
+  if (!(await open())) return say('The leaderboards are not open yet.');
+  try {
+    boards = await ask('board_list');
+    names = await (await fetch('boards.json')).json();
+  } catch (e) { return say('The leaderboards cannot be reached right now. Try again in a minute.'); }
+  $('tabs').replaceChildren(...boards.map(b => { const x = el('button', '', b.name); x.type = 'button'; x.dataset.id = b.id; x.onclick = () => go({ board: b.id, sort: '', up: '', kind: '', club: '' }); return x; }));
+  draw();
+})();
+})();
+</script>
+<script src="count.js" defer></script>
+</body>
+</html>

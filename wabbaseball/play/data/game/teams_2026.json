@@ -1,0 +1,1588 @@
+{
+ "schema_version": "2.0",
+ "kind": "teams",
+ "season": 2026,
+ "generated": "2026-11-28",
+ "teams": [
+  {
+   "team_id": 133,
+   "abbr": "ATH",
+   "name": "Athletics",
+   "team_name": "Athletics",
+   "location": "Sacramento",
+   "short_name": "Athletics",
+   "league": "American League",
+   "division": "American League West",
+   "venue": "Sutter Health Park",
+   "venue_id": 2529,
+   "venue_city": "Sacramento",
+   "venue_state": "CA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/ATH_athletics",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/ATH_athletics/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/ATH_athletics/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/ATH_athletics/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/ATH_athletics/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/ATH_athletics/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/ATH_athletics/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#003831",
+    "secondary": "#EFB21E",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 6.87,
+     "primary_secondary_rgb_distance": 269.0,
+     "white_on_primary_contrast": 13.04,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#003831",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FFB819",
+       "distance": 17.8,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#003831",
+      "#FFB819",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 144,
+   "abbr": "ATL",
+   "name": "Atlanta Braves",
+   "team_name": "Braves",
+   "location": "Atlanta",
+   "short_name": "Atlanta",
+   "league": "National League",
+   "division": "National League East",
+   "venue": "Truist Park",
+   "venue_id": 4705,
+   "venue_city": "Atlanta",
+   "venue_state": "GA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/ATL_braves",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/ATL_braves/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/ATL_braves/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/ATL_braves/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/ATL_braves/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/ATL_braves/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/ATL_braves/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#CE1141",
+    "secondary": "#13274F",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.64,
+     "primary_secondary_rgb_distance": 188.8,
+     "white_on_primary_contrast": 5.55,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#CE1141",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#13274F",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#0C2340",
+      "#13274F",
+      "#BA0C2F",
+      "#CE1141",
+      "#EAAA00",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 109,
+   "abbr": "AZ",
+   "name": "Arizona Diamondbacks",
+   "team_name": "D-backs",
+   "location": "Phoenix",
+   "short_name": "Arizona",
+   "league": "National League",
+   "division": "National League West",
+   "venue": "Chase Field",
+   "venue_id": 15,
+   "venue_city": "Phoenix",
+   "venue_state": "AZ",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/AZ_d-backs",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/AZ_d-backs/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/AZ_d-backs/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/AZ_d-backs/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/AZ_d-backs/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/AZ_d-backs/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/AZ_d-backs/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#A71930",
+    "secondary": "#E3D4AD",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 5.06,
+     "primary_secondary_rgb_distance": 232.8,
+     "white_on_primary_contrast": 7.43,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#AA182C",
+       "distance": 5.1,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#3EC1CC",
+       "distance": 169.0,
+       "flag": true
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#3EC1CC",
+      "#AA182C"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 110,
+   "abbr": "BAL",
+   "name": "Baltimore Orioles",
+   "team_name": "Orioles",
+   "location": "Baltimore",
+   "short_name": "Baltimore",
+   "league": "American League",
+   "division": "American League East",
+   "venue": "Oriole Park at Camden Yards",
+   "venue_id": 2,
+   "venue_city": "Baltimore",
+   "venue_state": "MD",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/BAL_orioles",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/BAL_orioles/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/BAL_orioles/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/BAL_orioles/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/BAL_orioles/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/BAL_orioles/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/BAL_orioles/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#DF4601",
+    "secondary": "#000000",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 5.01,
+     "primary_secondary_rgb_distance": 233.7,
+     "white_on_primary_contrast": 4.19,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#DF4601",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#000000",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#DF4601",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 111,
+   "abbr": "BOS",
+   "name": "Boston Red Sox",
+   "team_name": "Red Sox",
+   "location": "Boston",
+   "short_name": "Boston",
+   "league": "American League",
+   "division": "American League East",
+   "venue": "Fenway Park",
+   "venue_id": 3,
+   "venue_city": "Boston",
+   "venue_state": "MA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/BOS_red-sox",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/BOS_red-sox/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/BOS_red-sox/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/BOS_red-sox/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/BOS_red-sox/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/BOS_red-sox/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/BOS_red-sox/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#BD3039",
+    "secondary": "#0C2340",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.74,
+     "primary_secondary_rgb_distance": 177.6,
+     "white_on_primary_contrast": 5.76,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#BD3039",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#0D2B56",
+       "distance": 23.4,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#0D2B56",
+      "#BD3039",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 112,
+   "abbr": "CHC",
+   "name": "Chicago Cubs",
+   "team_name": "Cubs",
+   "location": "Chicago",
+   "short_name": "Chi Cubs",
+   "league": "National League",
+   "division": "National League Central",
+   "venue": "Wrigley Field",
+   "venue_id": 17,
+   "venue_city": "Chicago",
+   "venue_state": "IL",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/CHC_cubs",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/CHC_cubs/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/CHC_cubs/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/CHC_cubs/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/CHC_cubs/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/CHC_cubs/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/CHC_cubs/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#0E3386",
+    "secondary": "#CC3433",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.24,
+     "primary_secondary_rgb_distance": 207.3,
+     "white_on_primary_contrast": 11.44,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#0E3386",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#CC3433",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#0E3386",
+      "#CC3433",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 113,
+   "abbr": "CIN",
+   "name": "Cincinnati Reds",
+   "team_name": "Reds",
+   "location": "Cincinnati",
+   "short_name": "Cincinnati",
+   "league": "National League",
+   "division": "National League Central",
+   "venue": "Great American Ball Park",
+   "venue_id": 2602,
+   "venue_city": "Cincinnati",
+   "venue_state": "OH",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/CIN_reds",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/CIN_reds/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/CIN_reds/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/CIN_reds/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/CIN_reds/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/CIN_reds/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/CIN_reds/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#C6011F",
+    "secondary": "#000000",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 3.43,
+     "primary_secondary_rgb_distance": 200.4,
+     "white_on_primary_contrast": 6.13,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#C6011F",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#000000",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#C6011F",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 114,
+   "abbr": "CLE",
+   "name": "Cleveland Guardians",
+   "team_name": "Guardians",
+   "location": "Cleveland",
+   "short_name": "Cleveland",
+   "league": "American League",
+   "division": "American League Central",
+   "venue": "Progressive Field",
+   "venue_id": 5,
+   "venue_city": "Cleveland",
+   "venue_state": "OH",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/CLE_guardians",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/CLE_guardians/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/CLE_guardians/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/CLE_guardians/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/CLE_guardians/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/CLE_guardians/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/CLE_guardians/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#00385D",
+    "secondary": "#E50022",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.53,
+     "primary_secondary_rgb_distance": 243.0,
+     "white_on_primary_contrast": 12.18,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#002B5C",
+       "distance": 13.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#E31937",
+       "distance": 32.7,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#002B5C",
+      "#E31937",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 115,
+   "abbr": "COL",
+   "name": "Colorado Rockies",
+   "team_name": "Rockies",
+   "location": "Denver",
+   "short_name": "Colorado",
+   "league": "National League",
+   "division": "National League West",
+   "venue": "Coors Field",
+   "venue_id": 19,
+   "venue_city": "Denver",
+   "venue_state": "CO",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/COL_rockies",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/COL_rockies/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/COL_rockies/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/COL_rockies/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/COL_rockies/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/COL_rockies/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/COL_rockies/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#333366",
+    "secondary": "#C4CED4",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 7.27,
+     "primary_secondary_rgb_distance": 239.1,
+     "white_on_primary_contrast": 11.63,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#33006F",
+       "distance": 51.8,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#C4CED4",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#33006F",
+      "#C4CED4"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 145,
+   "abbr": "CWS",
+   "name": "Chicago White Sox",
+   "team_name": "White Sox",
+   "location": "Chicago",
+   "short_name": "Chi White Sox",
+   "league": "American League",
+   "division": "American League Central",
+   "venue": "Rate Field",
+   "venue_id": 4,
+   "venue_city": "Chicago",
+   "venue_state": "IL",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/CWS_white-sox",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/CWS_white-sox/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/CWS_white-sox/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/CWS_white-sox/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/CWS_white-sox/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/CWS_white-sox/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/CWS_white-sox/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#27251F",
+    "secondary": "#C4CED4",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 9.58,
+     "primary_secondary_rgb_distance": 293.2,
+     "white_on_primary_contrast": 15.32,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#000000",
+       "distance": 62.1,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#C4CED4",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#A6A8AA",
+      "#C4CED4",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 116,
+   "abbr": "DET",
+   "name": "Detroit Tigers",
+   "team_name": "Tigers",
+   "location": "Detroit",
+   "short_name": "Detroit",
+   "league": "American League",
+   "division": "American League Central",
+   "venue": "Comerica Park",
+   "venue_id": 2394,
+   "venue_city": "Detroit",
+   "venue_state": "MI",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/DET_tigers",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/DET_tigers/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/DET_tigers/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/DET_tigers/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/DET_tigers/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/DET_tigers/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/DET_tigers/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#0C2340",
+    "secondary": "#FA4616",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 4.48,
+     "primary_secondary_rgb_distance": 244.2,
+     "white_on_primary_contrast": 15.79,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#0A2240",
+       "distance": 2.2,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FF6600",
+       "distance": 39.2,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#0A2240",
+      "#0C2C56",
+      "#FF6600",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 117,
+   "abbr": "HOU",
+   "name": "Houston Astros",
+   "team_name": "Astros",
+   "location": "Houston",
+   "short_name": "Houston",
+   "league": "American League",
+   "division": "American League West",
+   "venue": "Daikin Park",
+   "venue_id": 2392,
+   "venue_city": "Houston",
+   "venue_state": "TX",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/HOU_astros",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/HOU_astros/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/HOU_astros/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/HOU_astros/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/HOU_astros/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/HOU_astros/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/HOU_astros/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#002D62",
+    "secondary": "#EB6E1F",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 4.37,
+     "primary_secondary_rgb_distance": 252.9,
+     "white_on_primary_contrast": 13.53,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#002D62",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#EB6E1F",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#002D62",
+      "#E7E9EA",
+      "#EB6E1F",
+      "#F4911E",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 118,
+   "abbr": "KC",
+   "name": "Kansas City Royals",
+   "team_name": "Royals",
+   "location": "Kansas City",
+   "short_name": "Kansas City",
+   "league": "American League",
+   "division": "American League Central",
+   "venue": "Kauffman Stadium",
+   "venue_id": 7,
+   "venue_city": "Kansas City",
+   "venue_state": "MO",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/KC_royals",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/KC_royals/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/KC_royals/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/KC_royals/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/KC_royals/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/KC_royals/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/KC_royals/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#004687",
+    "secondary": "#BD9B60",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 3.6,
+     "primary_secondary_rgb_distance": 210.9,
+     "white_on_primary_contrast": 9.43,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#004687",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FFFFFF",
+       "distance": 199.1,
+       "flag": true
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#0031A7",
+      "#004687",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 108,
+   "abbr": "LAA",
+   "name": "Los Angeles Angels",
+   "team_name": "Angels",
+   "location": "Anaheim",
+   "short_name": "LA Angels",
+   "league": "American League",
+   "division": "American League West",
+   "venue": "Angel Stadium",
+   "venue_id": 1,
+   "venue_city": "Anaheim",
+   "venue_state": "CA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/LAA_angels",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/LAA_angels/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/LAA_angels/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/LAA_angels/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/LAA_angels/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/LAA_angels/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/LAA_angels/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#BA0021",
+    "secondary": "#003263",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.9,
+     "primary_secondary_rgb_distance": 203.6,
+     "white_on_primary_contrast": 6.75,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#BA0021",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#003263",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#003263",
+      "#862633",
+      "#BA0021",
+      "#C4CED4",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 119,
+   "abbr": "LAD",
+   "name": "Los Angeles Dodgers",
+   "team_name": "Dodgers",
+   "location": "Los Angeles",
+   "short_name": "LA Dodgers",
+   "league": "National League",
+   "division": "National League West",
+   "venue": "UNIQLO Field at Dodger Stadium",
+   "venue_id": 22,
+   "venue_city": "Los Angeles",
+   "venue_state": "CA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/LAD_dodgers",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/LAD_dodgers/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/LAD_dodgers/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/LAD_dodgers/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/LAD_dodgers/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/LAD_dodgers/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/LAD_dodgers/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#005A9C",
+    "secondary": "#EF3E42",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.85,
+     "primary_secondary_rgb_distance": 256.9,
+     "white_on_primary_contrast": 7.14,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#005A9C",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#EF3E42",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#005A9C",
+      "#EF3E42",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 146,
+   "abbr": "MIA",
+   "name": "Miami Marlins",
+   "team_name": "Marlins",
+   "location": "Miami",
+   "short_name": "Miami",
+   "league": "National League",
+   "division": "National League East",
+   "venue": "loanDepot park",
+   "venue_id": 4169,
+   "venue_city": "Miami",
+   "venue_state": "FL",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/MIA_marlins",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/MIA_marlins/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/MIA_marlins/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/MIA_marlins/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/MIA_marlins/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/MIA_marlins/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/MIA_marlins/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#00A3E0",
+    "secondary": "#EF3340",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.4,
+     "primary_secondary_rgb_distance": 308.7,
+     "white_on_primary_contrast": 2.87,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#00A3E0",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#EF3340",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#00A3E0",
+      "#41748D",
+      "#EF3340",
+      "#FFF100",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 158,
+   "abbr": "MIL",
+   "name": "Milwaukee Brewers",
+   "team_name": "Brewers",
+   "location": "Milwaukee",
+   "short_name": "Milwaukee",
+   "league": "National League",
+   "division": "National League Central",
+   "venue": "American Family Field",
+   "venue_id": 32,
+   "venue_city": "Milwaukee",
+   "venue_state": "WI",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/MIL_brewers",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/MIL_brewers/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/MIL_brewers/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/MIL_brewers/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/MIL_brewers/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/MIL_brewers/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/MIL_brewers/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#12284B",
+    "secondary": "#FFC52F",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 9.28,
+     "primary_secondary_rgb_distance": 285.7,
+     "white_on_primary_contrast": 14.68,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#12284B",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FFC52F",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#003EA0",
+      "#12284B",
+      "#13294B",
+      "#FFC52F",
+      "#FFC72C",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 142,
+   "abbr": "MIN",
+   "name": "Minnesota Twins",
+   "team_name": "Twins",
+   "location": "Minneapolis",
+   "short_name": "Minnesota",
+   "league": "American League",
+   "division": "American League Central",
+   "venue": "Target Field",
+   "venue_id": 3312,
+   "venue_city": "Minneapolis",
+   "venue_state": "MN",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/MIN_twins",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/MIN_twins/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/MIN_twins/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/MIN_twins/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/MIN_twins/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/MIN_twins/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/MIN_twins/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#002B5C",
+    "secondary": "#D31145",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.62,
+     "primary_secondary_rgb_distance": 213.8,
+     "white_on_primary_contrast": 14.0,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#041E42",
+       "distance": 29.3,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#D50032",
+       "distance": 25.6,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#041E42",
+      "#091F40",
+      "#D50032",
+      "#E31E34",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 121,
+   "abbr": "NYM",
+   "name": "New York Mets",
+   "team_name": "Mets",
+   "location": "Flushing",
+   "short_name": "NY Mets",
+   "league": "National League",
+   "division": "National League East",
+   "venue": "Citi Field",
+   "venue_id": 3289,
+   "venue_city": "Flushing",
+   "venue_state": "NY",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/NYM_mets",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/NYM_mets/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/NYM_mets/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/NYM_mets/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/NYM_mets/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/NYM_mets/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/NYM_mets/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#002D72",
+    "secondary": "#FF5910",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 4.13,
+     "primary_secondary_rgb_distance": 276.7,
+     "white_on_primary_contrast": 12.98,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#002D72",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FF5910",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#002D72",
+      "#FF5910",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 147,
+   "abbr": "NYY",
+   "name": "New York Yankees",
+   "team_name": "Yankees",
+   "location": "Bronx",
+   "short_name": "NY Yankees",
+   "league": "American League",
+   "division": "American League East",
+   "venue": "Yankee Stadium",
+   "venue_id": 3313,
+   "venue_city": "Bronx",
+   "venue_state": "NY",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/NYY_yankees",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/NYY_yankees/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/NYY_yankees/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/NYY_yankees/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/NYY_yankees/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/NYY_yankees/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/NYY_yankees/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#0C2340",
+    "secondary": "#C4CED3",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 9.86,
+     "primary_secondary_rgb_distance": 291.0,
+     "white_on_primary_contrast": 15.79,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#132448",
+       "distance": 10.7,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FFFFFF",
+       "distance": 88.4,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#003087",
+      "#132448",
+      "#E4002B",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 143,
+   "abbr": "PHI",
+   "name": "Philadelphia Phillies",
+   "team_name": "Phillies",
+   "location": "Philadelphia",
+   "short_name": "Philadelphia",
+   "league": "National League",
+   "division": "National League East",
+   "venue": "Citizens Bank Park",
+   "venue_id": 2681,
+   "venue_city": "Philadelphia",
+   "venue_state": "PA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/PHI_phillies",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/PHI_phillies/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/PHI_phillies/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/PHI_phillies/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/PHI_phillies/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/PHI_phillies/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/PHI_phillies/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#E81828",
+    "secondary": "#002D72",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.84,
+     "primary_secondary_rgb_distance": 244.4,
+     "white_on_primary_contrast": 4.57,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#E81828",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#002D72",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#002D72",
+      "#003278",
+      "#C20C31",
+      "#E81828",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 134,
+   "abbr": "PIT",
+   "name": "Pittsburgh Pirates",
+   "team_name": "Pirates",
+   "location": "Pittsburgh",
+   "short_name": "Pittsburgh",
+   "league": "National League",
+   "division": "National League Central",
+   "venue": "PNC Park",
+   "venue_id": 31,
+   "venue_city": "Pittsburgh",
+   "venue_state": "PA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/PIT_pirates",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/PIT_pirates/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/PIT_pirates/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/PIT_pirates/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/PIT_pirates/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/PIT_pirates/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/PIT_pirates/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#27251F",
+    "secondary": "#FDB827",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 8.8,
+     "primary_secondary_rgb_distance": 259.7,
+     "white_on_primary_contrast": 15.32,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#000000",
+       "distance": 62.1,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FDB827",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#FDB827",
+      "#FFC72C",
+      "#FFCE34",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 135,
+   "abbr": "SD",
+   "name": "San Diego Padres",
+   "team_name": "Padres",
+   "location": "San Diego",
+   "short_name": "San Diego",
+   "league": "National League",
+   "division": "National League West",
+   "venue": "Petco Park",
+   "venue_id": 2680,
+   "venue_city": "San Diego",
+   "venue_state": "CA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/SD_padres",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/SD_padres/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/SD_padres/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/SD_padres/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/SD_padres/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/SD_padres/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/SD_padres/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#2F241D",
+    "secondary": "#FFC425",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 9.47,
+     "primary_secondary_rgb_distance": 262.5,
+     "white_on_primary_contrast": 15.1,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#2F241D",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#FFC425",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#2F241C",
+      "#2F241D",
+      "#FFC425",
+      "#FFC427"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 136,
+   "abbr": "SEA",
+   "name": "Seattle Mariners",
+   "team_name": "Mariners",
+   "location": "Seattle",
+   "short_name": "Seattle",
+   "league": "American League",
+   "division": "American League West",
+   "venue": "T-Mobile Park",
+   "venue_id": 680,
+   "venue_city": "Seattle",
+   "venue_state": "WA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/SEA_mariners",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/SEA_mariners/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/SEA_mariners/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/SEA_mariners/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/SEA_mariners/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/SEA_mariners/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/SEA_mariners/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#0C2C56",
+    "secondary": "#005C5C",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.78,
+     "primary_secondary_rgb_distance": 49.8,
+     "white_on_primary_contrast": 13.9,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#0C2C56",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#005C5C",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#005C5C",
+      "#0C2C56",
+      "#C4CED4",
+      "#D50032",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 137,
+   "abbr": "SF",
+   "name": "San Francisco Giants",
+   "team_name": "Giants",
+   "location": "San Francisco",
+   "short_name": "San Francisco",
+   "league": "National League",
+   "division": "National League West",
+   "venue": "Oracle Park",
+   "venue_id": 2395,
+   "venue_city": "San Francisco",
+   "venue_state": "CA",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/SF_giants",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/SF_giants/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/SF_giants/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/SF_giants/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/SF_giants/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/SF_giants/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/SF_giants/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#FD5A1E",
+    "secondary": "#27251F",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 4.86,
+     "primary_secondary_rgb_distance": 220.5,
+     "white_on_primary_contrast": 3.15,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#FD5A1E",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#242121",
+       "distance": 5.4,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#242121",
+      "#8B6F4E",
+      "#FD5A1E"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 138,
+   "abbr": "STL",
+   "name": "St. Louis Cardinals",
+   "team_name": "Cardinals",
+   "location": "St. Louis",
+   "short_name": "St. Louis",
+   "league": "National League",
+   "division": "National League Central",
+   "venue": "Busch Stadium",
+   "venue_id": 2889,
+   "venue_city": "St. Louis",
+   "venue_state": "MO",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/STL_cardinals",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/STL_cardinals/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/STL_cardinals/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/STL_cardinals/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/STL_cardinals/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/STL_cardinals/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/STL_cardinals/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#C41E3A",
+    "secondary": "#0C2340",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 2.7,
+     "primary_secondary_rgb_distance": 184.2,
+     "white_on_primary_contrast": 5.84,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#BE0A14",
+       "distance": 43.4,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#001541",
+       "distance": 18.5,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#001541",
+      "#BE0A14",
+      "#FEDB00",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 139,
+   "abbr": "TB",
+   "name": "Tampa Bay Rays",
+   "team_name": "Rays",
+   "location": "St. Petersburg",
+   "short_name": "Tampa Bay",
+   "league": "American League",
+   "division": "American League East",
+   "venue": "Tropicana Field",
+   "venue_id": 12,
+   "venue_city": "St. Petersburg",
+   "venue_state": "FL",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/TB_rays",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/TB_rays/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/TB_rays/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/TB_rays/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/TB_rays/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/TB_rays/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/TB_rays/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#092C5C",
+    "secondary": "#8FBCE6",
+    "text_fallback": null,
+    "checks": {
+     "secondary_on_primary_contrast": 6.88,
+     "primary_secondary_rgb_distance": 240.3,
+     "white_on_primary_contrast": 13.76,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#092C5C",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#8FBCE6",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#092C5C",
+      "#8FBCE6",
+      "#F5D130",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 140,
+   "abbr": "TEX",
+   "name": "Texas Rangers",
+   "team_name": "Rangers",
+   "location": "Arlington",
+   "short_name": "Texas",
+   "league": "American League",
+   "division": "American League West",
+   "venue": "Globe Life Field",
+   "venue_id": 5325,
+   "venue_city": "Arlington",
+   "venue_state": "TX",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/TEX_rangers",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/TEX_rangers/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/TEX_rangers/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/TEX_rangers/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/TEX_rangers/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/TEX_rangers/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/TEX_rangers/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#003278",
+    "secondary": "#C0111F",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.93,
+     "primary_secondary_rgb_distance": 214.2,
+     "white_on_primary_contrast": 12.16,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#003278",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#C0111F",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#002D73",
+      "#003278",
+      "#C0111F",
+      "#C3002F",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 141,
+   "abbr": "TOR",
+   "name": "Toronto Blue Jays",
+   "team_name": "Blue Jays",
+   "location": "Toronto",
+   "short_name": "Toronto",
+   "league": "American League",
+   "division": "American League East",
+   "venue": "Rogers Centre",
+   "venue_id": 14,
+   "venue_city": "Toronto",
+   "venue_state": "ON",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/TOR_blue-jays",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/TOR_blue-jays/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/TOR_blue-jays/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/TOR_blue-jays/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/TOR_blue-jays/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/TOR_blue-jays/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/TOR_blue-jays/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#134A8E",
+    "secondary": "#E8291C",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.99,
+     "primary_secondary_rgb_distance": 243.8,
+     "white_on_primary_contrast": 8.76,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#134A8E",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#E8291C",
+       "distance": 0.0,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#134A8E",
+      "#1D2D5C",
+      "#D50032",
+      "#E8291C",
+      "#FFFFFF"
+     ]
+    }
+   }
+  },
+  {
+   "team_id": 120,
+   "abbr": "WSH",
+   "name": "Washington Nationals",
+   "team_name": "Nationals",
+   "location": "Washington",
+   "short_name": "Washington",
+   "league": "National League",
+   "division": "National League East",
+   "venue": "Nationals Park",
+   "venue_id": 3309,
+   "venue_city": "Washington",
+   "venue_state": "DC",
+   "venue_source": "MLB Stats API teams?season=2026 (verified 2026-11-28)",
+   "logo_folder": "assets/team-logos/teams/WSH_nationals",
+   "logo_files": {
+    "cap_on_light": "assets/team-logos_px/teams/WSH_nationals/cap_on_light.png",
+    "cap_on_dark": "assets/team-logos_px/teams/WSH_nationals/cap_on_dark.png",
+    "primary_on_light": "assets/team-logos_px/teams/WSH_nationals/primary_on_light.png",
+    "primary_on_dark": "assets/team-logos_px/teams/WSH_nationals/primary_on_dark.png",
+    "wordmark_on_light": "assets/team-logos_px/teams/WSH_nationals/wordmark_on_light.png",
+    "wordmark_on_dark": "assets/team-logos_px/teams/WSH_nationals/wordmark_on_dark.png"
+   },
+   "colors": {
+    "primary": "#AB0003",
+    "secondary": "#14225A",
+    "text_fallback": "#FFFFFF",
+    "checks": {
+     "secondary_on_primary_contrast": 1.94,
+     "primary_secondary_rgb_distance": 177.6,
+     "white_on_primary_contrast": 7.68,
+     "svg": {
+      "primary": {
+       "nearest_svg_fill": "#AB0003",
+       "distance": 0.0,
+       "flag": false
+      },
+      "secondary": {
+       "nearest_svg_fill": "#11225B",
+       "distance": 3.2,
+       "flag": false
+      }
+     },
+     "svg_fills": [
+      "#000000",
+      "#11225B",
+      "#AB0003",
+      "#FFFFFF"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,3005 @@
+{
+ "schema_version": 1,
+ "id": "american_family_field",
+ "name": "American Family Field",
+ "generic_name": "Milwaukee 2001-",
+ "team": "MIL",
+ "city": "Milwaukee, WI",
+ "opened": 2001,
+ "years_active": [
+  2001,
+  null
+ ],
+ "roof": "retractable",
+ "surface": "grass",
+ "surface_note": "Natural grass (Kentucky bluegrass: the infield since 2008, the outfield's 'Lo-Mo' bluegrass on a sand base since 2009; Wikipedia), grown under the roof's glass window walls.",
+ "altitude_ft": 597,
+ "orientation": {
+  "bearing_deg": 129,
+  "estimated": false,
+  "note": "MLB Stats API venue 32: azimuth 129 (south-east); Clem's table says SE, and his diagram (north to the upper left) agrees. The file had none."
+ },
+ "backstop_ft": 56,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-mil",
+  "alt": "Seamheads 56 every season 2001 to 2025, Clem 56"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 21100,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 56,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 56,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 43.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 38.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 30.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 19.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 342.0,
+     "off_ft": 5,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 56,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 42.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 37.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 345.0,
+     "off_ft": 4,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.679,
+   "area_check_sqft": 21100
+  },
+  "lf_line_side_wall_ft": 5,
+  "rf_line_side_wall_ft": 4,
+  "side_wall_estimated": true,
+  "note": "cramped, long flanges in both corners, the RF side most of all (Clem; Seamheads 21.1 every season)"
+ },
+ "bullpens": {
+  "location": "home: behind the left-centre wall (the Brewers'; the bar seats and Bernie's chalet above it); visitors: behind the right-centre wall under the right-field bleachers (sections 101-102 sit directly above it)",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 23.8,
+   "angle_to_deg": 33.2,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre wall (the Brewers'; the bar seats and Bernie's chalet above it)"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 63.6,
+   "angle_to_deg": 73.1,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre wall under the right-field bleachers (sections 101-102 sit directly above it)"
+  },
+  "spans": [
+   [
+    23.8,
+    33.2
+   ],
+   [
+    63.6,
+    73.1
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "rys-mil",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 73.2,
+  "humidity_pct": 53.5,
+  "roof_closed_share": 0.458,
+  "carry": 0.9962,
+  "carry_fit": {
+   "target_hr": 103.9,
+   "real_hr": 105.4,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "humidity_pct",
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 263,
+   "speed_mph": 8.4,
+   "out_mph": -3.08,
+   "out_share": 0.068,
+   "in_share": 0.471,
+   "most_common": "L To R"
+  },
+  "note": "Retractable roof, closed for 46 % of games (cold springs). When it is open the box-score wind blows in or across. Savant carry +2 ft.",
+  "sources": [
+   "statsapi-weather",
+   "iem-MKE",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   52,
+   63,
+   73,
+   78,
+   76,
+   69
+  ],
+  "wind_mph": 10,
+  "exposure": 0.5,
+  "estimated": true,
+  "close_below": 62,
+  "rain": 0.2
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2001,
+    2005
+   ],
+   "status": "posted_only",
+   "note": "The opening field. The right-field corner's wall ran diagonally from the visitors' bullpen to the pole, the hand-operated out-of-town board set in it (Clem; a second hand-operated board on the left-field wall, Wikipedia). Posted 344 / 371 / 400 / 374 / 345 (the Stats API's venue card; Clem: Lowry's 355 for the right-field line is wrong, 345 all along). Seamheads lists 342 down the left-field line and alleys of 374 for 2002 to 2004, 355 and 378 in right field for 2001, and a fair area of 112,900 sq ft before 2005 (110,300 after).",
+   "posted": {
+    "lf_line": 344,
+    "lcf": 371,
+    "cf": 400,
+    "rcf": 374,
+    "rf_line": 345
+   },
+   "wall_heights": "8 ft (Seamheads; RF line 6)",
+   "sources": [
+    "http://www.andrewclem.com/Baseball/MillerPark.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=MIL06",
+    "https://statsapi.mlb.com/api/v1/venues/32?hydrate=fieldInfo&season=2001",
+    "https://en.wikipedia.org/wiki/American_Family_Field"
+   ]
+  },
+  {
+   "seasons": [
+    2006,
+    null
+   ],
+   "status": "researched",
+   "note": "The field since the 2006 season, when the right-field corner's fence was moved in for the picnic area that replaced the diagonal hand-operated out-of-town board between the visitors' bullpen and the pole (Clem, Wikipedia; Seamheads dates the smaller fair area from 2005). Unchanged since (Seamheads: the same every season 2006 to 2025; the MLB Stats API's markers every season 2001 to 2026). Posted 342 / 370 / 400 / 374 / 345 (the club's ground rules; the Stats API, Clem and Seamheads say 344 down the left-field line, Savant's fence model 340.8), 8 ft pole to pole (the ground rules). Every angle traced off Clem's diagram (500 x 480 px, home plate where the foul lines meet, read along rays from the plate every half degree): at 1.65 ft a pixel his wall reads 342 to 349 at the left-field pole, 345 at the right-field pole, 371 and 377 at Savant's two gaps (27.5 and 62.5 deg; Savant 371.3 and 376.7) and Seamheads' 382 and 383 in left- and right-centre, but only 385 at the centre-field bulge, which every source puts at 400 (Savant's deepest point 399.2 is centre field): so the bulge between the two roof columns (Clem) is drawn at 400, the jogs out to it from Clem's corners. From the left-field pole the wall curves out past the 370 marker (25.5 deg, where the traced wall reads it) along the Brewers' bullpen, jogs back to the 400 bulge, comes in again along the visitors' bullpen past the 374 marker (64.3 deg), steps in at the bullpen's end (75 deg) and runs to the right-field pole along the picnic area. Traced fair area 108,700 sq ft (Savant's fence model 108,450; Seamheads 110,300; Clem's table 111,200).",
+   "posted": {
+    "lf_line": 342,
+    "lcf": 370,
+    "cf": 400,
+    "rcf": 374,
+    "rf_line": 345
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 342.0,
+     "height_ft": 8.0,
+     "x_ft": -241.8,
+     "y_ft": 241.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "the club's ground rules (342); the Stats API, Clem and Seamheads 344; Savant 340.8"
+    },
+    {
+     "angle_deg": 2.0,
+     "distance_ft": 349.4,
+     "height_ft": 8.0,
+     "x_ft": -238.3,
+     "y_ft": 255.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 3.0,
+     "distance_ft": 353.5,
+     "height_ft": 8.0,
+     "x_ft": -236.5,
+     "y_ft": 262.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 6.0,
+     "distance_ft": 355.6,
+     "height_ft": 8.0,
+     "x_ft": -223.8,
+     "y_ft": 276.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 357.6,
+     "height_ft": 8.0,
+     "x_ft": -210.2,
+     "y_ft": 289.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 361.8,
+     "height_ft": 8.0,
+     "x_ft": -197.1,
+     "y_ft": 303.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (Seamheads' short left field 363)"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 366.7,
+     "height_ft": 8.0,
+     "x_ft": -183.3,
+     "y_ft": 317.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 367.5,
+     "height_ft": 8.0,
+     "x_ft": -166.8,
+     "y_ft": 327.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 21.0,
+     "distance_ft": 367.5,
+     "height_ft": 8.0,
+     "x_ft": -149.5,
+     "y_ft": 335.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 25.5,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": -123.5,
+     "y_ft": 348.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the posted 370 where the traced wall reads it (Clem's label at about 24 deg; the Stats API 371, Savant's gap 371.3)"
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 371.7,
+     "height_ft": 8.0,
+     "x_ft": -108.7,
+     "y_ft": 355.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, in front of the Brewers' bullpen"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 374.5,
+     "height_ft": 8.0,
+     "x_ft": -96.9,
+     "y_ft": 361.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 32.0,
+     "distance_ft": 377.4,
+     "height_ft": 8.0,
+     "x_ft": -84.9,
+     "y_ft": 367.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 33.0,
+     "distance_ft": 378.7,
+     "height_ft": 8.0,
+     "x_ft": -78.7,
+     "y_ft": 370.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the jog out to the centre-field bulge begins",
+     "note": "Clem's diagram (Seamheads' left-centre 382 between here and the bulge)"
+    },
+    {
+     "angle_deg": 35.5,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": -66.0,
+     "y_ft": 394.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF bulge, left corner",
+     "note": "the bulge between the two roof columns (Clem), drawn at 400 (Savant's deepest 399.2 is centre field); its corner off Clem's diagram"
+    },
+    {
+     "angle_deg": 40.25,
+     "distance_ft": 398.6,
+     "height_ft": 8.0,
+     "x_ft": -33.0,
+     "y_ft": 397.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "400: the club, the Stats API, Clem, Seamheads, Wikipedia; Savant 399.1"
+    },
+    {
+     "angle_deg": 49.75,
+     "distance_ft": 398.6,
+     "height_ft": 8.0,
+     "x_ft": 33.0,
+     "y_ft": 397.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.5,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 66.0,
+     "y_ft": 394.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "CF bulge, right corner",
+     "note": "as the left corner"
+    },
+    {
+     "angle_deg": 56.0,
+     "distance_ft": 385.7,
+     "height_ft": 8.0,
+     "x_ft": 73.6,
+     "y_ft": 378.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (Seamheads' right-centre 383)"
+    },
+    {
+     "angle_deg": 58.0,
+     "distance_ft": 381.6,
+     "height_ft": 8.0,
+     "x_ft": 85.8,
+     "y_ft": 371.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 379.1,
+     "height_ft": 8.0,
+     "x_ft": 98.1,
+     "y_ft": 366.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 62.0,
+     "distance_ft": 376.6,
+     "height_ft": 8.0,
+     "x_ft": 110.1,
+     "y_ft": 360.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram (Savant's gap 376.7 at 62.5)"
+    },
+    {
+     "angle_deg": 64.3,
+     "distance_ft": 374.0,
+     "height_ft": 8.0,
+     "x_ft": 123.6,
+     "y_ft": 353.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the posted 374 where the traced wall reads it (Clem's label at about 67 deg; the Stats API 374)"
+    },
+    {
+     "angle_deg": 66.0,
+     "distance_ft": 372.2,
+     "height_ft": 8.0,
+     "x_ft": 133.4,
+     "y_ft": 347.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, in front of the visitors' bullpen"
+    },
+    {
+     "angle_deg": 68.0,
+     "distance_ft": 370.3,
+     "height_ft": 8.0,
+     "x_ft": 144.7,
+     "y_ft": 340.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 368.4,
+     "height_ft": 8.0,
+     "x_ft": 155.7,
+     "y_ft": 333.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 365.1,
+     "height_ft": 8.0,
+     "x_ft": 165.8,
+     "y_ft": 325.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 73.0,
+     "distance_ft": 363.4,
+     "height_ft": 8.0,
+     "x_ft": 170.6,
+     "y_ft": 320.9,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 364.0,
+     "height_ft": 8.0,
+     "x_ft": 182.0,
+     "y_ft": 315.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the visitors' bullpen",
+     "note": "Clem's diagram: the 2006 fence steps in here (drawn across one whole degree, as the app draws a wall between whole degrees)"
+    },
+    {
+     "angle_deg": 76.0,
+     "distance_ft": 349.4,
+     "height_ft": 8.0,
+     "x_ft": 180.0,
+     "y_ft": 299.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "picnic area's corner",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 77.0,
+     "distance_ft": 346.9,
+     "height_ft": 8.0,
+     "x_ft": 183.8,
+     "y_ft": 294.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 79.0,
+     "distance_ft": 345.3,
+     "height_ft": 8.0,
+     "x_ft": 193.1,
+     "y_ft": 286.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 81.0,
+     "distance_ft": 343.6,
+     "height_ft": 8.0,
+     "x_ft": 202.0,
+     "y_ft": 278.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 344.0,
+     "height_ft": 8.0,
+     "x_ft": 221.1,
+     "y_ft": 263.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 345.0,
+     "height_ft": 8.0,
+     "x_ft": 244.0,
+     "y_ft": 244.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "345 posted (the club, the Stats API, Clem, Seamheads; Savant 344.5; Wikipedia's 337 'actual' has no source)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 342.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 345.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "angled_wall",
+     "note": "The centre-field bulge: the wall jogs back to 400 between the two roof columns (Clem: put there to accommodate them).",
+     "angle_from_deg": 33,
+     "angle_to_deg": 56
+    },
+    {
+     "type": "overhang",
+     "note": "In the left-field corner the loge deck's front stands directly over the wall (Clem); the padding runs on up to it above the 8 ft yellow line, and a ball hitting the pad above the line is a home run (the ground rules; Savant measures 14.8 ft at the line).",
+     "angle_from_deg": 0,
+     "angle_to_deg": 20
+    },
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: a dark backdrop under the main board in the bulge.",
+     "angle_from_deg": 36,
+     "angle_to_deg": 54
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2006,
+      null
+     ],
+     "summary": "The right-field corner's fence moved in for the 2006 season (Clem, Wikipedia; Seamheads 2005) for a picnic area that replaced the diagonal scoreboard; the hand-operated out-of-town boards replaced by an LED board on the left-field wall. No fence change since. Posted 342 / 370 / 400 / 374 / 345 (the ground rules; the Stats API, Clem and Seamheads 344 down the left-field line), 8 ft pole to pole; the centre-field bulge at 400 between two roof columns; Savant's 2025 fence model 340.8 / 371.3 / 399.1 / 376.7 / 344.5, 108,450 sq ft. Boards: the original centre-field board (a video board over an amber message board) to 2010, a 110 x 55 ft board 2011 to 2023, a 12,077 sq ft board and a 2,840 sq ft right-field board from 2024; the 300 Level's ribbon from 2006.",
+     "file_match": "matches the file (2006 on): the posted markers; every angle traced off Clem's diagram, the centre-field bulge at 400 (V11 P25)",
+     "sources": [
+      "https://www.mlb.com/brewers/ballpark/ground-rules",
+      "http://www.andrewclem.com/Baseball/MillerPark.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=MIL06",
+      "https://statsapi.mlb.com/api/v1/venues/32?hydrate=location,fieldInfo",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025",
+      "https://en.wikipedia.org/wiki/American_Family_Field"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 45,
+   "distance_ft": 413.0,
+   "width_ft": 164.0,
+   "height_ft": [
+    37.0,
+    110.6
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "size_estimated": true,
+   "note": "the centre-field board since 2024, 12,077 sq ft (the club; its width and height estimated at the old 110 x 55 ft board's place with its side panels and the bar under it, 2011 to 2023): the game's line score"
+  },
+  {
+   "id": "cf-name-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 45,
+   "distance_ft": 414.0,
+   "width_ft": 70,
+   "height_ft": [
+    112.1,
+    121.0
+   ],
+   "base_ft": 110.6,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name over the board, under the beam"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 78.5,
+   "distance_ft": 413.6,
+   "width_ft": 71,
+   "height_ft": [
+    80.0,
+    120.0
+   ],
+   "base_ft": 0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "rf-board",
+   "note": "the right-field board since 2024, 2,840 sq ft (the club), where the analog clock was; its width and height estimated"
+  },
+  {
+   "id": "lf-oot-board",
+   "kind": "wall-pad",
+   "angle_from_deg": 5.0,
+   "angle_to_deg": 21.0,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-oot-board",
+   "size_estimated": true,
+   "note": "the out-of-town LED board along the left-field wall (2006, replacing the hand-operated boards): it carries this game's line score where the booth sees it, the main board standing high in centre field (D115)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 21.5,
+   "angle_to_deg": 33.0,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the left-centre wall in front of the Brewers' bullpen"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 56.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pads with ads on the right-centre and right-field wall"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -133,
+   "angle_to_deg": 0,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-300",
+   "size_estimated": true,
+   "note": "the LED ribbon along the bottom of the 300 level (2006), foul pole to foul pole round the plate: the third-base half"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 90,
+   "angle_to_deg": 223,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-300",
+   "size_estimated": true,
+   "note": "the first-base half"
+  },
+  {
+   "id": "ribbon-loge-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 1.0,
+   "angle_to_deg": 21.0,
+   "thick_ft": 3,
+   "led": true,
+   "content": "linescore",
+   "size_estimated": true,
+   "note": "the ribbon on the left-field terrace's fascia: it carries the line score too (D115)"
+  },
+  {
+   "id": "ribbon-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 64.0,
+   "angle_to_deg": 75.5,
+   "thick_ft": 3,
+   "led": true,
+   "content": "linescore",
+   "size_estimated": true,
+   "note": "the ribbon on the right-field second deck's fascia: it carries the line score where the umpire's camera and the free camera see it, the main board standing above their pictures (D115)"
+  },
+  {
+   "id": "ribbon-baseline-3b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": -58,
+   "angle_to_deg": -8,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-baseline",
+   "size_estimated": true,
+   "note": "the baseline LED displays on the field level's front (2024, replacing the rotating signs; ANC)"
+  },
+  {
+   "id": "ribbon-baseline-1b",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 98,
+   "angle_to_deg": 148,
+   "thick_ft": 2.2,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-baseline",
+   "size_estimated": true,
+   "note": "the same along the first-base line"
+  },
+  {
+   "id": "backstop-led",
+   "kind": "backstop-sign",
+   "width_ft": 60,
+   "height_ft": [
+    1.0,
+    4.0
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the home plate LED displays behind the plate (2024, replacing the rotating signs; ANC)"
+  },
+  {
+   "id": "bernie-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 16.6,
+   "distance_ft": 405.0,
+   "width_ft": 26,
+   "height_ft": [
+    79.0,
+    91.0
+   ],
+   "base_ft": 77.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign over Bernie's chalet that spells the home run call (wording, D80)"
+  },
+  {
+   "id": "window-sign-0",
+   "kind": "static-billboard",
+   "angle_deg": 24.5,
+   "distance_ft": 405.3,
+   "width_ft": 34,
+   "height_ft": [
+    70.0,
+    98.0
+   ],
+   "base_ft": 69.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "window-sign",
+   "note": "the static signs hung in the outfield's window walls (the 2013 to 2018 photos)"
+  },
+  {
+   "id": "window-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 29.5,
+   "distance_ft": 402.2,
+   "width_ft": 34,
+   "height_ft": [
+    70.0,
+    98.0
+   ],
+   "base_ft": 69.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "window-sign"
+  },
+  {
+   "id": "window-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 60.5,
+   "distance_ft": 402.2,
+   "width_ft": 34,
+   "height_ft": [
+    74.0,
+    102.0
+   ],
+   "base_ft": 73.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "window-sign"
+  },
+  {
+   "id": "window-sign-3",
+   "kind": "static-billboard",
+   "angle_deg": 65.5,
+   "distance_ft": 405.3,
+   "width_ft": 34,
+   "height_ft": [
+    74.0,
+    102.0
+   ],
+   "base_ft": 73.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "window-sign"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [],
+ "roof_display": {
+  "state": "open"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "American Family Field (Miller Park 2001 to 2020; the Brewers 2001 on) as it stands in 2024 to 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's diagrams and profile and from photographs, and are estimates unless the checklist says real. The roof is drawn open (the parked stacks); shut, the game draws the builders' shared dome.",
+  "structure": "#8b928d",
+  "seat": "#1f4a39",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": 0.5,
+    "note": "behind the plate and down the third-base line to the left-field corner: the field level of 27 rows, the loge, the club level of 7 rows (the 300 level, its ribbon on the fascia), the terrace of 20 and more (Clem's profile: the only park with four decks pole to pole)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 66,
+      "bottom": 3,
+      "top": 17,
+      "seat": "#1f4a39"
+     },
+     {
+      "front": 58,
+      "depth": 55,
+      "bottom": 24,
+      "top": 43,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 20,
+      "bottom": 52,
+      "top": 61,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 54,
+      "bottom": 72,
+      "top": 109,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#6f7671"
+    }
+   },
+   {
+    "angle_from": 0.5,
+    "angle_to": 21.5,
+    "note": "left field: the loge's outfield box seats with their front directly over the 8 ft wall (Clem; the padding runs on up to it, the restaurant under it at field level), the terrace over them rising to Bernie's chalet",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 34,
+      "bottom": 15,
+      "top": 32,
+      "seat": "#1f4a39",
+      "fascia": "#1d2c4c",
+      "fascia_ft": 7
+     },
+     {
+      "front": 38,
+      "depth": 46,
+      "bottom": 58,
+      "top": 88,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 96,
+     "color": "#6f7671"
+    }
+   },
+   {
+    "angle_from": 21.5,
+    "angle_to": 35.5,
+    "note": "left-centre over the Brewers' bullpen: the bar seats overlooking it and the social deck behind",
+    "decks": [
+     {
+      "front": 26,
+      "depth": 16,
+      "bottom": 13,
+      "top": 17,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#8b928d"
+    }
+   },
+   {
+    "angle_from": 35.5,
+    "angle_to": 54.5,
+    "note": "centre field: the dark batter's eye under the main board in the bulge; no seats",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#8b928d"
+    }
+   },
+   {
+    "angle_from": 54.5,
+    "angle_to": 63.5,
+    "note": "right-centre: the structure between the bulge and the visitors' bullpen, the second deck's bleachers starting over it",
+    "decks": [
+     {
+      "front": 18,
+      "depth": 30,
+      "bottom": 30,
+      "top": 46,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 60,
+     "color": "#6f7671"
+    }
+   },
+   {
+    "angle_from": 63.5,
+    "angle_to": 76,
+    "note": "right field over the visitors' bullpen: the field-level bleachers (sections 101 to 104) rising behind it and the second deck's bleachers over them, the club level behind (Clem: both decks old-fashioned bleachers)",
+    "decks": [
+     {
+      "front": 22,
+      "depth": 58,
+      "bottom": 7,
+      "top": 30,
+      "seat": "#1f4a39"
+     },
+     {
+      "front": 26,
+      "depth": 34,
+      "bottom": 30,
+      "top": 47,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 58,
+      "depth": 22,
+      "bottom": 54,
+      "top": 64,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 72,
+     "color": "#6f7671"
+    }
+   },
+   {
+    "angle_from": 76,
+    "angle_to": 90,
+    "note": "the right-field corner: the picnic area behind the 2006 fence at field level (its floor and tables, no crowd), the second deck's bleachers over it, the club level and the terrace's end above",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 110,
+      "bottom": 2,
+      "top": 6,
+      "empty": "#8a7d6a"
+     },
+     {
+      "front": 14,
+      "depth": 36,
+      "bottom": 22,
+      "top": 42,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 48,
+      "depth": 22,
+      "bottom": 52,
+      "top": 63,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 66,
+      "depth": 44,
+      "bottom": 72,
+      "top": 100,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 108,
+     "color": "#6f7671"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 225.01,
+    "note": "the right-field corner, the first-base side and behind the plate: the four decks as on the third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 66,
+      "bottom": 3,
+      "top": 17,
+      "seat": "#1f4a39"
+     },
+     {
+      "front": 58,
+      "depth": 55,
+      "bottom": 24,
+      "top": 43,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 20,
+      "bottom": 52,
+      "top": 61,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 54,
+      "bottom": 72,
+      "top": 109,
+      "seat": "#1f4a39",
+      "fascia": "#1d2a40",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 118,
+     "color": "#6f7671"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1d2c4c",
+    "top": "yellow",
+    "note": "navy padding pole to pole, 8 ft, the yellow line on top (the ground rules: all yellow lines in play); in the left-field corner the padding runs on above the line to the loge deck's front"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3e8a3f",
+    "#4b9a4a"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 18,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#b07a52",
+   "track": {
+    "width_ft": 15,
+    "color": "#a06e4a"
+   },
+   "note": "Kentucky bluegrass (Wikipedia), cut in a diamond checkerboard (the 2013 to 2026 photos); colours estimated"
+  },
+  "lights": [],
+  "lighting": {
+   "day": {
+    "sky": 10470630,
+    "hemiSky": 15133680,
+    "sun": 1.15,
+    "sunColor": 16773852
+   },
+   "dusk": {
+    "sky": 14068106,
+    "hemiSky": 15653064
+   },
+   "night": {
+    "sky": 660258,
+    "hemiSky": 8030378
+   }
+  },
+  "eye": {
+   "angle_from": 35.6,
+   "angle_to": 54.4,
+   "height": 34,
+   "depth": 12,
+   "color": "#15201d"
+  },
+  "drop_landmarks": [
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "beam-lights-0",
+    "kind": "rim_lights",
+    "angle_from": 5,
+    "angle_to": 15,
+    "back": 62.4,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5,
+    "note": "the banks of field lights along the top of the outfield beam, left and right of the board (the 2018 and 2026 photos), lit along their length by night"
+   },
+   {
+    "id": "beam-lights-1",
+    "kind": "rim_lights",
+    "angle_from": 15,
+    "angle_to": 25,
+    "back": 43.4,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5
+   },
+   {
+    "id": "beam-lights-2",
+    "kind": "rim_lights",
+    "angle_from": 25,
+    "angle_to": 35,
+    "back": 29.4,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5
+   },
+   {
+    "id": "beam-lights-3",
+    "kind": "rim_lights",
+    "angle_from": 55,
+    "angle_to": 65,
+    "back": 24.8,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5
+   },
+   {
+    "id": "beam-lights-4",
+    "kind": "rim_lights",
+    "angle_from": 65,
+    "angle_to": 75,
+    "back": 42.5,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5
+   },
+   {
+    "id": "beam-lights-5",
+    "kind": "rim_lights",
+    "angle_from": 75,
+    "angle_to": 85,
+    "back": 77.0,
+    "height": 158.0,
+    "color": "#9aa0a6",
+    "lamp_color": "#fff7e2",
+    "lamps": "housing",
+    "step_deg": 2.5
+   }
+  ],
+  "pieces": [
+   {
+    "id": "lf-roof-skin-0-0",
+    "shape": "box",
+    "angle": -108.2,
+    "distance": 170.3,
+    "z": 201.2,
+    "w": 99.8,
+    "d": 95.4,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": 10.8,
+    "note": "the parked stack of roof panels over the third-base side (three panels nested over the fixed one, each arch higher than the one below, Clem): drawn as the bottom layer and the top one, each a skin of straight strips from the pivot behind the plate to the outfield track, its plan off Clem's open-roof diagram"
+   },
+   {
+    "id": "lf-roof-skin-0-1",
+    "shape": "box",
+    "angle": -75.8,
+    "distance": 152.7,
+    "z": 215.5,
+    "w": 103.3,
+    "d": 94.4,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": 6.9
+   },
+   {
+    "id": "lf-roof-skin-0-2",
+    "shape": "box",
+    "angle": -46.4,
+    "distance": 185.6,
+    "z": 221.0,
+    "w": 106.9,
+    "d": 93.7,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": -0.0
+   },
+   {
+    "id": "lf-roof-skin-0-3",
+    "shape": "box",
+    "angle": -28.9,
+    "distance": 249.8,
+    "z": 214.5,
+    "w": 110.4,
+    "d": 94.6,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": -8.0
+   },
+   {
+    "id": "lf-roof-skin-0-4",
+    "shape": "box",
+    "angle": -19.1,
+    "distance": 327.4,
+    "z": 196.0,
+    "w": 114.0,
+    "d": 96.8,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": -14.7
+   },
+   {
+    "id": "lf-roof-skin-0-5",
+    "shape": "box",
+    "angle": -13.1,
+    "distance": 410.8,
+    "z": 168.8,
+    "w": 117.6,
+    "d": 98.7,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 188.6,
+    "pitch_deg": -18.4
+   },
+   {
+    "id": "lf-roof-skin-1-0",
+    "shape": "box",
+    "angle": -108.2,
+    "distance": 170.3,
+    "z": 206.8,
+    "w": 87.8,
+    "d": 98.0,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": 17.3
+   },
+   {
+    "id": "lf-roof-truss-0-0",
+    "shape": "box",
+    "angle": -116.8,
+    "distance": 132.6,
+    "z": 211.2,
+    "w": 3,
+    "d": 98.0,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 17.3,
+    "finish": "grid",
+    "note": "the arched trusses along the top panel's edges (the tallest arch reaches Clem's 330 ft apex; drawn as a lattice band)"
+   },
+   {
+    "id": "lf-roof-truss-1-0",
+    "shape": "box",
+    "angle": -102.9,
+    "distance": 210.5,
+    "z": 211.2,
+    "w": 3,
+    "d": 98.0,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 17.3,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-skin-1-1",
+    "shape": "box",
+    "angle": -75.8,
+    "distance": 152.7,
+    "z": 230.6,
+    "w": 90.9,
+    "d": 95.7,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": 11.8
+   },
+   {
+    "id": "lf-roof-truss-0-1",
+    "shape": "box",
+    "angle": -73.1,
+    "distance": 107.6,
+    "z": 235.1,
+    "w": 3,
+    "d": 95.7,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 11.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-truss-1-1",
+    "shape": "box",
+    "angle": -77.3,
+    "distance": 197.9,
+    "z": 235.1,
+    "w": 3,
+    "d": 95.7,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 11.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-skin-1-2",
+    "shape": "box",
+    "angle": -46.4,
+    "distance": 185.6,
+    "z": 241.6,
+    "w": 94.1,
+    "d": 93.8,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": 1.8
+   },
+   {
+    "id": "lf-roof-truss-0-2",
+    "shape": "box",
+    "angle": -35.7,
+    "distance": 150.4,
+    "z": 246.1,
+    "w": 3,
+    "d": 93.8,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 1.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-truss-1-2",
+    "shape": "box",
+    "angle": -53.5,
+    "distance": 225.2,
+    "z": 246.1,
+    "w": 3,
+    "d": 93.8,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": 1.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-skin-1-3",
+    "shape": "box",
+    "angle": -28.9,
+    "distance": 249.8,
+    "z": 235.1,
+    "w": 97.2,
+    "d": 95.1,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": -9.8
+   },
+   {
+    "id": "lf-roof-truss-0-3",
+    "shape": "box",
+    "angle": -18.7,
+    "distance": 225.1,
+    "z": 239.6,
+    "w": 3,
+    "d": 95.1,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -9.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-truss-1-3",
+    "shape": "box",
+    "angle": -37.0,
+    "distance": 280.8,
+    "z": 239.6,
+    "w": 3,
+    "d": 95.1,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -9.8,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-skin-1-4",
+    "shape": "box",
+    "angle": -19.1,
+    "distance": 327.4,
+    "z": 211.1,
+    "w": 100.3,
+    "d": 99.2,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": -19.3
+   },
+   {
+    "id": "lf-roof-truss-0-4",
+    "shape": "box",
+    "angle": -10.6,
+    "distance": 309.4,
+    "z": 215.6,
+    "w": 3,
+    "d": 99.2,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -19.3,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-truss-1-4",
+    "shape": "box",
+    "angle": -26.5,
+    "distance": 351.7,
+    "z": 215.6,
+    "w": 3,
+    "d": 99.2,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -19.3,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-skin-1-5",
+    "shape": "box",
+    "angle": -13.1,
+    "distance": 410.8,
+    "z": 174.2,
+    "w": 103.4,
+    "d": 102.7,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 188.6,
+    "pitch_deg": -24.3
+   },
+   {
+    "id": "lf-roof-truss-0-5",
+    "shape": "box",
+    "angle": -6.0,
+    "distance": 397.2,
+    "z": 178.8,
+    "w": 3,
+    "d": 102.7,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -24.3,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-truss-1-5",
+    "shape": "box",
+    "angle": -19.6,
+    "distance": 430.3,
+    "z": 178.8,
+    "w": 3,
+    "d": 102.7,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 188.6,
+    "pitch_deg": -24.3,
+    "finish": "grid"
+   },
+   {
+    "id": "lf-roof-lamps-0-0",
+    "shape": "box",
+    "angle": -92.0,
+    "distance": 111.1,
+    "z": 205.7,
+    "w": 6,
+    "d": 94.7,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": 8.8,
+    "note": "the field lights: rows of fixtures hung under the stack, lit by night (the 2021 and 2026 photos)"
+   },
+   {
+    "id": "lf-roof-lamps-0-1",
+    "shape": "box",
+    "angle": -41.4,
+    "distance": 140.2,
+    "z": 215.8,
+    "w": 6,
+    "d": 93.6,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": 1.4
+   },
+   {
+    "id": "lf-roof-lamps-0-2",
+    "shape": "box",
+    "angle": -19.1,
+    "distance": 226.8,
+    "z": 209.3,
+    "w": 6,
+    "d": 94.5,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": -8.1
+   },
+   {
+    "id": "lf-roof-lamps-0-3",
+    "shape": "box",
+    "angle": -9.8,
+    "distance": 328.2,
+    "z": 185.8,
+    "w": 6,
+    "d": 97.2,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": -15.8
+   },
+   {
+    "id": "lf-roof-lamps-1-0",
+    "shape": "box",
+    "angle": -90.4,
+    "distance": 133.2,
+    "z": 205.7,
+    "w": 6,
+    "d": 94.7,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": 8.8
+   },
+   {
+    "id": "lf-roof-lamps-1-1",
+    "shape": "box",
+    "angle": -47.0,
+    "distance": 158.5,
+    "z": 215.8,
+    "w": 6,
+    "d": 93.6,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": 1.4
+   },
+   {
+    "id": "lf-roof-lamps-1-2",
+    "shape": "box",
+    "angle": -24.4,
+    "distance": 238.4,
+    "z": 209.3,
+    "w": 6,
+    "d": 94.5,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": -8.1
+   },
+   {
+    "id": "lf-roof-lamps-1-3",
+    "shape": "box",
+    "angle": -14.0,
+    "distance": 336.0,
+    "z": 185.8,
+    "w": 6,
+    "d": 97.2,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 188.6,
+    "pitch_deg": -15.8
+   },
+   {
+    "id": "lf-baseline-glass-0",
+    "shape": "box",
+    "angle": -75.9,
+    "distance": 204.7,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 216.9,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": -81.4,
+    "note": "the glass window wall along the base line under the fixed panel's outer edge (530 ft, SAH Archipedia; the 2021 panorama)"
+   },
+   {
+    "id": "lf-baseline-glass-1",
+    "shape": "box",
+    "angle": -41.5,
+    "distance": 269.3,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 218.6,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": -81.4
+   },
+   {
+    "id": "lf-baseline-glass-2",
+    "shape": "box",
+    "angle": -24.2,
+    "distance": 387.4,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 185.7,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": -81.4
+   },
+   {
+    "id": "rf-roof-skin-0-0",
+    "shape": "box",
+    "angle": 198.2,
+    "distance": 170.3,
+    "z": 201.2,
+    "w": 99.8,
+    "d": 95.4,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": 10.8,
+    "note": "the parked stack of roof panels over the first-base side (two panels nested over the fixed one, each arch higher than the one below, Clem): drawn as the bottom layer and the top one, each a skin of straight strips from the pivot behind the plate to the outfield track, its plan off Clem's open-roof diagram"
+   },
+   {
+    "id": "rf-roof-skin-0-1",
+    "shape": "box",
+    "angle": 165.8,
+    "distance": 152.7,
+    "z": 215.5,
+    "w": 103.3,
+    "d": 94.4,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": 6.9
+   },
+   {
+    "id": "rf-roof-skin-0-2",
+    "shape": "box",
+    "angle": 136.4,
+    "distance": 185.6,
+    "z": 221.0,
+    "w": 106.9,
+    "d": 93.7,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": -0.0
+   },
+   {
+    "id": "rf-roof-skin-0-3",
+    "shape": "box",
+    "angle": 118.9,
+    "distance": 249.8,
+    "z": 214.5,
+    "w": 110.4,
+    "d": 94.6,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": -8.0
+   },
+   {
+    "id": "rf-roof-skin-0-4",
+    "shape": "box",
+    "angle": 109.1,
+    "distance": 327.4,
+    "z": 196.0,
+    "w": 114.0,
+    "d": 96.8,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": -14.7
+   },
+   {
+    "id": "rf-roof-skin-0-5",
+    "shape": "box",
+    "angle": 103.1,
+    "distance": 410.8,
+    "z": 168.8,
+    "w": 117.6,
+    "d": 98.7,
+    "h": 5,
+    "color": "#7f8b85",
+    "face_deg": 261.4,
+    "pitch_deg": -18.4
+   },
+   {
+    "id": "rf-roof-skin-1-0",
+    "shape": "box",
+    "angle": 198.2,
+    "distance": 170.3,
+    "z": 206.8,
+    "w": 87.8,
+    "d": 98.0,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": 17.3
+   },
+   {
+    "id": "rf-roof-truss-0-0",
+    "shape": "box",
+    "angle": 206.8,
+    "distance": 132.6,
+    "z": 211.2,
+    "w": 3,
+    "d": 98.0,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 17.3,
+    "finish": "grid",
+    "note": "the arched trusses along the top panel's edges (the tallest arch reaches Clem's 330 ft apex; drawn as a lattice band)"
+   },
+   {
+    "id": "rf-roof-truss-1-0",
+    "shape": "box",
+    "angle": 192.9,
+    "distance": 210.5,
+    "z": 211.2,
+    "w": 3,
+    "d": 98.0,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 17.3,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-skin-1-1",
+    "shape": "box",
+    "angle": 165.8,
+    "distance": 152.7,
+    "z": 230.6,
+    "w": 90.9,
+    "d": 95.7,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": 11.8
+   },
+   {
+    "id": "rf-roof-truss-0-1",
+    "shape": "box",
+    "angle": 163.1,
+    "distance": 107.6,
+    "z": 235.1,
+    "w": 3,
+    "d": 95.7,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 11.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-truss-1-1",
+    "shape": "box",
+    "angle": 167.3,
+    "distance": 197.9,
+    "z": 235.1,
+    "w": 3,
+    "d": 95.7,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 11.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-skin-1-2",
+    "shape": "box",
+    "angle": 136.4,
+    "distance": 185.6,
+    "z": 241.6,
+    "w": 94.1,
+    "d": 93.8,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": 1.8
+   },
+   {
+    "id": "rf-roof-truss-0-2",
+    "shape": "box",
+    "angle": 125.7,
+    "distance": 150.4,
+    "z": 246.1,
+    "w": 3,
+    "d": 93.8,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 1.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-truss-1-2",
+    "shape": "box",
+    "angle": 143.5,
+    "distance": 225.2,
+    "z": 246.1,
+    "w": 3,
+    "d": 93.8,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": 1.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-skin-1-3",
+    "shape": "box",
+    "angle": 118.9,
+    "distance": 249.8,
+    "z": 235.1,
+    "w": 97.2,
+    "d": 95.1,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": -9.8
+   },
+   {
+    "id": "rf-roof-truss-0-3",
+    "shape": "box",
+    "angle": 108.7,
+    "distance": 225.1,
+    "z": 239.6,
+    "w": 3,
+    "d": 95.1,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -9.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-truss-1-3",
+    "shape": "box",
+    "angle": 127.0,
+    "distance": 280.8,
+    "z": 239.6,
+    "w": 3,
+    "d": 95.1,
+    "h": 40.4,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -9.8,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-skin-1-4",
+    "shape": "box",
+    "angle": 109.1,
+    "distance": 327.4,
+    "z": 211.1,
+    "w": 100.3,
+    "d": 99.2,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": -19.3
+   },
+   {
+    "id": "rf-roof-truss-0-4",
+    "shape": "box",
+    "angle": 100.6,
+    "distance": 309.4,
+    "z": 215.6,
+    "w": 3,
+    "d": 99.2,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -19.3,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-truss-1-4",
+    "shape": "box",
+    "angle": 116.5,
+    "distance": 351.7,
+    "z": 215.6,
+    "w": 3,
+    "d": 99.2,
+    "h": 32.3,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -19.3,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-skin-1-5",
+    "shape": "box",
+    "angle": 103.1,
+    "distance": 410.8,
+    "z": 174.2,
+    "w": 103.4,
+    "d": 102.7,
+    "h": 5,
+    "color": "#9aa59f",
+    "face_deg": 261.4,
+    "pitch_deg": -24.3
+   },
+   {
+    "id": "rf-roof-truss-0-5",
+    "shape": "box",
+    "angle": 96.0,
+    "distance": 397.2,
+    "z": 178.8,
+    "w": 3,
+    "d": 102.7,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -24.3,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-truss-1-5",
+    "shape": "box",
+    "angle": 109.6,
+    "distance": 430.3,
+    "z": 178.8,
+    "w": 3,
+    "d": 102.7,
+    "h": 18.2,
+    "color": "#61716b",
+    "face_deg": 261.4,
+    "pitch_deg": -24.3,
+    "finish": "grid"
+   },
+   {
+    "id": "rf-roof-lamps-0-0",
+    "shape": "box",
+    "angle": 182.0,
+    "distance": 111.1,
+    "z": 205.7,
+    "w": 6,
+    "d": 94.7,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": 8.8,
+    "note": "the field lights: rows of fixtures hung under the stack, lit by night (the 2021 and 2026 photos)"
+   },
+   {
+    "id": "rf-roof-lamps-0-1",
+    "shape": "box",
+    "angle": 131.4,
+    "distance": 140.2,
+    "z": 215.8,
+    "w": 6,
+    "d": 93.6,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": 1.4
+   },
+   {
+    "id": "rf-roof-lamps-0-2",
+    "shape": "box",
+    "angle": 109.1,
+    "distance": 226.8,
+    "z": 209.3,
+    "w": 6,
+    "d": 94.5,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": -8.1
+   },
+   {
+    "id": "rf-roof-lamps-0-3",
+    "shape": "box",
+    "angle": 99.8,
+    "distance": 328.2,
+    "z": 185.8,
+    "w": 6,
+    "d": 97.2,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": -15.8
+   },
+   {
+    "id": "rf-roof-lamps-1-0",
+    "shape": "box",
+    "angle": 180.4,
+    "distance": 133.2,
+    "z": 205.7,
+    "w": 6,
+    "d": 94.7,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": 8.8
+   },
+   {
+    "id": "rf-roof-lamps-1-1",
+    "shape": "box",
+    "angle": 137.0,
+    "distance": 158.5,
+    "z": 215.8,
+    "w": 6,
+    "d": 93.6,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": 1.4
+   },
+   {
+    "id": "rf-roof-lamps-1-2",
+    "shape": "box",
+    "angle": 114.4,
+    "distance": 238.4,
+    "z": 209.3,
+    "w": 6,
+    "d": 94.5,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": -8.1
+   },
+   {
+    "id": "rf-roof-lamps-1-3",
+    "shape": "box",
+    "angle": 104.0,
+    "distance": 336.0,
+    "z": 185.8,
+    "w": 6,
+    "d": 97.2,
+    "h": 2.5,
+    "color": "#fff3d6",
+    "glow": true,
+    "face_deg": 261.4,
+    "pitch_deg": -15.8
+   },
+   {
+    "id": "rf-baseline-glass-0",
+    "shape": "box",
+    "angle": 165.9,
+    "distance": 204.7,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 216.9,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 171.4,
+    "note": "the glass window wall along the base line under the fixed panel's outer edge (530 ft, SAH Archipedia; the 2021 panorama)"
+   },
+   {
+    "id": "rf-baseline-glass-1",
+    "shape": "box",
+    "angle": 131.5,
+    "distance": 269.3,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 218.6,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 171.4
+   },
+   {
+    "id": "rf-baseline-glass-2",
+    "shape": "box",
+    "angle": 114.2,
+    "distance": 387.4,
+    "z": 0,
+    "w": 153.7,
+    "d": 1.5,
+    "h": 185.7,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 171.4
+   },
+   {
+    "id": "track-beam-0",
+    "shape": "box",
+    "angle": 102.9,
+    "distance": 462.5,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": -91.0,
+    "note": "the beam over the outfield that carries the roof's track, 124 to 156 ft up (the 2018 photos against the 110 x 55 ft board)"
+   },
+   {
+    "id": "track-beam-1",
+    "shape": "box",
+    "angle": 90.7,
+    "distance": 440.5,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": -101.0
+   },
+   {
+    "id": "track-beam-2",
+    "shape": "box",
+    "angle": 77.9,
+    "distance": 422.9,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": -111.0
+   },
+   {
+    "id": "track-beam-3",
+    "shape": "box",
+    "angle": 64.4,
+    "distance": 410.6,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": -121.0
+   },
+   {
+    "id": "track-beam-4",
+    "shape": "box",
+    "angle": 50.6,
+    "distance": 404.5,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": -131.0
+   },
+   {
+    "id": "track-beam-5",
+    "shape": "box",
+    "angle": 36.6,
+    "distance": 405.2,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": 219.0
+   },
+   {
+    "id": "track-beam-6",
+    "shape": "box",
+    "angle": 22.9,
+    "distance": 412.6,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": 209.0
+   },
+   {
+    "id": "track-beam-7",
+    "shape": "box",
+    "angle": 9.5,
+    "distance": 426.0,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": 199.0
+   },
+   {
+    "id": "track-beam-8",
+    "shape": "box",
+    "angle": -3.2,
+    "distance": 444.6,
+    "z": 124.0,
+    "w": 99.3,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": 189.0
+   },
+   {
+    "id": "track-beam-9",
+    "shape": "box",
+    "angle": -13.5,
+    "distance": 463.6,
+    "z": 124.0,
+    "w": 69.9,
+    "d": 14,
+    "h": 32.0,
+    "color": "#a3a8a2",
+    "face_deg": 180.5
+   },
+   {
+    "id": "roof-column-0",
+    "shape": "box",
+    "angle": 15.8,
+    "distance": 422.9,
+    "z": 0,
+    "w": 16,
+    "d": 16,
+    "h": 126.0,
+    "color": "#61716b",
+    "note": "the left-field column at the end of the upper deck, Bernie's chalet wrapped round it (Clem)"
+   },
+   {
+    "id": "roof-column-1",
+    "shape": "box",
+    "angle": 32.6,
+    "distance": 410.7,
+    "z": 0,
+    "w": 16,
+    "d": 16,
+    "h": 126.0,
+    "color": "#61716b",
+    "note": "the column at the left corner of the centre-field bulge (Clem), beside the board"
+   },
+   {
+    "id": "roof-column-2",
+    "shape": "box",
+    "angle": 57.4,
+    "distance": 410.7,
+    "z": 0,
+    "w": 16,
+    "d": 16,
+    "h": 126.0,
+    "color": "#61716b",
+    "note": "the column at the bulge's right corner"
+   },
+   {
+    "id": "roof-column-3",
+    "shape": "box",
+    "angle": 74.7,
+    "distance": 423.4,
+    "z": 0,
+    "w": 16,
+    "d": 16,
+    "h": 126.0,
+    "color": "#61716b",
+    "note": "the right-field column"
+   },
+   {
+    "id": "window-wall-0-0",
+    "shape": "box",
+    "angle": 3.7,
+    "distance": 430.1,
+    "z": 92.0,
+    "w": 57.9,
+    "d": 1.5,
+    "h": 32.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 14.6,
+    "note": "the outfield's glass window walls under the beam (the parking lots show through them; the photos)"
+   },
+   {
+    "id": "window-wall-0-1",
+    "shape": "box",
+    "angle": 11.2,
+    "distance": 420.3,
+    "z": 92.0,
+    "w": 56.3,
+    "d": 1.5,
+    "h": 32.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 20.4
+   },
+   {
+    "id": "window-wall-1-0",
+    "shape": "box",
+    "angle": 20.8,
+    "distance": 410.4,
+    "z": 44.0,
+    "w": 61.2,
+    "d": 1.5,
+    "h": 80.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 27.5
+   },
+   {
+    "id": "window-wall-1-1",
+    "shape": "box",
+    "angle": 29.2,
+    "distance": 404.6,
+    "z": 44.0,
+    "w": 60.1,
+    "d": 1.5,
+    "h": 80.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 33.7
+   },
+   {
+    "id": "window-wall-2-0",
+    "shape": "box",
+    "angle": 61.0,
+    "distance": 404.6,
+    "z": 66.0,
+    "w": 62.2,
+    "d": 1.5,
+    "h": 58.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 56.5
+   },
+   {
+    "id": "window-wall-2-1",
+    "shape": "box",
+    "angle": 69.7,
+    "distance": 410.8,
+    "z": 66.0,
+    "w": 63.4,
+    "d": 1.5,
+    "h": 58.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 62.8
+   },
+   {
+    "id": "window-wall-3-0",
+    "shape": "box",
+    "angle": 79.1,
+    "distance": 420.6,
+    "z": 104.0,
+    "w": 54.9,
+    "d": 1.5,
+    "h": 20.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 69.9
+   },
+   {
+    "id": "window-wall-3-1",
+    "shape": "box",
+    "angle": 86.4,
+    "distance": 430.3,
+    "z": 104.0,
+    "w": 56.4,
+    "d": 1.5,
+    "h": 20.0,
+    "color": "#c3d0cf",
+    "finish": "grid",
+    "face_deg": 75.5
+   },
+   {
+    "id": "retired-discs-0",
+    "shape": "cylinder",
+    "angle": 25.5,
+    "distance": 402.6,
+    "z": 102.0,
+    "w": 13,
+    "d": 13,
+    "h": 1.0,
+    "color": "#f2f1ec",
+    "pitch_deg": 90,
+    "count": 4,
+    "step": 30,
+    "note": "the retired numbers' circles hung under the beam, four each side (plain: no numbers, D80)"
+   },
+   {
+    "id": "retired-discs-1",
+    "shape": "cylinder",
+    "angle": 66.0,
+    "distance": 403.7,
+    "z": 102.0,
+    "w": 13,
+    "d": 13,
+    "h": 1.0,
+    "color": "#f2f1ec",
+    "pitch_deg": 90,
+    "count": 4,
+    "step": 30
+   },
+   {
+    "id": "bernie-tower",
+    "shape": "box",
+    "angle": 16.6,
+    "distance": 408.0,
+    "z": 30,
+    "w": 22,
+    "d": 18,
+    "h": 34.0,
+    "color": "#3e4a46",
+    "finish": "grid",
+    "note": "Bernie's chalet's lattice tower (dark steel), round the left-field column"
+   },
+   {
+    "id": "bernie-deck",
+    "shape": "box",
+    "angle": 16.6,
+    "distance": 404.0,
+    "z": 64.0,
+    "w": 34,
+    "d": 22,
+    "h": 1.5,
+    "color": "#4b5552",
+    "note": "the chalet's platform and its railing"
+   },
+   {
+    "id": "bernie-chalet",
+    "shape": "box",
+    "angle": 16.0,
+    "distance": 407.0,
+    "z": 65.5,
+    "w": 15,
+    "d": 11,
+    "h": 11,
+    "color": "#c9b48e",
+    "note": "the cabin (tan siding) on the platform"
+   },
+   {
+    "id": "bernie-chalet-roof",
+    "shape": "box",
+    "angle": 16.0,
+    "distance": 407.0,
+    "z": 76.5,
+    "w": 19,
+    "d": 14,
+    "h": 1.2,
+    "color": "#5b4a3a"
+   },
+   {
+    "id": "bernie-slide-0",
+    "shape": "box",
+    "angle": 17.9,
+    "distance": 401.7,
+    "z": 59.3,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 230.0,
+    "pitch_deg": -27.1,
+    "note": "Bernie's yellow slide, curling down from the chalet's platform"
+   },
+   {
+    "id": "bernie-slide-1",
+    "shape": "box",
+    "angle": 18.8,
+    "distance": 406.0,
+    "z": 55.0,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 280.0,
+    "pitch_deg": -27.1
+   },
+   {
+    "id": "bernie-slide-2",
+    "shape": "box",
+    "angle": 19.8,
+    "distance": 403.9,
+    "z": 50.7,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 330.0,
+    "pitch_deg": -27.1
+   },
+   {
+    "id": "bernie-slide-3",
+    "shape": "box",
+    "angle": 20.3,
+    "distance": 396.9,
+    "z": 46.3,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 380.0,
+    "pitch_deg": -27.1
+   },
+   {
+    "id": "bernie-slide-4",
+    "shape": "box",
+    "angle": 19.8,
+    "distance": 390.0,
+    "z": 42.0,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 70.0,
+    "pitch_deg": -27.1
+   },
+   {
+    "id": "bernie-slide-5",
+    "shape": "box",
+    "angle": 18.7,
+    "distance": 388.1,
+    "z": 37.7,
+    "w": 5,
+    "d": 11.0,
+    "h": 3,
+    "color": "#f5b81c",
+    "face_deg": 120.0,
+    "pitch_deg": -27.1
+   },
+   {
+    "id": "bernie-landing",
+    "shape": "box",
+    "angle": 18.7,
+    "distance": 387.0,
+    "z": 34.0,
+    "w": 14,
+    "d": 12,
+    "h": 1.5,
+    "color": "#e9e6dc",
+    "note": "the home-plate-shaped platform he lands on (drawn square)"
+   },
+   {
+    "id": "bernie-landing-legs",
+    "shape": "box",
+    "angle": 18.7,
+    "distance": 391.0,
+    "z": 30,
+    "w": 3,
+    "d": 3,
+    "h": 4.0,
+    "color": "#3e4a46"
+   }
+  ],
+  "backstop": {
+   "padding": "#1d2c4c",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/American_Family_Field",
+   "http://www.andrewclem.com/Baseball/MillerPark.html",
+   "http://www.andrewclem.com/Baseball/Diag/MillerPark.gif",
+   "http://www.andrewclem.com/Baseball/Diag/MillerPark_exposed.gif",
+   "http://www.andrewclem.com/Baseball/Diag/MillerPark_open.gif",
+   "http://www.andrewclem.com/Baseball/Diag/MillerPark_closed.gif",
+   "https://www.mlb.com/brewers/ballpark/ground-rules",
+   "https://www.milwaukeemag.com/7-things-didnt-know-miller-parks-retractable-roof/",
+   "https://www.milwaukeemag.com/american-family-field-is-getting-a-new-scoreboard/",
+   "https://www.sportsvideo.org/2024/02/21/milwaukee-brewers-set-to-debut-two-videoboards-1080p-control-room-on-opening-day/",
+   "https://anc.com/project/milwaukee-brewers",
+   "https://sah-archipedia.org/buildings/WI-01-MI93",
+   "https://www.bdcnetwork.com/home/article/55143875/the-best-of-both-worlds",
+   "https://www.rateyourseats.com/american-family-field/seating/field-bleachers",
+   "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025",
+   "https://commons.wikimedia.org/wiki/Category:American_Family_Field"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "roof_lf",
+     "title": "The roof open: the stack of panels parked over the third-base side, the lights under it and the window wall along the base line",
+     "x": -210.0,
+     "y": 60.0,
+     "z": 185,
+     "yaw": 1.28,
+     "pitch": -0.23,
+     "distance": 290
+    },
+    {
+     "id": "bernie",
+     "title": "Bernie's chalet on its lattice tower at the end of the left-field upper deck and his yellow slide",
+     "x": -186.0,
+     "y": 340.0,
+     "z": 50,
+     "yaw": 0.5,
+     "pitch": 0.04,
+     "distance": 200
+    },
+    {
+     "id": "cf",
+     "title": "Centre field: the 2024 board over the batter's eye in the bulge, the beam carrying the roof's track, the columns and the lights on the beam",
+     "x": 0.0,
+     "y": 410.0,
+     "z": 85,
+     "yaw": 0.0,
+     "pitch": 0.03,
+     "distance": 330
+    },
+    {
+     "id": "rf",
+     "title": "Right field: the bleachers over the visitors' bullpen, the picnic area's corner, the right-field board and the window walls",
+     "x": 225.0,
+     "y": 330.0,
+     "z": 55,
+     "yaw": -0.6,
+     "pitch": 0.05,
+     "distance": 320
+    },
+    {
+     "id": "roof_out",
+     "title": "The roof open from over centre field: both parked stacks and the fan's pivot behind the plate",
+     "x": 0.0,
+     "y": 120.0,
+     "z": 150,
+     "yaw": 3.14159,
+     "pitch": 0.45,
+     "distance": 950
+    },
+    {
+     "id": "lf",
+     "title": "Left field: the loge's seats over the wall with the out-of-town board in it, the Brewers' bullpen and the window wall",
+     "x": -170.0,
+     "y": 300.0,
+     "z": 30,
+     "yaw": 0.55,
+     "pitch": 0.08,
+     "distance": 260
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 342 / 370 / 400 / 374 / 345 (the club's ground rules; the MLB Stats API, Clem and Seamheads 344 down the left-field line), the centre-field bulge at 400 between two roof columns (Clem); 8 ft pole to pole (the ground rules); Savant's 2025 fence model 340.8 / 371.3 / 399.1 / 376.7 / 344.5 and 108,450 sq ft (the traced wall 108,700)",
+     "The right-field corner's fence moved in for the picnic area in 2006 (Clem, Wikipedia; Seamheads 2005), replacing the diagonal hand-operated out-of-town board; the LED out-of-town board on the left-field wall since 2006 (Wikipedia)",
+     "Navy padding, the yellow line on top (the ground rules: all yellow lines in play); in the left-field corner the loge's front stands directly over the wall (Clem) and a ball off the pad above the line is a home run (the ground rules)",
+     "The roof: seven fan-shaped panels pivoting behind home plate on a semicircular track over the outfield, two fixed; open, three nest over the fixed panel on the third-base side and two on the first-base side, each arch higher than the one below (Clem, Milwaukee Magazine); about 600 ft from high above the plate to the beam over the outfield, the ceiling about 200 ft over second base, the tallest arch 30 storeys (Milwaukee Magazine; Clem's 330 ft apex); open or shut in about 10 minutes (Wikipedia); shut for 46 % of games 2021 to 2026 (the box scores)",
+     "Four massive columns carry the roof along the outfield, two of them either side of the centre-field bulge (Clem); Bernie's chalet wraps round the left-field one at the end of the upper deck (Clem), his slide down to a platform after every Brewers home run and win (Wikipedia)",
+     "The centre-field board 12,077 sq ft since 2024 (the club, ANC; 110 x 55 ft from 2011 to 2023); the right-field board 2,840 sq ft since 2024 where the analog clock was (the club); the 300 Level's ribbon pole to pole since 2006; LED displays behind the plate and along the baselines since 2024 (ANC)",
+     "Four decks pole to pole round the plate, the only park built so (Clem): the field level, the loge, the club level (7 rows) and the terrace (Clem's table and profile)",
+     "The bullpens: the Brewers' behind the left-centre wall, the visitors' behind the right-centre wall under the right-field bleachers, sections 101 and 102 directly over it (Rate Your Seats, TickPick, Clem); the home dugout on the first-base side (sections 112 to 114, Rate Your Seats)",
+     "The arched glass window walls along the base lines (530 ft, SAH Archipedia) and under the roof's beam round the outfield (the photos)",
+     "Elevation 597 ft and orientation 129, south-east (the MLB Stats API; Clem: SE); backstop 56 ft (Wikipedia, Seamheads, Clem), foul ground 21,100 sq ft (Clem, Seamheads); dark green seats (the photos)"
+    ],
+    "estimated": [
+     "Every angle of the wall: traced off Clem's diagram at 1.65 ft a pixel (his poles, Savant's gaps and Seamheads' intermediate points agree within a few feet); his centre-field bulge reads 385 at that scale, so it is drawn at the 400 every source gives",
+     "The decks: Clem's grandstand profile at 1.65 ft a pixel (the field level 0 to 66 ft back rising to 17 ft, the loge 58 to 113 ft at 24 to 43, the club 86 to 106 ft at 52 to 61, the terrace 95 to 149 ft at 72 to 109); the outfield decks off his exposed and second-deck diagrams and the photos",
+     "The roof's parked stacks: their plan read off Clem's open-roof diagram (a band about 100 to 120 ft wide from beside the pivot about 160 ft behind the plate to the track near each corner); their underside about 195 ft at the plate's end (Clem's profile: 206 to 219), crowned about 48 ft higher over the infield's level, down to 156 ft on the beam; drawn as a bottom layer and a top one with the trusses on its edges",
+     "The beam over the outfield 124 to 156 ft up, on the track's circle 564 ft from the pivot (the 2018 photos against the 110 x 55 ft board; Clem's closed diagram)",
+     "The 2024 centre-field board 164 x 73.6 ft (its area the club's; its width and height those of the old board with its side panels and the bar under it), 37 ft up; the right-field board 71 x 40 ft at 78.5 deg under the beam",
+     "Bernie's chalet: the tower, the platform 64 ft up, the cabin and the slide's curl and drop read off the 2005 to 2010 photos; the landing platform drawn square",
+     "The lights: two rows of lit fixtures under each parked stack and banks along the beam's top left and right of the board (the 2018, 2021 and 2026 photos)",
+     "Colours: the seats, the navy padding, the roof's grey-green steel and skin, the glass, the grass and the clay read off the photos"
+    ],
+    "missing": [
+     "The roof shut (46 % of games): the game draws the builders' shared dome over the bowl, not the seven panels fanned over the field; a closed fan of panels from a pivot is a shape for the setup chat (D79). Shut, the parked stacks are hidden above the dome from every game camera but the overview",
+     "Bernie sliding after a Brewers home run and win, the call lighting up over his chalet, the fireworks: the cue hook finds an object by name and a look's pieces are merged into batches, so one piece cannot move or light alone (for the setup chat)",
+     "Wording and logos: the boards', signs' and the chalet's words, the retired numbers in their circles, the club's marks (D80); the billboards' art: Billy's style call first (CLAUDE.md rule 6), every slot blank",
+     "The boards before 2024 (the 2001 board over its message board, the 110 x 55 ft board from 2011 with its side panels, the clock in right field): slots carry no seasons, so every season shows the 2024 boards",
+     "The roof's arch trusses as open lattices (drawn as lattice-textured bands), the panels' third and fourth layers on the third-base side and the second on the first-base side (the stack drawn as two layers: the look's piece limit), the pivot's machinery behind the plate",
+     "The brick exterior, the clock tower and the parking lots round the park (Helfaer Field on the old County Stadium site): outside the bowl, seen only from the overview",
+     "The racing sausages, the Barrel Yard and the restaurant's windows under the left-field loge: too small, or under the decks"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The roof open over the third-base side, its trusses and the rows of lights under it, the window wall under it; the 2024 board (must; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:American_Family_Field_during_game_2_of_2026_NLCS.jpg"
+    },
+    {
+     "what": "Both parked stacks from the right-field bleachers, the lights under the first-base stack, the window walls (must; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:American_Family_Field_panoramic_view.jpg"
+    },
+    {
+     "what": "The open stacks from outside: the arched trusses on top (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:American_Family_Field_(October_2023)_01.jpg"
+    },
+    {
+     "what": "Bernie's chalet on its tower and the yellow slide (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Bernie_brewer_dugout_and_slide.jpg"
+    },
+    {
+     "what": "The outfield from the terrace, roof open: the beam with its lights and the retired numbers, the old board, Bernie's slide, the window walls (should; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:MillerParkJuly2018.jpg"
+    },
+    {
+     "what": "The outfield, roof shut: the board, the window walls and their signs, the out-of-town board on the left-field wall (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Miller_Park_2018.jpg"
+    },
+    {
+     "what": "The left-field wall's corner, the loge over it, the lights on the stack's underside, by night (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Brewers_game_Sept_2022.jpg"
+    },
+    {
+     "what": "The whole bowl, roof open, from the first-base loge (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Miller_Park_panorama,_Milwaukee,_August_2013.jpg"
+    },
+    {
+     "what": "The right-field seating and the pitch clock, 2022 (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:American_Family_Field_Pitch_Clock.jpg"
+    },
+    {
+     "what": "The 300 Level ribbon round the bowl, 2006 (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:The_New_Scoreboard_(128265069).jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons MIL 2001 on (Cleveland's 2007 snow series, the Cubs' 2008 Hurricane Ike games, the 2002 All-Star Game and the 2026 World Series noted); Miller Park 2001-2020, American Family Field 2021 on; 2001-2005 posted only (the diagonal right-field corner), 2006 on researched; park_data's 2015 start gone, nothing clipped; Quick Play 2015, 2020, 2024, 2026 and Franchise 2015 and 2026 play it, every season 2001 to 2026 resolves to it and the name follows the year (shots/amfamfield.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 342 / 370 / 400 / 374 / 345 in two sources each (the ground rules, the Stats API, Clem, Seamheads; 344 kept as alt), every angle traced off Clem's diagram, checked against Savant's fence model and Seamheads' intermediate points; 8 ft pole to pole (the ground rules; Seamheads' RF 6 and Savant's 6.7 to 7.1 and 14.8 at the corner in alt); no section 3 difference; poles 40 ft flagged; foul ground 21,100 (Clem) and backstop 56 (Wikipedia, Seamheads); pens sourced (Rate Your Seats, TickPick; spans off Clem); elevation 597 (the Stats API; was 700); orientation 129 (the Stats API, Clem SE; was none); air refitted, carry 0.996 (was 0.983), target 103.9; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: the fan-shaped roof open as its two parked stacks over the base lines with their trusses (shut: the shared dome, missing), Bernie's chalet and slide at the end of the left-field upper deck; the shoulds: the 2024 centre-field board, the arched glass window walls along the base lines and round the outfield; lights as the real ones are: rows under the parked stacks and banks on the outfield beam, no towers; the four decks pole to pole; the right-field board, the out-of-town board (with the line score, D115), the 300 Level ribbon, baseline and backstop LED displays, wall pads, window signs as blank slots; navy padding with the yellow line, green seats; home dugout first base; the generic towers and bands gone"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree; the HR index 103.3 against the target 103.9 (6,000 games, band 8), runs 103.2; the booth dots in Screenshots/hr_wall/american_family_field_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after another park; the look's views (the parked roof, Bernie's chalet, centre field, right field, the roof from above, left field); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (American Family Field joins the look parks), the HR audit, review, boards, depth, parks, features, signage, slots, the cost spec, boardpicture, the season test (amfamfield.spec), the three pinned suites (only this park's game hash moved); the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 200 calls and 15453 triangles (budget 240 / 18,000; was 196 / 11280); the stacks two layers, 106 pieces of the schema's 120"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P25.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "statsapi-venue-32",
+  "seamheads-mil06",
+  "savant-dims-mil",
+  "mlb-mil-rules"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-mil-rules",
+   "url": "https://www.mlb.com/brewers/ballpark/ground-rules"
+  },
+  {
+   "key": "wiki-mil",
+   "url": "https://en.wikipedia.org/wiki/American_Family_Field"
+  },
+  {
+   "key": "rys-mil",
+   "url": "https://www.rateyourseats.com/american-family-field/seating/field-bleachers"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "342 / 370 / 400 / 374 / 345 and the 8 ft wall are the club's own figures (the Stats API, Clem and Seamheads 344 down the left-field line); every angle traced off Clem's diagram and checked against Savant's fence model and Seamheads' intermediate points; the foul poles are not published (40 ft flagged).",
+ "home_seasons": [
+  {
+   "club": "MIL",
+   "name": "Milwaukee Brewers",
+   "from": 2001,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Miller Park",
+   "from": 2001,
+   "to": 2020,
+   "source": "https://en.wikipedia.org/wiki/American_Family_Field"
+  },
+  {
+   "name": "American Family Field",
+   "from": 2021,
+   "to": null,
+   "source": "http://www.andrewclem.com/Baseball/MillerPark.html"
+  }
+ ]
+}

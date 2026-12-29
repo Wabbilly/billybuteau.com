@@ -1,0 +1,1960 @@
+{
+ "schema_version": 1,
+ "id": "turner_field",
+ "name": "Turner Field",
+ "generic_name": "Atlanta 1997-2016",
+ "team": "ATL",
+ "city": "Atlanta, GA",
+ "opened": 1997,
+ "years_active": [
+  1997,
+  2016
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Bermuda).",
+ "altitude_ft": 1001,
+ "orientation": {
+  "bearing_deg": 22.5,
+  "estimated": true,
+  "note": "Clem's stadium table gives the home-to-centre direction as NNE; 22.5 is that compass point, not a measured bearing. Downtown Atlanta stood beyond left and centre."
+ },
+ "backstop_ft": 43,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-atl02",
+  "alt": "Wikipedia and Ballparks of Baseball 43; Seamheads 53 (1997-2002) and 60 (2003-2016); the 2008 club seats behind home made it 43"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 23100,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 43,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 43,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 49.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 43,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 49.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 45.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.7,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.702,
+   "area_check_sqft": 23100
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Clem's estimate, Seamheads the same; fair territory 112,100"
+ },
+ "bullpens": {
+  "location": "home: behind the right-centre wall where the straight RF wall starts (the gate at the corner), under the Chop House; visitors: beyond the LF foul pole in the corner, behind a fence",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "unknown",
+  "assignment": "sourced",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 69.5,
+   "angle_to_deg": 76,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre wall where the straight RF wall starts (the gate at the corner), under the Chop House"
+  },
+  "visitor": {
+   "side": "LF corner",
+   "angle_from_deg": -9,
+   "angle_to_deg": -3,
+   "behind_wall": true,
+   "foul_territory": true,
+   "level": "field",
+   "where": "beyond the LF foul pole in the corner, behind a fence"
+  },
+  "spans": [
+   [
+    -9,
+    -3
+   ],
+   [
+    69.5,
+    76
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "bob-atl02",
+  "note": "both drawn on Clem's diagram (BP in right-centre and beyond the LF pole); the angles are read off it"
+ },
+ "air": {
+  "temp_f": 80.3,
+  "humidity_pct": 55.2,
+  "roof_closed_share": 0.0,
+  "carry": 0.9668,
+  "carry_fit": {
+   "target_hr": 80.7,
+   "real_hr": 72,
+   "seasons": [
+    2015,
+    2016
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 161,
+  "seasons": [
+   2015,
+   2016
+  ],
+  "wind": {
+   "games": 161,
+   "speed_mph": 8.2,
+   "out_mph": 1.19,
+   "out_share": 0.217,
+   "in_share": 0.062,
+   "most_common": "L To R"
+  },
+  "note": "Open air (the Braves 1997 to 2016), downtown Atlanta in summer: 80.3 F at first pitch and 55 % humidity in the Braves' home games 2015-16, the wind mostly across the field (L to R or R to L in 70 % of games). Savant 2016: a quarter of games by day, carry -6.5 ft (temperature +3.0, elevation +2.4, environment -11.9): the low home-run factor is the deep curve to right-centre and that heavy environment together.",
+  "sources": [
+   "statsapi-weather",
+   "iem-ATL",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   68,
+   76,
+   83,
+   86,
+   85,
+   79
+  ],
+  "wind_mph": 6.5,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1996,
+    1996
+   ],
+   "status": "not_researched",
+   "note": "Centennial Olympic Stadium, the 1996 Summer Olympics' athletics stadium (about 85,000 seats): no baseball field (the Olympic baseball tournament was played at Atlanta-Fulton County Stadium). Rebuilt into Turner Field for 1997; not a big-league configuration.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Center_Parc_Stadium",
+    "https://en.wikipedia.org/wiki/Baseball_at_the_1996_Summer_Olympics"
+   ]
+  },
+  {
+   "seasons": [
+    1997,
+    2016
+   ],
+   "status": "researched",
+   "note": "The one outfield of Turner Field, 1997 to 2016: one long curved 8 ft 4 in wall from the LF pole round to a corner just past the 390 marker in right-centre (the Braves' bullpen gate), then a straight wall to the 330 pole. The 2008 club seats behind home cut the backstop to 43 ft (53 to 60 ft before); the outfield never moved. Points between the posted markers traced off Clem's diagram, scaled so CF = 400.",
+   "posted": {
+    "lf_line": 335,
+    "lcf": 380,
+    "cf": 400,
+    "rcf": 390,
+    "rf_line": 330
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 335.0,
+     "height_ft": 8.33,
+     "x_ft": -236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / pole"
+    },
+    {
+     "angle_deg": 3.75,
+     "distance_ft": 342.0,
+     "height_ft": 8.33,
+     "x_ft": -225.5,
+     "y_ft": 257.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 349.0,
+     "height_ft": 8.33,
+     "x_ft": -212.5,
+     "y_ft": 276.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.25,
+     "distance_ft": 356.0,
+     "height_ft": 8.33,
+     "x_ft": -197.8,
+     "y_ft": 296.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "curve",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 364.0,
+     "height_ft": 8.33,
+     "x_ft": -182.0,
+     "y_ft": 315.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.75,
+     "distance_ft": 372.0,
+     "height_ft": 8.33,
+     "x_ft": -164.5,
+     "y_ft": 333.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 380.0,
+     "height_ft": 8.33,
+     "x_ft": -145.4,
+     "y_ft": 351.1,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 380",
+     "note": "the marker sits about 23 deg on Clem's diagram"
+    },
+    {
+     "angle_deg": 26.25,
+     "distance_ft": 384.0,
+     "height_ft": 8.33,
+     "x_ft": -123.4,
+     "y_ft": 363.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 388.0,
+     "height_ft": 8.33,
+     "x_ft": -100.4,
+     "y_ft": 374.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 33.75,
+     "distance_ft": 392.0,
+     "height_ft": 8.33,
+     "x_ft": -76.5,
+     "y_ft": 384.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "curve",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 394.7,
+     "height_ft": 8.33,
+     "x_ft": -51.5,
+     "y_ft": 391.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.25,
+     "distance_ft": 397.3,
+     "height_ft": 8.33,
+     "x_ft": -26.0,
+     "y_ft": 396.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.33,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF 400",
+     "note": "Seamheads 401, Savant measures 401.9"
+    },
+    {
+     "angle_deg": 48.75,
+     "distance_ft": 399.3,
+     "height_ft": 8.33,
+     "x_ft": 26.1,
+     "y_ft": 398.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 398.7,
+     "height_ft": 8.33,
+     "x_ft": 52.0,
+     "y_ft": 395.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 56.25,
+     "distance_ft": 398.0,
+     "height_ft": 8.33,
+     "x_ft": 77.6,
+     "y_ft": 390.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "curve",
+     "note": "traced off Clem's diagram"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 395.3,
+     "height_ft": 8.33,
+     "x_ft": 102.3,
+     "y_ft": 381.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.75,
+     "distance_ft": 392.7,
+     "height_ft": 8.33,
+     "x_ft": 126.2,
+     "y_ft": 371.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 390.0,
+     "height_ft": 8.33,
+     "x_ft": 149.2,
+     "y_ft": 360.3,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 390",
+     "note": "the marker sits about 68 deg on Clem's diagram, just short of the corner"
+    },
+    {
+     "angle_deg": 69.5,
+     "distance_ft": 389.0,
+     "height_ft": 8.33,
+     "x_ft": 161.3,
+     "y_ft": 354.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF corner: the curve ends, the straight RF wall begins (the Braves' pen gate)"
+    },
+    {
+     "angle_deg": 73.05,
+     "distance_ft": 373.7,
+     "height_ft": 8.33,
+     "x_ft": 175.7,
+     "y_ft": 329.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 76.88,
+     "distance_ft": 360.0,
+     "height_ft": 8.33,
+     "x_ft": 190.1,
+     "y_ft": 305.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.99,
+     "distance_ft": 348.0,
+     "height_ft": 8.33,
+     "x_ft": 204.5,
+     "y_ft": 281.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.38,
+     "distance_ft": 338.0,
+     "height_ft": 8.33,
+     "x_ft": 218.9,
+     "y_ft": 257.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.33,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / pole"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "angled_wall",
+     "note": "one long curve from the LF pole to the right-centre corner, then a straight wall to the RF pole (Clem).",
+     "angle_from_deg": 69.5,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "batters_eye",
+     "note": "dark green batter's eye in centre under the big video board.",
+     "angle_from_deg": 41,
+     "angle_to_deg": 49
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1997,
+      2007
+     ],
+     "summary": "Same posted outfield (335 / 380 / 400 / 390 / 330, 8 ft wall). Backstop deeper before the 2008 SunTrust Club seats: Seamheads gives 53 ft (1997 to 2002) and 60 ft (2003 to 2007); Clem gives no earlier figure.",
+     "file_match": "matches: the same outfield as 2008 to 2016, so the park file's wall stands for it; only the backstop differs (53 to 60 ft before the 2008 seats)",
+     "numbers": "posted distances only; wall points not researched",
+     "sources": [
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ATL02",
+      "http://andrewclem.com/Baseball/TurnerField.html"
+     ]
+    },
+    {
+     "seasons": [
+      2008,
+      2016
+     ],
+     "summary": "The game's configuration (covers 2015 and 2016). One big curved 8 ft 4 in wall from the LF pole round to a corner just past the 390 marker in right-centre, then a straight wall to the RF pole. Same outfield as 1997; the only change was the 2008 SunTrust Club seats behind home, which cut the backstop to 43 ft.",
+     "file_match": "matches: the park file's one researched wall (1997 to 2016) is this configuration's wall (V11 P4)",
+     "sources": [
+      "http://andrewclem.com/Baseball/TurnerField.html",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=ATL02",
+      "https://en.wikipedia.org/wiki/Turner_Field",
+      "https://albanyherald.com/?p=127660",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2016&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "cf-board",
+   "kind": "main-board",
+   "angle_deg": 45.0,
+   "distance_ft": 472.0,
+   "width_ft": 79.0,
+   "height_ft": [
+    44.0,
+    115.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "cf-board",
+   "note": "BravesVision, the centre-field board added for 2005, 79 x 71 ft (the park audit's table; Ballparks of Baseball 80 x 72): the game's line score"
+  },
+  {
+   "id": "cf-script-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 45.0,
+   "distance_ft": 474.0,
+   "width_ft": 54,
+   "height_ft": [
+    120.0,
+    134.0
+   ],
+   "base_ft": 119.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club's script on top of the board"
+  },
+  {
+   "id": "cf-static-l1",
+   "kind": "static-billboard",
+   "angle_deg": 38.2,
+   "distance_ft": 475.4,
+   "width_ft": 26.0,
+   "height_ft": [
+    46.0,
+    76.0
+   ],
+   "base_ft": 45.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels flanking the board, two on each side (left, lower)"
+  },
+  {
+   "id": "cf-static-l2",
+   "kind": "static-billboard",
+   "angle_deg": 38.2,
+   "distance_ft": 475.4,
+   "width_ft": 26.0,
+   "height_ft": [
+    80.0,
+    110.0
+   ],
+   "base_ft": 79.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels flanking the board, two on each side (left, upper)"
+  },
+  {
+   "id": "cf-static-r1",
+   "kind": "static-billboard",
+   "angle_deg": 51.8,
+   "distance_ft": 475.4,
+   "width_ft": 26.0,
+   "height_ft": [
+    46.0,
+    76.0
+   ],
+   "base_ft": 45.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels flanking the board, two on each side (right, lower)"
+  },
+  {
+   "id": "cf-static-r2",
+   "kind": "static-billboard",
+   "angle_deg": 51.8,
+   "distance_ft": 475.4,
+   "width_ft": 26.0,
+   "height_ft": [
+    80.0,
+    110.0
+   ],
+   "base_ft": 79.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static panels flanking the board, two on each side (right, upper)"
+  },
+  {
+   "id": "lf-scoreboard",
+   "kind": "video-board",
+   "angle_deg": 11.0,
+   "distance_ft": 451.5,
+   "width_ft": 150,
+   "height_ft": [
+    64.0,
+    78.0
+   ],
+   "base_ft": 62.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the long LED board over the left-field seats (standings and out-of-town scores), on the Sky Field roof"
+  },
+  {
+   "id": "lf-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 4.5,
+   "distance_ft": 451.5,
+   "width_ft": 24,
+   "height_ft": [
+    81.0,
+    92.0
+   ],
+   "base_ft": 80.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static panel over the left-field board"
+  },
+  {
+   "id": "lf-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 8.2,
+   "distance_ft": 451.5,
+   "width_ft": 24,
+   "height_ft": [
+    81.0,
+    92.0
+   ],
+   "base_ft": 80.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static panel over the left-field board"
+  },
+  {
+   "id": "lf-static-3",
+   "kind": "static-billboard",
+   "angle_deg": 13.3,
+   "distance_ft": 451.5,
+   "width_ft": 48,
+   "height_ft": [
+    81.0,
+    92.0
+   ],
+   "base_ft": 80.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the wide static panel over the left-field board"
+  },
+  {
+   "id": "lf-rooftop-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 7.0,
+   "distance_ft": 451.5,
+   "width_ft": 66,
+   "height_ft": [
+    94.0,
+    106.0
+   ],
+   "base_ft": 92.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit letters on top of the left-field structure"
+  },
+  {
+   "id": "rf-clock-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 73.0,
+   "distance_ft": 425.9,
+   "width_ft": 46,
+   "height_ft": [
+    47.0,
+    57.0
+   ],
+   "base_ft": 46.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign with the clock on the Chop House's roof"
+  },
+  {
+   "id": "rf-video-board",
+   "kind": "video-board",
+   "angle_deg": 82.0,
+   "distance_ft": 405.7,
+   "width_ft": 34,
+   "height_ft": [
+    30.0,
+    44.0
+   ],
+   "base_ft": 26.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small LED board over the right-field seats"
+  },
+  {
+   "id": "rf-static",
+   "kind": "static-billboard",
+   "angle_deg": 64.0,
+   "distance_ft": 452.5,
+   "width_ft": 40,
+   "height_ft": [
+    28.0,
+    40.0
+   ],
+   "base_ft": 26.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "a static sign over the right-centre seats"
+  },
+  {
+   "id": "ribbon-ud-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -31,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-ud",
+   "note": "the 1,080 ft LED ribbon on the upper deck's fascia (2005), third-base half"
+  },
+  {
+   "id": "ribbon-ud-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 96,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-ud",
+   "note": "the upper deck's ribbon, first-base half"
+  },
+  {
+   "id": "ribbon-ud-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 84.5,
+   "angle_to_deg": 96,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-ud",
+   "note": "the upper deck's ribbon where it wraps into the right-field corner"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -1,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the boards along the club level's fascia, third-base half"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 96,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "size_estimated": true,
+   "note": "the boards along the club level's fascia, first-base half"
+  },
+  {
+   "id": "lf-club-signs",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 23.5,
+   "thick_ft": 4,
+   "content": null,
+   "size_estimated": true,
+   "note": "the signs along the 755 Club's fascia over the left-field bleachers"
+  },
+  {
+   "id": "lcf-ribbon",
+   "kind": "board",
+   "angle_deg": 31.0,
+   "beyond_ft": 30,
+   "on_deck": true,
+   "width_ft": 80,
+   "height_ft": [
+    0.0,
+    4.0
+   ],
+   "default": "#1c2230",
+   "palette": [
+    "#1c2230",
+    "#1c2230"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 26,
+   "size_estimated": true,
+   "note": "the LED ribbon along the back of the pavilion seats (left-centre): it carries the line score, since the big board is above the booth's picture (D115)"
+  },
+  {
+   "id": "rcf-ribbon",
+   "kind": "board",
+   "angle_deg": 59.0,
+   "beyond_ft": 30,
+   "on_deck": true,
+   "width_ft": 80,
+   "height_ft": [
+    0.0,
+    4.0
+   ],
+   "default": "#1c2230",
+   "palette": [
+    "#1c2230",
+    "#1c2230"
+   ],
+   "led": true,
+   "content": "linescore",
+   "sweet_ft": 26,
+   "size_estimated": true,
+   "note": "the LED ribbon along the back of the pavilion seats (right-centre): it carries the line score, since the big board is above the booth's picture (D115)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 14,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 28,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads on the left-field wall"
+  },
+  {
+   "id": "wall-led-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 14,
+   "angle_to_deg": 30,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small out-of-town LED strip in the left-field wall"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 30,
+   "angle_to_deg": 40.5,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 28,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads up to the batter's eye"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 49.5,
+   "angle_to_deg": 60,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 28,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the batter's eye"
+  },
+  {
+   "id": "wall-led-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 60,
+   "angle_to_deg": 76,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 200,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the out-of-town LED strip in the right-field wall"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 76,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    1.5,
+    6.8
+   ],
+   "panel_ft": 28,
+   "size_estimated": true,
+   "content": null,
+   "note": "static pads to the right-field pole"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": -34,
+   "angle_to": 22,
+   "beyond": 1400,
+   "depth": 900,
+   "heights": [
+    140,
+    1000
+   ],
+   "count": 20,
+   "seed": 41,
+   "note": "downtown Atlanta about a mile north, over left field and the open third-base corner (the towers to about 1,000 ft)",
+   "distance": 1778.9
+  },
+  {
+   "id": "summerhill-trees",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 50,
+   "angle_to": 110,
+   "beyond": 260,
+   "count": 9,
+   "height": 46,
+   "note": "the trees of the neighbourhood beyond right field",
+   "distance": 659.1
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Turner Field (the Braves 1997 to 2016) as it was 2008 to 2016. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's diagram and photographs and are estimates unless the checklist says real.",
+  "structure": "#b7b1a4",
+  "seat": "#1f2d55",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the lower deck (46 rows from the Olympic bowl, a concourse part way up), the club level, the upper deck under the canopy that carries the lights",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1f2d55"
+     },
+     {
+      "front": 66,
+      "depth": 20,
+      "bottom": 42,
+      "top": 51,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     },
+     {
+      "front": 78,
+      "depth": 66,
+      "bottom": 66,
+      "top": 112,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 30,
+     "color": "#4a5c52",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1f2d55"
+     },
+     {
+      "front": 66,
+      "depth": 20,
+      "bottom": 42,
+      "top": 51,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     },
+     {
+      "front": 78,
+      "depth": 66,
+      "bottom": 66,
+      "top": 112,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 30,
+     "color": "#4a5c52",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -30,
+    "note": "the third-base side: the upper deck runs on to here and stops short of the left-field corner (Clem: 'truncated on the third base side')",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1f2d55"
+     },
+     {
+      "front": 66,
+      "depth": 20,
+      "bottom": 42,
+      "top": 51,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     },
+     {
+      "front": 78,
+      "depth": 66,
+      "bottom": 66,
+      "top": 112,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 30,
+     "color": "#4a5c52",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": -30,
+    "angle_to": 0,
+    "note": "the third-base line out to the left-field pole: the lower deck and the club level, no upper deck: the open corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1f2d55"
+     },
+     {
+      "front": 66,
+      "depth": 20,
+      "bottom": 42,
+      "top": 51,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 58,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 24,
+    "note": "left field: the Field Pavilion bleachers 5 ft behind the wall, the 755 Club's two levels behind them, and on their roof the open concourse (Sky Field) under the out-of-town board",
+    "decks": [
+     {
+      "front": 5,
+      "depth": 40,
+      "bottom": 5,
+      "top": 22,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 2
+     },
+     {
+      "front": 46,
+      "depth": 30,
+      "bottom": 30,
+      "top": 44,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 62,
+     "front": 44,
+     "depth": 36,
+     "color": "#3e5a4a",
+     "style": "flat"
+    },
+    "back": {
+     "height": 62,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 24,
+    "angle_to": 41,
+    "note": "left-centre: the Field Pavilion bleachers",
+    "decks": [
+     {
+      "front": 5,
+      "depth": 40,
+      "bottom": 5,
+      "top": 22,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 26,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 41,
+    "angle_to": 49,
+    "note": "centre: the dark green batter's eye, the grass plot behind the fence, the board's tower",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 49,
+    "angle_to": 69.5,
+    "note": "right-centre: the Field Pavilion bleachers",
+    "decks": [
+     {
+      "front": 5,
+      "depth": 40,
+      "bottom": 5,
+      "top": 22,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 26,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 69.5,
+    "angle_to": 78,
+    "note": "the Braves' bullpen behind the wall, the Chop House's decks over and behind it",
+    "decks": [
+     {
+      "front": 30,
+      "depth": 30,
+      "bottom": 16,
+      "top": 26,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 78,
+    "angle_to": 84,
+    "note": "the right-field pavilion",
+    "decks": [
+     {
+      "front": 5,
+      "depth": 40,
+      "bottom": 5,
+      "top": 22,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 26,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 84,
+    "angle_to": 96,
+    "note": "the right-field corner: the pavilion, and the upper deck wrapping round the corner over it (Clem: like Jacobs Field)",
+    "decks": [
+     {
+      "front": 5,
+      "depth": 46,
+      "bottom": 5,
+      "top": 26,
+      "seat": "#1f2d55",
+      "fascia": "#3e5a4a",
+      "fascia_ft": 2
+     },
+     {
+      "front": 44,
+      "depth": 58,
+      "bottom": 54,
+      "top": 96,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 108,
+     "front": 94,
+     "depth": 26,
+     "color": "#4a5c52",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 104,
+     "color": "#b7b1a4"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 150,
+    "note": "the right-field line and the first-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 34,
+      "seat": "#1f2d55"
+     },
+     {
+      "front": 66,
+      "depth": 20,
+      "bottom": 42,
+      "top": 51,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     },
+     {
+      "front": 78,
+      "depth": 66,
+      "bottom": 66,
+      "top": 112,
+      "seat": "#1f2d55",
+      "fascia": "#14213f",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 124,
+     "front": 122,
+     "depth": 30,
+     "color": "#4a5c52",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#b7b1a4"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#14213f",
+    "top": "yellow",
+    "note": "navy padding 8 ft 4 in all round with the yellow line on top"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8a3b",
+    "#49984a"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 20,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#a2603f",
+   "track": {
+    "width_ft": 15,
+    "color": "#97553a"
+   },
+   "note": "Bermuda grass in the outfield cut in straight stripes toward centre (the 2013 photo; a diamond checker in 2009); Georgia red clay; the colours are estimates"
+  },
+  "lights": [
+   {
+    "angle": -115,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": -88,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": -60,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": 120,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": 150,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": 180,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": 205,
+    "kind": "roof",
+    "height": 140,
+    "width": 44,
+    "rows": 4
+   },
+   {
+    "angle": -34,
+    "kind": "tower",
+    "height": 150,
+    "width": 52,
+    "rows": 5,
+    "back": 150
+   },
+   {
+    "angle": 92,
+    "kind": "tower",
+    "height": 140,
+    "width": 48,
+    "rows": 5,
+    "back": 112
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10469340,
+    "hemiSky": 15265008,
+    "sun": 1.25,
+    "sunColor": 16773592
+   },
+   "dusk": {
+    "sky": 15119498,
+    "hemiSky": 15916232
+   }
+  },
+  "eye": {
+   "angle_from": 41,
+   "angle_to": 49,
+   "height": 24,
+   "depth": 30,
+   "color": "#2b4733"
+  },
+  "drop_landmarks": [
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "board-tower",
+    "shape": "box",
+    "angle": 45,
+    "distance": 478.0,
+    "z": 0,
+    "w": 150,
+    "d": 10,
+    "h": 117.0,
+    "color": "#27402f",
+    "note": "the dark green tower that carries the board and the panels either side, rising behind the batter's eye"
+   },
+   {
+    "id": "board-cap",
+    "shape": "box",
+    "angle": 45,
+    "distance": 475.0,
+    "z": 117.0,
+    "w": 152,
+    "d": 6,
+    "h": 2.5,
+    "color": "#1d3024",
+    "note": "the cap along the tower's top"
+   },
+   {
+    "id": "eye-plot",
+    "shape": "box",
+    "angle": 45,
+    "beyond": 6,
+    "z": 0,
+    "w": 70,
+    "d": 52,
+    "h": 0.4,
+    "color": "#4f8e45",
+    "note": "the plot of grass behind the centre-field fence the grounds crew used to patch the field (Clem)"
+   },
+   {
+    "id": "chophouse",
+    "shape": "box",
+    "angle": 73,
+    "beyond": 70,
+    "z": 0,
+    "w": 96,
+    "d": 40,
+    "h": 44,
+    "color": "#9a4a35",
+    "finish": "brick",
+    "note": "the Braves Chop House, 8,000 sq ft of brick restaurant behind the right-centre seats, over the Braves' bullpen"
+   },
+   {
+    "id": "chophouse-deck",
+    "shape": "box",
+    "angle": 73,
+    "beyond": 62,
+    "z": 30,
+    "w": 100,
+    "d": 14,
+    "h": 1.5,
+    "color": "#3e5a4a",
+    "note": "its open deck looking over the field"
+   },
+   {
+    "id": "chophouse-rail",
+    "shape": "box",
+    "angle": 73,
+    "beyond": 55.5,
+    "z": 31.5,
+    "w": 100,
+    "d": 0.6,
+    "h": 3.5,
+    "color": "#3e5a4a",
+    "note": "the deck's rail"
+   },
+   {
+    "id": "chophouse-roof",
+    "shape": "box",
+    "angle": 73,
+    "beyond": 68,
+    "z": 44,
+    "w": 104,
+    "d": 46,
+    "h": 2.5,
+    "color": "#3e5a4a",
+    "note": "the green roof"
+   },
+   {
+    "id": "pen-floor-r",
+    "shape": "box",
+    "angle": 72.8,
+    "beyond": 2,
+    "z": 0,
+    "w": 84,
+    "d": 24,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "note": "the Braves' bullpen behind the straight right-field wall, from the gate at the corner"
+   },
+   {
+    "id": "pen-floor-l",
+    "shape": "box",
+    "angle": -6,
+    "distance": 352,
+    "z": 0,
+    "w": 60,
+    "d": 20,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "turn_deg": 82,
+    "note": "the visitors' bullpen in the left-field corner past the pole, behind a fence"
+   },
+   {
+    "id": "pen-fence-l",
+    "shape": "box",
+    "angle": -6,
+    "distance": 340,
+    "z": 0,
+    "w": 60,
+    "d": 0.6,
+    "h": 6,
+    "color": "#14213f",
+    "turn_deg": 82,
+    "note": "the fence between the visitors' pen and the field"
+   },
+   {
+    "id": "club-glass-lf",
+    "shape": "box",
+    "angle": 12,
+    "beyond": 80,
+    "z": 46,
+    "w": 170,
+    "d": 3,
+    "h": 13,
+    "color": "#36454f",
+    "finish": "windows",
+    "note": "the 755 Club's glass over the left-field bleachers"
+   },
+   {
+    "id": "skyfield-rail",
+    "shape": "box",
+    "angle": 12,
+    "beyond": 44.5,
+    "z": 62,
+    "w": 180,
+    "d": 0.6,
+    "h": 4,
+    "color": "#3e5a4a",
+    "note": "the rail along the open concourse on the left-field roof (Sky Field)"
+   },
+   {
+    "id": "skyfield-shade",
+    "shape": "box",
+    "angle": 4,
+    "beyond": 60,
+    "z": 72,
+    "w": 44,
+    "d": 20,
+    "h": 1.5,
+    "color": "#e7e3d8",
+    "note": "a shade canopy on Sky Field"
+   },
+   {
+    "id": "bottle-body",
+    "shape": "cylinder",
+    "angle": 1.5,
+    "beyond": 74,
+    "z": 62,
+    "w": 11,
+    "d": 11,
+    "h": 22,
+    "color": "#3b1d14",
+    "note": "the 38 ft bottle on Sky Field that set off fireworks after Braves home runs: its body"
+   },
+   {
+    "id": "bottle-label",
+    "shape": "cylinder",
+    "angle": 1.5,
+    "beyond": 74,
+    "z": 70,
+    "w": 11.6,
+    "d": 11.6,
+    "h": 7,
+    "color": "#6a717b",
+    "note": "its label band (a video screen from 2009; a blank switched-off screen here)"
+   },
+   {
+    "id": "bottle-shoulder",
+    "shape": "cone",
+    "angle": 1.5,
+    "beyond": 74,
+    "z": 84,
+    "w": 11,
+    "d": 11,
+    "h": 9,
+    "color": "#3b1d14",
+    "note": "the shoulder"
+   },
+   {
+    "id": "bottle-neck",
+    "shape": "cylinder",
+    "angle": 1.5,
+    "beyond": 74,
+    "z": 90,
+    "w": 4,
+    "d": 4,
+    "h": 10,
+    "color": "#3b1d14",
+    "note": "the neck"
+   },
+   {
+    "id": "press-boxes",
+    "shape": "box",
+    "angle": 225,
+    "distance": 175,
+    "z": 52,
+    "w": 150,
+    "d": 4,
+    "h": 12,
+    "color": "#3c4a52",
+    "finish": "windows",
+    "note": "the press boxes on two levels behind home, between the club level and the upper deck"
+   }
+  ],
+  "backstop": {
+   "padding": "#14213f",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turner_Field",
+   "http://andrewclem.com/Baseball/TurnerField.html",
+   "http://andrewclem.com/Baseball/Diag/TurnerField.gif",
+   "http://andrewclem.com/Baseball/Photos/TurnerField_grand_view_BHP_UD.jpg",
+   "https://www.ballparksofbaseball.com/ballparks/turner-field/",
+   "https://commons.wikimedia.org/wiki/File:Turner_Field_Panorama_From_Outfield.jpg",
+   "https://commons.wikimedia.org/wiki/File:Turner_Field_2013.jpg",
+   "https://ballparkdigest.com/201204184748/major-league-baseball/visits/turner-field-atlanta-braves",
+   "https://newballpark.org/2013/10/29/turner-field/",
+   "https://www.buildings.com/architecture/interiors/article/55256987/giant-high-definition-led-display-for-turner-field"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "The centre-field board on its green tower over the batter's eye, the panels either side, the script on top",
+     "x": 0,
+     "y": 470,
+     "z": 80,
+     "yaw": 0,
+     "pitch": 0.05,
+     "distance": 300
+    },
+    {
+     "id": "skyfield",
+     "title": "Left field: the bleachers, the 755 Club, Sky Field on its roof with the bottle, the out-of-town board and the letters; downtown beyond",
+     "x": -294,
+     "y": 327,
+     "z": 70,
+     "yaw": 0.75,
+     "pitch": 0.06,
+     "distance": 300
+    },
+    {
+     "id": "chophouse",
+     "title": "The Chop House over the Braves' bullpen in right-centre, the straight right-field wall",
+     "x": 202,
+     "y": 380,
+     "z": 30,
+     "yaw": -0.5,
+     "pitch": 0.08,
+     "distance": 260
+    },
+    {
+     "id": "corner_3b",
+     "title": "The open third-base corner: the upper deck stopping short, the lattice light tower at its end, the visitors' pen past the pole",
+     "x": -344,
+     "y": 161,
+     "z": 70,
+     "yaw": 1.2,
+     "pitch": 0.08,
+     "distance": 330
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 335 / 380 / 400 / 390 / 330, one outfield 1997 to 2016 (Clem, Seamheads, Wikipedia)",
+     "Wall 8 ft 4 in all round, navy padding with the yellow line on top (AP 2017; Clem's photo)",
+     "Backstop 43 ft since the 2008 club seats behind home (Clem, Wikipedia); foul ground 23,100 sq ft (clem-stats)",
+     "Bullpens: the Braves behind the right-centre wall under the Chop House, the visitors beyond the left-field pole (Ballparks of Baseball, Clem's diagram)",
+     "Home dugout on the first-base side (Ballparks of Baseball)",
+     "Three tiers: the lower deck (46 rows), the club level, the upper deck; the upper deck wraps round the right-field corner and stops short on the third-base side (Clem, Ballparks of Baseball)",
+     "Navy seats on every level; muted green steel on the columns, trusses and rails (Ballparks of Baseball, newballpark.org)",
+     "The centre-field board, 79 x 71 ft (2005), over the dark green batter's eye, with static panels two on each side and the club's script on top (park audit 2.3; Clem's 2009 photo)",
+     "The 1,080 ft LED ribbon on the upper deck's fascia (2005, Wikipedia)",
+     "Field Pavilion bleachers round the outfield, 5 ft behind the wall (Clem)",
+     "The Chop House, a restaurant over the Braves' bullpen in right-centre (Ballparks of Baseball)",
+     "Sky Field, the open upper-level concourse in left field, and its 38 ft bottle (Ballparks of Baseball, Wikipedia)",
+     "Downtown Atlanta beyond left field and the open third-base corner (Clem's photo, ballparkdigest)",
+     "The grass plot behind the centre-field fence (Clem)",
+     "Elevation 1,001 ft (Savant); the air of the Braves' 2015-16 home games: 80.3 F at first pitch (box scores), 55 % humidity (ATL), the wind mostly across (research.json)"
+    ],
+    "estimated": [
+     "Every angle, deck depth and height: read off Clem's diagram and the photos (the lower deck to 34 ft, the club level to 51, the upper deck 66 to 112, the canopy at 124)",
+     "Wall points between the posted markers and the right-centre corner (about 69.5 deg), traced off Clem's diagram",
+     "Lights: seven banks on standards on the upper deck's canopy and a lattice tower at each end of the upper deck (the 3B end and the right-field corner), from the 2014 panorama and Clem's profile; no source counts them",
+     "The board stands 472 ft out, 44 to 115 ft up, on a green tower 150 ft wide; the panels 26 x 30 ft",
+     "The left-field structure: the out-of-town board about 150 x 14 ft, three panels and the letters above it, Sky Field on its roof at 62 ft",
+     "The Chop House 96 x 40 x 44 ft of brick with a green roof and an open deck",
+     "The bottle at the left-field corner of Sky Field; its label band a blank screen",
+     "Orientation NNE (Clem's table; his diagram draws centre nearly due north)",
+     "Mowing in straight stripes (the 2013 photo; Clem's 2009 photo shows a checker), the clay and track colours",
+     "Every billboard slot's size and place but the main board's and the ribbon's length",
+     "The two LED ribbons along the back of the pavilion seats either side of centre (the 2013 photo): they carry the line score where the booth sees it (D115), 80 ft each"
+    ],
+    "missing": [
+     "The 40 ft cow on the left-field roof (2008 to 2015): a sponsor's mascot (D80), and pieces have no seasons",
+     "The Grand Entry Plaza, Monument Grove and the 715 ball photo behind the board: behind the board's tower from every game camera",
+     "The 22 Olympic pillars beyond left field: outside the stands, out of every game camera's picture",
+     "The lattice of the light towers and the canopy's trusses: plain boxes (no lattice shape)",
+     "The brick and limestone outer wall: behind the stands from every game camera",
+     "The bottle's fireworks after Braves home runs: look.cues has no fireworks picture (for the setup chat)",
+     "The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "Older boards (before 2005) and the configurations' backstops before 2008: slots and backstop have no seasons"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The centre-field board on its tower, the panels either side, the script (must)",
+     "url": "http://andrewclem.com/Baseball/Photos/TurnerField_grand_view_BHP_UD.jpg"
+    },
+    {
+     "what": "Sky Field and the bottle in left field (must)",
+     "url": "https://ballparkdigest.com/201204184748/major-league-baseball/visits/turner-field-atlanta-braves"
+    },
+    {
+     "what": "The Chop House over the Braves' bullpen in right-centre (must)",
+     "url": "http://andrewclem.com/Baseball/Photos/TurnerField_grand_view_BHP_UD.jpg"
+    },
+    {
+     "what": "The wall: one curve to right-centre, then straight to the pole (must)",
+     "url": "http://andrewclem.com/Baseball/Diag/TurnerField.gif"
+    },
+    {
+     "what": "Downtown Atlanta over left field (must)",
+     "url": "http://andrewclem.com/Baseball/Photos/TurnerField_grand_view_BHP_UD.jpg"
+    },
+    {
+     "what": "The light banks on the canopy and the tower at the end of the upper deck (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Turner_Field_Panorama_From_Outfield.jpg"
+    },
+    {
+     "what": "The lights by night (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Turner_Field_2013.jpg"
+    },
+    {
+     "what": "Billboards: the board's panels, the left-field board, panels and letters, the right-field signs",
+     "url": "http://andrewclem.com/Baseball/Photos/TurnerField_grand_view_BHP_UD.jpg"
+    },
+    {
+     "what": "Billboards: the ribbons on the upper deck and the club level, the wall pads",
+     "url": "https://commons.wikimedia.org/wiki/File:Turner_Field_Panorama_From_Outfield.jpg"
+    },
+    {
+     "what": "The three tiers, the open third-base corner, the pavilion seats (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Turner_Field_Panorama_From_Outfield.jpg"
+    },
+    {
+     "what": "The visitors' bullpen past the left-field pole (should)",
+     "url": "http://andrewclem.com/Baseball/Diag/TurnerField.gif"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons ATL 1997 to 2016; names Centennial Olympic Stadium 1996, Turner Field 1997-2016, Georgia State Stadium 2017-2020, Center Parc Stadium 2020 on; configurations 1996 (not_researched: no baseball field) and 1997-2016 (researched, the one outfield); nothing clipped to 2015; Quick Play and Franchise 2015 and 2016 play Turner Field (shots/turnerfield.spec.ts), 1997 and 2014 too, 2017 Truist Park"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in Clem, Seamheads and Wikipedia; 8 ft 4 in all round (AP 2017); no section 3 difference; poles 40 ft flagged (none published); foul ground 23,100 and backstop 43 sourced; pens sourced; elevation 1,001 ft (Savant); orientation NNE flagged; air from the Braves' 2015-16 home games (80.3 F, 55 % at ATL, wind on file), carry 0.967 fitted to Savant 2015-16 (HR 72, target 80.7 after the league's centre, 81.3 before); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the board, Sky Field and the bottle, the Chop House, the wall, the skyline); the shoulds (three tiers of navy seats, the ribbons, the pavilion bleachers with the gap, the visitors' pen past the pole); lights as banks on the canopy and two towers; billboard slots blank where the real ones were; what is not drawn is under missing; the line score also on the pavilion's two LED ribbons, where the booth sees it (D115)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (1,595 landings, 300 fouls, 146 off the wall, 37 robbed); HR index 80.7 against the target 80.7 (6,000 games, 2025 players; 84.5 with the 2016 players, 3,000 games), runs 96.1 (real 96); booth dots Screenshots/hr_wall/turner_field_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views; the photo links; the checklist and these boxes; the picker's picture"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; turnerField.test, homePark.test, look.test, hr-audit, the season spec, review, cost, the park specs; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 206 calls, 15,796 triangles from the booth (budget 240 / 18,000; Yankee Stadium's cap 220); the whole frame 276 / 16,136"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, plan/V11_BUILD_LOG_P4.md, DECISIONS, STATE, LOG"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki-atl02",
+  "clem-atl02",
+  "seamheads-atl02",
+  "bob-atl02"
+ ],
+ "number_sources": [
+  {
+   "key": "ap-atl-2017",
+   "url": "https://albanyherald.com/?p=127660"
+  },
+  {
+   "key": "clem-atl02",
+   "url": "http://andrewclem.com/Baseball/TurnerField.html"
+  },
+  {
+   "key": "bob-atl02",
+   "url": "https://www.ballparksofbaseball.com/ballparks/turner-field/"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "335/380/400/390/330 in Clem, Seamheads and Wikipedia; 8 ft 4 in all round (AP 2017); the curve between the markers and the right-centre corner (about 69.5 deg) are traced off Clem's diagram; backstop 43 since 2008.",
+ "home_seasons": [
+  {
+   "club": "ATL",
+   "name": "Atlanta Braves",
+   "from": 1997,
+   "to": 2016
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Centennial Olympic Stadium",
+   "from": 1996,
+   "to": 1996,
+   "source": "https://en.wikipedia.org/wiki/Center_Parc_Stadium"
+  },
+  {
+   "name": "Turner Field",
+   "from": 1997,
+   "to": 2016,
+   "source": "https://en.wikipedia.org/wiki/Center_Parc_Stadium"
+  },
+  {
+   "name": "Georgia State Stadium",
+   "from": 2017,
+   "to": 2020,
+   "source": "https://en.wikipedia.org/wiki/Center_Parc_Stadium"
+  },
+  {
+   "name": "Center Parc Stadium",
+   "from": 2020,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Center_Parc_Stadium"
+  }
+ ]
+}

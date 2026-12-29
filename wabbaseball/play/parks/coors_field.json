@@ -1,0 +1,2724 @@
+{
+ "schema_version": 1,
+ "id": "coors_field",
+ "name": "Coors Field",
+ "generic_name": "Denver 1995-",
+ "team": "COL",
+ "city": "Denver, CO",
+ "opened": 1995,
+ "years_active": [
+  1995,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 5200,
+ "orientation": {
+  "bearing_deg": 0,
+  "estimated": false,
+  "note": "Clem's table (clem-stats): home to centre N; the 2004 aerial on Commons puts centre field about 4 deg east of north."
+ },
+ "backstop_ft": 50,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Seamheads 56 for 1995 to 2002, 50 since 2003; Clem dates the two rows of box seats that took about 6 ft to 2005; Wikipedia 56"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 24900,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 50,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 50,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 46.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 347.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 50,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 50.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 46.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 37.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.9,
+     "estimated": true
+    },
+    {
+     "along_ft": 350.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.723,
+   "area_check_sqft": 24900
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": ""
+ },
+ "bullpens": {
+  "location": "home: behind the RCF fence from the right-centre corner, beside the trees and fountains; visitors: behind the RCF fence beside the home pen",
+  "in_play": false,
+  "visible": true,
+  "layout": "stacked",
+  "orientation": "unknown",
+  "assignment": "unknown",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 55,
+   "angle_to_deg": 70,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the RCF fence from the right-centre corner, beside the trees and fountains"
+  },
+  "visitor": {
+   "side": "RCF",
+   "angle_from_deg": 55,
+   "angle_to_deg": 70,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the RCF fence beside the home pen"
+  },
+  "spans": [
+   [
+    55,
+    70
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "idea-col",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 75.8,
+  "humidity_pct": 33.4,
+  "roof_closed_share": 0.0,
+  "carry": 0.9716,
+  "carry_fit": {
+   "target_hr": 106.2,
+   "real_hr": 108.2,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 484,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 484,
+   "speed_mph": 6.8,
+   "out_mph": -1.68,
+   "out_share": 0.227,
+   "in_share": 0.393,
+   "most_common": "R To L"
+  },
+  "note": "5,200 ft: the thinnest air in the majors by far (Savant: +23.5 ft from elevation). Balls have been kept in a humidor since 2002, and Savant's environment term is -5 ft, so the net is about +19 ft, not the full altitude effect. Dry (33 % humidity).",
+  "sources": [
+   "statsapi-weather",
+   "iem-DEN",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   58,
+   67,
+   78,
+   84,
+   81,
+   73
+  ],
+  "wind_mph": 8,
+  "exposure": 0.9,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1995,
+    1999
+   ],
+   "status": "researched",
+   "note": "Opening heights: 8 ft LF to the right-centre corner, the bullpen fence 7 ft 9 in (16 ft 6 in less the 8 ft 9 in added in 2016), the right-field scoreboard wall 14 ft (Clem, Seamheads).",
+   "posted": {
+    "lf_line": 347,
+    "lcf": 390,
+    "cf": 415,
+    "rcf": 375,
+    "rf_line": 350,
+    "other": [
+     {
+      "label": "LCC",
+      "distance_ft": 420
+     },
+     {
+      "label": "RCC",
+      "distance_ft": 424
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 347.0,
+     "height_ft": 8.0,
+     "x_ft": -245.4,
+     "y_ft": 245.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.56,
+     "distance_ft": 349.0,
+     "height_ft": 8.0,
+     "x_ft": -231.0,
+     "y_ft": 261.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.07,
+     "distance_ft": 352.3,
+     "height_ft": 8.0,
+     "x_ft": -216.6,
+     "y_ft": 277.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.5,
+     "distance_ft": 356.9,
+     "height_ft": 8.0,
+     "x_ft": -202.2,
+     "y_ft": 294.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the left-field corner section"
+    },
+    {
+     "angle_deg": 15.23,
+     "distance_ft": 365.6,
+     "height_ft": 8.0,
+     "x_ft": -181.6,
+     "y_ft": 317.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.7,
+     "distance_ft": 376.7,
+     "height_ft": 8.0,
+     "x_ft": -161.0,
+     "y_ft": 340.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.9,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -140.4,
+     "y_ft": 363.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF marker (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 27.58,
+     "distance_ft": 404.2,
+     "height_ft": 8.0,
+     "x_ft": -121.0,
+     "y_ft": 385.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 420.0,
+     "height_ft": 8.0,
+     "x_ft": -101.6,
+     "y_ft": 407.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-centre corner (Seamheads 420)"
+    },
+    {
+     "angle_deg": 35.62,
+     "distance_ft": 415.6,
+     "height_ft": 8.0,
+     "x_ft": -67.7,
+     "y_ft": 410.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.31,
+     "distance_ft": 413.9,
+     "height_ft": 8.0,
+     "x_ft": -33.9,
+     "y_ft": 412.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 415.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 415.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.8,
+     "distance_ft": 418.1,
+     "height_ft": 8.0,
+     "x_ft": 35.0,
+     "y_ft": 416.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.5,
+     "distance_ft": 424.0,
+     "height_ft": 7.75,
+     "x_ft": 70.0,
+     "y_ft": 418.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre corner, the bullpen fence begins (Seamheads 424)"
+    },
+    {
+     "angle_deg": 58.12,
+     "distance_ft": 408.9,
+     "height_ft": 7.75,
+     "x_ft": 92.8,
+     "y_ft": 398.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.01,
+     "distance_ft": 395.6,
+     "height_ft": 7.75,
+     "x_ft": 115.7,
+     "y_ft": 378.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.14,
+     "distance_ft": 384.3,
+     "height_ft": 7.75,
+     "x_ft": 138.6,
+     "y_ft": 358.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 375.0,
+     "height_ft": 14.0,
+     "x_ft": 161.4,
+     "y_ft": 338.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF marker, the scoreboard wall begins (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 75.17,
+     "distance_ft": 367.7,
+     "height_ft": 14.0,
+     "x_ft": 184.8,
+     "y_ft": 317.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.0,
+     "height_ft": 14.0,
+     "x_ft": 208.2,
+     "y_ft": 297.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.99,
+     "distance_ft": 361.1,
+     "height_ft": 14.0,
+     "x_ft": 227.2,
+     "y_ft": 280.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 361.0,
+     "height_ft": 14.0,
+     "x_ft": 246.2,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the angle in the right-field corner (Clem)"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 350.0,
+     "height_ft": 14.0,
+     "x_ft": 247.5,
+     "y_ft": 247.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 347.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 350.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "altitude",
+     "note": "5,200 ft; before the humidor (2002) the ball carried farther still."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      1995,
+      1999
+     ],
+     "summary": "Opening field. Four straight runs: the pole (347) out to the 420 left-centre corner (the 390 marker on the way), a flat centre-field run past the 415 marker to the 424 right-centre corner, then in past the 375 marker to the angle in the right-field corner and the 350 pole (Seamheads' corners, Clem's diagram). 8 ft from the LF corner to right-centre, the bullpen fence about 7 ft 9 in (16 ft 6 in less the 8 ft 9 in added in 2016), the right-field scoreboard wall 14 ft. Backstop 56 (Seamheads; 50 from 2003 there, Clem dates the two rows of box seats to 2005).",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Coors_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=DEN02",
+      "http://andrewclem.com/Baseball/CoorsField.html",
+      "http://andrewclem.com/Baseball/Diag/CoorsField_full.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2000,
+    2002
+   ],
+   "status": "researched",
+   "note": "The right-field scoreboard wall 17 ft (Clem, Seamheads); the rest as 1995.",
+   "posted": {
+    "lf_line": 347,
+    "lcf": 390,
+    "cf": 415,
+    "rcf": 375,
+    "rf_line": 350,
+    "other": [
+     {
+      "label": "LCC",
+      "distance_ft": 420
+     },
+     {
+      "label": "RCC",
+      "distance_ft": 424
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 347.0,
+     "height_ft": 8.0,
+     "x_ft": -245.4,
+     "y_ft": 245.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.56,
+     "distance_ft": 349.0,
+     "height_ft": 8.0,
+     "x_ft": -231.0,
+     "y_ft": 261.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.07,
+     "distance_ft": 352.3,
+     "height_ft": 8.0,
+     "x_ft": -216.6,
+     "y_ft": 277.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.5,
+     "distance_ft": 356.9,
+     "height_ft": 8.0,
+     "x_ft": -202.2,
+     "y_ft": 294.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the left-field corner section"
+    },
+    {
+     "angle_deg": 15.23,
+     "distance_ft": 365.6,
+     "height_ft": 8.0,
+     "x_ft": -181.6,
+     "y_ft": 317.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.7,
+     "distance_ft": 376.7,
+     "height_ft": 8.0,
+     "x_ft": -161.0,
+     "y_ft": 340.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.9,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -140.4,
+     "y_ft": 363.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF marker (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 27.58,
+     "distance_ft": 404.2,
+     "height_ft": 8.0,
+     "x_ft": -121.0,
+     "y_ft": 385.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 420.0,
+     "height_ft": 8.0,
+     "x_ft": -101.6,
+     "y_ft": 407.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-centre corner (Seamheads 420)"
+    },
+    {
+     "angle_deg": 35.62,
+     "distance_ft": 415.6,
+     "height_ft": 8.0,
+     "x_ft": -67.7,
+     "y_ft": 410.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.31,
+     "distance_ft": 413.9,
+     "height_ft": 8.0,
+     "x_ft": -33.9,
+     "y_ft": 412.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 415.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 415.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.8,
+     "distance_ft": 418.1,
+     "height_ft": 8.0,
+     "x_ft": 35.0,
+     "y_ft": 416.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.5,
+     "distance_ft": 424.0,
+     "height_ft": 7.75,
+     "x_ft": 70.0,
+     "y_ft": 418.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre corner, the bullpen fence begins (Seamheads 424)"
+    },
+    {
+     "angle_deg": 58.12,
+     "distance_ft": 408.9,
+     "height_ft": 7.75,
+     "x_ft": 92.8,
+     "y_ft": 398.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.01,
+     "distance_ft": 395.6,
+     "height_ft": 7.75,
+     "x_ft": 115.7,
+     "y_ft": 378.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.14,
+     "distance_ft": 384.3,
+     "height_ft": 7.75,
+     "x_ft": 138.6,
+     "y_ft": 358.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 375.0,
+     "height_ft": 17.0,
+     "x_ft": 161.4,
+     "y_ft": 338.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF marker, the scoreboard wall begins (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 75.17,
+     "distance_ft": 367.7,
+     "height_ft": 17.0,
+     "x_ft": 184.8,
+     "y_ft": 317.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.0,
+     "height_ft": 17.0,
+     "x_ft": 208.2,
+     "y_ft": 297.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.99,
+     "distance_ft": 361.1,
+     "height_ft": 17.0,
+     "x_ft": 227.2,
+     "y_ft": 280.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 361.0,
+     "height_ft": 17.0,
+     "x_ft": 246.2,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the angle in the right-field corner (Clem)"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 350.0,
+     "height_ft": 17.0,
+     "x_ft": 247.5,
+     "y_ft": 247.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 347.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 350.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "altitude",
+     "note": "5,200 ft; balls kept in a humidor from 2002."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2000,
+      2002
+     ],
+     "summary": "The right-field scoreboard wall 17 ft (Clem: 'from 2000-2002 it was 17 feet'; Seamheads 17). Humidor from 2002.",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Coors_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=DEN02",
+      "http://andrewclem.com/Baseball/CoorsField.html",
+      "http://andrewclem.com/Baseball/Diag/CoorsField_full.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2003,
+    2015
+   ],
+   "status": "researched",
+   "note": "The right-field scoreboard wall back to 14 ft (Clem, Seamheads); 8 ft LF corner, 7 ft 9 in at the bullpens.",
+   "posted": {
+    "lf_line": 347,
+    "lcf": 390,
+    "cf": 415,
+    "rcf": 375,
+    "rf_line": 350,
+    "other": [
+     {
+      "label": "LCC",
+      "distance_ft": 420
+     },
+     {
+      "label": "RCC",
+      "distance_ft": 424
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 347.0,
+     "height_ft": 8.0,
+     "x_ft": -245.4,
+     "y_ft": 245.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.56,
+     "distance_ft": 349.0,
+     "height_ft": 8.0,
+     "x_ft": -231.0,
+     "y_ft": 261.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.07,
+     "distance_ft": 352.3,
+     "height_ft": 8.0,
+     "x_ft": -216.6,
+     "y_ft": 277.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.5,
+     "distance_ft": 356.9,
+     "height_ft": 8.0,
+     "x_ft": -202.2,
+     "y_ft": 294.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the left-field corner section"
+    },
+    {
+     "angle_deg": 15.23,
+     "distance_ft": 365.6,
+     "height_ft": 8.0,
+     "x_ft": -181.6,
+     "y_ft": 317.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.7,
+     "distance_ft": 376.7,
+     "height_ft": 8.0,
+     "x_ft": -161.0,
+     "y_ft": 340.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.9,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -140.4,
+     "y_ft": 363.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF marker (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 27.58,
+     "distance_ft": 404.2,
+     "height_ft": 8.0,
+     "x_ft": -121.0,
+     "y_ft": 385.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 420.0,
+     "height_ft": 8.0,
+     "x_ft": -101.6,
+     "y_ft": 407.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-centre corner (Seamheads 420)"
+    },
+    {
+     "angle_deg": 35.62,
+     "distance_ft": 415.6,
+     "height_ft": 8.0,
+     "x_ft": -67.7,
+     "y_ft": 410.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.31,
+     "distance_ft": 413.9,
+     "height_ft": 8.0,
+     "x_ft": -33.9,
+     "y_ft": 412.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 415.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 415.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.8,
+     "distance_ft": 418.1,
+     "height_ft": 8.0,
+     "x_ft": 35.0,
+     "y_ft": 416.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.5,
+     "distance_ft": 424.0,
+     "height_ft": 7.75,
+     "x_ft": 70.0,
+     "y_ft": 418.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre corner, the bullpen fence begins (Seamheads 424)"
+    },
+    {
+     "angle_deg": 58.12,
+     "distance_ft": 408.9,
+     "height_ft": 7.75,
+     "x_ft": 92.8,
+     "y_ft": 398.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.01,
+     "distance_ft": 395.6,
+     "height_ft": 7.75,
+     "x_ft": 115.7,
+     "y_ft": 378.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.14,
+     "distance_ft": 384.3,
+     "height_ft": 7.75,
+     "x_ft": 138.6,
+     "y_ft": 358.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 375.0,
+     "height_ft": 14.0,
+     "x_ft": 161.4,
+     "y_ft": 338.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF marker, the scoreboard wall begins (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 75.17,
+     "distance_ft": 367.7,
+     "height_ft": 14.0,
+     "x_ft": 184.8,
+     "y_ft": 317.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.0,
+     "height_ft": 14.0,
+     "x_ft": 208.2,
+     "y_ft": 297.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.99,
+     "distance_ft": 361.1,
+     "height_ft": 14.0,
+     "x_ft": 227.2,
+     "y_ft": 280.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 361.0,
+     "height_ft": 14.0,
+     "x_ft": 246.2,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the angle in the right-field corner (Clem)"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 350.0,
+     "height_ft": 14.0,
+     "x_ft": 247.5,
+     "y_ft": 247.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 347.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 350.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "altitude",
+     "note": "5,200 ft; balls kept in a humidor since 2002."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2003,
+      2015
+     ],
+     "summary": "The scoreboard wall back to 14 ft (Clem, Seamheads; the ground rules page still says 14). Seamheads lists the right-centre section at 14 ft for 2013 to 2015; MLB.com's 2016 release says the fence in front of the bullpens went from 7 ft 9 in to 16 ft 6 in, which is kept. The Rooftop party deck replaced most of the RF upper deck in 2014 (out of play).",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Coors_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=DEN02",
+      "http://andrewclem.com/Baseball/CoorsField.html",
+      "http://andrewclem.com/Baseball/Diag/CoorsField_full.gif",
+      "https://www.mlb.com/press-release/colorado-rockies-announce-adjustment-to-outfield-fences-165837486"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2016,
+    null
+   ],
+   "status": "researched",
+   "note": "2016: the LF corner raised 5 ft to 13 ft; the fence in front of the bullpens raised 8 ft 9 in to 16 ft 6 in, level with the scoreboard wall. Distances unchanged.",
+   "posted": {
+    "lf_line": 347,
+    "lcf": 390,
+    "cf": 415,
+    "rcf": 375,
+    "rf_line": 350,
+    "other": [
+     {
+      "label": "LCC",
+      "distance_ft": 420
+     },
+     {
+      "label": "RCC",
+      "distance_ft": 424
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 347.0,
+     "height_ft": 13.0,
+     "x_ft": -245.4,
+     "y_ft": 245.4,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.56,
+     "distance_ft": 349.0,
+     "height_ft": 13.0,
+     "x_ft": -231.0,
+     "y_ft": 261.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.07,
+     "distance_ft": 352.3,
+     "height_ft": 13.0,
+     "x_ft": -216.6,
+     "y_ft": 277.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.5,
+     "distance_ft": 356.9,
+     "height_ft": 8.0,
+     "x_ft": -202.2,
+     "y_ft": 294.1,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "end of the left-field corner section"
+    },
+    {
+     "angle_deg": 15.23,
+     "distance_ft": 365.6,
+     "height_ft": 8.0,
+     "x_ft": -181.6,
+     "y_ft": 317.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.7,
+     "distance_ft": 376.7,
+     "height_ft": 8.0,
+     "x_ft": -161.0,
+     "y_ft": 340.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 23.9,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -140.4,
+     "y_ft": 363.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF marker (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 27.58,
+     "distance_ft": 404.2,
+     "height_ft": 8.0,
+     "x_ft": -121.0,
+     "y_ft": 385.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.0,
+     "distance_ft": 420.0,
+     "height_ft": 8.0,
+     "x_ft": -101.6,
+     "y_ft": 407.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "left-centre corner (Seamheads 420)"
+    },
+    {
+     "angle_deg": 35.62,
+     "distance_ft": 415.6,
+     "height_ft": 8.0,
+     "x_ft": -67.7,
+     "y_ft": 410.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.31,
+     "distance_ft": 413.9,
+     "height_ft": 8.0,
+     "x_ft": -33.9,
+     "y_ft": 412.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 415.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 415.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.8,
+     "distance_ft": 418.1,
+     "height_ft": 8.0,
+     "x_ft": 35.0,
+     "y_ft": 416.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.5,
+     "distance_ft": 424.0,
+     "height_ft": 16.5,
+     "x_ft": 70.0,
+     "y_ft": 418.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "right-centre corner, the bullpen fence begins (Seamheads 424)"
+    },
+    {
+     "angle_deg": 58.12,
+     "distance_ft": 408.9,
+     "height_ft": 16.5,
+     "x_ft": 92.8,
+     "y_ft": 398.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.01,
+     "distance_ft": 395.6,
+     "height_ft": 16.5,
+     "x_ft": 115.7,
+     "y_ft": 378.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.14,
+     "distance_ft": 384.3,
+     "height_ft": 16.5,
+     "x_ft": 138.6,
+     "y_ft": 358.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 375.0,
+     "height_ft": 16.5,
+     "x_ft": 161.4,
+     "y_ft": 338.5,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF marker, the scoreboard wall begins (angle off Clem's diagram)"
+    },
+    {
+     "angle_deg": 75.17,
+     "distance_ft": 367.7,
+     "height_ft": 16.5,
+     "x_ft": 184.8,
+     "y_ft": 317.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 363.0,
+     "height_ft": 16.5,
+     "x_ft": 208.2,
+     "y_ft": 297.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 83.99,
+     "distance_ft": 361.1,
+     "height_ft": 16.5,
+     "x_ft": 227.2,
+     "y_ft": 280.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 88.0,
+     "distance_ft": 361.0,
+     "height_ft": 16.5,
+     "x_ft": 246.2,
+     "y_ft": 264.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the angle in the right-field corner (Clem)"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 350.0,
+     "height_ft": 16.5,
+     "x_ft": 247.5,
+     "y_ft": 247.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 347.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 350.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "altitude",
+     "note": "5,200 ft; balls kept in a humidor since 2002."
+    },
+    {
+     "type": "high_wall",
+     "note": "16.5 ft from the right-centre corner to the right-field pole since 2016 (the bullpen fence and the scoreboard wall).",
+     "angle_from_deg": 54.5,
+     "angle_to_deg": 90
+    },
+    {
+     "type": "high_wall",
+     "note": "13 ft LF corner since 2016.",
+     "angle_from_deg": 0,
+     "angle_to_deg": 10.5
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2016,
+      null
+     ],
+     "summary": "Fences raised, not moved: the LF corner (pole to the pavilion seats) 5 ft to 13 ft; the fence in front of the bullpens (the visitors' pen through the Rockies' pen to the scoreboard) 8 ft 9 in to 16 ft 6 in, level with the scoreboard wall. See-through chain link. Savant's fence model (2025): 12.4 at the LF line, 7.6 in the gap and centre, 16.1 to 16.2 in right; deepest point 422.",
+     "file_match": "matches",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Coors_Field",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=DEN02",
+      "http://andrewclem.com/Baseball/CoorsField.html",
+      "http://andrewclem.com/Baseball/Diag/CoorsField_full.gif",
+      "https://www.mlb.com/press-release/colorado-rockies-announce-adjustment-to-outfield-fences-165837486",
+      "https://www.mlb.com/amp/news/coors-field-outfield-walls-being-raised-c165840326.html",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "wall-band-rf",
+   "kind": "wall-band",
+   "angle_from_deg": 52,
+   "angle_to_deg": 90,
+   "height_ft": [
+    2.5,
+    6.5
+   ],
+   "panel_ft": 24,
+   "default": "#333366",
+   "palette": [
+    "#333366",
+    "#C4CED4",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-bleachers-lf",
+   "kind": "facade",
+   "tier": 1,
+   "angle_from_deg": 0,
+   "angle_to_deg": 38,
+   "panel_ft": 32,
+   "default": "#C4CED4",
+   "palette": [
+    "#C4CED4",
+    "#333366",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 63,
+   "beyond_ft": 56,
+   "on_deck": true,
+   "width_ft": 64,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the right-centre stand over the bullpens (the big board is above the booth's picture)",
+   "sweet_ft": 27
+  },
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 21.5,
+   "distance_ft": 477.0,
+   "width_ft": 116.5,
+   "height_ft": [
+    51.0,
+    110.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the main board behind the left-field pavilion, 59 x 116.5 ft (2018), the rock formation on top: the game's line score"
+  },
+  {
+   "id": "lf-static-1",
+   "kind": "static-billboard",
+   "angle_deg": 8.6,
+   "distance_ft": 470.0,
+   "width_ft": 30,
+   "height_ft": [
+    82.0,
+    96.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the upper of the two static signs stacked left of the light tower"
+  },
+  {
+   "id": "lf-static-2",
+   "kind": "static-billboard",
+   "angle_deg": 8.6,
+   "distance_ft": 470.0,
+   "width_ft": 30,
+   "height_ft": [
+    66.0,
+    80.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lower of the two stacked signs"
+  },
+  {
+   "id": "lf-static-3",
+   "kind": "static-billboard",
+   "angle_deg": 3.4,
+   "distance_ft": 468.0,
+   "width_ft": 24,
+   "height_ft": [
+    58.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small sign at the pavilion's left end"
+  },
+  {
+   "id": "lcf-static",
+   "kind": "static-billboard",
+   "angle_deg": 31.4,
+   "distance_ft": 478.0,
+   "width_ft": 28,
+   "height_ft": [
+    62.0,
+    78.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on its frame right of the big board"
+  },
+  {
+   "id": "rockpile-ribbon",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 41.6,
+   "angle_to_deg": 48.4,
+   "thick_ft": 5,
+   "led": true,
+   "content": null,
+   "note": "the Rockpile's LED ribbon, 60 x 5 ft (2018), on the bleachers' front"
+  },
+  {
+   "id": "rcf-pen-signs",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 0,
+   "angle_from_deg": 57.5,
+   "angle_to_deg": 68.8,
+   "thick_ft": 4,
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "the row of static signs on the front of the right-centre stand over the bullpens"
+  },
+  {
+   "id": "ribbon-club-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -2,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-fascia",
+   "note": "one of the four fascia ribbons (2018, 1,150 x 3.5 ft in all): the club level, third-base side"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 96,
+   "angle_to_deg": 225,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-fascia",
+   "note": "the club level's ribbon, first-base side"
+  },
+  {
+   "id": "ribbon-rf-mezz",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 57.5,
+   "angle_to_deg": 96,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-fascia",
+   "note": "the ribbon on the right-field mezzanine's fascia"
+  },
+  {
+   "id": "ribbon-ud-rf",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 57.5,
+   "angle_to_deg": 96,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-fascia",
+   "note": "the ribbon on the right-field upper deck's fascia (the four ribbons' split is estimated)"
+  },
+  {
+   "id": "rooftop-sign-1",
+   "kind": "rooftop-sign",
+   "angle_deg": 73.5,
+   "beyond_ft": 128,
+   "width_ft": 34,
+   "height_ft": [
+    101.0,
+    108.0
+   ],
+   "base_ft": 100.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "a lit sign on the Rooftop's roof (2015 photos)"
+  },
+  {
+   "id": "rooftop-sign-2",
+   "kind": "rooftop-sign",
+   "angle_deg": 86.0,
+   "beyond_ft": 124,
+   "width_ft": 34,
+   "height_ft": [
+    101.0,
+    108.0
+   ],
+   "base_ft": 100.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the second lit sign on the Rooftop"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 11,
+   "angle_to_deg": 36,
+   "height_ft": [
+    1.5,
+    6.5
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "the static pads along the left and left-centre wall"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 38,
+   "angle_to": 56,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "cf-fountain",
+   "kind": "fountains",
+   "angle_from": 40,
+   "angle_to": 50,
+   "beyond": 5,
+   "count": 7,
+   "height": 40,
+   "note": "the fountains right behind the centre-field fence",
+   "distance": 423.4
+  },
+  {
+   "id": "cf-rocks",
+   "kind": "rocks",
+   "angle": 46,
+   "beyond": 34,
+   "height": 14,
+   "note": "the boulders and waterfalls of the mountain scene",
+   "distance": 449.6
+  },
+  {
+   "id": "cf-trees",
+   "kind": "trees",
+   "style": "evergreen",
+   "angle_from": 36,
+   "angle_to": 56,
+   "beyond": 46,
+   "depth": 16,
+   "count": 8,
+   "height": 30,
+   "note": "the pines behind the rocks",
+   "distance": 469.4
+  },
+  {
+   "id": "pen-trees",
+   "kind": "trees",
+   "style": "evergreen",
+   "angle_from": 55.5,
+   "angle_to": 59,
+   "beyond": 20,
+   "depth": 14,
+   "count": 3,
+   "height": 26,
+   "note": "the pines at the bullpens' end by the right-centre corner",
+   "distance": 439.8
+  },
+  {
+   "id": "front-range",
+   "kind": "mountains",
+   "style": "snow",
+   "angle_from": -75,
+   "angle_to": 28,
+   "beyond": 6000,
+   "depth": 2500,
+   "height": 1100,
+   "count": 12,
+   "note": "the Front Range on the western horizon, beyond left field and the third-base side (centre field faces north)",
+   "distance": 6406.1
+  },
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": 186,
+   "angle_to": 225,
+   "distance": 4300,
+   "depth": 2200,
+   "heights": [
+    200,
+    714
+   ],
+   "count": 16,
+   "width": 85,
+   "seed": 1610,
+   "note": "downtown Denver's towers a mile or so to the south-south-east, rising behind home plate from centre field (the tallest about 714 ft)"
+  },
+  {
+   "id": "downtown-west",
+   "kind": "skyline",
+   "angle_from": -135,
+   "angle_to": -118,
+   "distance": 4600,
+   "depth": 1800,
+   "heights": [
+    120,
+    420
+   ],
+   "count": 6,
+   "width": 70,
+   "seed": 1611,
+   "note": "the rest of the downtown towers, behind the third-base side of the plate"
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "The mile-high park in Denver as of 2026 (the 2016 fences, the 2014 Rooftop, the 2018 boards). Sizes with a source are in `sources`; angles, deck depths and heights are read from photographs, Clem's diagram and the aerials, and are estimates unless the checklist says real.",
+  "structure": "#1e4634",
+  "seat": "#1f4d3a",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the lower bowl, the club level, the upper deck with the purple row under its roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 36
+     },
+     {
+      "front": 80,
+      "depth": 34,
+      "bottom": 43,
+      "top": 56,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 86,
+      "depth": 84,
+      "bottom": 70,
+      "top": 124,
+      "fascia_ft": 8,
+      "stripe": {
+       "at": 0.78,
+       "depth": 5,
+       "color": "#7a3fc8"
+      }
+     }
+    ],
+    "back": {
+     "height": 132,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 134,
+     "front": 136,
+     "depth": 38,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 36
+     },
+     {
+      "front": 80,
+      "depth": 34,
+      "bottom": 43,
+      "top": 56,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 86,
+      "depth": 84,
+      "bottom": 70,
+      "top": 124,
+      "fascia_ft": 8,
+      "stripe": {
+       "at": 0.78,
+       "depth": 5,
+       "color": "#7a3fc8"
+      }
+     }
+    ],
+    "back": {
+     "height": 132,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 134,
+     "front": 136,
+     "depth": 38,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": 0,
+    "note": "third-base line: three decks all the way to the left-field pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 94,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 76,
+      "depth": 32,
+      "bottom": 42,
+      "top": 54,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 78,
+      "bottom": 68,
+      "top": 118,
+      "fascia_ft": 8,
+      "stripe": {
+       "at": 0.78,
+       "depth": 5,
+       "color": "#7a3fc8"
+      }
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 128,
+     "front": 126,
+     "depth": 38,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 10.5,
+    "note": "the left-field pavilion behind the 13 ft corner wall",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 80,
+      "bottom": 14,
+      "top": 44,
+      "fascia_ft": 14
+     }
+    ],
+    "back": {
+     "height": 50,
+     "color": "#c8a67a"
+    }
+   },
+   {
+    "angle_from": 10.5,
+    "angle_to": 33,
+    "note": "the left-field pavilion behind the 8 ft wall",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 80,
+      "bottom": 9,
+      "top": 44
+     }
+    ],
+    "back": {
+     "height": 50,
+     "color": "#c8a67a"
+    }
+   },
+   {
+    "angle_from": 38,
+    "angle_to": 53,
+    "note": "the Rockpile: a bleacher block high and far behind the mountain scene, nearest seat about 480 ft from the plate",
+    "decks": [
+     {
+      "front": 68,
+      "depth": 86,
+      "bottom": 30,
+      "top": 68,
+      "fascia": "#173a2b",
+      "fascia_ft": 20
+     }
+    ],
+    "back": {
+     "height": 72,
+     "color": "#1e4634"
+    }
+   },
+   {
+    "angle_from": 57,
+    "angle_to": 69,
+    "note": "right-centre: the right-field stand set back behind the stacked bullpens, its front over the pens' back wall, the Rooftop on top",
+    "decks": [
+     {
+      "front": 50,
+      "depth": 40,
+      "bottom": 18,
+      "top": 40,
+      "fascia": "#173a2b",
+      "fascia_ft": 10
+     },
+     {
+      "front": 76,
+      "depth": 30,
+      "bottom": 46,
+      "top": 58,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 84,
+      "depth": 12,
+      "bottom": 70,
+      "top": 78,
+      "fascia_ft": 8
+     },
+     {
+      "front": 92,
+      "depth": 46,
+      "bottom": 82,
+      "top": 86,
+      "empty": "#8d9290",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 100,
+     "front": 100,
+     "depth": 40,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": 69,
+    "angle_to": 96,
+    "note": "right field, wrapping past the pole: the lower deck above the scoreboard wall, the mezzanine, five rows of upper deck and the Rooftop (2014) where the rest was",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 62,
+      "bottom": 15,
+      "top": 40,
+      "fascia": "#173a2b",
+      "fascia_ft": 15
+     },
+     {
+      "front": 52,
+      "depth": 34,
+      "bottom": 46,
+      "top": 58,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 60,
+      "depth": 14,
+      "bottom": 70,
+      "top": 78,
+      "fascia_ft": 8
+     },
+     {
+      "front": 76,
+      "depth": 62,
+      "bottom": 82,
+      "top": 86,
+      "empty": "#8d9290",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 100,
+     "front": 100,
+     "depth": 40,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": 96,
+    "angle_to": 150,
+    "note": "first-base line: three decks",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 94,
+      "bottom": 3,
+      "top": 34
+     },
+     {
+      "front": 76,
+      "depth": 32,
+      "bottom": 42,
+      "top": 54,
+      "fascia": "#c8a67a",
+      "fascia_ft": 6
+     },
+     {
+      "front": 82,
+      "depth": 78,
+      "bottom": 68,
+      "top": 118,
+      "fascia_ft": 8,
+      "stripe": {
+       "at": 0.78,
+       "depth": 5,
+       "color": "#7a3fc8"
+      }
+     }
+    ],
+    "back": {
+     "height": 124,
+     "color": "#9a4b3a"
+    },
+    "roof": {
+     "height": 128,
+     "front": 126,
+     "depth": 38,
+     "color": "#2c3f36",
+     "style": "flat"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 10.5,
+    "material": "chainlink",
+    "color": "#1d4a36",
+    "top": "yellow",
+    "note": "the 13 ft left-field corner (2016): the padded 8 ft wall with the see-through net above it"
+   },
+   {
+    "angle_from": 10.5,
+    "angle_to": 54.5,
+    "material": "pad",
+    "color": "#1d4a36",
+    "top": "yellow",
+    "note": "the 8 ft padded wall to the right-centre corner"
+   },
+   {
+    "angle_from": 54.5,
+    "angle_to": 70.5,
+    "material": "chainlink",
+    "color": "#1d4a36",
+    "top": "none",
+    "note": "the 16.5 ft see-through fence in front of the bullpens (2016)"
+   },
+   {
+    "angle_from": 70.5,
+    "angle_to": 90,
+    "material": "board",
+    "color": "#173a2b",
+    "top": "yellow",
+    "note": "the manual out-of-town scoreboard that fills the right-field wall, the yellow line on its top"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3a8a3a",
+    "#48a046"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 8,
+    "angle_deg": 45
+   },
+   "dirt": "#a05a3c",
+   "track": {
+    "width_ft": 16,
+    "color": "#8a4a36"
+   },
+   "note": "Bluegrass and ryegrass; the mowing pattern changes by homestand (stripes drawn). Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": -37,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": -47,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": -57,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": -67,
+    "kind": "roof",
+    "height": 190,
+    "back": 166,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": -77,
+    "kind": "roof",
+    "height": 190,
+    "back": 166,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 127,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 137,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 147,
+    "kind": "roof",
+    "height": 190,
+    "back": 158,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 157,
+    "kind": "roof",
+    "height": 190,
+    "back": 166,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 167,
+    "kind": "roof",
+    "height": 190,
+    "back": 166,
+    "width": 44,
+    "rows": 2
+   },
+   {
+    "angle": 62.6,
+    "kind": "roof",
+    "height": 162,
+    "back": 132,
+    "width": 46,
+    "rows": 2
+   },
+   {
+    "angle": 67.7,
+    "kind": "roof",
+    "height": 162,
+    "back": 132,
+    "width": 46,
+    "rows": 2
+   },
+   {
+    "angle": 72.8,
+    "kind": "roof",
+    "height": 162,
+    "back": 132,
+    "width": 46,
+    "rows": 2
+   },
+   {
+    "angle": 14.6,
+    "kind": "roof",
+    "height": 152,
+    "back": 116,
+    "width": 32,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 4885208,
+    "hemiSky": 14084351,
+    "sun": 1.3,
+    "sunColor": 16774880
+   },
+   "dusk": {
+    "sky": 14257994,
+    "hemiSky": 16762016
+   },
+   "night": {
+    "sky": 594984
+   }
+  },
+  "eye": null,
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "big-board-peak-1",
+    "shape": "box",
+    "angle": 18.0,
+    "distance": 481.0,
+    "z": 101.5,
+    "w": 24,
+    "d": 3,
+    "h": 24,
+    "color": "#14181e",
+    "finish": "grid",
+    "face_deg": 201.5,
+    "roll_deg": 45,
+    "note": "the rock formation on the board's top edge (part of the display): squares on their corners, half sunk in the board"
+   },
+   {
+    "id": "big-board-peak-2",
+    "shape": "box",
+    "angle": 20.6,
+    "distance": 481.0,
+    "z": 97.3,
+    "w": 36,
+    "d": 3,
+    "h": 36,
+    "color": "#14181e",
+    "finish": "grid",
+    "face_deg": 201.5,
+    "roll_deg": 45
+   },
+   {
+    "id": "big-board-peak-3",
+    "shape": "box",
+    "angle": 23.4,
+    "distance": 481.0,
+    "z": 99.4,
+    "w": 30,
+    "d": 3,
+    "h": 30,
+    "color": "#14181e",
+    "finish": "grid",
+    "face_deg": 201.5,
+    "roll_deg": 45
+   },
+   {
+    "id": "big-board-peak-4",
+    "shape": "box",
+    "angle": 26.0,
+    "distance": 481.0,
+    "z": 102.9,
+    "w": 20,
+    "d": 3,
+    "h": 20,
+    "color": "#14181e",
+    "finish": "grid",
+    "face_deg": 201.5,
+    "roll_deg": 45
+   },
+   {
+    "id": "big-board-legs",
+    "shape": "box",
+    "angle": 21.5,
+    "distance": 481,
+    "z": 0,
+    "w": 8,
+    "d": 8,
+    "h": 52,
+    "color": "#1e4634",
+    "face_deg": 201.5,
+    "count": 3,
+    "step": 50,
+    "note": "the board's steel frame down behind the pavilion"
+   },
+   {
+    "id": "pen-front",
+    "shape": "box",
+    "angle": 62.5,
+    "beyond": 14,
+    "z": 0,
+    "w": 96,
+    "d": 20,
+    "h": 1.5,
+    "color": "#3f8f3f",
+    "note": "the bullpen at field level behind the fence"
+   },
+   {
+    "id": "pen-back",
+    "shape": "box",
+    "angle": 62.5,
+    "beyond": 38,
+    "z": 0,
+    "w": 96,
+    "d": 20,
+    "h": 9,
+    "color": "#3f8f3f",
+    "note": "the second bullpen, stepped up behind the first"
+   },
+   {
+    "id": "pen-step",
+    "shape": "box",
+    "angle": 62.5,
+    "beyond": 27.5,
+    "z": 0,
+    "w": 96,
+    "d": 1.5,
+    "h": 9,
+    "color": "#8a7a68",
+    "note": "the retaining wall between the two pens"
+   },
+   {
+    "id": "pen-mounds",
+    "shape": "cylinder",
+    "angle": 60,
+    "beyond": 14,
+    "z": 1.5,
+    "w": 12,
+    "d": 12,
+    "h": 0.8,
+    "color": "#a05a3c",
+    "count": 2,
+    "step": 26
+   },
+   {
+    "id": "party-bar",
+    "shape": "box",
+    "angle": 80,
+    "beyond": 116,
+    "z": 84,
+    "w": 100,
+    "d": 16,
+    "h": 13,
+    "color": "#1e4634",
+    "note": "the bars on the Rooftop"
+   },
+   {
+    "id": "party-tower",
+    "shape": "box",
+    "angle": 71.5,
+    "beyond": 110,
+    "z": 84,
+    "w": 12,
+    "d": 12,
+    "h": 30,
+    "color": "#9a4b3a",
+    "finish": "brick",
+    "note": "the small tower on the Rooftop (no clock face)"
+   },
+   {
+    "id": "party-tower-roof",
+    "shape": "cone",
+    "angle": 71.5,
+    "beyond": 110,
+    "z": 114,
+    "w": 18,
+    "d": 18,
+    "h": 10,
+    "color": "#1e4634"
+   },
+   {
+    "id": "cf-pond",
+    "shape": "box",
+    "angle": 47.5,
+    "beyond": 30,
+    "z": 0,
+    "w": 34,
+    "d": 18,
+    "h": 0.6,
+    "color": "#3d7fb0",
+    "note": "the pond in the mountain scene (Clem's diagram)"
+   },
+   {
+    "id": "rockpile-tower-l",
+    "shape": "box",
+    "angle": 36.6,
+    "beyond": 96,
+    "z": 0,
+    "w": 24,
+    "d": 24,
+    "h": 76,
+    "color": "#1e4634",
+    "finish": "grid",
+    "note": "the steel tower at the Rockpile's left end"
+   },
+   {
+    "id": "rockpile-tower-r",
+    "shape": "box",
+    "angle": 54.4,
+    "beyond": 96,
+    "z": 0,
+    "w": 24,
+    "d": 24,
+    "h": 76,
+    "color": "#1e4634",
+    "finish": "grid",
+    "note": "the steel tower at the Rockpile's right end"
+   },
+   {
+    "id": "rockpile-cap-l",
+    "shape": "box",
+    "angle": 36.6,
+    "beyond": 96,
+    "z": 76,
+    "w": 30,
+    "d": 30,
+    "h": 3,
+    "color": "#4a5a52"
+   },
+   {
+    "id": "rockpile-cap-r",
+    "shape": "box",
+    "angle": 54.4,
+    "beyond": 96,
+    "z": 76,
+    "w": 30,
+    "d": 30,
+    "h": 3,
+    "color": "#4a5a52"
+   }
+  ],
+  "backstop": {
+   "padding": "#1d4a36",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "mountain_scene",
+     "title": "The centre-field mountain scene: the fountains, boulders and pond, the pines, the Rockpile behind with its ribbon and its two towers",
+     "x": 5,
+     "y": 400,
+     "z": 14,
+     "yaw": 0.02,
+     "pitch": 0.16,
+     "distance": 210
+    },
+    {
+     "id": "board",
+     "title": "The big board behind the left-field pavilion, its rock-formation top, the light tower at its left end and the static signs",
+     "x": -160,
+     "y": 360,
+     "z": 60,
+     "yaw": 0.4,
+     "pitch": 0.05,
+     "distance": 300
+    },
+    {
+     "id": "bullpens",
+     "title": "The stacked bullpens behind the 16.5 ft fence, the signs over them and the scoreboard wall in right",
+     "x": 170,
+     "y": 310,
+     "z": 12,
+     "yaw": -0.35,
+     "pitch": 0.5,
+     "distance": 330
+    },
+    {
+     "id": "rooftop",
+     "title": "The right-field stand, the Rooftop on top under its roof, and the right-field light gantry",
+     "x": 230,
+     "y": 240,
+     "z": 80,
+     "yaw": -1.0,
+     "pitch": 0.2,
+     "distance": 380
+    },
+    {
+     "id": "purple_row",
+     "title": "The three decks behind the plate, the purple row in the upper deck, the roof and the two gantries",
+     "x": 0,
+     "y": 0,
+     "z": 90,
+     "yaw": 3.14159,
+     "pitch": 0.05,
+     "distance": 420
+    },
+    {
+     "id": "skyline",
+     "title": "Downtown Denver's towers over the grandstand behind the plate, seen from the Rockpile",
+     "x": 0,
+     "y": 0,
+     "z": 200,
+     "yaw": 3.14159,
+     "pitch": -0.02,
+     "distance": 620
+    },
+    {
+     "id": "front_range",
+     "title": "The Front Range on the western horizon over the left-field pavilion and the third-base side",
+     "x": -260,
+     "y": 260,
+     "z": 120,
+     "yaw": 0.8,
+     "pitch": -0.05,
+     "distance": 420
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 347 / 390 / 415 / 375 / 350 (MLB.com ground rules, Clem, Seamheads) and the two deep corners, 420 in left-centre and 424 in right-centre (Seamheads); the wall four straight runs as Clem's diagram draws it (Savant's 2025 fence model: deepest 422)",
+     "Heights by configuration: 8 ft from the LF corner to right-centre, the bullpen fence 7 ft 9 in and the scoreboard wall 14 ft 1995-1999 and 2003-2015, 17 ft 2000-2002 (Clem, Seamheads); 2016 on the LF corner 13 ft and 16.5 ft from the right-centre corner to the pole (MLB.com 2016, Seamheads, Savant 16.2)",
+     "Backstop 50 ft (Clem, Seamheads since 2003); foul ground 24,900 sq ft (Clem); elevation 5,200 ft; centre field faces north (Clem's table, the 2004 aerial)",
+     "Home dugout on the first-base side",
+     "Three decks from the left-field pole round the plate into right field; the upper deck 25 rows, its 20th row purple (a mile above the sea) (Clem, the club)",
+     "The centre-field mountain scene behind the wall: pines, boulders, waterfalls, the pond and fountains (Clem's diagram, the 2022 panorama)",
+     "The Rockpile bleachers high in deep centre, its 60 x 5 ft LED ribbon (2018) and the steel towers at its ends",
+     "The two bullpens behind the 16.5 ft see-through fence in right-centre; the manual out-of-town scoreboard filling the right-field wall, the yellow line on its top (the ground rules)",
+     "The main board behind the left-field pavilion, 59 x 116.5 ft (2018) with the rock formation on its top edge (8,369 sq ft with it), the line score on it; the light tower at its left end",
+     "Four fascia LED ribbons, 1,150 x 3.5 ft in all (2018)",
+     "The Rooftop (2014) in place of most of the right-field upper deck, under its roof",
+     "The lights: two gantries on the grandstand roof's outer edge, five banks between six lattice legs each (third-base side about -32 to -82, first-base side its mirror), a three-bank gantry over the Rooftop, a tower at the main board (the 2004 aerial, the 2012 and 2015 photos)",
+     "The roof over the back rows of the upper deck (the aerials)",
+     "Downtown Denver's towers a mile or so south-south-east, behind the plate as seen from centre field; the Front Range on the western horizon beyond left field and the third-base side",
+     "Dark green seats and steel, red brick with buff trim"
+    ],
+    "estimated": [
+     "Every angle of the wall's corners and markers is read off Clem's diagram (scaled to the posted 347 and 350 it gives 414 in centre, 422 at 54 deg, 376 at 70.5); where each height section starts and ends",
+     "Deck depths and heights (no published figures); the roof's height and depth",
+     "The purple row's depth: 5 ft so it reads from the booth (a real row is about 3 ft)",
+     "The right-centre stand behind the bullpens (its depth and decks copied from the right-field stand)",
+     "The gantries' places from the 2004 aerial, their banks' size (44 x 12 ft) and height (190 ft over the grandstand, 162 over the Rooftop); the tower's",
+     "The main board's place (21.5 deg, 477 ft) and height (51 to 110 ft); the rock formation as four peaks adding about 1,500 sq ft",
+     "Every billboard slot's size and place but the main board's, the Rockpile ribbon's and the ribbons' height; how the 1,150 ft of fascia ribbon splits among the four",
+     "The skyline's buildings (their count, widths and heights to the 714 ft of the tallest); the mountains' sizes and distances (drawn at about 1.5 miles)",
+     "The bullpens' size, which club has the front one (the pens are stacked as on file)",
+     "The backstop padding's colour; the mowing pattern, dirt and track colours"
+    ],
+    "missing": [
+     "The fountains shoot only on their idle cycle, not after Rockies home runs: the fountains landmark has no celebration (for the setup chat; Kauffman's would gain it too)",
+     "The purple row in right field: the Rooftop took those rows",
+     "The numbers in the manual scoreboard's slots: the wall's board finish stands in (a board_face would stand in front of the wall's face and change play)",
+     "The gantries' and the tower's lattice: plain legs (no lattice shape; for the setup chat)",
+     "The old boards (1995-2017: the 47 x 27 and 73 x 33 ft displays): slots and pieces have no seasons; every season shows the 2018 board",
+     "A backstop sign: none found on the real park (MLB's behind-the-plate LED tests are not confirmed here), so no slot",
+     "The air before the humidor (1995-2001): the park's air has no seasons",
+     "The backstop before 2003 (Seamheads 56 ft): the backstop has no seasons",
+     "The clock tower and the brick exterior at 20th and Blake, the rail yard and Union Station: outside the bowl, out of every game camera's picture",
+     "The billboards' art: Billy's style call first (CLAUDE.md rule 6); every slot blank"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The mountain scene, pines and fountains in centre (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_panorama_2022.jpg"
+    },
+    {
+     "what": "The huge outfield: the corners at 420 and 424 (must)",
+     "url": "http://andrewclem.com/Baseball/Diag/CoorsField_full.gif"
+    },
+    {
+     "what": "The Rocky Mountains on the horizon beyond the left-field corner (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_Pano.jpg"
+    },
+    {
+     "what": "The purple row in the upper deck (should)",
+     "url": "http://andrewclem.com/Baseball/CoorsField.html"
+    },
+    {
+     "what": "The main board with the rock formation, the light tower at its end (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_panorama_2022.jpg"
+    },
+    {
+     "what": "The Rooftop in right field and its light gantry (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_July_2015.jpg"
+    },
+    {
+     "what": "The Rockpile (nice)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_2014.jpg"
+    },
+    {
+     "what": "Downtown behind the plate from centre field",
+     "url": "https://commons.wikimedia.org/wiki/File:Rockies_004.jpg"
+    },
+    {
+     "what": "Lights: the two grandstand gantries (five banks, six legs)",
+     "url": "https://commons.wikimedia.org/wiki/File:Sunset_at_Coors_Field_in_Denver,_Colorado_(41184570301).jpg"
+    },
+    {
+     "what": "Lights: the gantries from above (where they stand)",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_satellite_2004.jpg"
+    },
+    {
+     "what": "Lights: the right-field gantry and the left-field tower by night",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_2015.jpg"
+    },
+    {
+     "what": "Billboards: the left-field board and its signs, the Rockpile ribbon",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_panorama_2022.jpg"
+    },
+    {
+     "what": "Billboards: the signs over the bullpens, the right-field ribbons, the Rooftop's signs",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_July_2015.jpg"
+    },
+    {
+     "what": "Billboards: the fascia ribbons round the bowl",
+     "url": "https://commons.wikimedia.org/wiki/File:Coors_Field_stitched_panorama_-_June_10,_2012_-_panoramio.jpg"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons COL 1995 on; one name (Coors Field 1995 on); four configurations 1995-1999, 2000-2002, 2003-2015 and 2016 on, every one with its wall (one outfield, the heights by year); nothing clipped to 2015; Quick Play 2015, 2016 and 2026 and Franchise 2015 and 2016 home games play Coors Field in that season's configuration (shots/coorsfield.spec.ts); 1995 and 2001 resolve to their own"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in the ground rules, Clem and Seamheads; the 420 and 424 corners (Seamheads) on the polyline as Clem's diagram draws the wall (straight runs); heights by span and by year sourced (Clem, Seamheads, MLB.com 2016, Savant's fence model); section 3 and issue 11 settled (the scoreboard wall 16.5 from 2016, 14 kept in alt; backstop 50, 56 in alt); poles 40 ft flagged (none published); foul ground 24,900 (Clem); pens on file (stacked, assignment unknown); elevation 5,200; orientation N (Clem); air refitted with the new wall (carry 0.955 to 0.972, target 106.2); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the mountain scene, pines and fountains with the pond; the huge outfield with its corners; the Front Range); the shoulds (the purple row at row 20 of 25, the main board with its rock top, the Rooftop); the Rockpile with its ribbon and towers; lights as the real ones are: two five-bank gantries on the grandstand roof's edge, a three-bank gantry over the Rooftop and the tower at the board, lit by night; the roof over the upper deck; downtown behind the plate; billboard slots blank where the real ones are; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in the 2015 and 2026 configurations (1,800 to 1,827 landings, 300 fouls, 150 to 167 off the wall, 30 to 34 robbed, 0 misses); HR index (6,000 games against neutral) 103.5 in the 2016 walls and 109.4 in 2003-2015 (target 106.2, band 8; before the chat 105.9 and 114.8), 109.4 and 106.7 in the 1995-1999 and 2000-2002 walls; runs 117 to 118 (real 124); booth dots Screenshots/hr_wall/coors_field_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views (the mountain scene, the board, the pens, the Rooftop, the purple row, the skyline, the Front Range); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, parkHistory.test, hr-audit (TBD_FULL), the pinned suites (only Coors Field's games moved); boards, boardpicture, signage, slots, depth, parks, features, review, cost, parkseason, parkpicker and the season test coorsfield.spec; then the gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 213 calls and 17,752 triangles from the booth (budget 240 / 18,000; before the chat 213 / 14,984); the whole frame 277 / 18,088"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md, STATE, LOG, plan/V11_BUILD_LOG_P10.md"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coors_Field",
+   "https://www.ballparksofbaseball.com/ballparks/coors-field/",
+   "https://thisgreatgame.com/ballparks-coors-field/",
+   "https://ballparkratings.com/ballparks/coors-field/",
+   "https://www.intheballparks.com/national/coors",
+   "https://sabr.org/bioproj/park/coors-field-denver/",
+   "https://www.mlb.com/news/rockies-unveil-new-scoreboard-at-coors-field-c271012312",
+   "https://www.mlb.com/news/featured/coors-field-guide-capacity-seating-chart-parking-and-more",
+   "http://scoopyballpark.blogspot.com/2016/02/park-orientation-and-other-physical.html"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "seamheads"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-col-2016",
+   "url": "https://www.mlb.com/press-release/colorado-rockies-announce-adjustment-to-outfield-fences-165837486"
+  },
+  {
+   "key": "mlb-col-rules",
+   "url": "https://www.mlb.com/rockies/ballpark/ground-rules"
+  },
+  {
+   "key": "seamheads-den02",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=DEN02"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "idea-col",
+   "url": "https://theideaplace.net/projects/mlb/coorsfield/"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "Distances, corners and the height changes by year are sourced; the angles of the corners and markers are read off Clem's diagram.",
+ "home_seasons": [
+  {
+   "club": "COL",
+   "name": "Colorado Rockies",
+   "from": 1995,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Coors Field",
+   "from": 1995,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Coors_Field"
+  }
+ ]
+}

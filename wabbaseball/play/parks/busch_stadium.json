@@ -1,0 +1,3086 @@
+{
+ "schema_version": 1,
+ "id": "busch_stadium",
+ "name": "Busch Stadium",
+ "generic_name": "St. Louis 2006-",
+ "team": "STL",
+ "city": "St. Louis, MO",
+ "opened": 2006,
+ "years_active": [
+  2006,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Bermuda, Wikipedia; the turf laid in March 2006). The site slopes: the plaza behind the outfield (Clark Avenue) is about 15 to 20 ft above the gate behind home plate (Clem).",
+ "altitude_ft": 460,
+ "orientation": {
+  "bearing_deg": 62,
+  "estimated": false,
+  "note": "MLB Stats API venue 2889: azimuth 62 (home plate to centre field, ENE). Clem's table says NNE, a compass point; the Gateway Arch and the Old Courthouse beyond centre and left-centre stand where 62 puts them in the photographs from behind home (V11 P20)."
+ },
+ "backstop_ft": 52,
+ "backstop": {
+  "estimated": false,
+  "source": "seamheads-stl",
+  "alt": "Clem 52 (his table); every season 2006 to 2025 at Seamheads"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 25200,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 52,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 52.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 47.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 38.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 26.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 336.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 52,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 52.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 47.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 38.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 26.5,
+     "estimated": true
+    },
+    {
+     "along_ft": 335.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.75,
+   "area_check_sqft": 25200
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "Seamheads 25,400 sq ft in every season"
+ },
+ "bullpens": {
+  "location": "home: behind the right-centre wall from the 390 bend past the 375 marker, under sections 107-109 (a group bridge over it); visitors: behind the left-centre wall from the straight run past the 375 marker, under sections 189-191",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 62.5,
+   "angle_to_deg": 75.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-centre wall from the 390 bend past the 375 marker, under sections 107-109 (a group bridge over it)"
+  },
+  "visitor": {
+   "side": "LCF",
+   "angle_from_deg": 14.5,
+   "angle_to_deg": 27.5,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-centre wall from the straight run past the 375 marker, under sections 189-191"
+  },
+  "spans": [
+   [
+    14.5,
+    27.5
+   ],
+   [
+    62.5,
+    75.5
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "rys-stl-191",
+  "note": "the Cardinals' pen in right field under sections 107-109, the visitors' in left field under 189-191 (RateYourSeats, Sports Fan Focus); both drawn on Clem's diagram (BP), the spans read off it, each pen's mounds parallel to its stretch of wall"
+ },
+ "air": {
+  "temp_f": 79.0,
+  "humidity_pct": 58.5,
+  "roof_closed_share": 0.0,
+  "carry": 0.9776,
+  "carry_fit": {
+   "target_hr": 84.7,
+   "real_hr": 82.9,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 483,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 483,
+   "speed_mph": 8.3,
+   "out_mph": 1.53,
+   "out_share": 0.404,
+   "in_share": 0.311,
+   "most_common": "Out To LF"
+  },
+  "note": "Open air, the hottest park east of the Rockies (79 F). Savant's environment term is negative (-3 ft): the ball carries less than the heat says.",
+  "sources": [
+   "statsapi-weather",
+   "iem-CPS",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   64,
+   73,
+   82,
+   86,
+   85,
+   78
+  ],
+  "wind_mph": 8,
+  "exposure": 0.85,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2006,
+    null
+   ],
+   "status": "researched",
+   "note": "Unchanged since opening (Seamheads lists 336 / 362 / 381 / 396 / 400 / 396 / 381 / 362 / 335 with 8 ft walls for every season 2006 to 2025; the MLB Stats API gives the same posted markers in 2026). An almost symmetrical outfield (Clem): a straight wall from each pole to about 12 degrees, a curve through the 375 markers to the pens, a gentle bend to the deepest points (401) either side of a flat centre-field wall at 400. Every point between the posted markers traced off Clem's 2016 diagram (each degree read to about 2 ft, the two halves averaged) and scaled so centre is 400; the straight runs from the poles are ours (Clem's diagram has the wall about 10 ft deeper just off each pole than the posted 336 and 335 and Savant's 335).",
+   "posted": {
+    "lf_line": 336,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 335
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 336.0,
+     "height_ft": 8.0,
+     "x_ft": -237.6,
+     "y_ft": 237.6,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line / pole",
+     "note": "posted 336 (the Stats API, Clem, Seamheads); Savant measures 334.8"
+    },
+    {
+     "angle_deg": 4.15,
+     "distance_ft": 341.1,
+     "height_ft": 8.0,
+     "x_ft": -223.1,
+     "y_ft": 258.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.16,
+     "distance_ft": 347.9,
+     "height_ft": 8.0,
+     "x_ft": -208.6,
+     "y_ft": 278.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 356.3,
+     "height_ft": 8.0,
+     "x_ft": -194.1,
+     "y_ft": 298.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF wall bends",
+     "note": "the straight run from the pole ends here (Clem's diagram)"
+    },
+    {
+     "angle_deg": 14.5,
+     "distance_ft": 360.0,
+     "height_ft": 8.0,
+     "x_ft": -182.7,
+     "y_ft": 310.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF wall: the visitors' pen begins",
+     "note": "Clem's diagram"
+    },
+    {
+     "angle_deg": 17.0,
+     "distance_ft": 364.6,
+     "height_ft": 8.0,
+     "x_ft": -171.2,
+     "y_ft": 321.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.5,
+     "distance_ft": 369.9,
+     "height_ft": 8.0,
+     "x_ft": -159.2,
+     "y_ft": 333.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 21.6,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": -148.9,
+     "y_ft": 344.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF",
+     "note": "the posted 375 at the angle where Clem's wall reads 375 (the sign drawn at about 22 to 24 degrees on his diagram; Seamheads' 381 at the alley)"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 384.6,
+     "height_ft": 8.0,
+     "x_ft": -131.5,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 389.9,
+     "height_ft": 8.0,
+     "x_ft": -117.2,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF: the visitors' pen ends",
+     "note": "Savant's left-field gap 390.4"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 391.4,
+     "height_ft": 8.0,
+     "x_ft": -101.3,
+     "y_ft": 378.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 393.5,
+     "height_ft": 8.0,
+     "x_ft": -85.2,
+     "y_ft": 384.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 35.0,
+     "distance_ft": 396.4,
+     "height_ft": 8.0,
+     "x_ft": -68.8,
+     "y_ft": 390.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Seamheads' left-centre 396"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 399.8,
+     "height_ft": 8.0,
+     "x_ft": -52.2,
+     "y_ft": 396.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 39.5,
+     "distance_ft": 401.2,
+     "height_ft": 8.0,
+     "x_ft": -38.5,
+     "y_ft": 399.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the deepest point, left of centre",
+     "note": "Savant's deepest point 401.0"
+    },
+    {
+     "angle_deg": 42.0,
+     "distance_ft": 400.4,
+     "height_ft": 8.0,
+     "x_ft": -21.0,
+     "y_ft": 399.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF",
+     "note": "posted 400 (the Stats API, Clem, Seamheads); Savant 399.6"
+    },
+    {
+     "angle_deg": 48.0,
+     "distance_ft": 400.4,
+     "height_ft": 8.0,
+     "x_ft": 21.0,
+     "y_ft": 399.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 50.5,
+     "distance_ft": 401.2,
+     "height_ft": 8.0,
+     "x_ft": 38.5,
+     "y_ft": 399.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "the deepest point, right of centre"
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 399.8,
+     "height_ft": 8.0,
+     "x_ft": 52.2,
+     "y_ft": 396.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.0,
+     "distance_ft": 396.4,
+     "height_ft": 8.0,
+     "x_ft": 68.8,
+     "y_ft": 390.4,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Seamheads' right-centre 396"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 393.5,
+     "height_ft": 8.0,
+     "x_ft": 85.2,
+     "y_ft": 384.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 391.4,
+     "height_ft": 8.0,
+     "x_ft": 101.3,
+     "y_ft": 378.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 389.9,
+     "height_ft": 8.0,
+     "x_ft": 117.2,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF: the Cardinals' pen begins",
+     "note": "Savant's right-field gap 390.7"
+    },
+    {
+     "angle_deg": 65.0,
+     "distance_ft": 384.6,
+     "height_ft": 8.0,
+     "x_ft": 131.5,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 68.4,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": 148.9,
+     "y_ft": 344.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF",
+     "note": "the posted 375 at the angle where Clem's wall reads 375"
+    },
+    {
+     "angle_deg": 70.5,
+     "distance_ft": 369.9,
+     "height_ft": 8.0,
+     "x_ft": 159.2,
+     "y_ft": 333.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 73.0,
+     "distance_ft": 364.6,
+     "height_ft": 8.0,
+     "x_ft": 171.2,
+     "y_ft": 321.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.5,
+     "distance_ft": 360.0,
+     "height_ft": 8.0,
+     "x_ft": 182.7,
+     "y_ft": 310.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF wall: the Cardinals' pen ends"
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 356.3,
+     "height_ft": 8.0,
+     "x_ft": 194.1,
+     "y_ft": 298.8,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF wall bends",
+     "note": "the straight run to the pole begins (Clem's diagram)"
+    },
+    {
+     "angle_deg": 81.83,
+     "distance_ft": 347.5,
+     "height_ft": 8.0,
+     "x_ft": 208.3,
+     "y_ft": 278.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.84,
+     "distance_ft": 340.4,
+     "height_ft": 8.0,
+     "x_ft": 222.6,
+     "y_ft": 257.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 335.0,
+     "height_ft": 8.0,
+     "x_ft": 236.9,
+     "y_ft": 236.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / pole",
+     "note": "posted 335 (the Stats API, Clem, Seamheads); Savant measures 334.9"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 336.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 335.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "batters_eye",
+     "note": "The batter's eye: a grass slope behind the centre-field wall (about 35 ft deep), the dark centre-field building with its rooftop deck behind it.",
+     "angle_from_deg": 39.5,
+     "angle_to_deg": 50.5
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2006,
+      null
+     ],
+     "summary": "One configuration since opening: Seamheads gives the same field for every season 2006 to 2025 (336 left-field line, 362 short left, 381 left alley, 396 left-centre, 400 centre and the mirror to 335 in right; 8 ft walls; backstop 52; foul ground 25,400 sq ft) and the MLB Stats API the same posted markers in 2026 (336 / 375 / 400 / 375 / 335). Almost symmetrical (Clem): a straight wall from each pole, a curve through the 375 markers past the two pens, the deepest points (401, Savant) either side of a flat centre-field wall at 400. Changes outside the field only: Ballpark Village across Clark Avenue beyond left and centre (2014, its tower and office building 2020), the main board and the out-of-town board replaced at 120 x 40 and 81 x 40 ft (2016), LED field lights (2019), a standing terrace in the right-field upper deck (2019), seats taken out and capacity moved between 43,975 and 45,538.",
+     "file_match": "matches (V11 P20: the wall between the markers traced off Clem's 2016 diagram, every season 2006 on in the file)",
+     "sources": [
+      "https://statsapi.mlb.com/api/v1/venues/2889?hydrate=location,fieldInfo",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=STL10&tab=dims",
+      "http://andrewclem.com/Baseball/BuschStadium_III.html",
+      "http://andrewclem.com/Baseball/Diag/BuschStadium_III.gif",
+      "https://andrewclem.com/Baseball/Stadium_statistics.html",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all",
+      "https://en.wikipedia.org/wiki/Busch_Stadium",
+      "https://www.mlb.com/news/featured/busch-stadium-guide-capacity-seating-chart-parking-and-more",
+      "https://baseballdatahub.com/ballparks/stl10"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "rcf-board",
+   "kind": "main-board",
+   "angle_deg": 58.9,
+   "distance_ft": 482.0,
+   "width_ft": 120.0,
+   "height_ft": [
+    55.0,
+    95.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "rcf-board",
+   "note": "the main board in right-centre, 120 x 40 ft (2016; MLB.com, Sports Video Group), over the Scoreboard Patio: the game's line score"
+  },
+  {
+   "id": "rcf-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 58.9,
+   "distance_ft": 483.0,
+   "width_ft": 96,
+   "height_ft": [
+    96.5,
+    108.5
+   ],
+   "base_ft": 96.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big lit script letters along the top of the main board"
+  },
+  {
+   "id": "rf-board",
+   "kind": "video-board",
+   "angle_deg": 71.9,
+   "distance_ft": 462.0,
+   "width_ft": 81,
+   "height_ft": [
+    56.0,
+    96.0
+   ],
+   "led": true,
+   "content": null,
+   "content_id": "rf-board",
+   "note": "the out-of-town board (the World Championship Board), 81 x 40 ft (2016; MLB.com), right of the main board beyond the right-field bleachers"
+  },
+  {
+   "id": "rf-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 71.9,
+   "distance_ft": 463.0,
+   "width_ft": 70,
+   "height_ft": [
+    97.5,
+    103.5
+   ],
+   "base_ft": 97.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the letters along its top"
+  },
+  {
+   "id": "rf-board-strip-1",
+   "kind": "video-board",
+   "angle_deg": 71.9,
+   "distance_ft": 462.0,
+   "width_ft": 81,
+   "height_ft": [
+    49.0,
+    55.4
+   ],
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the first of the two display strips under the out-of-town board"
+  },
+  {
+   "id": "rf-board-strip-2",
+   "kind": "static-billboard",
+   "angle_deg": 71.9,
+   "distance_ft": 462.0,
+   "width_ft": 81,
+   "height_ft": [
+    42.0,
+    48.4
+   ],
+   "size_estimated": true,
+   "content": null,
+   "note": "the second strip, a static sign"
+  },
+  {
+   "id": "cf-deck-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 45,
+   "distance_ft": 474.5,
+   "width_ft": 30,
+   "height_ft": [
+    49.5,
+    57.5
+   ],
+   "base_ft": 48.2,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the centre-field building's deck roof"
+  },
+  {
+   "id": "3b-tower-sign",
+   "kind": "static-billboard",
+   "angle_deg": -58.5,
+   "distance_ft": 175.5,
+   "width_ft": 30,
+   "height_ft": [
+    70,
+    80
+   ],
+   "base_ft": 69,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign on the third-base stair tower between the standards"
+  },
+  {
+   "id": "rcf-patio-ribbon",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 50.8,
+   "angle_to_deg": 62.3,
+   "thick_ft": 4,
+   "led": true,
+   "content": "linescore",
+   "note": "the centre-field ribbon on the front of the Scoreboard Patio (2016): the game's line score, where the booth sees it (D115)"
+  },
+  {
+   "id": "ribbon-pen-lf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 14.8,
+   "angle_to_deg": 27.2,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "note": "the bullpen ribbon on the front of the bleachers over the visitors' pen (2016)"
+  },
+  {
+   "id": "ribbon-pen-rf",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 62.8,
+   "angle_to_deg": 75.2,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "note": "the bullpen ribbon over the Cardinals' pen (2016)"
+  },
+  {
+   "id": "ribbon-bridge",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 63,
+   "angle_to_deg": 75,
+   "thick_ft": 3.5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign band on the front of the group deck over the right-field bleachers"
+  },
+  {
+   "id": "ribbon-loge-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -64,
+   "angle_to_deg": -22,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-loge",
+   "note": "the third-base ribbon on the loge fascia (2016; the nine fascia displays come to 565 ft)"
+  },
+  {
+   "id": "ribbon-loge-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 106,
+   "angle_to_deg": 152,
+   "thick_ft": 3,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-loge",
+   "note": "the first-base ribbon on the loge fascia (2016)"
+  },
+  {
+   "id": "lf-speed-pitch",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 5.0,
+   "angle_to_deg": 7.6,
+   "thick_ft": 3.5,
+   "led": true,
+   "content": null,
+   "note": "the speed-pitch display on the Left Field Porch's fascia (2016)"
+  },
+  {
+   "id": "lf-porch-ribbon",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -2.6,
+   "angle_to_deg": 4.6,
+   "thick_ft": 3,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign band on the Left Field Porch's fascia"
+  },
+  {
+   "id": "lf-upper-sign",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -2.6,
+   "angle_to_deg": 8.6,
+   "thick_ft": 5,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big sign on the left-field corner's loge fascia (the fast-food seats' sign)"
+  },
+  {
+   "id": "ribbon-home-a",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 200,
+   "angle_to_deg": 225,
+   "thick_ft": 3.5,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-home",
+   "note": "the big sign on the pavilion's fascia behind the plate"
+  },
+  {
+   "id": "ribbon-home-b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -135,
+   "angle_to_deg": -110,
+   "thick_ft": 3.5,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-home",
+   "note": "the same sign's other half"
+  },
+  {
+   "id": "rf-terrace-sign",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 84,
+   "angle_to_deg": 94,
+   "thick_ft": 4,
+   "size_estimated": true,
+   "content": null,
+   "note": "the sign on the right-field standing terrace's fascia"
+  },
+  {
+   "id": "backstop-sign",
+   "kind": "backstop-sign",
+   "width_ft": 26,
+   "height_ft": [
+    1.2,
+    5.2
+   ],
+   "offset_ft": 0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's sign on the backstop behind the plate (Wikipedia)"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.6,
+   "angle_to_deg": 14.2,
+   "height_ft": [
+    0.8,
+    7.4
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the left-field pole to the visitors' pen (photographs: ads, the corner's mural)"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 27.8,
+   "angle_to_deg": 39.2,
+   "height_ft": [
+    0.8,
+    7.4
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the pen to the batter's eye"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 50.8,
+   "angle_to_deg": 62.2,
+   "height_ft": [
+    0.8,
+    7.4
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the batter's eye to the Cardinals' pen"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 75.8,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    0.8,
+    7.4
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads from the Cardinals' pen to the right-field pole"
+  },
+  {
+   "id": "wall-pen-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 14.8,
+   "angle_to_deg": 27.2,
+   "height_ft": [
+    0.6,
+    2.6
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "the signs on the low wall under the visitors' pen's fence"
+  },
+  {
+   "id": "wall-pen-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 62.8,
+   "angle_to_deg": 75.2,
+   "height_ft": [
+    0.6,
+    2.6
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "the signs on the low wall under the Cardinals' pen's fence (the park's name and the 375)"
+  },
+  {
+   "id": "bpv-screen",
+   "kind": "video-board",
+   "angle_deg": 39.8,
+   "distance_ft": 579,
+   "width_ft": 42,
+   "height_ft": [
+    16,
+    36
+   ],
+   "base_ft": 15,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big screen on the face of Ballpark Village's covered hall"
+  },
+  {
+   "id": "bpv-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 21.1,
+   "distance_ft": 549,
+   "width_ft": 34,
+   "height_ft": [
+    33,
+    40
+   ],
+   "base_ft": 32,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign on the museum and restaurant building"
+  },
+  {
+   "id": "bpv-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 31.4,
+   "distance_ft": 549,
+   "width_ft": 34,
+   "height_ft": [
+    33,
+    40
+   ],
+   "base_ft": 32,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit sign on the beer hall"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "bpv-rooftops",
+   "kind": "rooftops",
+   "angle_from": 18.5,
+   "angle_to": 34.0,
+   "distance": 575,
+   "count": 3,
+   "height": 46,
+   "note": "Ballpark Village across Clark Avenue beyond left-centre (2014): the three-storey brick buildings with rooftop bleachers facing the park (the museum and restaurant building, the beer hall)"
+  },
+  {
+   "id": "bpv-live",
+   "kind": "building",
+   "angle": 39.8,
+   "distance": 610,
+   "width": 96,
+   "height": 44,
+   "color": "#3a3f47",
+   "note": "Ballpark Village's covered hall between its two buildings, the big screen on its face"
+  },
+  {
+   "id": "bpv-office",
+   "kind": "building",
+   "angle": 9.5,
+   "distance": 760,
+   "width": 210,
+   "height": 150,
+   "color": "#8ea4b6",
+   "note": "the ten-storey glass office building of Ballpark Village's second phase (2020), beyond left field"
+  },
+  {
+   "id": "bpv-hotel",
+   "kind": "building",
+   "angle": 30.5,
+   "distance": 760,
+   "width": 120,
+   "height": 100,
+   "color": "#9b9f9e",
+   "note": "the eight-storey hotel of the second phase (2020)"
+  },
+  {
+   "id": "bpv-tower",
+   "kind": "building",
+   "angle": 37.5,
+   "distance": 835,
+   "width": 104,
+   "height": 334,
+   "color": "#6f8ca5",
+   "note": "the 29-storey glass apartment tower of the second phase (334 ft, 2020), beyond left-centre"
+  },
+  {
+   "id": "ballpark-hotel",
+   "kind": "building",
+   "angle": 39.4,
+   "distance": 1580,
+   "width": 150,
+   "height": 230,
+   "color": "#bcb5a8",
+   "note": "the hotel tower across Broadway beyond the village"
+  },
+  {
+   "id": "tallest-tower",
+   "kind": "building",
+   "angle": 13.0,
+   "distance": 2450,
+   "width": 112,
+   "height": 520,
+   "color": "#8b857a",
+   "note": "the tallest tower downtown (593 ft with its green pyramid), beyond left field"
+  },
+  {
+   "id": "downtown-lf",
+   "kind": "skyline",
+   "angle_from": -8,
+   "angle_to": 30,
+   "distance": 1150,
+   "depth": 1200,
+   "heights": [
+    120,
+    400
+   ],
+   "count": 10,
+   "seed": 202,
+   "width": 70,
+   "palette": [
+    "#9a978f",
+    "#a8aeb6",
+    "#8b919a",
+    "#b9b2a4",
+    "#7e8794"
+   ],
+   "note": "downtown beyond left field and left-centre (offices and hotels of 15 to 40 storeys)"
+  },
+  {
+   "id": "downtown-cf",
+   "kind": "skyline",
+   "angle_from": 30,
+   "angle_to": 52,
+   "distance": 1500,
+   "depth": 900,
+   "heights": [
+    90,
+    260
+   ],
+   "count": 5,
+   "seed": 207,
+   "width": 70,
+   "palette": [
+    "#a9a49a",
+    "#8f98a2",
+    "#b6ae9f"
+   ],
+   "note": "the lower blocks toward the riverfront beyond centre"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Busch Stadium (the Cardinals 2006 on) as it stands in 2025 and 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2016 diagram and profiles and from photographs, and are estimates unless the checklist says real.",
+  "structure": "#55585d",
+  "seat": "#b51f2e",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -112,
+    "note": "behind the plate, third-base side: the lower deck (the Cardinals Club's blue-green rows at the front), the two suite levels under the big loge deck, the upper deck split into the pavilion and the terrace behind it, the terrace under the roof (Clem's profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 97,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b51f2e",
+      "stripe": {
+       "at": 0.0,
+       "depth": 24,
+       "color": "#2e6d69"
+      }
+     },
+     {
+      "front": 82,
+      "depth": 44,
+      "bottom": 41,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 25,
+      "bottom": 68,
+      "top": 85,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 120,
+      "depth": 29,
+      "bottom": 93,
+      "top": 112,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 130,
+     "front": 120,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -112,
+    "angle_to": -78,
+    "note": "the third-base side to the two light standards: the lower deck, the loge, the pavilion and the roofed terrace (Clem's profile)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 97,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 82,
+      "depth": 44,
+      "bottom": 41,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 25,
+      "bottom": 68,
+      "top": 85,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 120,
+      "depth": 29,
+      "bottom": 93,
+      "top": 112,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 130,
+     "front": 120,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -78,
+    "angle_to": -28,
+    "note": "the third-base side round the two light standards: the terrace and the roof stop short of them and the pavilion is the top deck (Clem: the fourth deck terminates just before the two light standards); the brick stair tower between them",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 23,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 73,
+      "depth": 44,
+      "bottom": 40,
+      "top": 57,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 25,
+      "bottom": 66,
+      "top": 84,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 92,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": -28,
+    "angle_to": -3,
+    "note": "down the left-field line past the standards: the third deck runs back several extra rows under a roof of its own (Clem)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 100,
+      "bottom": 3,
+      "top": 25,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 84,
+      "depth": 46,
+      "bottom": 42,
+      "top": 60,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 106,
+      "depth": 50,
+      "bottom": 70,
+      "top": 104,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 104,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 122,
+     "front": 114,
+     "depth": 42,
+     "color": "#8b8f94",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -3,
+    "angle_to": 9,
+    "note": "the left-field corner, the upper decks right above the fence (Clem's corner profile): the field-level seats behind the wall, the Left Field Porch tucked under the loge, the loge overhanging the wall, the upper deck (Big Mac Land on its fascia) under the corner's roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 62,
+      "bottom": 9,
+      "top": 25,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 30,
+      "depth": 30,
+      "bottom": 27,
+      "top": 37,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 6,
+      "depth": 58,
+      "bottom": 46,
+      "top": 66,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 6
+     },
+     {
+      "front": 44,
+      "depth": 50,
+      "bottom": 74,
+      "top": 108,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 6
+     }
+    ],
+    "roof": {
+     "height": 126,
+     "front": 60,
+     "depth": 44,
+     "color": "#8b8f94",
+     "style": "flat"
+    },
+    "back": {
+     "height": 108,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 9,
+    "angle_to": 14.5,
+    "note": "left field beyond the corner: the bleachers rising behind the wall",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 46,
+      "bottom": 9,
+      "top": 28,
+      "seat": "#b51f2e"
+     }
+    ],
+    "back": {
+     "height": 32,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 14.5,
+    "angle_to": 27.5,
+    "note": "left-centre: the bleachers over the visitors' pen (sections 189-191)",
+    "decks": [
+     {
+      "front": 27,
+      "depth": 44,
+      "bottom": 11,
+      "top": 30,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 27.5,
+    "angle_to": 39.5,
+    "note": "left-centre to the batter's eye: the bench bleachers from the wall (a hedge on the wall in front)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 56,
+      "bottom": 9,
+      "top": 30,
+      "seat": "#b51f2e"
+     }
+    ],
+    "back": {
+     "height": 34,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 39.5,
+    "angle_to": 50.5,
+    "note": "centre: the grass batter's eye, the dark centre-field building with its rooftop deck behind (pieces)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#55585d"
+    }
+   },
+   {
+    "angle_from": 50.5,
+    "angle_to": 62.5,
+    "note": "right-centre under the main board: the lower bleachers from the wall (a hedge in front), the Scoreboard Patio's tiers over them with the line-score ribbon on their front, the brick base of the board behind",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 36,
+      "bottom": 9,
+      "top": 22,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 44,
+      "depth": 36,
+      "bottom": 28,
+      "top": 40,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 42,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 62.5,
+    "angle_to": 75.5,
+    "note": "right field over the Cardinals' pen (sections 107-109): the bleachers behind the pen, the group deck over them (the bridge) in front of the out-of-town board",
+    "decks": [
+     {
+      "front": 27,
+      "depth": 42,
+      "bottom": 11,
+      "top": 28,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 3
+     },
+     {
+      "front": 64,
+      "depth": 22,
+      "bottom": 34,
+      "top": 40,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 75.5,
+    "angle_to": 83,
+    "note": "right field: the bleachers from the wall to the corner",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 48,
+      "bottom": 9,
+      "top": 28,
+      "seat": "#b51f2e"
+     }
+    ],
+    "back": {
+     "height": 32,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 83,
+    "angle_to": 95,
+    "note": "the right-field corner: the field-level seats, the loge, and the upper deck rebuilt in 2019 as a standing terrace (levels and bars under a roof)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 9,
+      "top": 22,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 36,
+      "depth": 40,
+      "bottom": 40,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 56,
+      "depth": 38,
+      "bottom": 68,
+      "top": 96,
+      "seat": "#7a3a34",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 116,
+     "front": 70,
+     "depth": 40,
+     "color": "#8b8f94",
+     "style": "flat"
+    },
+    "back": {
+     "height": 100,
+     "color": "#8d4433"
+    }
+   },
+   {
+    "angle_from": 95,
+    "angle_to": 115,
+    "note": "the first-base line from the right-field corner: the lower deck runs about ten rows further back where the suites would be (Clem), the loge, the pavilion and the roofed terrace",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 104,
+      "bottom": 3,
+      "top": 32,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 83,
+      "depth": 44,
+      "bottom": 46,
+      "top": 64,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 26,
+      "bottom": 73,
+      "top": 89,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 122,
+      "depth": 28,
+      "bottom": 99,
+      "top": 117,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 134,
+     "front": 122,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 115,
+    "angle_to": 160,
+    "note": "the first-base side round the two light standards: the decks and the roof run on (the standards stand behind the roof)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 97,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 73,
+      "depth": 44,
+      "bottom": 41,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 86,
+      "depth": 26,
+      "bottom": 68,
+      "top": 85,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 112,
+      "depth": 30,
+      "bottom": 93,
+      "top": 112,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 130,
+     "front": 112,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 160,
+    "angle_to": 200,
+    "note": "behind the plate, first-base side: the lower deck, the suites under the loge, the pavilion and the roofed terrace",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 97,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b51f2e"
+     },
+     {
+      "front": 82,
+      "depth": 44,
+      "bottom": 41,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 25,
+      "bottom": 68,
+      "top": 85,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 120,
+      "depth": 29,
+      "bottom": 93,
+      "top": 112,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 130,
+     "front": 120,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 200,
+    "angle_to": 225.01,
+    "note": "behind the plate: the Cardinals Club's blue-green rows at the front of the lower deck",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 97,
+      "bottom": 3,
+      "top": 24,
+      "seat": "#b51f2e",
+      "stripe": {
+       "at": 0.0,
+       "depth": 24,
+       "color": "#2e6d69"
+      }
+     },
+     {
+      "front": 82,
+      "depth": 44,
+      "bottom": 41,
+      "top": 58,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 5
+     },
+     {
+      "front": 95,
+      "depth": 25,
+      "bottom": 68,
+      "top": 85,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     },
+     {
+      "front": 120,
+      "depth": 29,
+      "bottom": 93,
+      "top": 112,
+      "seat": "#b51f2e",
+      "fascia": "#202226",
+      "fascia_ft": 4
+     }
+    ],
+    "back": {
+     "height": 112,
+     "color": "#8d4433"
+    },
+    "roof": {
+     "height": 130,
+     "front": 120,
+     "depth": 36,
+     "color": "#8b8f94",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 14.5,
+    "material": "pad",
+    "color": "#2d5a53",
+    "top": "none",
+    "note": "teal-green padding, no yellow line"
+   },
+   {
+    "angle_from": 14.5,
+    "angle_to": 27.5,
+    "material": "chainlink",
+    "color": "#2e4a40",
+    "top": "none",
+    "note": "the visitors' pen: a low wall with a green fence on top, the pen seen through it"
+   },
+   {
+    "angle_from": 27.5,
+    "angle_to": 62.5,
+    "material": "pad",
+    "color": "#2d5a53",
+    "top": "none",
+    "note": "the padding to the batter's eye and on to the Cardinals' pen (a hedge on top in front of the bleachers)"
+   },
+   {
+    "angle_from": 62.5,
+    "angle_to": 75.5,
+    "material": "chainlink",
+    "color": "#2e4a40",
+    "top": "none",
+    "note": "the Cardinals' pen behind its fence"
+   },
+   {
+    "angle_from": 75.5,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#2d5a53",
+    "top": "none",
+    "note": "the padding to the right-field pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8c3e",
+    "#4a9849"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 30,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#a6623f",
+   "track": {
+    "width_ft": 15,
+    "color": "#9a5b3c"
+   },
+   "note": "Bermuda grass (Wikipedia) cut in a criss-cross diamond pattern (the 2022 photographs); colours estimated"
+  },
+  "lights": [
+   {
+    "angle": -74.66,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 155.3,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": -65.34,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 152.0,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": -50.78,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 190.5,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": -43.22,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 183.0,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 8.68,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 71.3,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 13.32,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 62.1,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 78.86,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 100.4,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 83.14,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 109.6,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 132.06,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 171.7,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 139.94,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 179.7,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 159.78,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 146.8,
+    "width": 16.0,
+    "rows": 5
+   },
+   {
+    "angle": 169.42,
+    "kind": "tower",
+    "height": 162.5,
+    "back": 149.3,
+    "width": 16.0,
+    "rows": 5
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10404834,
+    "hemiSky": 15331058,
+    "sun": 1.25,
+    "sunColor": 16773334
+   },
+   "dusk": {
+    "sky": 15184009,
+    "hemiSky": 15850180
+   }
+  },
+  "eye": {
+   "angle_from": 39.5,
+   "angle_to": 50.5,
+   "height": 9,
+   "depth": 34,
+   "color": "#3f8a3e"
+  },
+  "drop_landmarks": [
+   "gateway-arch",
+   "downtown",
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "roof-arches-3b",
+    "kind": "frieze",
+    "angle_from": -135,
+    "angle_to": -78,
+    "back": 150,
+    "height": 128,
+    "drop": 18,
+    "bay_ft": 70,
+    "color": "#2a2c30",
+    "step_deg": 10,
+    "arch_pieces": 2,
+    "member_ft": 1.4,
+    "note": "the black steel arches carrying the roof over the terrace (a bay every 70 ft here; the real ones are closer)"
+   },
+   {
+    "id": "roof-arches-1b",
+    "kind": "frieze",
+    "angle_from": 115,
+    "angle_to": 225,
+    "back": 146,
+    "height": 128,
+    "drop": 18,
+    "bay_ft": 70,
+    "color": "#2a2c30",
+    "step_deg": 10,
+    "arch_pieces": 2,
+    "member_ft": 1.4
+   },
+   {
+    "id": "roof-arches-1b-line",
+    "kind": "frieze",
+    "angle_from": 95,
+    "angle_to": 115,
+    "back": 152,
+    "height": 132,
+    "drop": 18,
+    "bay_ft": 70,
+    "color": "#2a2c30",
+    "step_deg": 10,
+    "arch_pieces": 2,
+    "member_ft": 1.4
+   },
+   {
+    "id": "roof-arches-lf",
+    "kind": "frieze",
+    "angle_from": -28,
+    "angle_to": -3,
+    "back": 154,
+    "height": 120,
+    "drop": 18,
+    "bay_ft": 70,
+    "color": "#2a2c30",
+    "step_deg": 10,
+    "arch_pieces": 2,
+    "member_ft": 1.4
+   },
+   {
+    "id": "roof-arches-lfc",
+    "kind": "frieze",
+    "angle_from": -3,
+    "angle_to": 9,
+    "back": 102,
+    "height": 124,
+    "drop": 18,
+    "bay_ft": 70,
+    "color": "#2a2c30",
+    "step_deg": 10,
+    "arch_pieces": 2,
+    "member_ft": 1.4
+   }
+  ],
+  "pieces": [
+   {
+    "id": "std0-beam",
+    "shape": "box",
+    "angle": -70.0,
+    "distance": 208.5,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard third-base side, nearer the plate: the beam tying its two columns under the heads (the columns are the lights' own poles; their lattice and the lower arched tie not drawn)"
+   },
+   {
+    "id": "std1-beam",
+    "shape": "box",
+    "angle": -47.0,
+    "distance": 257.0,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard third-base side, toward left field"
+   },
+   {
+    "id": "std2-beam",
+    "shape": "box",
+    "angle": 11.0,
+    "distance": 419.9,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard beyond the left-field corner"
+   },
+   {
+    "id": "std3-beam",
+    "shape": "box",
+    "angle": 81.0,
+    "distance": 454.2,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard beyond the right-field corner"
+   },
+   {
+    "id": "std4-beam",
+    "shape": "box",
+    "angle": 136.0,
+    "distance": 247.0,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard first-base side, toward right field"
+   },
+   {
+    "id": "std5-beam",
+    "shape": "box",
+    "angle": 164.6,
+    "distance": 201.5,
+    "z": 145.0,
+    "w": 38.6,
+    "d": 3,
+    "h": 3.2,
+    "color": "#2a2c30",
+    "note": "the light standard first-base side, nearer the plate"
+   },
+   {
+    "id": "lf-brick-tower",
+    "shape": "box",
+    "angle": 6.0,
+    "beyond": 96,
+    "z": 0,
+    "w": 34,
+    "d": 26,
+    "h": 96,
+    "color": "#8d4433",
+    "finish": "brick",
+    "note": "the brick stair tower behind the left-field corner, a tall arched window in its face (the photographs from behind the plate)"
+   },
+   {
+    "id": "lf-brick-tower-cap",
+    "shape": "box",
+    "angle": 6.0,
+    "beyond": 96,
+    "z": 96,
+    "w": 37,
+    "d": 29,
+    "h": 3,
+    "color": "#b8a58c",
+    "note": "its stone cap"
+   },
+   {
+    "id": "lf-brick-tower-window",
+    "shape": "face",
+    "angle": 6.0,
+    "beyond": 82.8,
+    "z": 50,
+    "w": 11,
+    "d": 0.2,
+    "h": 30,
+    "color": "#1d2127",
+    "note": "the tall arched window (drawn square-headed)"
+   },
+   {
+    "id": "rf-brick-tower",
+    "shape": "box",
+    "angle": 85.0,
+    "beyond": 104,
+    "z": 0,
+    "w": 34,
+    "d": 26,
+    "h": 100,
+    "color": "#8d4433",
+    "finish": "brick",
+    "note": "the brick tower behind the right-field corner, by the standing terrace"
+   },
+   {
+    "id": "rf-brick-tower-cap",
+    "shape": "box",
+    "angle": 85.0,
+    "beyond": 104,
+    "z": 100,
+    "w": 37,
+    "d": 29,
+    "h": 3,
+    "color": "#b8a58c",
+    "note": "its stone cap"
+   },
+   {
+    "id": "rf-brick-tower-window",
+    "shape": "face",
+    "angle": 85.0,
+    "beyond": 90.8,
+    "z": 54,
+    "w": 11,
+    "d": 0.2,
+    "h": 30,
+    "color": "#1d2127",
+    "note": "the tall arched window (drawn square-headed)"
+   },
+   {
+    "id": "3b-brick-tower",
+    "shape": "box",
+    "angle": -58.5,
+    "distance": 191.0,
+    "z": 0,
+    "w": 44,
+    "d": 30,
+    "h": 96,
+    "color": "#8d4433",
+    "finish": "brick",
+    "note": "the brick stair tower on the third-base side between the two standards, a lit sign on its face"
+   },
+   {
+    "id": "3b-brick-tower-cap",
+    "shape": "box",
+    "angle": -58.5,
+    "distance": 191.0,
+    "z": 96,
+    "w": 47,
+    "d": 33,
+    "h": 3,
+    "color": "#b8a58c",
+    "note": "its stone cap"
+   },
+   {
+    "id": "cf-building",
+    "shape": "box",
+    "angle": 45,
+    "distance": 474,
+    "z": 0,
+    "w": 78,
+    "d": 25,
+    "h": 32,
+    "color": "#23272c",
+    "note": "the dark centre-field building behind the batter's eye (Clem's diagram, 462 to 487 ft; the photographs)"
+   },
+   {
+    "id": "cf-deck-roof",
+    "shape": "box",
+    "angle": 45,
+    "distance": 474,
+    "z": 46,
+    "w": 72,
+    "d": 26,
+    "h": 2.2,
+    "color": "#3a3e44",
+    "note": "the pavilion roof over its rooftop deck"
+   },
+   {
+    "id": "cf-deck-post0",
+    "shape": "box",
+    "angle": 41.0,
+    "distance": 475.1,
+    "z": 32,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 14,
+    "color": "#3a3e44",
+    "note": "the deck's posts"
+   },
+   {
+    "id": "cf-deck-post1",
+    "shape": "box",
+    "angle": 43.7,
+    "distance": 474.1,
+    "z": 32,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 14,
+    "color": "#3a3e44"
+   },
+   {
+    "id": "cf-deck-post2",
+    "shape": "box",
+    "angle": 46.3,
+    "distance": 474.1,
+    "z": 32,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 14,
+    "color": "#3a3e44"
+   },
+   {
+    "id": "cf-deck-post3",
+    "shape": "box",
+    "angle": 49.0,
+    "distance": 475.1,
+    "z": 32,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 14,
+    "color": "#3a3e44"
+   },
+   {
+    "id": "wall-hedge0",
+    "shape": "box",
+    "angle": 29.6,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 27.4,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34",
+    "note": "the hedge planted along the top of the wall in front of the bleachers"
+   },
+   {
+    "id": "wall-hedge1",
+    "shape": "box",
+    "angle": 33.6,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 27.9,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34"
+   },
+   {
+    "id": "wall-hedge2",
+    "shape": "box",
+    "angle": 37.5,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 26.8,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34"
+   },
+   {
+    "id": "wall-hedge3",
+    "shape": "box",
+    "angle": 52.5,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 26.8,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34"
+   },
+   {
+    "id": "wall-hedge4",
+    "shape": "box",
+    "angle": 56.4,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 27.9,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34"
+   },
+   {
+    "id": "wall-hedge5",
+    "shape": "box",
+    "angle": 60.4,
+    "beyond": 3.0,
+    "z": 8,
+    "w": 27.4,
+    "d": 2.2,
+    "h": 2.4,
+    "color": "#3d6a34"
+   },
+   {
+    "id": "rcf-board-base",
+    "shape": "box",
+    "angle": 58.9,
+    "distance": 486.0,
+    "z": 0,
+    "w": 128,
+    "d": 12,
+    "h": 55.0,
+    "color": "#8d4433",
+    "finish": "brick",
+    "note": "the brick base under the main board behind the Scoreboard Patio (the retired numbers along its top band: no wording, D80)"
+   },
+   {
+    "id": "rcf-board-band",
+    "shape": "box",
+    "angle": 58.9,
+    "distance": 479.4,
+    "z": 43,
+    "w": 126,
+    "d": 1.2,
+    "h": 10,
+    "color": "#7e3a2c",
+    "note": "the band that carries the retired numbers"
+   },
+   {
+    "id": "rcf-awning",
+    "shape": "box",
+    "angle": 58.9,
+    "distance": 476.0,
+    "z": 40,
+    "w": 104,
+    "d": 6,
+    "h": 1.6,
+    "count": 1,
+    "color": "#245a3e",
+    "note": "the green awnings over the patio's bars"
+   },
+   {
+    "id": "rcf-clock",
+    "shape": "cylinder",
+    "angle": 58.9,
+    "distance": 480.5,
+    "z": 110.0,
+    "w": 12,
+    "d": 12,
+    "h": 1.0,
+    "pitch_deg": 90,
+    "color": "#efefe8",
+    "note": "the clock on top of the board (the club's two birds either side of it are a mark: not drawn, D80)"
+   },
+   {
+    "id": "rcf-clock-post",
+    "shape": "box",
+    "angle": 58.9,
+    "distance": 482.5,
+    "z": 96.0,
+    "w": 2.2,
+    "d": 1.6,
+    "h": 15,
+    "color": "#2a2c30",
+    "note": "its post"
+   },
+   {
+    "id": "rf-board-frame",
+    "shape": "box",
+    "angle": 71.9,
+    "distance": 466.0,
+    "z": 0,
+    "w": 6,
+    "d": 6,
+    "h": 106.0,
+    "color": "#2a2c30",
+    "note": "the steel column at the out-of-town board's right end"
+   },
+   {
+    "id": "rf-board-frame2",
+    "shape": "box",
+    "angle": 66.3,
+    "distance": 466.0,
+    "z": 0,
+    "w": 5,
+    "d": 5,
+    "h": 56.0,
+    "color": "#2a2c30",
+    "note": "and at its left end"
+   },
+   {
+    "id": "rf-pennant0",
+    "shape": "box",
+    "angle": 67.5,
+    "distance": 464.7,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a",
+    "note": "the eleven world championship pennants over the out-of-town board, each with its pole (plain colours: their years are wording, D80)"
+   },
+   {
+    "id": "rf-pennant1",
+    "shape": "box",
+    "angle": 68.3,
+    "distance": 464.2,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#f2f2ee"
+   },
+   {
+    "id": "rf-pennant2",
+    "shape": "box",
+    "angle": 69.2,
+    "distance": 463.8,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a"
+   },
+   {
+    "id": "rf-pennant3",
+    "shape": "box",
+    "angle": 70.1,
+    "distance": 463.5,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#f2f2ee"
+   },
+   {
+    "id": "rf-pennant4",
+    "shape": "box",
+    "angle": 71.0,
+    "distance": 463.4,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a"
+   },
+   {
+    "id": "rf-pennant5",
+    "shape": "box",
+    "angle": 71.9,
+    "distance": 463.3,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#f2f2ee"
+   },
+   {
+    "id": "rf-pennant6",
+    "shape": "box",
+    "angle": 72.8,
+    "distance": 463.4,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a"
+   },
+   {
+    "id": "rf-pennant7",
+    "shape": "box",
+    "angle": 73.7,
+    "distance": 463.5,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#f2f2ee"
+   },
+   {
+    "id": "rf-pennant8",
+    "shape": "box",
+    "angle": 74.6,
+    "distance": 463.8,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a"
+   },
+   {
+    "id": "rf-pennant9",
+    "shape": "box",
+    "angle": 75.5,
+    "distance": 464.2,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#f2f2ee"
+   },
+   {
+    "id": "rf-pennant10",
+    "shape": "box",
+    "angle": 76.3,
+    "distance": 464.7,
+    "z": 106.0,
+    "w": 3.6,
+    "d": 0.3,
+    "h": 13.5,
+    "color": "#c41e3a"
+   },
+   {
+    "id": "arch-0",
+    "shape": "box",
+    "angle": 47.647,
+    "distance": 2677.8,
+    "z": 0.0,
+    "w": 41.4,
+    "d": 38.1,
+    "h": 220.6,
+    "face_deg": 253,
+    "roll_deg": -9.83,
+    "color": "#c9ced6",
+    "note": "the Gateway Arch: 630 ft high and wide, stainless steel, its legs north and south (floodlit only from 10 p.m., so unlit here)"
+   },
+   {
+    "id": "arch-1",
+    "shape": "box",
+    "angle": 48.374,
+    "distance": 2662.0,
+    "z": 215.9,
+    "w": 32.1,
+    "d": 29.5,
+    "h": 153.8,
+    "face_deg": 253,
+    "roll_deg": -14.22,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-2",
+    "shape": "box",
+    "angle": 49.11,
+    "distance": 2646.7,
+    "z": 363.5,
+    "w": 25.7,
+    "d": 23.6,
+    "h": 108.8,
+    "face_deg": 253,
+    "roll_deg": -20.4,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-3",
+    "shape": "box",
+    "angle": 49.855,
+    "distance": 2631.7,
+    "z": 464.1,
+    "w": 21.3,
+    "d": 19.6,
+    "h": 79.0,
+    "face_deg": 253,
+    "roll_deg": -28.87,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-4",
+    "shape": "box",
+    "angle": 50.608,
+    "distance": 2617.3,
+    "z": 531.9,
+    "w": 18.4,
+    "d": 16.9,
+    "h": 59.8,
+    "face_deg": 253,
+    "roll_deg": -39.87,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-5",
+    "shape": "box",
+    "angle": 51.369,
+    "distance": 2603.2,
+    "z": 576.7,
+    "w": 16.6,
+    "d": 15.2,
+    "h": 48.3,
+    "face_deg": 253,
+    "roll_deg": -53.1,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-6",
+    "shape": "box",
+    "angle": 52.138,
+    "distance": 2589.7,
+    "z": 604.8,
+    "w": 15.4,
+    "d": 14.2,
+    "h": 41.9,
+    "face_deg": 253,
+    "roll_deg": -67.63,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-7",
+    "shape": "box",
+    "angle": 52.915,
+    "distance": 2576.6,
+    "z": 620.2,
+    "w": 14.9,
+    "d": 13.7,
+    "h": 39.2,
+    "face_deg": 253,
+    "roll_deg": -82.54,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-8",
+    "shape": "box",
+    "angle": 53.7,
+    "distance": 2564.0,
+    "z": 625.1,
+    "w": 14.9,
+    "d": 13.7,
+    "h": 39.2,
+    "face_deg": 253,
+    "roll_deg": -97.46,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-9",
+    "shape": "box",
+    "angle": 54.493,
+    "distance": 2551.9,
+    "z": 620.2,
+    "w": 15.4,
+    "d": 14.2,
+    "h": 41.9,
+    "face_deg": 253,
+    "roll_deg": -112.37,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-10",
+    "shape": "box",
+    "angle": 55.293,
+    "distance": 2540.3,
+    "z": 604.8,
+    "w": 16.6,
+    "d": 15.2,
+    "h": 48.3,
+    "face_deg": 253,
+    "roll_deg": -126.9,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-11",
+    "shape": "box",
+    "angle": 56.1,
+    "distance": 2529.1,
+    "z": 576.7,
+    "w": 18.4,
+    "d": 16.9,
+    "h": 59.8,
+    "face_deg": 253,
+    "roll_deg": -140.13,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-12",
+    "shape": "box",
+    "angle": 56.914,
+    "distance": 2518.5,
+    "z": 531.9,
+    "w": 21.3,
+    "d": 19.6,
+    "h": 79.0,
+    "face_deg": 253,
+    "roll_deg": -151.13,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-13",
+    "shape": "box",
+    "angle": 57.735,
+    "distance": 2508.4,
+    "z": 464.1,
+    "w": 25.7,
+    "d": 23.6,
+    "h": 108.8,
+    "face_deg": 253,
+    "roll_deg": -159.6,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-14",
+    "shape": "box",
+    "angle": 58.562,
+    "distance": 2498.8,
+    "z": 363.5,
+    "w": 32.1,
+    "d": 29.5,
+    "h": 153.8,
+    "face_deg": 253,
+    "roll_deg": -165.78,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "arch-15",
+    "shape": "box",
+    "angle": 59.395,
+    "distance": 2489.8,
+    "z": 215.9,
+    "w": 41.4,
+    "d": 38.1,
+    "h": 220.6,
+    "face_deg": 253,
+    "roll_deg": -170.17,
+    "color": "#c9ced6"
+   },
+   {
+    "id": "courthouse-e",
+    "shape": "box",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 0,
+    "w": 230,
+    "d": 92,
+    "h": 66,
+    "color": "#cfc8b6",
+    "note": "the Old Courthouse (its Greek-cross plan as two wings)"
+   },
+   {
+    "id": "courthouse-n",
+    "shape": "box",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 0,
+    "w": 92,
+    "d": 230,
+    "h": 66,
+    "color": "#cfc8b6"
+   },
+   {
+    "id": "courthouse-drum",
+    "shape": "cylinder",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 66,
+    "w": 72,
+    "d": 72,
+    "h": 58,
+    "color": "#d8d2c2",
+    "note": "its drum"
+   },
+   {
+    "id": "courthouse-dome",
+    "shape": "cone",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 124,
+    "w": 70,
+    "d": 70,
+    "h": 50,
+    "color": "#93ab9e",
+    "note": "its dome (drawn as a low cone)"
+   },
+   {
+    "id": "courthouse-lantern",
+    "shape": "box",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 168,
+    "w": 12,
+    "d": 12,
+    "h": 18,
+    "color": "#d8d2c2",
+    "note": "its lantern, 192 ft to the top"
+   },
+   {
+    "id": "courthouse-lantern-top",
+    "shape": "cone",
+    "angle": 26.9,
+    "distance": 1750.0,
+    "z": 188,
+    "w": 12,
+    "d": 12,
+    "h": 6,
+    "color": "#93ab9e"
+   },
+   {
+    "id": "round-hotel-tower",
+    "shape": "cylinder",
+    "angle": 60.6,
+    "distance": 1355,
+    "z": 0,
+    "w": 78,
+    "d": 78,
+    "h": 289,
+    "color": "#c6b8a4",
+    "note": "the round hotel tower right of the Arch (28 floors, 289 ft; closed 2014, being razed 2025 to 2027)"
+   },
+   {
+    "id": "tallest-tower-crown",
+    "shape": "cone",
+    "angle": 13.0,
+    "distance": 2450,
+    "z": 520,
+    "w": 104,
+    "d": 104,
+    "h": 72,
+    "color": "#5f8a74",
+    "note": "the green pyramid on the tallest tower downtown (593 ft), beyond left field"
+   }
+  ],
+  "backstop": {
+   "padding": "#24463f",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Busch_Stadium",
+   "http://andrewclem.com/Baseball/BuschStadium_III.html",
+   "http://andrewclem.com/Baseball/Diag/BuschStadium_III.gif",
+   "https://www.seamheads.com/ballparks/ballpark.php?parkID=STL10&tab=dims",
+   "https://statsapi.mlb.com/api/v1/venues/2889?hydrate=location,fieldInfo",
+   "https://www.mlb.com/news//c-161698336",
+   "https://www.sportsvideo.org/2016/01/19/st-louis-cardinals-upgrade-main-video-display-with-daktronics/",
+   "https://www.rateyourseats.com/busch-stadium/seating/sections/191",
+   "https://www.fromthisseat.com/970-general/19174-breakdown-of-the-busch-stadium-seating-chart.html",
+   "https://en.wikipedia.org/wiki/Ballpark_Village_(St._Louis)",
+   "https://en.wikipedia.org/wiki/One_Cardinal_Way",
+   "https://en.wikipedia.org/wiki/Gateway_Arch",
+   "https://en.wikipedia.org/wiki/Millennium_Hotel_St._Louis",
+   "https://www.ballparksofbaseball.com/ballparks/busch-stadium/",
+   "https://baseballparks.com/indepth/buschiii/",
+   "https://commons.wikimedia.org/wiki/Category:Busch_Stadium"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "rcf",
+     "title": "The main board in right-centre (its letters and clock) over the Scoreboard Patio, the out-of-town board and its pennants to the right",
+     "x": 153.0,
+     "y": 444.4,
+     "z": 72,
+     "yaw": -0.332,
+     "pitch": 0.04,
+     "distance": 330
+    },
+    {
+     "id": "arch",
+     "title": "The Gateway Arch beyond centre over the batter's eye and the centre-field building, the round tower to its right",
+     "x": 41.0,
+     "y": 468.2,
+     "z": 110,
+     "yaw": -0.087,
+     "pitch": -0.02,
+     "distance": 360
+    },
+    {
+     "id": "lfcorner",
+     "title": "The left-field corner: its decks right above the fence under their roof, the standard beyond it, the brick tower",
+     "x": -232.8,
+     "y": 287.5,
+     "z": 80,
+     "yaw": 0.681,
+     "pitch": 0.02,
+     "distance": 320
+    },
+    {
+     "id": "3b",
+     "title": "The third-base side: the two light standards and the brick stair tower where the terrace and its roof stop",
+     "x": -194.9,
+     "y": -45.0,
+     "z": 105,
+     "yaw": 1.798,
+     "pitch": 0.02,
+     "distance": 300
+    },
+    {
+     "id": "village",
+     "title": "Ballpark Village across the street beyond left-centre, its apartment tower, the Old Courthouse's dome and downtown",
+     "x": -173.0,
+     "y": 532.6,
+     "z": 70,
+     "yaw": 0.314,
+     "pitch": -0.03,
+     "distance": 430
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Distances 336 / 375 / 400 / 375 / 335, the same every season 2006 to 2026 (the MLB Stats API, Clem, Seamheads, Wikipedia); Savant's fence model 334.8 / 390.4 (the gaps) / 399.6, the deepest point 401.0",
+     "The wall 8 ft all round (Seamheads every season, Clem; Savant about 7.4); teal-green padding with ads, no yellow line, a hedge along its top in front of the bleachers (the photographs)",
+     "Bullpens: the Cardinals' behind the right-centre wall under sections 107-109, the visitors' behind the left-centre wall under 189-191 (RateYourSeats, Sports Fan Focus), both drawn on Clem's diagram",
+     "Backstop 52 (Seamheads, Clem); foul ground 25,200 sq ft (Clem; Seamheads 25,400); orientation ENE, azimuth 62 (the Stats API); elevation 460 (the Stats API); home dugout first base",
+     "The bowl (Clem's diagram and profiles): the lower deck (ten rows deeper from the first-base bend to right field), two suite levels under the big loge, the upper deck split into the pavilion and the terrace behind it, the terrace and its roof stopping short of the two third-base standards, the third deck running back under a roof of its own past them, the upper decks right above the fence in the left-field corner with the Left Field Porch under the loge, bench bleachers from bullpen to bullpen",
+     "Six light standards (Clem's diagram): two on each side behind the infield decks, one beyond each outfield corner; each two black columns with a lamp head on each (the photographs); masts about 176 ft (Clem's profiles)",
+     "The main board 120 x 40 ft and the out-of-town board 81 x 40 ft (2016; MLB.com, Sports Video Group), their places in right-centre and right field on Clem's diagram; nine fascia ribbons on the first-base, third-base, centre-field, bullpen and speed-pitch fascias (565 ft); the shared board layout on the main board, the line score on the centre-field ribbon",
+     "Red seats (Ballparks.com, the photographs), the Cardinals Club's blue-green rows behind the plate (Clem); the red brick and the black steel; the roofs' steel arches (Clem)",
+     "The Gateway Arch: 630 ft high and wide, an equilateral section 54 ft at the legs and 17 ft at the top, the weighted catenary of its centroid (NPS, Wikipedia), its legs north and south, floodlit from 10 p.m.; the Old Courthouse's copper dome, 192 ft (Wikipedia); the round hotel tower, 289 ft (being razed 2025 to 2027); Ballpark Village (2014, three-storey brick buildings with rooftop seats; 2020, a 29-storey 334 ft tower, a 10-storey office and an 8-storey hotel)",
+     "The centre-field batter's eye a grass slope with the dark centre-field building and its rooftop deck behind (Clem's diagram, the photographs)"
+    ],
+    "estimated": [
+     "Every wall angle between the markers: traced off Clem's 2016 diagram, the two halves averaged, scaled so centre is 400; the straight runs from the poles to 12 degrees are ours (Clem draws the wall about 10 ft deeper just off each pole than the posted 336 and 335); the 375s at the angles the traced wall reads 375 (21.6, 68.4)",
+     "The decks' depths and heights read off Clem's profiles at his scale (about 1.66 ft a pixel) and spread round the bowl by span; the two suite levels not drawn (the loge's underside covers them)",
+     "The roofs' extents (Clem's diagram: behind the plate from about 95 round to -78, the left-field line and corner, the right-field corner), their heights, the arches every 70 ft",
+     "The standards' places (Clem's diagram: the heads' ends), heights (his profiles), the heads' size (16 x 27 ft, five rows) and the 34 ft between them",
+     "The boards' heights (the main board 55 to 95 ft over the brick base and the patio, the out-of-town board 56 to 96 ft) and the letters, clock and pennants over them; every billboard slot's size but the two boards and the ribbons' total length",
+     "The places of the downtown buildings (their coordinates and the Stats API's azimuth, checked against the photographs from behind the plate: the Arch drawn 0.3 deg left and the hotel tower 1.5 deg right of their mapped places), their heights where not published, the generic skyline between them",
+     "Colours: the seats, the brick, the padding, the steel, the dirt and the grass's pattern (read from the photographs)"
+    ],
+    "missing": [
+     "Wording and marks (D80): the boards' script letters, the two birds either side of the clock, the retired numbers on the brick band, the pennants' years, the village's signs; every billboard slot blank until Billy picks a style (CLAUDE.md rule 6)",
+     "The standards' box lattice and the arched tie low on each: drawn as the lights' own poles and one beam (the triangle budget)",
+     "The roofs' arches are fewer than the real ones (one every 70 ft) and drawn as plain truss frames (the triangle budget)",
+     "The red-brick exterior's arched windows and the Gate 3 arch: the bowl's outside is plain brick (only the overview sees it; no outward arcade shape and the budget); the corner towers' windows drawn square-headed",
+     "The ad row on the left-field corner seats' front above the wall: no fascia for a ground-level deck (the wall's pads below stand for it)",
+     "The right-field standing terrace's bars and stage (2019): drawn as a deck under a roof; the group bridge over the right-field bleachers as a deck",
+     "Seasons: the look shows the park as of 2025 and 2026 in every season (look pieces and slot shapes carry no seasons): the 2016 boards, the village's 2020 buildings and the round hotel tower (razed 2025 to 2027) show in every season, the 2006 to 2015 boards (a 32 x 52 ft screen in a larger scoreboard) never",
+     "The LED lights' shows (2019) and the Arch's night lighting after 10 p.m.: no light cue for them",
+     "The Gateway Arch stands above the booth's resting frame (its top about 11 deg up from the plate, the frame's top edge about 3): it shows in the overview, the review views, the pregame frame and when the booth follows a deep fly to centre"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The Gateway Arch beyond right-centre over the boards, the Old Courthouse's dome and the village beyond left-centre, from behind the plate (must; should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_2022.jpg"
+    },
+    {
+     "what": "The red seats on every level, the roofs and their arches, the third-base standards, downtown and the Arch (must; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Pano_2022.jpg"
+    },
+    {
+     "what": "The main board with its script letters, the clock and birds over it, the retired numbers' brick band and the patio; the out-of-town board with its letters and pennants (must; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_2022.jpg"
+    },
+    {
+     "what": "The Scoreboard Patio's tiers, the line-score ribbon on its front, the retired numbers, the wall pads and the pen's wall sign (must; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:20160912_47_Busch_Stadium_(38018000945).jpg"
+    },
+    {
+     "what": "Ballpark Village across Clark Avenue with its rooftop seats and signs, its apartment and office buildings, the left-field standard and corner (should; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Ballpark_Village_from_Busch_2021.jpg"
+    },
+    {
+     "what": "The red-brick facade and its arches, three standards over it (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_9-21-14.jpg"
+    },
+    {
+     "what": "All six standards, the roofs over the top decks and the main board, from the Arch (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_-_Saint_Louis,_Missouri_-_March_31,_2014.jpg"
+    },
+    {
+     "what": "The two third-base standards lit at dusk with the brick tower between them, the roof's arches either side (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:20160912_43_Busch_Stadium_(24039792867).jpg"
+    },
+    {
+     "what": "The first-base standards and roof arches, the boards, from the right-field bleachers (lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_pano_July_27_2019.jpg"
+    },
+    {
+     "what": "The standards lit at night from the left-field bleachers, the loge's ribbons (lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_Panorama.jpg"
+    },
+    {
+     "what": "Clem's diagram and profiles (the wall, the decks, the six standards, the boards, the pens)",
+     "url": "http://andrewclem.com/Baseball/BuschStadium_III.html"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons STL 2006 on (no other club; the 2009 All-Star Game noted); one name (Busch Stadium); one configuration 2006 on, researched (Seamheads: the same field every season 2006 to 2025); nothing clipped (park_data said 2015); Quick Play 2015, 2020, 2026 and Franchise 2015 and 2026 play it, every Cardinals season 2006 on resolves to it (shots/buschstadium.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 336 / 375 / 400 / 375 / 335 in three sources (the Stats API, Clem, Seamheads) and Savant's fence model; every point between traced off Clem's 2016 diagram; 8 ft by span (Seamheads, Clem; Savant 7.4 alt); poles 40 ft flagged; backstop 52 and foul ground 25,200 (Clem; Seamheads 25,400 alt); pens sourced (RateYourSeats, Clem); elevation 460, orientation ENE 62 (the Stats API; was none); air refitted: carry 0.978, target 84.7; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn (the Gateway Arch at its real shape and size beyond right-centre, the red seats, the right-centre main board with its letters and clock and the out-of-town board beside it with its pennants); the shoulds (Ballpark Village with its rooftop seats and tower, the red brick and black steel with the roofs' arches, the Old Courthouse's dome); the nices (the right-field standing terrace, the pennants); lights as the real ones are: six two-headed standards where Clem draws them, lit by night; billboard slots blank where the real ones are; the generic skyline and arch replaced; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,620 sweep balls, 300 fouls, 143 off the wall, 35 robbed, 0 misses); HR index 83.8 against the target 84.7 (6,000 games; 82.6 before the chat, 3,000), runs 96.2 (real 95.4; 95.3 before); booth dots Screenshots/hr_wall/busch_stadium_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Kauffman; the park's close views (the right-centre boards, the Arch, the left-field corner, the third-base standards, the village); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, hr-audit, the three pinned suites (Busch Stadium's line only); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, look, review, cost, parkseason, parkpicker, homeparks and the season spec (buschstadium.spec.ts); then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 205 calls, 17,688 triangles from the booth (budget 240 / 18,000; before 190 / 12,000); the whole frame 277 / 18,032 (before 262 / 12,344). Cut to fit (lights' extras, then landmarks): the standards' lattice columns, ties and rails, the roofs' arches every 70 ft, the dome and clock drawn plainer, fewer skyline blocks"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P20.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem",
+  "clem-stl",
+  "statsapi-venue-2889",
+  "seamheads-stl",
+  "savant-dims-stl"
+ ],
+ "number_sources": [
+  {
+   "key": "seamheads-stl",
+   "url": "https://www.seamheads.com/ballparks/ballpark.php?parkID=STL10&tab=dims"
+  },
+  {
+   "key": "rys-stl-191",
+   "url": "https://www.rateyourseats.com/busch-stadium/seating/sections/191"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "336 / 375 / 400 / 375 / 335 (the MLB Stats API, Clem, Seamheads, the same every season since 2006); the 8 ft wall in Clem and Seamheads (Savant about 7.4); every point between the markers traced off Clem's 2016 diagram and checked against Seamheads' and Savant's in-between distances; no club figure for the heights.",
+ "home_seasons": [
+  {
+   "club": "STL",
+   "name": "St. Louis Cardinals",
+   "from": 2006,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Busch Stadium (informally New Busch Stadium / Busch Stadium III)",
+   "from": 2006,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Busch_Stadium"
+  }
+ ]
+}

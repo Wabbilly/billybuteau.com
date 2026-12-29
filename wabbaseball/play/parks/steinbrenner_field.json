@@ -1,0 +1,1647 @@
+{
+ "schema_version": 1,
+ "id": "steinbrenner_field",
+ "name": "George M. Steinbrenner Field",
+ "generic_name": "Tampa 2025",
+ "team": "TB",
+ "city": "Tampa, FL",
+ "opened": 1996,
+ "years_active": [
+  2025,
+  2025
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 34,
+ "orientation": {
+  "bearing_deg": 60,
+  "estimated": false,
+  "note": "MLB Stats API venue 2523: azimuth 60 (home plate to centre field). Clem says ENE (67.5), a compass point; shadedseats.com says northeast."
+ },
+ "backstop_ft": 48,
+ "backstop": {
+  "estimated": true,
+  "source": "clem-gms",
+  "alt": "Clem's own estimate (in parentheses); no published figure"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 18500,
+  "area_estimated": true,
+  "area_source": "mlb-tb-2025",
+  "outline": {
+   "backstop_ft": 48,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 38.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 35.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 28.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 318.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 48,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 38.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 35.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 28.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.8,
+     "estimated": true
+    },
+    {
+     "along_ft": 314.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.583,
+   "area_check_sqft": 18500
+  },
+  "lf_line_side_wall_ft": 6.0,
+  "rf_line_side_wall_ft": 6.0,
+  "side_wall_estimated": true,
+  "note": "no published area: the Rays' manager said the foul lines feel like Fenway Park's (18,100, the smallest), the biggest change from Tropicana Field (25,300); fans sit up against the wall in both corners"
+ },
+ "bullpens": {
+  "location": "home: in foul ground in the right-field corner beside the stands, behind a fence, under the bullpen club; visitors: in foul ground in the left-field corner beside the stands, behind a fence, under the third-base club",
+  "in_play": false,
+  "visible": false,
+  "layout": "foul",
+  "orientation": "parallel",
+  "assignment": "inferred",
+  "home": {
+   "side": "RF corner",
+   "angle_from_deg": 91.5,
+   "angle_to_deg": 96.5,
+   "behind_wall": true,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in foul ground in the right-field corner beside the stands, behind a fence, under the bullpen club"
+  },
+  "visitor": {
+   "side": "LF corner",
+   "angle_from_deg": -6.5,
+   "angle_to_deg": -1.5,
+   "behind_wall": true,
+   "foul_territory": true,
+   "level": "field",
+   "where": "in foul ground in the left-field corner beside the stands, behind a fence, under the third-base club"
+  },
+  "spans": [
+   [
+    -6.5,
+    -1.5
+   ],
+   [
+    91.5,
+    96.5
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "bpd-gms-2017",
+  "note": "the spans are the corners just foul of the poles (the pens sit past the ends of the bowl behind a fence, not on the field); the Yankees' pen is under the bullpen club on the RF side, the visitors' under the third-base club on the LF side (Ballpark Digest 2017); the Rays took the home clubhouse and the first-base dugout in 2025, so the RF pen is inferred to be theirs; the booths could not see the pens (ESPN)"
+ },
+ "air": {
+  "temp_f": 84.5,
+  "humidity_pct": 63.0,
+  "roof_closed_share": 0.0,
+  "carry": 0.9469,
+  "carry_fit": {
+   "target_hr": 105.2,
+   "real_hr": 112,
+   "seasons": [
+    2025
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 81,
+  "seasons": [
+   2025,
+   2025
+  ],
+  "wind": {
+   "games": 81,
+   "speed_mph": 7.9,
+   "out_mph": 1.49,
+   "out_share": 0.247,
+   "in_share": 0.086,
+   "most_common": "L To R"
+  },
+  "note": "Open air in a Tampa summer: 84.5 F at first pitch and humid (63 %), no upper deck to stop a wind that crosses the park in three games of five. The Rays' one season (2025). Savant carry -6 ft: the heat adds about 4 ft and the environment takes 7.5 ft back.",
+  "sources": [
+   "statsapi-weather",
+   "iem-TPA",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   78,
+   83,
+   87,
+   88,
+   88,
+   87
+  ],
+  "wind_mph": 7.9,
+  "exposure": 1.15,
+  "estimated": true,
+  "rain": 0.15
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1996,
+    2024
+   ],
+   "status": "posted_only",
+   "note": "The Yankees' spring home and their Class A club's (the Tampa Yankees, then the Tarpons) from 1996: no big-league regular season was played here before 2025. The same posted distances in every source seen (one spring guide says CF 406). Seats added beyond RF in 2007/2008; a $40 million renovation in 2016-17 added the 360-degree concourse, the outfield decks and the bullpen clubs; a new 26 x 63 ft video board in 2014. Wall heights by span not researched (no big-league games).",
+   "posted": {
+    "lf_line": 318,
+    "lcf": 399,
+    "cf": 408,
+    "rcf": 385,
+    "rf_line": 314
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_M._Steinbrenner_Field",
+    "http://andrewclem.com/Baseball/GeorgeMSteinbrennerField.html",
+    "https://ballparkdigest.com/2017/03/02/first-look-steinbrenner-field-renovations/",
+    "https://thestadiumreviews.com/spring-training-ballparks/george-m-steinbrenner-field/"
+   ]
+  },
+  {
+   "seasons": [
+    2025,
+    2025
+   ],
+   "status": "researched",
+   "note": "The Rays' one season (2025, Tropicana Field's roof torn by Hurricane Milton). Yankee Stadium's outline (Savant's fence model measures the two within about a foot) behind a lower wall, about 6 ft (Savant). No field or wall change for the Rays but new wall ads.",
+   "posted": {
+    "lf_line": 318,
+    "lcf": 399,
+    "cf": 408,
+    "rcf": 385,
+    "rf_line": 314
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 318.0,
+     "height_ft": 6.57,
+     "x_ft": -224.9,
+     "y_ft": 224.9,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 3.89,
+     "distance_ft": 322.8,
+     "height_ft": 6.57,
+     "x_ft": -212.2,
+     "y_ft": 243.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 7.65,
+     "distance_ft": 328.9,
+     "height_ft": 6.57,
+     "x_ft": -199.6,
+     "y_ft": 261.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 11.25,
+     "distance_ft": 336.5,
+     "height_ft": 6.09,
+     "x_ft": -186.9,
+     "y_ft": 279.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 15.97,
+     "distance_ft": 349.1,
+     "height_ft": 6.09,
+     "x_ft": -169.4,
+     "y_ft": 305.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.34,
+     "distance_ft": 363.9,
+     "height_ft": 6.09,
+     "x_ft": -151.8,
+     "y_ft": 330.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 24.35,
+     "distance_ft": 380.6,
+     "height_ft": 6.09,
+     "x_ft": -134.2,
+     "y_ft": 356.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 28.0,
+     "distance_ft": 399.0,
+     "height_ft": 6.09,
+     "x_ft": -116.7,
+     "y_ft": 381.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF 399",
+     "note": "angle as in the game's Yankee Stadium file"
+    },
+    {
+     "angle_deg": 30.87,
+     "distance_ft": 398.0,
+     "height_ft": 6.09,
+     "x_ft": -97.2,
+     "y_ft": 386.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 33.75,
+     "distance_ft": 398.1,
+     "height_ft": 5.9,
+     "x_ft": -77.7,
+     "y_ft": 390.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 37.56,
+     "distance_ft": 399.7,
+     "height_ft": 5.9,
+     "x_ft": -51.8,
+     "y_ft": 396.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 41.32,
+     "distance_ft": 403.0,
+     "height_ft": 5.9,
+     "x_ft": -25.9,
+     "y_ft": 402.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 408.0,
+     "height_ft": 5.9,
+     "x_ft": 0.0,
+     "y_ft": 408.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 48.62,
+     "distance_ft": 399.6,
+     "height_ft": 5.9,
+     "x_ft": 25.2,
+     "y_ft": 398.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.38,
+     "distance_ft": 393.0,
+     "height_ft": 5.9,
+     "x_ft": 50.5,
+     "y_ft": 389.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 56.25,
+     "distance_ft": 388.0,
+     "height_ft": 6.2,
+     "x_ft": 75.7,
+     "y_ft": 380.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 385.0,
+     "height_ft": 6.2,
+     "x_ft": 99.6,
+     "y_ft": 371.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF 385",
+     "note": "angle as in the game's Yankee Stadium file"
+    },
+    {
+     "angle_deg": 63.25,
+     "distance_ft": 370.5,
+     "height_ft": 6.2,
+     "x_ft": 116.0,
+     "y_ft": 351.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 66.75,
+     "distance_ft": 357.2,
+     "height_ft": 6.2,
+     "x_ft": 132.4,
+     "y_ft": 331.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 70.51,
+     "distance_ft": 345.4,
+     "height_ft": 6.2,
+     "x_ft": 148.8,
+     "y_ft": 311.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 74.52,
+     "distance_ft": 335.2,
+     "height_ft": 6.2,
+     "x_ft": 165.1,
+     "y_ft": 291.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.75,
+     "distance_ft": 326.7,
+     "height_ft": 6.25,
+     "x_ft": 181.5,
+     "y_ft": 271.6,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 82.4,
+     "distance_ft": 321.1,
+     "height_ft": 6.25,
+     "x_ft": 195.0,
+     "y_ft": 255.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 86.16,
+     "distance_ft": 316.9,
+     "height_ft": 6.25,
+     "x_ft": 208.5,
+     "y_ft": 238.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 314.0,
+     "height_ft": 6.25,
+     "x_ft": 222.0,
+     "y_ft": 222.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line / short porch"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 318.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 314.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "short_porch",
+     "note": "314 ft RF line with a nearly straight wall to RCF, about 6 ft (the Yankee Stadium outline, a lower wall).",
+     "angle_from_deg": 60,
+     "angle_to_deg": 90
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2025,
+      2025
+     ],
+     "summary": "Rays 2025. Same outline as Yankee Stadium: 318 / 399 / 408 / 385 / 314. Savant's fence model measures the two parks within about a foot at every point (fence area 106,580 vs 106,822 sq ft), so the game's Yankee Stadium wall points are reused. The wall is lower: Savant measures about 6 ft (5.9 to 6.6) against about 8 ft at Yankee Stadium. No change to the field or wall for the Rays beyond new wall ads.",
+     "sources": [
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all",
+      "http://andrewclem.com/Baseball/GeorgeMSteinbrennerField.html",
+      "https://en.wikipedia.org/wiki/George_M._Steinbrenner_Field",
+      "https://www.ballparksofbaseball.com/ballparks/steinbrenner-field",
+      "yankee_numbers.json"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "ribbon",
+   "kind": "board",
+   "angle_deg": 66,
+   "beyond_ft": 28,
+   "on_deck": true,
+   "width_ft": 48,
+   "height_ft": [
+    3.0,
+    13.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#1C2633"
+   ],
+   "content": "linescore",
+   "note": "the line-score ribbon on the Right Field Terrace's front (the big board is at the top edge of the booth's picture)",
+   "sweet_ft": 21
+  },
+  {
+   "id": "lf-board",
+   "kind": "main-board",
+   "angle_deg": 27,
+   "distance_ft": 463.5,
+   "width_ft": 63,
+   "height_ft": [
+    32.0,
+    58.0
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-board",
+   "note": "the left-centre video board, 63 x 26 ft (2014; refaced in place for 2026 at the same size): the game's line score"
+  },
+  {
+   "id": "lf-board-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 27,
+   "distance_ft": 463.5,
+   "width_ft": 63,
+   "height_ft": [
+    59.0,
+    64.0
+   ],
+   "base_ft": 58,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in letters across the top of the board's frame (left in place in 2025)"
+  },
+  {
+   "id": "lf-board-logo",
+   "kind": "rooftop-sign",
+   "angle_deg": 27,
+   "distance_ft": 463.5,
+   "width_ft": 13,
+   "height_ft": [
+    64.5,
+    73.0
+   ],
+   "base_ft": 64,
+   "size_estimated": true,
+   "content": null,
+   "note": "the club mark on top of the board (the Rays' cap mark over the Yankees' for 2025)"
+  },
+  {
+   "id": "lf-board-static-l1",
+   "kind": "static-billboard",
+   "angle_deg": 21.75,
+   "distance_ft": 463.5,
+   "width_ft": 19,
+   "height_ft": [
+    45.5,
+    58.0
+   ],
+   "base_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "static sign panel on the board's frame, left of the screen, top"
+  },
+  {
+   "id": "lf-board-static-l2",
+   "kind": "static-billboard",
+   "angle_deg": 21.75,
+   "distance_ft": 463.5,
+   "width_ft": 19,
+   "height_ft": [
+    32.0,
+    44.5
+   ],
+   "base_ft": 31,
+   "size_estimated": true,
+   "content": null,
+   "note": "static sign panel on the board's frame, left of the screen, bottom"
+  },
+  {
+   "id": "lf-board-static-r1",
+   "kind": "static-billboard",
+   "angle_deg": 32.25,
+   "distance_ft": 463.5,
+   "width_ft": 19,
+   "height_ft": [
+    45.5,
+    58.0
+   ],
+   "base_ft": 44,
+   "size_estimated": true,
+   "content": null,
+   "note": "static sign panel on the board's frame, right of the screen, top"
+  },
+  {
+   "id": "lf-board-static-r2",
+   "kind": "static-billboard",
+   "angle_deg": 32.25,
+   "distance_ft": 463.5,
+   "width_ft": 19,
+   "height_ft": [
+    32.0,
+    44.5
+   ],
+   "base_ft": 31,
+   "size_estimated": true,
+   "content": null,
+   "note": "static sign panel on the board's frame, right of the screen, bottom"
+  },
+  {
+   "id": "rf-small-board",
+   "kind": "video-board",
+   "angle_deg": 53.5,
+   "beyond_ft": 16,
+   "width_ft": 11,
+   "height_ft": [
+    10.0,
+    26.0
+   ],
+   "base_ft": 10,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the small upright board right of the batter's eye"
+  },
+  {
+   "id": "led-3b",
+   "kind": "video-board",
+   "angle_deg": -9,
+   "distance_ft": 212,
+   "width_ft": 9,
+   "height_ft": [
+    11.0,
+    27.0
+   ],
+   "base_ft": 10,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the upright LED board the Rays added at the end of the third-base stands for 2025"
+  },
+  {
+   "id": "led-1b",
+   "kind": "video-board",
+   "angle_deg": 99,
+   "distance_ft": 212,
+   "width_ft": 9,
+   "height_ft": [
+    11.0,
+    27.0
+   ],
+   "base_ft": 10,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the upright LED board the Rays added at the end of the first-base stands for 2025"
+  },
+  {
+   "id": "letters-3b",
+   "kind": "rooftop-sign",
+   "angle_deg": -40,
+   "distance_ft": 150,
+   "width_ft": 56,
+   "height_ft": [
+    57.0,
+    66.0
+   ],
+   "base_ft": 56,
+   "size_estimated": false,
+   "content": null,
+   "note": "the four 10 x 9 ft letters and the club's burst over the third-base stands (they spelled the Yankees' name; covered with the Rays' for 2025)"
+  },
+  {
+   "id": "letters-1b",
+   "kind": "rooftop-sign",
+   "angle_deg": 130,
+   "distance_ft": 150,
+   "width_ft": 56,
+   "height_ft": [
+    57.0,
+    66.0
+   ],
+   "base_ft": 56,
+   "size_estimated": false,
+   "content": null,
+   "note": "the same letters over the first-base stands"
+  },
+  {
+   "id": "wall-pads-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 39.5,
+   "height_ft": [
+    0.8,
+    5.6
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "sponsor pads along the left-field wall (redone for the Rays' sponsors in 2025)"
+  },
+  {
+   "id": "wall-pads-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 51.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    0.8,
+    5.6
+   ],
+   "panel_ft": 26,
+   "size_estimated": true,
+   "content": null,
+   "note": "sponsor pads along the right-field wall"
+  },
+  {
+   "id": "deck-signs-lf",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 1,
+   "angle_to_deg": 19,
+   "thick_ft": 3,
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "the second row of signs on the front of the left-field drink-rail level"
+  },
+  {
+   "id": "deck-signs-rf",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 57,
+   "angle_to_deg": 62,
+   "thick_ft": 3,
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "the second row of signs on the front of the Right Field Terrace, left of the line-score ribbon"
+  },
+  {
+   "id": "deck-signs-rf2",
+   "kind": "static-billboard",
+   "mount": "fascia",
+   "tier": 1,
+   "angle_from_deg": 70.5,
+   "angle_to_deg": 89,
+   "thick_ft": 3,
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "the second row of signs on the front of the Right Field Terrace, right of the line-score ribbon"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 1
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 1
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 1
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 1
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "of-palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 2,
+   "angle_to": 88,
+   "beyond": 150,
+   "depth": 40,
+   "count": 14,
+   "height": 46,
+   "note": "palms beyond the outfield concourse",
+   "distance": 558.0
+  },
+  {
+   "id": "of-oaks",
+   "kind": "trees",
+   "angle_from": -10,
+   "angle_to": 100,
+   "beyond": 190,
+   "depth": 90,
+   "count": 26,
+   "height": 40,
+   "note": "the live oaks and the low green line round the complex (2025 photos)",
+   "distance": 598.0
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "George M. Steinbrenner Field (1996) as the Tampa Bay Rays used it in 2025. Sizes with a source are in `sources`; angles, deck depths and heights are read from descriptions and photographs and are estimates unless the checklist says real.",
+  "structure": "#d9d6cc",
+  "seat": "#14305a",
+  "stands": [
+   {
+    "angle_from": 150,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: one tier of 32 to 34 rows with an aisle half way up; the suites and press box at the top, the roof over the top rows",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#c9c5b9"
+    },
+    "roof": {
+     "height": 56,
+     "front": 74,
+     "depth": 26,
+     "color": "#e7e5dd",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#c9c5b9"
+    },
+    "roof": {
+     "height": 56,
+     "front": 74,
+     "depth": 26,
+     "color": "#e7e5dd",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -12,
+    "note": "the third-base side: the narrow roof over the top six rows (the loge boxes)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#c9c5b9"
+    },
+    "roof": {
+     "height": 50,
+     "front": 76,
+     "depth": 20,
+     "color": "#e7e5dd",
+     "style": "flat"
+    }
+   },
+   {
+    "angle_from": -12,
+    "angle_to": -7,
+    "note": "the end of the bowl down the left-field line, open to the sky",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#c9c5b9"
+    }
+   },
+   {
+    "angle_from": -7,
+    "angle_to": 0,
+    "note": "the left-field corner past the pole: the visitors' pen in foul ground behind a fence, the third-base club's deck over it",
+    "decks": [
+     {
+      "front": 24,
+      "depth": 22,
+      "bottom": 13,
+      "top": 16,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#8f959c"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 20,
+    "note": "left field: seats right up against the wall, the canopied drink-rail level behind them",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 30,
+      "bottom": 7.5,
+      "top": 17,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 1
+     },
+     {
+      "front": 34,
+      "depth": 12,
+      "bottom": 22,
+      "top": 24,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "roof": {
+     "height": 36,
+     "front": 31,
+     "depth": 18,
+     "color": "#f2f2ee",
+     "style": "canopy",
+     "posts": true
+    },
+    "back": {
+     "height": 38,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 20,
+    "angle_to": 39.5,
+    "note": "left-centre: the seats run on past the batter's eye along the video board",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 34,
+      "bottom": 7.5,
+      "top": 18,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 1
+     }
+    ],
+    "back": {
+     "height": 22,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 56,
+    "angle_to": 90,
+    "note": "the Right Field Terrace: seats against the wall, then the terrace's bar, cabanas and standing room under white frames and shades",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 24,
+      "bottom": 7.5,
+      "top": 15,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 1
+     },
+     {
+      "front": 30,
+      "depth": 26,
+      "bottom": 24,
+      "top": 26,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 38,
+     "front": 30,
+     "depth": 26,
+     "color": "#f2f2ee",
+     "style": "canopy",
+     "posts": true
+    },
+    "back": {
+     "height": 39,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 97,
+    "note": "the right-field corner past the pole: the Rays' pen in foul ground behind a fence, the bullpen club over it",
+    "decks": [
+     {
+      "front": 24,
+      "depth": 22,
+      "bottom": 13,
+      "top": 16,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 30,
+     "color": "#8f959c"
+    }
+   },
+   {
+    "angle_from": 97,
+    "angle_to": 102,
+    "note": "the end of the bowl down the right-field line, open to the sky",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 44,
+     "color": "#c9c5b9"
+    }
+   },
+   {
+    "angle_from": 102,
+    "angle_to": 150,
+    "note": "the first-base side: the narrow roof over the top six rows",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 44,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#14305a"
+     },
+     {
+      "front": 48,
+      "depth": 44,
+      "bottom": 22,
+      "top": 39,
+      "seat": "#14305a",
+      "fascia": "#0c2340",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 54,
+     "color": "#c9c5b9"
+    },
+    "roof": {
+     "height": 50,
+     "front": 76,
+     "depth": 20,
+     "color": "#e7e5dd",
+     "style": "flat"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#0c2340",
+    "top": "none",
+    "note": "navy padding, about 6 ft (Savant), sponsor pads along it"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3c8a3a",
+    "#4a9947"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 18,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "stripes",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#a8613f",
+   "track": {
+    "width_ft": 15,
+    "color": "#8e4c34"
+   },
+   "note": "Bermuda grass in wide straight stripes (2025 photos); the dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": 3,
+    "kind": "tower",
+    "height": 125,
+    "back": 120,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": 37,
+    "kind": "tower",
+    "height": 125,
+    "back": 95,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": 58,
+    "kind": "tower",
+    "height": 125,
+    "back": 95,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": 79,
+    "kind": "tower",
+    "height": 125,
+    "back": 110,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": -95,
+    "kind": "tower",
+    "height": 115,
+    "back": 112,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": -30,
+    "kind": "tower",
+    "height": 115,
+    "back": 108,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": 120,
+    "kind": "tower",
+    "height": 115,
+    "back": 108,
+    "width": 22,
+    "rows": 3
+   },
+   {
+    "angle": 185,
+    "kind": "tower",
+    "height": 115,
+    "back": 112,
+    "width": 22,
+    "rows": 3
+   }
+  ],
+  "eye": {
+   "angle_from": 39.5,
+   "angle_to": 51.5,
+   "height": 32,
+   "depth": 6,
+   "color": "#0c0e12"
+  },
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "lf-board-structure",
+    "shape": "box",
+    "angle": 27,
+    "distance": 466,
+    "z": 0,
+    "w": 108,
+    "d": 5,
+    "h": 74,
+    "color": "#e9e9e5",
+    "note": "the white free-standing frame of the left-centre video board, behind the seats"
+   },
+   {
+    "id": "rf-small-board-post",
+    "shape": "box",
+    "angle": 53.5,
+    "beyond": 16,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 10,
+    "color": "#3a3e45",
+    "note": "the post under the small board right of the batter's eye"
+   },
+   {
+    "id": "suite-glass",
+    "shape": "box",
+    "angle": 225,
+    "distance": 137,
+    "z": 42,
+    "w": 130,
+    "d": 4,
+    "h": 13,
+    "color": "#3c4a5e",
+    "finish": "windows",
+    "note": "the suites and the press box behind the plate, at the top of the bowl"
+   },
+   {
+    "id": "pen-floor-l",
+    "shape": "box",
+    "angle": -4.96,
+    "distance": 266,
+    "z": 0,
+    "w": 62,
+    "d": 18,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "turn_deg": 85,
+    "note": "the visitors' pen in foul ground in the left-field corner, along the line behind the side wall"
+   },
+   {
+    "id": "pen-floor-r",
+    "shape": "box",
+    "angle": 94.96,
+    "distance": 266,
+    "z": 0,
+    "w": 62,
+    "d": 18,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "turn_deg": -85,
+    "note": "the Rays' pen in foul ground in the right-field corner"
+   }
+  ],
+  "shapes": [
+   {
+    "id": "frieze-3b",
+    "kind": "frieze",
+    "angle_from": -135,
+    "angle_to": -12,
+    "drop": 7,
+    "bay_ft": 8,
+    "color": "#f6f6f1",
+    "step_deg": 6,
+    "arch_pieces": 4,
+    "fill": true,
+    "member_ft": 1.0,
+    "note": "the white arcade copied from Yankee Stadium's frieze, along the front of the roof over the top rows, third-base side"
+   },
+   {
+    "id": "frieze-1b",
+    "kind": "frieze",
+    "angle_from": 102,
+    "angle_to": 225,
+    "drop": 7,
+    "bay_ft": 8,
+    "color": "#f6f6f1",
+    "step_deg": 6,
+    "arch_pieces": 4,
+    "fill": true,
+    "member_ft": 1.0,
+    "note": "the frieze, first-base side"
+   }
+  ],
+  "backstop": {
+   "padding": "#0c2340",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "The left-centre board in its frame: the 63 x 26 ft screen with the line score, the letters and the club mark on top, the sign panels either side, the seats in front",
+     "x": -143.1,
+     "y": 440.3,
+     "z": 45,
+     "yaw": 0.314,
+     "pitch": 0.02,
+     "distance": 300
+    },
+    {
+     "id": "frieze",
+     "title": "The one tier behind the plate with its aisle half way up, the roof over the top rows and the white frieze along its front, the suites at the top",
+     "x": 0,
+     "y": 40,
+     "z": 45,
+     "yaw": 3.14159,
+     "pitch": -0.1,
+     "distance": 230
+    },
+    {
+     "id": "terrace",
+     "title": "The Right Field Terrace: seats against the low wall, the terrace under its white frames and shades, the short porch",
+     "x": 158.9,
+     "y": 311.9,
+     "z": 18,
+     "yaw": -0.471,
+     "pitch": 0.06,
+     "distance": 230
+    },
+    {
+     "id": "lf_corner",
+     "title": "The left-field corner: the visitors' pen in foul ground past the pole, the club's deck over it, the 2025 upright LED board at the end of the stands",
+     "x": -199.2,
+     "y": 179.3,
+     "z": 10,
+     "yaw": 0.838,
+     "pitch": 0.1,
+     "distance": 170
+    },
+    {
+     "id": "rf_corner",
+     "title": "The right-field corner: the Rays' pen and the bullpen club over it",
+     "x": 196.9,
+     "y": 177.3,
+     "z": 10,
+     "yaw": -0.838,
+     "pitch": 0.1,
+     "distance": 170
+    },
+    {
+     "id": "towers",
+     "title": "The light towers round the outfield and behind the stands, open Florida sky and trees beyond a low outfield",
+     "x": 0,
+     "y": 330,
+     "z": 70,
+     "yaw": 0,
+     "pitch": -0.04,
+     "distance": 330
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Home of the Tampa Bay Rays for 2025 only (all 81 home games, Tropicana Field's roof torn by Hurricane Milton); otherwise the Yankees' spring home since 1996 (wiki-gms, MLB.com)",
+     "Names: Legends Field 1996 to 2007, George M. Steinbrenner Field from 2008 (wiki-gms, bob-gms)",
+     "Distances 318 / 399 / 408 / 385 / 314 posted; Savant's 2025 fence model measures the outline within about a foot of Yankee Stadium's, so its wall points are used (savant-dims-2025, clem-gms)",
+     "Wall heights by span from Savant's fence model: 6.57 / 6.09 / 5.9 / 6.2 / 6.25 ft, about 2 ft lower than Yankee Stadium's (savant-dims-2025)",
+     "Elevation 34 ft (Savant, MLB Stats API); orientation 60 degrees home to centre (MLB Stats API venue azimuth; Clem says ENE)",
+     "The 2025 air: 84.5 F at first pitch and 63 % humidity over the 81 games (MLB Stats API box scores, Tampa International), wind across the park in 62 % of games",
+     "HR factor 112 (LHB 96, RHB 127) and runs 104 for 2025 (Savant, single season); the carry is fitted to 105.2 (112 regressed for one season, centred on the 30 parks)",
+     "Home dugout on the first-base side (the Yankees' home clubhouse, which the Rays took)",
+     "One tier of navy seats from the left-field corner round to the right-field corner with an aisle about half way up (itinerantfan, Stadium Journey)",
+     "The white frieze copied from Yankee Stadium's along the overhang over the top rows; narrow roofs over the top six rows on both sides, the suites and press box behind the plate (Stadium Journey, shadedseats)",
+     "Light towers round the outfield and over the stands, no roof lights (2025 opening-day photo)",
+     "The left-centre video board, 63 x 26 ft (2014; refaced at the same size for 2026), in a frame with the park's name across its top and the club mark over it; sign panels either side (athleticbusiness, Daktronics, 2025 photo)",
+     "The Rays' 10 x 9 ft letters and burst over the first- and third-base stands where the Yankees' were (WUSF, St. Pete Catalyst)",
+     "Seats right up against the low wall in both corners, the Right Field Terrace with its bar, cabanas and shades, the batter's eye black with no ads (itinerantfan, 2025 photo)",
+     "Pens in foul ground near each pole behind a fence, the clubs above them (Ballpark Digest 2017)"
+    ],
+    "estimated": [
+     "Every angle: where the bowl ends (-7 and 97), the corner pens (-6.5 to -1.5 and 91.5 to 96.5), the outfield decks, the batter's eye (39.5 to 51.5), the board (centre 27)",
+     "Deck depths and heights: one tier 0 to 92 ft back, rows 3 to 39 ft up with the aisle at 44 to 48 ft; the roofs 50 to 56 ft up over the top rows; the outfield decks and their shades",
+     "The light towers: eight, about 115 to 125 ft, four round the outfield (positions from the 2025 photo) and four behind the stands (from an aerial photo; their exact places are not published)",
+     "The board's frame and its distance (464 ft from the plate), the letters, the club mark and the four sign panels (19 x 12.5 ft each): sizes from photos",
+     "The small upright board right of the batter's eye and the two upright LED boards the Rays added at the ends of the stands (about 9 x 16 ft): no published size",
+     "The wall pads (26 ft panels, 0.8 to 5.6 ft up) and the second row of signs on the outfield decks' fronts (22 ft panels)",
+     "Which pen was the Rays': the right-field one, inferred from the home clubhouse and dugout",
+     "Backstop 48 ft (Clem's estimate) and foul ground 18,500 sq ft (Kevin Cash compared the lines to Fenway's 18,100): no published figures",
+     "Foul poles 40 ft (no published height)",
+     "Seat navy, the light concrete structure, the grass, dirt and track colours: from photos",
+     "Climate for the game's weather: Tampa's game-time temperatures by month and a drizzle in 15 % of games (about 12 rain delays in 81 games)"
+    ],
+    "missing": [
+     "Raymond James Stadium across Dale Mabry Highway and the highway itself: beyond the first-base side, out of the booth's and the broadcast camera's view (and its exact place not checked)",
+     "The 'Rays Up / Thank you, Yankees' billboard on the centre-field facade: it faces the highway outside, not the field",
+     "The Yankees' retired numbers and the statue by the entrance: outside the bowl, not seen from the field; wording is left out anyway (D80)",
+     "The netting along the lines and the camera wells: not drawn at any park",
+     "The left-field line score board from 2014: not seen in the 2025 photos, so no slot",
+     "The billboards' art: every slot is blank until Billy picks a style for real signage (CLAUDE.md rule 6, settle pass 21)",
+     "The lights' night show and the light towers' real lamp counts: no light show in the cue hook yet",
+     "Spring-training and minor-league seasons (1996 to 2024): not big-league seasons, listed with their posted distances only"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The board, the wall, the terrace and the light towers from behind the plate, Opening Day 2025 (must: board, outline, Rays dressing)",
+     "url": "https://commons.wikimedia.org/wiki/File:MacDill_Aircrew,_service_members_kick_off_opening_day_ceremony_for_TB_Rays_(250328-F-YW699-1029).jpg"
+    },
+    {
+     "what": "The single tier, the roof and the frieze behind the plate, and the outfield towers by night (must: frieze, bowl; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:SFPan.jpg"
+    },
+    {
+     "what": "The light towers round the park from outside (lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:George_M._Steinbrenner_Field.jpg"
+    },
+    {
+     "what": "The bullpen club over the right-field pen (should: corner pens)",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Bullpen_Club_@_George_M._Steinbrenner_Field.png"
+    },
+    {
+     "what": "Billboards: the board's frame and its sign panels, the wall pads and the deck signs (2025)",
+     "url": "https://commons.wikimedia.org/wiki/File:MacDill_Aircrew,_service_members_kick_off_opening_day_ceremony_for_TB_Rays_(250328-F-YW699-1029).jpg"
+    },
+    {
+     "what": "Billboards: the RAYS letters over the stands (2025)",
+     "url": "https://wusf.org/text/sports/2025-03-25/early-look-rays-steinbrenner-field-transformation-tampa"
+    },
+    {
+     "what": "The Rays' transformation of the park for 2025",
+     "url": "https://www.mlb.com/news/rays-transform-steinbrenner-field-for-2025-season"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "the full life in the history: big-league seasons Rays 2025 only (home_seasons TB 2025-2025), names Legends Field 1996-2007 and George M. Steinbrenner Field 2008 on, the spring-park configuration 1996 on (posted only, no big-league season); the park file years_active 2025-2025, one configuration; the resolver hands TB 2025 to it (Tropicana Field 2024 and 2026); Quick Play 2025 and a 2025 Franchise game play here"
+    },
+    "B": {
+     "state": "done",
+     "why": "Yankee Stadium's posted 318/399/408/385/314 (wiki, bob, the Rays' 2025 ground rules); heights by stretch from Savant's 2025 dimensions page; backstop 48 and foul ground 18,500 sq ft estimated and flagged; pens in the corners in foul ground (inferred, bpd 2017); poles 40 ft flagged; elevation 34 ft; orientation 60 deg (Stats API venue 2523); air fitted to the 2025 season (HR target 105.2, carry 0.9469); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "single-tier navy bowl with the flat roof and frieze over the infield, the LF drink rail with its canopy, the RF terrace with its canopy, the LF video board on its frame (63 x 26, the shared layout) with the small RF board, the black batter's eye, eight light towers, palms and oaks; billboard slots blank where the real ones were (outfield wall pads, deck fronts, the board's static panels, the LED ribbons); what is not drawn is under missing; by day, dusk and night"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall degrees, 1,596 landing rows, 1,385 at rest, 0 misses; fouls, off the wall, robbed all clean); HR index 105.4 against target 105.2 (band 8), runs 100.2 (real 104); the pieces a ball can reach have their shapes in props"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, Rays at home against Boston: booth, broadcast, ump, benches, overview, dusk, night, the board-picture frame, the park's own views, the home run past the wall; the photo links; the checklist and these boxes; the picker's picture"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, lookshapes, hr-audit (full), hr-landing-only; boards, boardpicture, boardlayout, signage, slots, depth, parks, features, platelogos, dugout, homeparks, parkseason (Quick Play and Franchise), cost, sheet; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 202 calls, 17,092 triangles from the booth (budget 240 / 18,000)"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, PARKS.md note, DECISIONS (D216), STATE, LOG, plan/V11_BUILD_LOG_P5.md"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_M._Steinbrenner_Field",
+   "http://andrewclem.com/Baseball/GeorgeMSteinbrennerField.html",
+   "https://www.ballparksofbaseball.com/ballparks/steinbrenner-field",
+   "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all",
+   "https://statsapi.mlb.com/api/v1/venues/2523?hydrate=location,fieldInfo",
+   "https://itinerantfan.com/stadium-guide/steinbrenner-field/",
+   "https://www.stadiumjourney.com/stadiums/george-m-steinbrenner-field-s342",
+   "https://www.shadedseats.com/steinbrenner-field-shaded-seats/",
+   "https://ballparkdigest.com/2017/03/02/first-look-steinbrenner-field-renovations/",
+   "https://www.athleticbusiness.com/facilities/stadium-arena/news/15145282/yankees-training-facility-to-get-new-video-board",
+   "https://investor.daktronics.com/news-releases/news-release-details/daktronics-and-new-york-yankees-team-display-upgrades-brighter",
+   "https://stpetecatalyst.com/inside-the-rays-mad-dash-to-transform-steinbrenner-field/",
+   "https://wusf.org/text/sports/2025-03-25/early-look-rays-steinbrenner-field-transformation-tampa",
+   "https://www.mlb.com/news/rays-transform-steinbrenner-field-for-2025-season",
+   "https://www.mlb.com/news/rays-steinbrenner-field-2025-season"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem"
+ ],
+ "number_sources": [
+  {
+   "key": "savant-dims-2025",
+   "url": "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all"
+  },
+  {
+   "key": "clem-gms",
+   "url": "http://andrewclem.com/Baseball/GeorgeMSteinbrennerField.html"
+  },
+  {
+   "key": "bpd-gms-2017",
+   "url": "https://ballparkdigest.com/2017/03/02/first-look-steinbrenner-field-renovations/"
+  },
+  {
+   "key": "mlb-tb-2025",
+   "url": "https://www.mlb.com/news/rays-steinbrenner-field-2025-season"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "318/399/408/385/314 posted, and Savant's fence model measures the outline within about a foot of Yankee Stadium's; the wall's height (about 6 ft) is Savant's measurement alone; backstop and foul ground are estimates.",
+ "home_seasons": [
+  {
+   "club": "TB",
+   "name": "Tampa Bay Rays",
+   "from": 2025,
+   "to": 2025
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Legends Field",
+   "from": 1996,
+   "to": 2007,
+   "source": "https://en.wikipedia.org/wiki/George_M._Steinbrenner_Field"
+  },
+  {
+   "name": "George M. Steinbrenner Field",
+   "from": 2008,
+   "to": null,
+   "source": "https://www.ballparksofbaseball.com/ballparks/steinbrenner-field"
+  }
+ ]
+}

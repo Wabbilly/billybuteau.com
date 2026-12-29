@@ -1,0 +1,1820 @@
+{
+ "schema_version": 1,
+ "id": "dodger_stadium",
+ "name": "Dodger Stadium",
+ "generic_name": "Los Angeles 1962-",
+ "team": "LAD",
+ "city": "Los Angeles, CA",
+ "opened": 1962,
+ "years_active": [
+  1962,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (Bermuda).",
+ "altitude_ft": 515,
+ "orientation": {
+  "bearing_deg": 26,
+  "estimated": false,
+  "note": "MLB Stats API venue 22: azimuth 26 (home plate to centre field). Clem says NNE (22.5), a compass point."
+ },
+ "backstop_ft": 55,
+ "backstop": {
+  "estimated": false,
+  "source": "wiki-lad",
+  "alt": "Clem 53, Seamheads 57"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 19300,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 55,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 37.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 34.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 27.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 55,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 37.4,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 34.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 27.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 6.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.561,
+   "area_check_sqft": 19300
+  },
+  "lf_line_side_wall_ft": 6.0,
+  "rf_line_side_wall_ft": 6.0,
+  "side_wall_estimated": true,
+  "note": "about 30,000 sq ft before the field-level seats were added after 2004"
+ },
+ "bullpens": {
+  "location": "home: behind the LF fence at the end of the low corner wall, between the field-level seats and the pavilion; visitors: behind the RF fence at the end of the low corner wall, between the field-level seats and the pavilion",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "perpendicular",
+  "assignment": "sourced",
+  "home": {
+   "side": "LF",
+   "angle_from_deg": 8,
+   "angle_to_deg": 14,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the LF fence at the end of the low corner wall, between the field-level seats and the pavilion"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 76,
+   "angle_to_deg": 82,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the RF fence at the end of the low corner wall, between the field-level seats and the pavilion"
+  },
+  "spans": [
+   [
+    8,
+    14
+   ],
+   [
+    76,
+    82
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "mlb-lad-pen",
+  "note": ""
+ },
+ "air": {
+  "temp_f": 72.7,
+  "humidity_pct": 63.7,
+  "roof_closed_share": 0.0,
+  "carry": 1.0091,
+  "carry_fit": {
+   "target_hr": 118.8,
+   "real_hr": 123,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 485,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 485,
+   "speed_mph": 5.6,
+   "out_mph": 3.46,
+   "out_share": 0.567,
+   "in_share": 0.006,
+   "most_common": "L To R"
+  },
+  "note": "Open air, mild evenings with the marine layer coming in after dark (64 % humidity); wind light and out to right or centre. Savant carry -2 ft, yet the park's HR factor is the highest in the majors: that is the walls and the hitters' background, not the air.",
+  "sources": [
+   "statsapi-weather",
+   "iem-CQT",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   68,
+   70,
+   75,
+   80,
+   82,
+   80
+  ],
+  "wind_mph": 5.5,
+  "exposure": 0.8,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1962,
+    1968
+   ],
+   "status": "posted_only",
+   "note": "Original field. Alleys about 380 (Wikipedia) or 390 true (Seamheads), CF about 410 (the 1962 construction facts: 330 down both lines, 410 to centre). Outfield fence 10 ft, about 4 ft in the corners. Backstop about 75 ft; foul ground among the largest in the majors.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": null,
+    "cf": null,
+    "rcf": null,
+    "rf_line": 330
+   },
+   "wall_heights": "10 ft outfield, 4 ft at the lines (Seamheads).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dodger_Stadium",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=LOS03",
+    "https://www.walteromalley.com/dodger-stadium/construction-facts/"
+   ]
+  },
+  {
+   "seasons": [
+    1969,
+    1972
+   ],
+   "status": "posted_only",
+   "note": "Home plate moved about 10 ft toward centre field (Clem and Seamheads: 1969; Wikipedia says the diamond moved in 1968 or 1969, both in its text). CF from about 410 to about 400. Fence still 10 ft. Foul ground about 33,500 sq ft from 1969 to 1999 (Clem).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": null,
+    "cf": null,
+    "rcf": null,
+    "rf_line": 330
+   },
+   "wall_heights": "10 ft outfield, 4 ft at the lines (Seamheads).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dodger_Stadium",
+    "http://www.andrewclem.com/Baseball/DodgerStadium.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=LOS03"
+   ]
+  },
+  {
+   "seasons": [
+    1973,
+    null
+   ],
+   "status": "researched",
+   "note": "The field since 1973 (the fence cut from 10 to 8 ft; fair territory unchanged since). CF marker reads 395 but the true distance is 400 (Wikipedia, Clem); the Stats API lists the alleys 385 (the deepest points), the posted signs read 375.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 375,
+    "cf": 395,
+    "rcf": 375,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LC medium",
+      "distance_ft": 360
+     },
+     {
+      "label": "RC medium",
+      "distance_ft": 360
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 3.83,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.0,
+     "distance_ft": 340.0,
+     "height_ft": 3.83,
+     "x_ft": -223.1,
+     "y_ft": 256.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 350.0,
+     "height_ft": 8.0,
+     "x_ft": -210.6,
+     "y_ft": 279.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 360.0,
+     "height_ft": 8.0,
+     "x_ft": -196.1,
+     "y_ft": 301.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC medium 360"
+    },
+    {
+     "angle_deg": 15.5,
+     "distance_ft": 365.0,
+     "height_ft": 8.0,
+     "x_ft": -179.7,
+     "y_ft": 317.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 19.0,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": -162.2,
+     "y_ft": 332.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": -143.5,
+     "y_ft": 346.5,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF"
+    },
+    {
+     "angle_deg": 27.0,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": -117.4,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": -89.9,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -61.0,
+     "y_ft": 385.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.5,
+     "distance_ft": 395.0,
+     "height_ft": 8.0,
+     "x_ft": -31.0,
+     "y_ft": 393.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF (true 400)"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 395.0,
+     "height_ft": 8.0,
+     "x_ft": 31.0,
+     "y_ft": 393.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.0,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": 61.0,
+     "y_ft": 385.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": 89.9,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": 117.4,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": 143.5,
+     "y_ft": 346.5,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF"
+    },
+    {
+     "angle_deg": 71.0,
+     "distance_ft": 370.0,
+     "height_ft": 8.0,
+     "x_ft": 162.2,
+     "y_ft": 332.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 74.5,
+     "distance_ft": 365.0,
+     "height_ft": 8.0,
+     "x_ft": 179.7,
+     "y_ft": 317.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 360.0,
+     "height_ft": 8.0,
+     "x_ft": 196.1,
+     "y_ft": 301.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC medium 360"
+    },
+    {
+     "angle_deg": 82.0,
+     "distance_ft": 350.0,
+     "height_ft": 3.83,
+     "x_ft": 210.6,
+     "y_ft": 279.5,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "height changes here; the angle is read from the source's wording"
+    },
+    {
+     "angle_deg": 86.0,
+     "distance_ft": 340.0,
+     "height_ft": 3.83,
+     "x_ft": 223.1,
+     "y_ft": 256.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 3.83,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [],
+   "history": [
+    {
+     "seasons": [
+      1973,
+      null
+     ],
+     "summary": "Outfield fence lowered 2 ft, from 10 to 8 ft (Clem; Seamheads 1973); the corners from the poles to the bullpen gates 3 ft 10 in (ballparks.com; Clem and Seamheads 4). CF marked 395 from 1973 though true CF is 400. Fair territory never moved after 1973. Foul ground only: box seats between the dugouts in 2000 cut the backstop from about 75 to 57 ft (Clem); in 2005 the dugouts moved about 15 ft closer and field-level rows were added, cutting foul ground from about 30,000 to about 19,300 sq ft (Clem 53 ft backstop, Wikipedia 55). 2013: new hexagonal boards. 2020: the centre-field plaza and the pavilions rebuilt behind the fence; the fence did not move. 2026: the field named UNIQLO Field (field naming rights only).",
+     "file_match": "matches (the game's one researched configuration, 1973 to now; distances 330 / 375 / 395 (true 400) / 375 / 330, 8 ft with 3 ft 10 in corners). The foul ground is the park's today (19,300 sq ft) in every season: a configuration has no foul ground of its own.",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Dodger_Stadium",
+      "http://www.andrewclem.com/Baseball/DodgerStadium.html",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=LOS03",
+      "https://ballparks.com/baseball/national/dodger.htm"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "lf-hex-board",
+   "kind": "main-board",
+   "angle_deg": 21,
+   "beyond_ft": 83.6,
+   "width_ft": 60,
+   "height_ft": [
+    66.0,
+    96.0
+   ],
+   "base_ft": 64.0,
+   "led": true,
+   "content": "linescore",
+   "content_id": "lf-hex-board",
+   "note": "the left-field six-sided board's screen (2013, 77.7 x 38 ft in all): the game's line score in the rectangle inside the hexagon"
+  },
+  {
+   "id": "lf-hex-strip",
+   "kind": "video-board",
+   "angle_deg": 21,
+   "beyond_ft": 84.6,
+   "width_ft": 69,
+   "height_ft": [
+    53.0,
+    59.0
+   ],
+   "led": true,
+   "content_id": "lf-hex-strip",
+   "base_ft": 52.0,
+   "note": "the 69 x 6 ft LED strip under the board (2013)",
+   "content": null
+  },
+  {
+   "id": "lf-hex-top-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 21,
+   "beyond_ft": 86,
+   "width_ft": 14,
+   "height_ft": [
+    102.0,
+    114.0
+   ],
+   "base_ft": 100.0,
+   "size_estimated": true,
+   "note": "the round sign on top of the board",
+   "content": null
+  },
+  {
+   "id": "rf-hex-board",
+   "kind": "main-board",
+   "angle_deg": 69,
+   "beyond_ft": 83.6,
+   "width_ft": 60,
+   "height_ft": [
+    66.0,
+    96.0
+   ],
+   "base_ft": 64.0,
+   "led": true,
+   "content": "linescore",
+   "content_id": "rf-hex-board",
+   "note": "the right-field six-sided board's screen (2013, 77.7 x 38 ft in all): the game's line score in the rectangle inside the hexagon"
+  },
+  {
+   "id": "rf-hex-strip",
+   "kind": "video-board",
+   "angle_deg": 69,
+   "beyond_ft": 84.6,
+   "width_ft": 69,
+   "height_ft": [
+    53.0,
+    59.0
+   ],
+   "led": true,
+   "content_id": "rf-hex-strip",
+   "base_ft": 52.0,
+   "note": "the 69 x 6 ft LED strip under the board (2013)",
+   "content": null
+  },
+  {
+   "id": "rf-hex-top-sign",
+   "kind": "rooftop-sign",
+   "angle_deg": 69,
+   "beyond_ft": 86,
+   "width_ft": 14,
+   "height_ft": [
+    102.0,
+    114.0
+   ],
+   "base_ft": 100.0,
+   "size_estimated": true,
+   "note": "the round sign on top of the board",
+   "content": null
+  },
+  {
+   "id": "lf-pav-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 13.0,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the left pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "lf-pav-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 29.5,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the left pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "lf-pav-sign-3",
+   "kind": "static-billboard",
+   "angle_deg": 35.5,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the left pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "rf-pav-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 54.5,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the right pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "rf-pav-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 60.5,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the right pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "rf-pav-sign-3",
+   "kind": "static-billboard",
+   "angle_deg": 77.0,
+   "beyond_ft": 62,
+   "width_ft": 28,
+   "height_ft": [
+    51.0,
+    66.0
+   ],
+   "base_ft": 50.0,
+   "size_estimated": true,
+   "note": "a static billboard on two posts along the back of the right pavilion's roof",
+   "content": null
+  },
+  {
+   "id": "wall-led-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 8.5,
+   "angle_to_deg": 22.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "note": "the LED ad panels along the left-field fence",
+   "content": null
+  },
+  {
+   "id": "wall-video-lf",
+   "kind": "video-board",
+   "mount": "wall",
+   "angle_from_deg": 22.5,
+   "angle_to_deg": 32.0,
+   "width_ft": 61,
+   "height_ft": [
+    1.5,
+    7.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "wall-video-lf",
+   "note": "the left-field wall's video display (2013, 61 x 6 ft, where the out-of-town board was from 2003): it carries the line score, since the six-sided boards are above the booth's picture (D115)"
+  },
+  {
+   "id": "wall-led-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 32.0,
+   "angle_to_deg": 40,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "note": "the LED ad panels in left-centre",
+   "content": null
+  },
+  {
+   "id": "wall-led-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 50,
+   "angle_to_deg": 58.0,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "note": "the LED ad panels in right-centre",
+   "content": null
+  },
+  {
+   "id": "wall-video-rf",
+   "kind": "video-board",
+   "mount": "wall",
+   "angle_from_deg": 58.0,
+   "angle_to_deg": 67.5,
+   "width_ft": 61,
+   "height_ft": [
+    1.5,
+    7.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "wall-video-rf",
+   "note": "the right-field wall's video display (2013, 61 x 6 ft): the line score as on the left one"
+  },
+  {
+   "id": "wall-led-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 67.5,
+   "angle_to_deg": 81.5,
+   "height_ft": [
+    1.5,
+    7.0
+   ],
+   "panel_ft": 30,
+   "led": true,
+   "size_estimated": true,
+   "note": "the LED ad panels along the right-field fence",
+   "content": null
+  },
+  {
+   "id": "wall-pad-lf-corner",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.5,
+   "angle_to_deg": 7.5,
+   "height_ft": [
+    0.5,
+    3.4
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "note": "static pads on the low left-field corner wall",
+   "content": null
+  },
+  {
+   "id": "wall-pad-rf-corner",
+   "kind": "wall-pad",
+   "angle_from_deg": 82.5,
+   "angle_to_deg": 89.5,
+   "height_ft": [
+    0.5,
+    3.4
+   ],
+   "panel_ft": 24,
+   "size_estimated": true,
+   "note": "static pads on the low right-field corner wall",
+   "content": null
+  },
+  {
+   "id": "ribbon-loge-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -135,
+   "angle_to_deg": -1,
+   "thick_ft": 3,
+   "led": true,
+   "content_id": "ribbon-loge",
+   "note": "the loge level's LED ribbon (2013, 1,121 ft foul line to foul line), third-base half",
+   "content": null
+  },
+  {
+   "id": "ribbon-loge-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 91,
+   "angle_to_deg": 225,
+   "thick_ft": 3,
+   "led": true,
+   "content_id": "ribbon-loge",
+   "note": "the loge ribbon, first-base half",
+   "content": null
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 40,
+   "tiers": 1
+  },
+  {
+   "angle_from": 50,
+   "angle_to": 90,
+   "tiers": 1
+  },
+  {
+   "angle_from": 40,
+   "angle_to": 50,
+   "tiers": 0
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lf-palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 2,
+   "angle_to": 36,
+   "beyond": 120,
+   "count": 3,
+   "note": "the palms on the slopes behind the left pavilion and corner",
+   "distance": 510.0
+  },
+  {
+   "id": "rf-palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 54,
+   "angle_to": 88,
+   "beyond": 120,
+   "count": 3,
+   "note": "and behind the right",
+   "distance": 510.0
+  },
+  {
+   "id": "plaza-palms",
+   "kind": "trees",
+   "style": "palm",
+   "angle_from": 40,
+   "angle_to": 50,
+   "beyond": 150,
+   "count": 2,
+   "note": "palms at the back of the centre-field plaza",
+   "distance": 550.0
+  },
+  {
+   "id": "elysian-hills",
+   "kind": "hills",
+   "angle_from": -30,
+   "angle_to": 120,
+   "beyond": 560,
+   "depth": 900,
+   "height": 105,
+   "count": 6,
+   "color": "#5d7d46",
+   "note": "the wooded hills of Elysian Park rising behind the parking terraces",
+   "distance": 960.0
+  },
+  {
+   "id": "san-gabriels",
+   "kind": "mountains",
+   "angle_from": -5,
+   "angle_to": 80,
+   "beyond": 9000,
+   "depth": 3000,
+   "height": 480,
+   "count": 8,
+   "color": "#b0b8cb",
+   "note": "the San Gabriel Mountains on the horizon, north-east, a low hazy ridge",
+   "distance": 9398.9
+  },
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Dodger Stadium, 1973 on, as the park stands since the 2020 centre-field plaza (V11 P8, the park standard). Sizes with a source are in `sources`; angles, deck depths and heights are read from photographs and are estimates unless the checklist says real.",
+  "structure": "#d9d6cc",
+  "seat": "#e8c547",
+  "stands": [
+   {
+    "angle_from": 115,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side, to first base: field, loge, reserve and the top deck under its canopy",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 20,
+      "seat": "#e8c547",
+      "fascia": "#1e4f9c"
+     },
+     {
+      "front": 50,
+      "depth": 38,
+      "bottom": 30,
+      "top": 45,
+      "seat": "#e59a52",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     },
+     {
+      "front": 82,
+      "depth": 48,
+      "bottom": 60,
+      "top": 86,
+      "seat": "#5fb7a6",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 9
+     },
+     {
+      "front": 122,
+      "depth": 38,
+      "bottom": 95,
+      "top": 116,
+      "seat": "#7fb8e0",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 142,
+     "depth": 24,
+     "color": "#e6e9ea",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": -135,
+    "angle_to": -25,
+    "note": "behind the plate, third-base side, to third base",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 20,
+      "seat": "#e8c547",
+      "fascia": "#1e4f9c"
+     },
+     {
+      "front": 50,
+      "depth": 38,
+      "bottom": 30,
+      "top": 45,
+      "seat": "#e59a52",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     },
+     {
+      "front": 82,
+      "depth": 48,
+      "bottom": 60,
+      "top": 86,
+      "seat": "#5fb7a6",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 9
+     },
+     {
+      "front": 122,
+      "depth": 38,
+      "bottom": 95,
+      "top": 116,
+      "seat": "#7fb8e0",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     }
+    ],
+    "roof": {
+     "height": 128,
+     "front": 142,
+     "depth": 24,
+     "color": "#e6e9ea",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 120,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": -25,
+    "angle_to": 8,
+    "note": "third base to past the left-field pole: field, loge and reserve under the reserve's canopy; the field-level and loge seats run on behind the low corner wall to the bullpen gate",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 20,
+      "seat": "#e8c547",
+      "fascia": "#1e4f9c"
+     },
+     {
+      "front": 50,
+      "depth": 38,
+      "bottom": 30,
+      "top": 45,
+      "seat": "#e59a52",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     },
+     {
+      "front": 82,
+      "depth": 48,
+      "bottom": 60,
+      "top": 86,
+      "seat": "#5fb7a6",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 98,
+     "front": 114,
+     "depth": 20,
+     "color": "#e6e9ea",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 90,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 14,
+    "angle_to": 40,
+    "note": "the left-field pavilion: one deck of benches under the folded roof over its back rows",
+    "decks": [
+     {
+      "front": 8,
+      "depth": 66,
+      "bottom": 9,
+      "top": 34,
+      "seat": "#c9b48a",
+      "fascia": "#1e4f9c",
+      "fascia_ft": 1
+     }
+    ],
+    "roof": {
+     "height": 44,
+     "front": 34,
+     "depth": 36,
+     "color": "#eef0f0",
+     "style": "zigzag"
+    },
+    "back": {
+     "height": 40,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 50,
+    "angle_to": 76,
+    "note": "the right-field pavilion",
+    "decks": [
+     {
+      "front": 8,
+      "depth": 66,
+      "bottom": 9,
+      "top": 34,
+      "seat": "#c9b48a",
+      "fascia": "#1e4f9c",
+      "fascia_ft": 1
+     }
+    ],
+    "roof": {
+     "height": 44,
+     "front": 34,
+     "depth": 36,
+     "color": "#eef0f0",
+     "style": "zigzag"
+    },
+    "back": {
+     "height": 40,
+     "color": "#d9d6cc"
+    }
+   },
+   {
+    "angle_from": 82,
+    "angle_to": 115,
+    "note": "from behind the low right-field corner wall to first base",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 60,
+      "bottom": 3,
+      "top": 20,
+      "seat": "#e8c547",
+      "fascia": "#1e4f9c"
+     },
+     {
+      "front": 50,
+      "depth": 38,
+      "bottom": 30,
+      "top": 45,
+      "seat": "#e59a52",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 5
+     },
+     {
+      "front": 82,
+      "depth": 48,
+      "bottom": 60,
+      "top": 86,
+      "seat": "#5fb7a6",
+      "fascia": "#d9d6cc",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 98,
+     "front": 114,
+     "depth": 20,
+     "color": "#e6e9ea",
+     "style": "canopy"
+    },
+    "back": {
+     "height": 90,
+     "color": "#d9d6cc"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 8,
+    "material": "pad",
+    "color": "#1e4f9c",
+    "top": "none",
+    "note": "the 3 ft 10 in wall from the left-field pole to the bullpen gate"
+   },
+   {
+    "angle_from": 8,
+    "angle_to": 82,
+    "material": "pad",
+    "color": "#1e4f9c",
+    "top": "none",
+    "note": "the 8 ft padded fence, no yellow line (photos 2014 to 2025)"
+   },
+   {
+    "angle_from": 82,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1e4f9c",
+    "top": "none",
+    "note": "the low wall from the bullpen gate to the right-field pole"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3a8c3c",
+    "#47a048"
+   ],
+   "mow": {
+    "pattern": "stripes",
+    "width_ft": 20,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 10,
+    "angle_deg": 45
+   },
+   "dirt": "#a8623f",
+   "track": {
+    "width_ft": 16,
+    "color": "#96553a"
+   },
+   "note": "Bermuda grass: straight stripes in the outfield, a check on the infield. Dirt and track colours are estimates."
+  },
+  "lights": [
+   {
+    "angle": 21,
+    "kind": "roof",
+    "height": 166,
+    "back": 90,
+    "width": 82,
+    "rows": 2
+   },
+   {
+    "angle": 69,
+    "kind": "roof",
+    "height": 166,
+    "back": 90,
+    "width": 82,
+    "rows": 2
+   },
+   {
+    "angle": -5,
+    "kind": "roof",
+    "height": 136,
+    "width": 66,
+    "rows": 2
+   },
+   {
+    "angle": 95,
+    "kind": "roof",
+    "height": 136,
+    "width": 66,
+    "rows": 2
+   },
+   {
+    "angle": -110,
+    "kind": "roof",
+    "height": 162,
+    "width": 60,
+    "rows": 2
+   },
+   {
+    "angle": -62,
+    "kind": "roof",
+    "height": 162,
+    "width": 60,
+    "rows": 2
+   },
+   {
+    "angle": 152,
+    "kind": "roof",
+    "height": 162,
+    "width": 60,
+    "rows": 2
+   },
+   {
+    "angle": 200,
+    "kind": "roof",
+    "height": 162,
+    "width": 60,
+    "rows": 2
+   }
+  ],
+  "lighting": {
+   "dusk": {
+    "sky": 15903832
+   }
+  },
+  "eye": {
+   "angle_from": 40,
+   "angle_to": 50,
+   "height": 22,
+   "depth": 12,
+   "color": "#141a18"
+  },
+  "drop_landmarks": [],
+  "pieces": [
+   {
+    "id": "lf-hex",
+    "shape": "hex",
+    "angle": 21,
+    "w": 78,
+    "d": 4,
+    "h": 38,
+    "color": "#12161c",
+    "beyond": 86,
+    "z": 62,
+    "glow": false,
+    "note": "the six-sided video board (2013): 77.7 ft wide, 38 ft tall at the middle, 24 at its ends"
+   },
+   {
+    "id": "lf-hex-frame",
+    "shape": "hex",
+    "angle": 21,
+    "w": 83,
+    "d": 3,
+    "h": 42,
+    "color": "#e6e6e1",
+    "beyond": 88.5,
+    "z": 60,
+    "note": "its pale frame"
+   },
+   {
+    "id": "lf-tower-poles",
+    "shape": "box",
+    "angle": 21,
+    "w": 2.4,
+    "d": 2.4,
+    "h": 160,
+    "color": "#d4d6d8",
+    "beyond": 91,
+    "z": 0,
+    "count": 3,
+    "step": 19,
+    "note": "the middle poles of the light tower the board hangs on (the bank's two end legs are the light's own)"
+   },
+   {
+    "id": "rf-hex",
+    "shape": "hex",
+    "angle": 69,
+    "w": 78,
+    "d": 4,
+    "h": 38,
+    "color": "#12161c",
+    "beyond": 86,
+    "z": 62,
+    "glow": false,
+    "note": "the six-sided video board (2013): 77.7 ft wide, 38 ft tall at the middle, 24 at its ends"
+   },
+   {
+    "id": "rf-hex-frame",
+    "shape": "hex",
+    "angle": 69,
+    "w": 83,
+    "d": 3,
+    "h": 42,
+    "color": "#e6e6e1",
+    "beyond": 88.5,
+    "z": 60,
+    "note": "its pale frame"
+   },
+   {
+    "id": "rf-tower-poles",
+    "shape": "box",
+    "angle": 69,
+    "w": 2.4,
+    "d": 2.4,
+    "h": 160,
+    "color": "#d4d6d8",
+    "beyond": 91,
+    "z": 0,
+    "count": 3,
+    "step": 19,
+    "note": "the middle poles of the light tower the board hangs on (the bank's two end legs are the light's own)"
+   },
+   {
+    "id": "plaza",
+    "shape": "box",
+    "angle": 45,
+    "w": 230,
+    "d": 140,
+    "h": 0.5,
+    "color": "#cfcabd",
+    "beyond": 86,
+    "z": 0,
+    "note": "the centre-field plaza (2020, almost two acres) behind the batter's eye, pale paving"
+   },
+   {
+    "id": "plaza-kiosks",
+    "shape": "box",
+    "angle": 45,
+    "w": 26,
+    "d": 16,
+    "h": 14,
+    "color": "#e9e6dc",
+    "beyond": 150,
+    "z": 0,
+    "count": 3,
+    "step": 62,
+    "note": "low buildings at the back of the plaza"
+   },
+   {
+    "id": "plaza-flagpoles",
+    "shape": "cylinder",
+    "angle": 45,
+    "w": 1.2,
+    "d": 1.2,
+    "h": 72,
+    "color": "#d8d8d8",
+    "beyond": 30,
+    "z": 0,
+    "count": 2,
+    "step": 70,
+    "note": "the two flagpoles behind the batter's eye"
+   },
+   {
+    "id": "lf-pen-floor",
+    "shape": "box",
+    "angle": 11,
+    "w": 30,
+    "d": 56,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "beyond": 31,
+    "z": 0,
+    "turn_deg": -4,
+    "note": "the home bullpen in the left-field corner, running back from its gate in the wall"
+   },
+   {
+    "id": "lf-pen-overlook",
+    "shape": "box",
+    "angle": 11,
+    "w": 40,
+    "d": 14,
+    "h": 16,
+    "color": "#cfcac0",
+    "beyond": 68,
+    "z": 0,
+    "note": "the seats and bar overlooking the bullpen (2014, rebuilt 2020)"
+   },
+   {
+    "id": "rf-pen-floor",
+    "shape": "box",
+    "angle": 79,
+    "w": 30,
+    "d": 56,
+    "h": 0.5,
+    "color": "#3f8a3f",
+    "beyond": 31,
+    "z": 0,
+    "turn_deg": -4,
+    "note": "the visitors' bullpen in the right-field corner"
+   },
+   {
+    "id": "rf-pen-overlook",
+    "shape": "box",
+    "angle": 79,
+    "w": 40,
+    "d": 14,
+    "h": 16,
+    "color": "#cfcac0",
+    "beyond": 68,
+    "z": 0,
+    "note": "the overlook behind the visitors' pen"
+   },
+   {
+    "id": "lf-bridge",
+    "shape": "box",
+    "angle": 9.5,
+    "w": 34,
+    "d": 9,
+    "h": 4,
+    "color": "#d9d6cc",
+    "beyond": 78,
+    "z": 40,
+    "note": "the bridge from the left pavilion's standing deck to the stadium (2020)"
+   },
+   {
+    "id": "rf-bridge",
+    "shape": "box",
+    "angle": 80.5,
+    "w": 34,
+    "d": 9,
+    "h": 4,
+    "color": "#d9d6cc",
+    "beyond": 78,
+    "z": 40,
+    "note": "the bridge on the right"
+   },
+   {
+    "id": "lift-tower",
+    "shape": "box",
+    "angle": 225,
+    "w": 26,
+    "d": 22,
+    "h": 150,
+    "color": "#e2dfd4",
+    "distance": 228,
+    "z": 0,
+    "note": "the ten-storey lift shaft behind the top deck, straight behind the plate"
+   },
+   {
+    "id": "club-glass",
+    "shape": "box",
+    "angle": 225,
+    "w": 180,
+    "d": 4,
+    "h": 9,
+    "color": "#5a6a7a",
+    "distance": 148,
+    "z": 47,
+    "finish": "windows",
+    "note": "the club level between loge and reserve, behind the plate"
+   }
+  ],
+  "backstop": {
+   "padding": "#1e3a6e",
+   "height": 6
+  },
+  "review": {
+   "views": [
+    {
+     "id": "hex_lf",
+     "title": "The left pavilion: its folded roof, the six-sided board on the light tower's poles, the strip under it, the signs on the roof",
+     "x": -150,
+     "y": 380,
+     "z": 60,
+     "yaw": 0.38,
+     "pitch": -0.05,
+     "distance": 330
+    },
+    {
+     "id": "hex_rf",
+     "title": "The right pavilion, its board and tower, the palms and hills behind",
+     "x": 150,
+     "y": 380,
+     "z": 60,
+     "yaw": -0.38,
+     "pitch": -0.05,
+     "distance": 330
+    },
+    {
+     "id": "plaza",
+     "title": "Centre field: the batter's eye, the 2020 plaza and its flagpoles between the pavilions' ends",
+     "x": 0,
+     "y": 430,
+     "z": 25,
+     "yaw": 0,
+     "pitch": 0.12,
+     "distance": 260
+    },
+    {
+     "id": "lf_corner",
+     "title": "The left-field corner: the low wall, the home bullpen at its gate, the overlook and the bridge, the seats past the pole",
+     "x": -215,
+     "y": 250,
+     "z": 20,
+     "yaw": 0.85,
+     "pitch": 0.12,
+     "distance": 220
+    },
+    {
+     "id": "tiers",
+     "title": "Behind the plate: field, loge, club, reserve and the top deck, a colour to each level, the ribbons, the lights on the roof",
+     "x": 0,
+     "y": -20,
+     "z": 60,
+     "yaw": 3.14159,
+     "pitch": -0.02,
+     "distance": 340
+    },
+    {
+     "id": "lights_3b",
+     "title": "The bank on the reserve roof's end past the left-field pole and the two on the top deck's roof",
+     "x": -120,
+     "y": 40,
+     "z": 110,
+     "yaw": 2.3,
+     "pitch": -0.15,
+     "distance": 260
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Home of the Dodgers 1962 on and the Angels 1962 to 1965 (their 'Chavez Ravine'); the playing field carries a sponsor's name from 2026 (names_by_year, kind field), the stadium keeps its name (wiki-lad, clem-lad, the Stats API)",
+     "Distances 330 / 375 / 395 (true 400) / 375 / 330 with 360 medium markers, one field since 1973 (wiki-lad, clem-lad, bob)",
+     "The fence 8 ft (10 ft before 1973), 3 ft 10 in from each pole to its bullpen gate (ballparks-lad; Clem and Seamheads 4)",
+     "Backstop 55 ft (wiki-lad; Clem 53, Seamheads 57); foul ground 19,300 sq ft since 2005 (clem-stats; about 33,500 in 1969 to 1999)",
+     "Elevation 515 ft (Savant, Stats API); home plate to centre field azimuth 26, NNE (Stats API; Clem NNE)",
+     "Home dugout on the third-base side; home bullpen in the left-field corner 'between Field 51 and the Left Field Pavilion', visitors' in the right-field corner (mlb-lad-pen)",
+     "Five levels: field (yellow), loge (orange), club, reserve (turquoise), the top deck (sky blue) behind the plate between the bases (walteromalley.com, the 1962 colours restored in 2005)",
+     "Two single-deck outfield pavilions, a zig-zag roof over the back of each (Clem, Wikipedia); the centre-field plaza between them since 2020, almost two acres (MLB.com)",
+     "Two six-sided video boards above the pavilions, 77.7 ft wide, 38 ft tall at the middle and 24 at the ends, each with a 69 x 6 ft LED strip under it; a 61 x 6 ft video display in each outfield wall; the loge's LED ribbon, 1,121 ft foul line to foul line (Ballpark Digest 2013)",
+     "Eight banks of lights since 1962 (walteromalley.com); 600 LED fixtures since 2023 (Musco, MLB.com): a tower behind each pavilion whose poles carry the six-sided board, a bank on poles on each end of the reserve level's roof just foul of the poles (2005 photo)",
+     "Palms behind the pavilions, the wooded Elysian Park hills behind them, the San Gabriel Mountains on the horizon (ballparksofbaseball, Commons photos)",
+     "Blue padding on the fence with LED ad panels along it; static billboards on posts along the back of each pavilion's roof; a round sign on top of each six-sided board (Commons 2014, 2024, 2025 photos)",
+     "The ten-storey lift shaft behind the top deck, straight behind the plate (Wikipedia)"
+    ],
+    "estimated": [
+     "Every angle read off photos: the pavilions 14 to 40 and 50 to 76, the six-sided boards at 21 and 69, the pens 8 to 14 and 76 to 82, where the low corner walls end (8 and 82), the top deck's ends (about the bases), the wall displays 22.5 to 32 and 58 to 67.5",
+     "The four light banks on the top deck's roof (two each side of the plate): the 1962 count of eight less the four seen in photos; their places and heights are ours",
+     "Heights: the boards' foot 62 ft, the strips 53 to 59, the towers' banks 166 ft, the reserve-end banks 136, the top-deck banks 162, the pavilion roof 44 (no published figures)",
+     "Light banks 82 ft wide on the towers, 60 to 66 on the roofs, two rows each; the towers drawn with five poles",
+     "The billboard slots' sizes: the pavilion signs 28 x 15, the round signs 14 x 12, the wall pads 30 ft panels; the ribbon 3 ft high",
+     "Deck depths and rakes; seat hex colours (the colour names are sourced, the shades ours)",
+     "The plaza's paving, its low buildings and its two flagpoles; the bridges from the pavilions' standing decks (2020) drawn as plain spans",
+     "The fence's top: no yellow line (photos); the backstop's padding dark blue",
+     "The hills' and mountains' distance and size; the palms are few (cost)"
+    ],
+    "missing": [
+     "The six-sided boards' rectangle of picture: the line score fills a 60 x 30 ft rectangle inside the hexagon, the hexagon's corners are dark (the board slot is rectangular)",
+     "Older boards by season: the 1962 to 2012 rectangular boards (a 75 x 34 ft scoreboard in right, a message board in left, the 1980 and 2003 screens): slots and pieces have no seasons, so every season shows the 2013 hexagons",
+     "Foul ground by season: the park has one outline (19,300 sq ft since 2005); before 2000 it was about 33,500 sq ft with a 75 ft backstop",
+     "The Baseline Club LED displays on the field-level rails near the corners (2022): they face across the field, and the slot kinds face the plate or sit on a fascia",
+     "The 2026 field-name signs (above the batter's eye, under the press box, on the grass): slots have no seasons, so they would stand in every season; and no wording (D80)",
+     "The reserve level's second ribbon (2014 photos): left out for the triangle budget",
+     "Real billboard art: Billy's style call first (CLAUDE.md rule 6); every slot blank",
+     "The light towers' lattice and the color-changing light shows (2023): no lattice shape, and the cue hook has no light show (for the setup chat)",
+     "The retired numbers and the championship years on the fascias, the statues in the plaza: no wording (D80) and not seen from the game's cameras",
+     "The terraced car parks and the hillside sign beyond left: the parks are flat ground here; the sign is wording",
+     "The club level's own seats (a glass band stands in); the standing decks on top of the pavilions (2020)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The six-sided boards on the light towers' poles, the strip under each, the round sign on top (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:HD_Hexagonal_Video_Board,_Dodger_Stadium,_Los_Angeles,_California_(14516470334).jpg"
+    },
+    {
+     "what": "The wavy pavilion roofs (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium,_Los_Angeles,_California_(14537971363).jpg"
+    },
+    {
+     "what": "Palms and hills beyond the pavilions, the San Gabriels (must)",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg"
+    },
+    {
+     "what": "The centre-field plaza between the pavilions (2020) and the batter's eye",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg"
+    },
+    {
+     "what": "Lights: the two towers behind the pavilions, by night",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_-_September_11,_2024.jpg"
+    },
+    {
+     "what": "Lights: the bank on the reserve level's roof end past the left-field pole, and the left tower",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium,_Los_Angeles,_California_(2483468838).jpg"
+    },
+    {
+     "what": "Lights: the roof banks behind the plate (aerial; the four on the top deck are estimated)",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_from_the_Air.jpg"
+    },
+    {
+     "what": "Billboards: the wall's LED panels, the pavilion roof signs, the loge ribbons (2024)",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_-_September_11,_2024.jpg"
+    },
+    {
+     "what": "Billboards: the loge and reserve ribbons on the fascias",
+     "url": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium,_Los_Angeles,_California_(14494755526).jpg"
+    },
+    {
+     "what": "Billboards: the corner walls' pads and the visitors' bullpen at its gate",
+     "url": "https://commons.wikimedia.org/wiki/File:Visitor_Bullpen,_Dodger_Stadium,_Los_Angeles,_California_(14537973123).jpg"
+    },
+    {
+     "what": "The boards' and wall displays' sizes (2013)",
+     "url": "https://ballparkdigest.com/201303016103/major-league-baseball/news/dodgers-unveil-plans-for-sharpest-scoreboards-in-majors"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons LAD 1962 on and LAA 1962-1965 (a tenant row, abbr); names Dodger Stadium 1962 on, the field's own sponsor name 2026 on (kind field, not shown); configurations 1962-68 and 1969-72 posted, 1973 on researched; nothing clipped; Quick Play 2015, 2020, 2026 and a 2015 Franchise game play Dodger Stadium (1973-) (dodgerstadium.spec)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted distances in three sources; heights by span (ballparks.com, Clem, Seamheads), the corners' ends read off a photo; no section 3 difference; poles 40 ft flagged (none published); backstop and foul ground sourced; pens 8-14 and 76-82 (audit #24 settled); elevation 515 (was 370 unsourced); orientation 26 (Stats API); air as fitted (target 118.8); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "the three musts drawn (the six-sided boards on their towers, the wavy pavilion roofs, palms and hills beyond); five levels with their colours; the plaza; lights as the real eight banks (two towers, two reserve-roof ends, four on the top deck's roof), no sample banks; billboard slots blank where the real ones are; the boards' line score; the backstop padding; what is not drawn is under missing"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree (91 wall rows, 1,854 sweep landings, 300 fouls, 144 off the wall, 34 robbed, 0 misses); HR index 118.7 against 118.8 (2025 players, 6,000 games; 120.8 with 2015's), runs 107.9 (real 100.5, band 8); before 116.7 / 106.9"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the bottom of the 7th (LAD v BOS, after Kauffman); the board frame; the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, hr-audit, the pinned suites (only this park's games moved); boards, signage, slots, depth, parks, features, look, review, cost, parkseason, dodgerstadium.spec; then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 213 calls, 17,256 triangles from the booth (budget 240 / 18,000); before 213 / 15,480; whole frame 285 / 17,600"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md, STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P8.md, the report"
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dodger_Stadium",
+   "http://www.andrewclem.com/Baseball/DodgerStadium.html",
+   "https://www.ballparksofbaseball.com/ballparks/dodger-stadium/",
+   "https://www.walteromalley.com/dodger-stadium/construction-facts/",
+   "https://mlb.com/dodgers/ballpark/stadium-upgrades",
+   "https://ballparkdigest.com/201303016103/major-league-baseball/news/dodgers-unveil-plans-for-sharpest-scoreboards-in-majors",
+   "https://www.mlb.com/press-release/press-release-dodgers-to-create-centerfield-plaza-renovate-pavilions",
+   "https://www.mlb.com/dodgers/ballpark/attractions/dodgers-bullpen",
+   "https://mlb.com/press-release/press-release-dodger-stadium-unveils-new-additions-to-stadium-for-2023-season-in",
+   "https://inside.lighting/news/23-03/dodgers-red-sox-and-cubs-debut-new-led-lighting",
+   "https://statsapi.mlb.com/api/v1/venues/22?hydrate=location,fieldInfo",
+   "https://commons.wikimedia.org/wiki/Category:Dodger_Stadium"
+  ]
+ },
+ "sources": [
+  "wiki",
+  "bob"
+ ],
+ "number_sources": [
+  {
+   "key": "ballparks-lad",
+   "url": "https://ballparks.com/baseball/national/dodger.htm"
+  },
+  {
+   "key": "wiki-lad",
+   "url": "https://en.wikipedia.org/wiki/Dodger_Stadium"
+  },
+  {
+   "key": "mlb-lad-pen",
+   "url": "https://www.mlb.com/dodgers/ballpark/attractions/dodgers-bullpen"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "Distances corroborated (Wikipedia, Clem, Seamheads, the Stats API); 8 ft wall with 3 ft 10 in corners from the poles to the bullpen gates; where the low corners end is read off a photo of the pens.",
+ "home_seasons": [
+  {
+   "club": "LAD",
+   "name": "Los Angeles Dodgers",
+   "from": 1962,
+   "to": null
+  },
+  {
+   "club": "LAA",
+   "name": "Los Angeles Angels",
+   "from": 1962,
+   "to": 1965
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Dodger Stadium",
+   "from": 1962,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Dodger_Stadium"
+  },
+  {
+   "name": "UNIQLO Field at Dodger Stadium",
+   "from": 2026,
+   "to": null,
+   "kind": "field",
+   "source": "https://www.mlb.com/amp/news/dodger-stadium-announces-partnership-with-uniqlo.html"
+  }
+ ]
+}

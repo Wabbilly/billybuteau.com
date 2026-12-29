@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bringing your saves · Wabbaseball</title>
+<style>
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; gap: 24px; align-items: center; justify-content: center; background: #0b0b12; color: #f4f4f8; font: bold 18px/1.5 monospace; text-align: center; padding: 20px; box-sizing: border-box; }
+a { color: #0b0b12; background: #f2c14e; padding: 12px 20px; text-decoration: none; }
+</style>
+</head>
+<body>
+<div id="say" role="status">Bringing your saves&hellip;</div>
+<a href="play/">PLAY</a>
+<script>
+// The new address's half of the move from wabbaseball.com (Billy 2026-12-28). The old address opens this page and hands over what
+// the game kept in that browser; the stores are the game's own (packages/app/src/renderer/web/bridge.ts). It listens to the
+// old address alone, and only while that domain is Billy's: delete this page once it is let go (paid to 2027-10-19).
+(() => {
+  'use strict';
+  const FROM = ['https://wabbaseball.com', 'https://www.wabbaseball.com'], UNTIL = Date.UTC(2027, 9, 18);
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) FROM.push('http://127.0.0.1:4180'); // the test's old address
+  const say = t => { document.getElementById('say').textContent = t; };
+  if (!opener || Date.now() > UNTIL) return say('There is nothing to bring here.');
+  const open = () => new Promise((ok, no) => {
+    const r = indexedDB.open('wabbaseball', 1);
+    r.onupgradeneeded = () => { r.result.createObjectStore('slotMeta', { keyPath: 'slot' }); r.result.createObjectStore('slotState'); };
+    r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error);
+  });
+  const put = async ({ saves, keys }) => {
+    const db = await open();
+    await new Promise((ok, no) => {
+      const t = db.transaction(['slotMeta', 'slotState'], 'readwrite'), M = t.objectStore('slotMeta'), S = t.objectStore('slotState');
+      const had = M.getAllKeys();
+      had.onsuccess = () => {
+        const names = new Set(had.result);
+        for (const { row, state } of saves) {
+          if (!row || !/^[a-z0-9_-]{1,120}$/i.test(row.slot) || typeof state !== 'string') continue;
+          // a save made here already keeps its name; the one that comes gets its own beside it
+          let slot = row.slot;
+          while (names.has(slot)) slot += '_old';
+          names.add(slot); S.put(state, slot); M.put({ ...row, slot });
+        }
+      };
+      t.oncomplete = ok; t.onerror = t.onabort = () => no(t.error);
+    });
+    db.close();
+    for (const [k, v] of keys) if (/^(wabb|tbd)[\w.-]*$/.test(k) && typeof v === 'string' && localStorage.getItem(k) === null) localStorage.setItem(k, v);
+  };
+  let done = false;
+  addEventListener('message', async e => {
+    if (done || e.source !== opener || !FROM.includes(e.origin) || !e.data || e.data.wabb !== 'saves' || !Array.isArray(e.data.saves) || !Array.isArray(e.data.keys)) return;
+    done = true;
+    try {
+      await put(e.data);
+      e.source.postMessage({ wabb: 'kept' }, e.origin);
+      say('Your saves are here. Play ball.');
+    } catch (x) { done = false; e.source.postMessage({ wabb: 'failed' }, e.origin); say('That did not work. Nothing was lost: your saves are still at the old address.'); }
+  });
+  for (const o of FROM) opener.postMessage({ wabb: 'ready' }, o);
+})();
+</script>
+</body>
+</html>

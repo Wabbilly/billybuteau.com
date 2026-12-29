@@ -1,0 +1,318 @@
+{
+ "schema": "home_parks v1",
+ "note": "Built by build_parks.py from history/park_history.json. Per club (the game's abbreviation), its home parks by season over the full scope; file false = no park file yet (the game falls back, PARKS.md).",
+ "clubs": {
+  "ATH": [
+   {
+    "park_id": "oakland_coliseum",
+    "name": "Oakland Coliseum",
+    "from": 1968,
+    "to": 2024,
+    "file": true
+   },
+   {
+    "park_id": "sutter_health_park",
+    "name": "Sutter Health Park",
+    "from": 2025,
+    "to": null,
+    "file": true
+   }
+  ],
+  "ATL": [
+   {
+    "park_id": "turner_field",
+    "name": "Turner Field",
+    "from": 1997,
+    "to": 2016,
+    "file": true
+   },
+   {
+    "park_id": "truist_park",
+    "name": "Truist Park",
+    "from": 2017,
+    "to": null,
+    "file": true
+   }
+  ],
+  "AZ": [
+   {
+    "park_id": "chase_field",
+    "name": "Chase Field",
+    "from": 1998,
+    "to": null,
+    "file": true
+   }
+  ],
+  "BAL": [
+   {
+    "park_id": "camden_yards",
+    "name": "Oriole Park at Camden Yards",
+    "from": 1992,
+    "to": null,
+    "file": true
+   }
+  ],
+  "BOS": [
+   {
+    "park_id": "fenway_park",
+    "name": "Fenway Park",
+    "from": 1912,
+    "to": null,
+    "file": true
+   }
+  ],
+  "CHC": [
+   {
+    "park_id": "wrigley_field",
+    "name": "Wrigley Field",
+    "from": 1916,
+    "to": null,
+    "file": true
+   }
+  ],
+  "CIN": [
+   {
+    "park_id": "great_american",
+    "name": "Great American Ball Park",
+    "from": 2003,
+    "to": null,
+    "file": true
+   }
+  ],
+  "CLE": [
+   {
+    "park_id": "progressive_field",
+    "name": "Progressive Field",
+    "from": 1994,
+    "to": null,
+    "file": true
+   }
+  ],
+  "COL": [
+   {
+    "park_id": "coors_field",
+    "name": "Coors Field",
+    "from": 1995,
+    "to": null,
+    "file": true
+   }
+  ],
+  "CWS": [
+   {
+    "park_id": "rate_field",
+    "name": "Rate Field",
+    "from": 1991,
+    "to": null,
+    "file": true
+   }
+  ],
+  "DET": [
+   {
+    "park_id": "comerica_park",
+    "name": "Comerica Park",
+    "from": 2000,
+    "to": null,
+    "file": true
+   }
+  ],
+  "HOU": [
+   {
+    "park_id": "daikin_park",
+    "name": "Daikin Park",
+    "from": 2000,
+    "to": null,
+    "file": true
+   }
+  ],
+  "KC": [
+   {
+    "park_id": "kauffman_stadium",
+    "name": "Kauffman Stadium",
+    "from": 1973,
+    "to": null,
+    "file": true
+   }
+  ],
+  "LAA": [
+   {
+    "park_id": "dodger_stadium",
+    "name": "Dodger Stadium",
+    "from": 1962,
+    "to": 1965,
+    "file": true
+   },
+   {
+    "park_id": "angel_stadium",
+    "name": "Angel Stadium",
+    "from": 1966,
+    "to": null,
+    "file": true
+   }
+  ],
+  "LAD": [
+   {
+    "park_id": "dodger_stadium",
+    "name": "Dodger Stadium",
+    "from": 1962,
+    "to": null,
+    "file": true
+   }
+  ],
+  "MIA": [
+   {
+    "park_id": "loandepot_park",
+    "name": "loanDepot park",
+    "from": 2012,
+    "to": null,
+    "file": true
+   }
+  ],
+  "MIL": [
+   {
+    "park_id": "american_family_field",
+    "name": "American Family Field",
+    "from": 2001,
+    "to": null,
+    "file": true
+   }
+  ],
+  "MIN": [
+   {
+    "park_id": "target_field",
+    "name": "Target Field",
+    "from": 2010,
+    "to": null,
+    "file": true
+   }
+  ],
+  "NYM": [
+   {
+    "park_id": "citi_field",
+    "name": "Citi Field",
+    "from": 2009,
+    "to": null,
+    "file": true
+   }
+  ],
+  "NYY": [
+   {
+    "park_id": "yankee_stadium",
+    "name": "Yankee Stadium",
+    "from": 2009,
+    "to": null,
+    "file": true
+   }
+  ],
+  "PHI": [
+   {
+    "park_id": "citizens_bank_park",
+    "name": "Citizens Bank Park",
+    "from": 2004,
+    "to": null,
+    "file": true
+   }
+  ],
+  "PIT": [
+   {
+    "park_id": "pnc_park",
+    "name": "PNC Park",
+    "from": 2001,
+    "to": null,
+    "file": true
+   }
+  ],
+  "SD": [
+   {
+    "park_id": "petco_park",
+    "name": "Petco Park",
+    "from": 2004,
+    "to": null,
+    "file": true
+   }
+  ],
+  "SEA": [
+   {
+    "park_id": "t_mobile_park",
+    "name": "T-Mobile Park",
+    "from": 1999,
+    "to": null,
+    "file": true
+   }
+  ],
+  "SF": [
+   {
+    "park_id": "oracle_park",
+    "name": "Oracle Park",
+    "from": 2000,
+    "to": null,
+    "file": true
+   }
+  ],
+  "STL": [
+   {
+    "park_id": "busch_stadium",
+    "name": "Busch Stadium",
+    "from": 2006,
+    "to": null,
+    "file": true
+   }
+  ],
+  "TB": [
+   {
+    "park_id": "tropicana_field",
+    "name": "Tropicana Field",
+    "from": 1998,
+    "to": 2024,
+    "file": true
+   },
+   {
+    "park_id": "steinbrenner_field",
+    "name": "George M. Steinbrenner Field",
+    "from": 2025,
+    "to": 2025,
+    "file": true
+   },
+   {
+    "park_id": "tropicana_field",
+    "name": "Tropicana Field",
+    "from": 2026,
+    "to": null,
+    "file": true
+   }
+  ],
+  "TEX": [
+   {
+    "park_id": "globe_life_park",
+    "name": "Globe Life Park in Arlington",
+    "from": 1994,
+    "to": 2019,
+    "file": true
+   },
+   {
+    "park_id": "globe_life_field",
+    "name": "Globe Life Field",
+    "from": 2020,
+    "to": null,
+    "file": true
+   }
+  ],
+  "TOR": [
+   {
+    "park_id": "rogers_centre",
+    "name": "Rogers Centre",
+    "from": 1989,
+    "to": null,
+    "file": true
+   }
+  ],
+  "WSH": [
+   {
+    "park_id": "nationals_park",
+    "name": "Nationals Park",
+    "from": 2008,
+    "to": null,
+    "file": true
+   }
+  ]
+ }
+}

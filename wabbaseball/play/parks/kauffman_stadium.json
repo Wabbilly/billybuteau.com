@@ -1,0 +1,4284 @@
+{
+ "schema_version": 1,
+ "id": "kauffman_stadium",
+ "name": "Kauffman Stadium",
+ "generic_name": "Kansas City 1973-",
+ "team": "KC",
+ "city": "Kansas City, MO",
+ "opened": 1973,
+ "years_active": [
+  1973,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass since 1995 (AstroTurf 1973 to 1994); the warning track real dirt since 2004 in fair ground, 2008 in foul (the club, Clem).",
+ "altitude_ft": 856,
+ "orientation": {
+  "bearing_deg": 46,
+  "estimated": false,
+  "note": "MLB Stats API venue 7: azimuth 46 (home plate to centre field, NE); Clem's table says NE (45)."
+ },
+ "backstop_ft": 45,
+ "backstop": {
+  "estimated": false,
+  "source": "clem-stats",
+  "alt": "Wikipedia 60, the 1973 figure (Clem: 60 at opening, about 50 after the 1999 seats, a few feet less in 2008)"
+ },
+ "foul_territory": {
+  "size": "average",
+  "area_sqft": 22900,
+  "area_estimated": false,
+  "area_source": "clem-stats",
+  "outline": {
+   "backstop_ft": 45,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 44.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 45,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 48.3,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 44.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 36.0,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 25.1,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 10.0,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.684,
+   "area_check_sqft": 22900
+  },
+  "lf_line_side_wall_ft": 10.0,
+  "rf_line_side_wall_ft": 10.0,
+  "side_wall_estimated": true,
+  "note": "22,900 sq ft (Clem); the backstop 60 ft at opening, about 50 after the 1999 seats, a few feet less after 2008 (Clem)."
+ },
+ "bullpens": {
+  "location": "home: behind the right-field wall in the corner, parallel to it (sections 150-152), the fountains beyond; visitors: behind the left-field wall in the corner, parallel to it (sections 104-106), under the Hall of Fame",
+  "in_play": false,
+  "visible": true,
+  "layout": "split",
+  "orientation": "parallel",
+  "assignment": "sourced",
+  "home": {
+   "side": "RF",
+   "angle_from_deg": 74,
+   "angle_to_deg": 86,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the right-field wall in the corner, parallel to it (sections 150-152), the fountains beyond"
+  },
+  "visitor": {
+   "side": "LF",
+   "angle_from_deg": 4,
+   "angle_to_deg": 16,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the left-field wall in the corner, parallel to it (sections 104-106), under the Hall of Fame"
+  },
+  "spans": [
+   [
+    4,
+    16
+   ],
+   [
+    74,
+    86
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "tickpick-kc",
+  "note": "the Royals' pen in front of sections 150-152, the visitors' in front of 104-106 (TickPick, From This Seat); rebuilt parallel to the wall in 2008 (Clem); the spans read off Clem's 2009 diagram; the 2026 move left them where they were (KCTV5: the new left-field seats stand next to the visitors' pen)"
+ },
+ "air": {
+  "temp_f": 78.2,
+  "humidity_pct": 51.8,
+  "roof_closed_share": 0.0,
+  "carry": 1.0071,
+  "carry_fit": {
+   "target_hr": 101.7,
+   "real_hr": 105,
+   "seasons": [
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 486,
+  "seasons": [
+   2021,
+   2026
+  ],
+  "wind": {
+   "games": 486,
+   "speed_mph": 8.7,
+   "out_mph": -0.57,
+   "out_share": 0.033,
+   "in_share": 0.115,
+   "most_common": "R To L"
+  },
+  "note": "Open air, hot (78 F), 856 ft up (the Stats API, Savant); the wind blows across in 82 % of games. Savant carry +5 ft, among the most of any open-air park below 1,000 ft; the low HR factor before 2026 was one of the deepest outfields in the majors (the 2026 move-in raised it: Savant 105 in 2026).",
+  "sources": [
+   "statsapi-weather",
+   "iem-MKC",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   63,
+   72,
+   81,
+   86,
+   84,
+   77
+  ],
+  "wind_mph": 10,
+  "exposure": 1.0,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1973,
+    1994
+   ],
+   "status": "posted_only",
+   "note": "Original symmetric bowl on AstroTurf (turf until 1994). 12 ft wall (the club: lowered from 12 to 9 in 1995; Clem's table gives 9). Grass slope beyond the fence. Seamheads shows CF 405 in 1973 to 1979, 410 after; Clem and the club say 410 from the start.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 385,
+    "cf": 410,
+    "rcf": 385,
+    "rf_line": 330
+   },
+   "wall_heights": "12 ft",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+    "http://www.andrewclem.com/Baseball/KauffmanStadium.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=KAN06"
+   ]
+  },
+  {
+   "seasons": [
+    1995,
+    2003
+   ],
+   "status": "posted_only",
+   "note": "Grass installed; the fence moved in 10 ft from bullpen to bullpen and lowered from 12 to 9 ft (the club's ballpark page).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 330
+   },
+   "wall_heights": "9 ft",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+    "http://www.andrewclem.com/Baseball/KauffmanStadium.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=KAN06",
+    "https://www.mlb.com/royals/ballpark/kauffman-stadium"
+   ]
+  },
+  {
+   "seasons": [
+    2004,
+    2008
+   ],
+   "status": "posted_only",
+   "note": "The fence moved back 10 ft to the original distances in the gaps and centre; the warning track changed to dirt; 'the height of the fence is now at eight feet' (the club's ballpark page).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 385,
+    "cf": 410,
+    "rcf": 385,
+    "rf_line": 330
+   },
+   "wall_heights": "8 ft (the club's ballpark page, Seamheads)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+    "http://www.andrewclem.com/Baseball/KauffmanStadium.html",
+    "https://www.seamheads.com/ballparks/ballpark.php?parkID=KAN06",
+    "https://www.mlb.com/royals/ballpark/kauffman-stadium"
+   ]
+  },
+  {
+   "seasons": [
+    2009,
+    2025
+   ],
+   "status": "researched",
+   "note": "The field after the 2007-09 renovation (the bullpens rebuilt parallel to the wall in 2008, the gaps 2 ft deeper): a short straight wall from each 330 pole to a corner at 356, then one smooth curve through 373, the painted 387 (the club's diagram: 389 in the alley), 405 in left-centre and 410 at centre. 10 ft 'in most places' (MLB.com, KCTV5 2026); Seamheads 8, the club's 2004 note 8, the file had 9. The curve traced off Clem's 2009 diagram (each degree to about 2 ft); the club's markers from its 2026 diagram (KSHB).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 387,
+    "cf": 410,
+    "rcf": 387,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF corner",
+      "distance_ft": 356
+     },
+     {
+      "label": "LF",
+      "distance_ft": 373
+     },
+     {
+      "label": "LF alley (club diagram)",
+      "distance_ft": 389
+     },
+     {
+      "label": "LC",
+      "distance_ft": 405
+     },
+     {
+      "label": "RC",
+      "distance_ft": 405
+     },
+     {
+      "label": "RF alley (club diagram)",
+      "distance_ft": 389
+     },
+     {
+      "label": "RF",
+      "distance_ft": 373
+     },
+     {
+      "label": "RF corner",
+      "distance_ft": 356
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 10.0,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.5,
+     "distance_ft": 356.0,
+     "height_ft": 10.0,
+     "x_ft": -231.2,
+     "y_ft": 270.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner (356)",
+     "note": "the corner where the short wall from the pole meets the curve; the club's 356 (KSHB's table of the club's diagram); angle read off Clem's 2009 diagram"
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 364.7,
+     "height_ft": 10.0,
+     "x_ft": -222.0,
+     "y_ft": 289.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 368.4,
+     "height_ft": 10.0,
+     "x_ft": -211.3,
+     "y_ft": 301.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.5,
+     "distance_ft": 373.0,
+     "height_ft": 10.0,
+     "x_ft": -200.4,
+     "y_ft": 314.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF (373)",
+     "note": "the club's 373 (KSHB); angle on Clem's wall"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 377.2,
+     "height_ft": 10.0,
+     "x_ft": -188.6,
+     "y_ft": 326.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.5,
+     "distance_ft": 381.3,
+     "height_ft": 10.0,
+     "x_ft": -176.1,
+     "y_ft": 338.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 386.3,
+     "height_ft": 10.0,
+     "x_ft": -163.3,
+     "y_ft": 350.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 21.5,
+     "distance_ft": 387.0,
+     "height_ft": 10.0,
+     "x_ft": -154.3,
+     "y_ft": 354.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF (387)",
+     "note": "the painted 387 marker (the club's ballpark page, Wikipedia); the club's 2026 diagram gives the alley as 389 (the next point)"
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 389.0,
+     "height_ft": 10.0,
+     "x_ft": -148.9,
+     "y_ft": 359.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF alley (389)",
+     "note": "the club's 2026 diagram: the alley 389 before the move (MLB.com, KSHB, Passan)"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 393.8,
+     "height_ft": 10.0,
+     "x_ft": -134.7,
+     "y_ft": 370.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 398.4,
+     "height_ft": 10.0,
+     "x_ft": -119.8,
+     "y_ft": 380.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 401.3,
+     "height_ft": 10.0,
+     "x_ft": -103.9,
+     "y_ft": 387.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 403.3,
+     "height_ft": 10.0,
+     "x_ft": -87.3,
+     "y_ft": 393.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.5,
+     "distance_ft": 405.0,
+     "height_ft": 10.0,
+     "x_ft": -73.8,
+     "y_ft": 398.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC (405)",
+     "note": "the club's 405 in left-centre, unchanged in 2026 (KSHB)"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 408.3,
+     "height_ft": 10.0,
+     "x_ft": -53.3,
+     "y_ft": 404.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 409.6,
+     "height_ft": 10.0,
+     "x_ft": -35.7,
+     "y_ft": 408.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 410.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 410.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 409.6,
+     "height_ft": 10.0,
+     "x_ft": 35.7,
+     "y_ft": 408.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 408.3,
+     "height_ft": 10.0,
+     "x_ft": 53.3,
+     "y_ft": 404.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 405.0,
+     "height_ft": 10.0,
+     "x_ft": 73.8,
+     "y_ft": 398.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC (405)",
+     "note": "the club's 405 in right-centre, unchanged in 2026 (KSHB)"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 403.3,
+     "height_ft": 10.0,
+     "x_ft": 87.3,
+     "y_ft": 393.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 401.3,
+     "height_ft": 10.0,
+     "x_ft": 103.9,
+     "y_ft": 387.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 398.4,
+     "height_ft": 10.0,
+     "x_ft": 119.8,
+     "y_ft": 380.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 65.0,
+     "distance_ft": 393.8,
+     "height_ft": 10.0,
+     "x_ft": 134.7,
+     "y_ft": 370.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 389.0,
+     "height_ft": 10.0,
+     "x_ft": 148.9,
+     "y_ft": 359.4,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF alley (389)",
+     "note": "the club's 2026 diagram: the alley 389 before the move (MLB.com, KSHB, Passan)"
+    },
+    {
+     "angle_deg": 68.5,
+     "distance_ft": 387.0,
+     "height_ft": 10.0,
+     "x_ft": 154.3,
+     "y_ft": 354.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF (387)",
+     "note": "the painted 387 marker; the club's 2026 diagram gives the alley as 389 (the point before)"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 386.3,
+     "height_ft": 10.0,
+     "x_ft": 163.3,
+     "y_ft": 350.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 381.3,
+     "height_ft": 10.0,
+     "x_ft": 176.1,
+     "y_ft": 338.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 377.2,
+     "height_ft": 10.0,
+     "x_ft": 188.6,
+     "y_ft": 326.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 373.0,
+     "height_ft": 10.0,
+     "x_ft": 200.4,
+     "y_ft": 314.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF (373)",
+     "note": "the club's 373 (KSHB); angle on Clem's wall"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 368.4,
+     "height_ft": 10.0,
+     "x_ft": 211.3,
+     "y_ft": 301.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 364.7,
+     "height_ft": 10.0,
+     "x_ft": 222.0,
+     "y_ft": 289.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 356.0,
+     "height_ft": 10.0,
+     "x_ft": 231.2,
+     "y_ft": 270.7,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner (356)",
+     "note": "the corner where the short wall from the pole meets the curve; the club's 356 (KSHB's table of the club's diagram); angle read off Clem's 2009 diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 10.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "fountains",
+     "note": "The Water Spectacular beyond the right-centre and left-centre wall (322 ft, 1973, extended to the left field side 1990-91); cosmetic."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2009,
+      2025
+     ],
+     "summary": "The 2007-09 renovation: the bullpens rebuilt parallel to the wall (2008), the gaps 2 ft deeper (387 painted; the club's 2026 diagram gives the alley 389 and the corner 356, left 373, left-centre 405); outfield seats and the 360 degree concourse replaced most of the grass slope. The game plays it for 2015 to 2025: the curve traced off Clem's 2009 diagram.",
+     "file_match": "matches (V11 P22: the file had 9 ft and five points; now 10 ft and the traced curve, from 2009)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+      "https://www.mlb.com/news/royals-moving-outfield-walls-at-kauffman-stadium",
+      "https://www.kctv5.com/2026/04/04/royals-move-outfield-fences-kauffman-stadium-first-time-decades/",
+      "https://www.seamheads.com/ballparks/ballpark.php?parkID=KAN06",
+      "https://www.kshb.com/sports/kansas-city-royals-to-move-outfield-fences-in-at-kauffman-stadium-for-2026-season",
+      "http://www.andrewclem.com/Baseball/Diag/KauffmanStadium.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "seasons": [
+    2026,
+    null
+   ],
+   "status": "researched",
+   "note": "2026: the wall moved in 9 to 12 ft from near each pole to the alleys (the corners 356 to 347 in left and 344 in right, left and right 373 to 364, the alleys 389 to 379; the painted gap 387 to 379), tapering to the unchanged 405 points either side of centre and 410 at centre (the club, the MLB Stats API, KSHB's table of the club's diagram); 8.5 ft everywhere but centre field, which stays 10 ft (KCTV5). About 140 seats added in left field next to the visitors' pen and 80 on the right-field fountain deck. The poles stay 330. The new wall is the 2009 curve moved in by the club's figures (no new diagram published).",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 379,
+    "cf": 410,
+    "rcf": 379,
+    "rf_line": 330,
+    "other": [
+     {
+      "label": "LF corner",
+      "distance_ft": 347
+     },
+     {
+      "label": "LF",
+      "distance_ft": 364
+     },
+     {
+      "label": "LC",
+      "distance_ft": 405
+     },
+     {
+      "label": "RC",
+      "distance_ft": 405
+     },
+     {
+      "label": "RF",
+      "distance_ft": 364
+     },
+     {
+      "label": "RF corner",
+      "distance_ft": 344
+     }
+    ]
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.5,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.5,
+     "distance_ft": 347.0,
+     "height_ft": 8.5,
+     "x_ft": -225.4,
+     "y_ft": 263.9,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF corner (347)",
+     "note": "the club's 2026 diagram (KSHB): 356 to 347"
+    },
+    {
+     "angle_deg": 7.5,
+     "distance_ft": 355.7,
+     "height_ft": 8.5,
+     "x_ft": -216.5,
+     "y_ft": 282.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 10.0,
+     "distance_ft": 359.4,
+     "height_ft": 8.5,
+     "x_ft": -206.1,
+     "y_ft": 294.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 12.5,
+     "distance_ft": 364.0,
+     "height_ft": 8.5,
+     "x_ft": -195.6,
+     "y_ft": 307.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LF (364)",
+     "note": "the club's 2026 364 (the club's ballpark page, the Stats API)"
+    },
+    {
+     "angle_deg": 15.0,
+     "distance_ft": 367.9,
+     "height_ft": 8.5,
+     "x_ft": -183.9,
+     "y_ft": 318.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 17.5,
+     "distance_ft": 371.8,
+     "height_ft": 8.5,
+     "x_ft": -171.7,
+     "y_ft": 329.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 376.6,
+     "height_ft": 8.5,
+     "x_ft": -159.2,
+     "y_ft": 341.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 379.0,
+     "height_ft": 8.5,
+     "x_ft": -145.0,
+     "y_ft": 350.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LCF (379)",
+     "note": "the posted 379 (the club, the Stats API, KSHB)"
+    },
+    {
+     "angle_deg": 25.0,
+     "distance_ft": 385.9,
+     "height_ft": 8.5,
+     "x_ft": -132.0,
+     "y_ft": 362.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 27.5,
+     "distance_ft": 392.6,
+     "height_ft": 8.5,
+     "x_ft": -118.1,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 397.6,
+     "height_ft": 8.5,
+     "x_ft": -102.9,
+     "y_ft": 384.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 32.5,
+     "distance_ft": 401.6,
+     "height_ft": 8.5,
+     "x_ft": -86.9,
+     "y_ft": 392.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 34.5,
+     "distance_ft": 405.0,
+     "height_ft": 10.0,
+     "x_ft": -73.8,
+     "y_ft": 398.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "LC (405)",
+     "note": "405, unchanged (KSHB); the 10 ft centre-field wall begins here"
+    },
+    {
+     "angle_deg": 37.5,
+     "distance_ft": 408.3,
+     "height_ft": 10.0,
+     "x_ft": -53.3,
+     "y_ft": 404.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.0,
+     "distance_ft": 409.6,
+     "height_ft": 10.0,
+     "x_ft": -35.7,
+     "y_ft": 408.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 410.0,
+     "height_ft": 10.0,
+     "x_ft": 0.0,
+     "y_ft": 410.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 50.0,
+     "distance_ft": 409.6,
+     "height_ft": 10.0,
+     "x_ft": 35.7,
+     "y_ft": 408.0,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 52.5,
+     "distance_ft": 408.3,
+     "height_ft": 10.0,
+     "x_ft": 53.3,
+     "y_ft": 404.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 55.5,
+     "distance_ft": 405.0,
+     "height_ft": 8.5,
+     "x_ft": 73.8,
+     "y_ft": 398.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RC (405)",
+     "note": "405, unchanged (KSHB); the 10 ft centre-field wall begins here"
+    },
+    {
+     "angle_deg": 57.5,
+     "distance_ft": 401.6,
+     "height_ft": 8.5,
+     "x_ft": 86.9,
+     "y_ft": 392.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 60.0,
+     "distance_ft": 397.6,
+     "height_ft": 8.5,
+     "x_ft": 102.9,
+     "y_ft": 384.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 62.5,
+     "distance_ft": 392.6,
+     "height_ft": 8.5,
+     "x_ft": 118.1,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 65.0,
+     "distance_ft": 385.9,
+     "height_ft": 8.5,
+     "x_ft": 132.0,
+     "y_ft": 362.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 379.0,
+     "height_ft": 8.5,
+     "x_ft": 145.0,
+     "y_ft": 350.2,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RCF (379)",
+     "note": "the posted 379 (the club, the Stats API, KSHB)"
+    },
+    {
+     "angle_deg": 70.0,
+     "distance_ft": 376.6,
+     "height_ft": 8.5,
+     "x_ft": 159.2,
+     "y_ft": 341.3,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.5,
+     "distance_ft": 371.8,
+     "height_ft": 8.5,
+     "x_ft": 171.7,
+     "y_ft": 329.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 75.0,
+     "distance_ft": 367.9,
+     "height_ft": 8.5,
+     "x_ft": 183.9,
+     "y_ft": 318.6,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 77.5,
+     "distance_ft": 364.0,
+     "height_ft": 8.5,
+     "x_ft": 195.6,
+     "y_ft": 307.0,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF (364)",
+     "note": "the club's 2026 364 (the club's ballpark page, the Stats API)"
+    },
+    {
+     "angle_deg": 80.0,
+     "distance_ft": 358.5,
+     "height_ft": 8.5,
+     "x_ft": 205.6,
+     "y_ft": 293.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 82.5,
+     "distance_ft": 353.8,
+     "height_ft": 8.5,
+     "x_ft": 215.4,
+     "y_ft": 280.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 344.0,
+     "height_ft": 8.5,
+     "x_ft": 223.4,
+     "y_ft": 261.6,
+     "estimated": true,
+     "height_estimated": false,
+     "label": "RF corner (344)",
+     "note": "the club's 2026 diagram (KSHB): 356 to 344"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.5,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [
+    {
+     "type": "fountains",
+     "note": "The Water Spectacular beyond the right-centre and left-centre wall; cosmetic."
+    }
+   ],
+   "history": [
+    {
+     "seasons": [
+      2026,
+      null
+     ],
+     "summary": "The wall moved in 9 to 12 ft from near each pole (the corners 347 in left and 344 in right, left and right 364, the alleys 379), tapering to the unchanged 405 points either side of centre and 410 at centre; the poles stay 330. 140 seats added in left field next to the visitors' pen, 80 on the right-field fountain deck.",
+     "file_match": "matches",
+     "sources": [
+      "https://www.mlb.com/news/royals-moving-outfield-walls-at-kauffman-stadium",
+      "https://www.mlb.com/press-release/royals-announce-new-dimensions-for-kauffman-stadium",
+      "https://www.kctv5.com/2026/04/04/royals-move-outfield-fences-kauffman-stadium-first-time-decades/",
+      "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+      "https://www.kshb.com/sports/kansas-city-royals-to-move-outfield-fences-in-at-kauffman-stadium-for-2026-season",
+      "https://statsapi.mlb.com/api/v1/venues/7?hydrate=fieldInfo,location",
+      "https://www.kctv5.com/2026/03/30/kauffman-adds-200-new-seats-with-fence-adjustments/"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "crownvision",
+   "kind": "main-board",
+   "angle_deg": 45.0,
+   "distance_ft": 452.0,
+   "width_ft": 85.0,
+   "height_ft": [
+    42.0,
+    147.0
+   ],
+   "base_ft": 41.0,
+   "led": true,
+   "content": "linescore",
+   "content_id": "crownvision",
+   "note": "CrownVision, 85 ft wide and 105 ft tall (2008, rebuilt in HDR for 2021), in the crown-topped structure behind centre field: the game's line score"
+  },
+  {
+   "id": "hof-display",
+   "kind": "video-board",
+   "angle_deg": 9.0,
+   "distance_ft": 424.5,
+   "width_ft": 108,
+   "height_ft": [
+    14.0,
+    34.5
+   ],
+   "base_ft": 13.0,
+   "led": true,
+   "content": null,
+   "content_id": "hof-display",
+   "note": "the Hall of Fame's display, 108 x 20.5 ft (2021, it replaced a ribbon), on the building's field-facing face"
+  },
+  {
+   "id": "hof-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 9.0,
+   "distance_ft": 429.0,
+   "width_ft": 70,
+   "height_ft": [
+    38.5,
+    46.0
+   ],
+   "base_ft": 38.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the lit letters of the Hall of Fame's name on its roof"
+  },
+  {
+   "id": "hof-numbers",
+   "kind": "static-billboard",
+   "angle_deg": 1.5,
+   "distance_ft": 438.0,
+   "width_ft": 24,
+   "height_ft": [
+    20.0,
+    34.0
+   ],
+   "base_ft": 19.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the retired numbers on the Hall of Fame's corner (no wording, D80)"
+  },
+  {
+   "id": "fence-display-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 18.0,
+   "angle_to_deg": 36.0,
+   "height_ft": [
+    0.8,
+    7.8
+   ],
+   "panel_ft": 127,
+   "led": true,
+   "content": "linescore",
+   "content_id": "fence-display-lf",
+   "note": "the left-centre fence display (the out-of-town board), 127 x 7 ft: it carries the game's line score, since CrownVision stands above the booth's picture (D115)"
+  },
+  {
+   "id": "fence-display-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 54.0,
+   "angle_to_deg": 72.0,
+   "height_ft": [
+    0.8,
+    7.8
+   ],
+   "panel_ft": 127,
+   "led": true,
+   "content": null,
+   "content_id": "fence-display",
+   "note": "the right-centre fence display, 127 x 7 ft"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 0.6,
+   "angle_to_deg": 17.4,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads on the left-field wall in front of the visitors' pen"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 72.6,
+   "angle_to_deg": 89.4,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 22,
+   "size_estimated": true,
+   "content": null,
+   "note": "pads on the right-field wall in front of the Royals' pen"
+  },
+  {
+   "id": "wall-pad-lcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 36.4,
+   "angle_to_deg": 37.6,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 20,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pad between the left-centre display and the batter's eye"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 52.4,
+   "angle_to_deg": 53.6,
+   "height_ft": [
+    1.2,
+    7.4
+   ],
+   "panel_ft": 20,
+   "size_estimated": true,
+   "content": null,
+   "note": "the pad between the batter's eye and the right-centre display"
+  },
+  {
+   "id": "porch-ribbon",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 55.0,
+   "angle_to_deg": 73.0,
+   "thick_ft": 2.0,
+   "led": true,
+   "content": null,
+   "size_estimated": true,
+   "note": "the ribbon along the front of the right-field porch's seats"
+  },
+  {
+   "id": "lcf-seat-signs",
+   "kind": "ribbon",
+   "tier": 0,
+   "angle_from_deg": 17.0,
+   "angle_to_deg": 35.5,
+   "thick_ft": 2.0,
+   "content": null,
+   "size_estimated": true,
+   "note": "the signs along the front of the left-centre seats"
+  },
+  {
+   "id": "fountain-panel-0",
+   "kind": "static-billboard",
+   "angle_deg": 61.3,
+   "distance_ft": 434.6,
+   "width_ft": 20,
+   "height_ft": [
+    13.0,
+    19.0
+   ],
+   "base_ft": 12.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "fountain-panel",
+   "note": "the three panels on the fountains' stone front over the porch"
+  },
+  {
+   "id": "fountain-panel-1",
+   "kind": "static-billboard",
+   "angle_deg": 65.8,
+   "distance_ft": 427.2,
+   "width_ft": 20,
+   "height_ft": [
+    13.0,
+    19.0
+   ],
+   "base_ft": 12.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "fountain-panel"
+  },
+  {
+   "id": "fountain-panel-2",
+   "kind": "static-billboard",
+   "angle_deg": 70.3,
+   "distance_ft": 420.7,
+   "width_ft": 20,
+   "height_ft": [
+    13.0,
+    19.0
+   ],
+   "base_ft": 12.0,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "fountain-panel"
+  },
+  {
+   "id": "lcf-terrace-sign-0",
+   "kind": "static-billboard",
+   "angle_deg": 20.5,
+   "distance_ft": 420.8,
+   "width_ft": 20,
+   "height_ft": [
+    19.0,
+    25.0
+   ],
+   "base_ft": 18.5,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lcf-terrace-sign",
+   "note": "the row of signs along the left-centre terrace's rail above the seats"
+  },
+  {
+   "id": "lcf-terrace-sign-1",
+   "kind": "static-billboard",
+   "angle_deg": 25.5,
+   "distance_ft": 428.6,
+   "width_ft": 20,
+   "height_ft": [
+    19.0,
+    25.0
+   ],
+   "base_ft": 18.5,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lcf-terrace-sign"
+  },
+  {
+   "id": "lcf-terrace-sign-2",
+   "kind": "static-billboard",
+   "angle_deg": 30.5,
+   "distance_ft": 435.7,
+   "width_ft": 20,
+   "height_ft": [
+    19.0,
+    25.0
+   ],
+   "base_ft": 18.5,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lcf-terrace-sign"
+  },
+  {
+   "id": "ribbon-loge-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -110,
+   "angle_to_deg": -4,
+   "thick_ft": 3.0,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-loge",
+   "size_estimated": true,
+   "note": "the loge level's LED ribbon on the third-base side (the 2019 photos)"
+  },
+  {
+   "id": "ribbon-loge-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 94,
+   "angle_to_deg": 200,
+   "thick_ft": 3.0,
+   "led": true,
+   "content": null,
+   "content_id": "ribbon-loge",
+   "size_estimated": true,
+   "note": "the loge level's LED ribbon on the first-base side"
+  },
+  {
+   "id": "fascia-upper-3b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": -60,
+   "angle_to_deg": -24,
+   "thick_ft": 4.0,
+   "content": null,
+   "size_estimated": true,
+   "note": "the upper deck's fascia panels down the third-base line (the level's name, the photos)"
+  },
+  {
+   "id": "fascia-upper-1b",
+   "kind": "ribbon",
+   "tier": 2,
+   "angle_from_deg": 114,
+   "angle_to_deg": 150,
+   "thick_ft": 4.0,
+   "content": null,
+   "size_estimated": true,
+   "note": "the upper deck's fascia panels down the first-base line"
+  },
+  {
+   "id": "backstop-display",
+   "kind": "backstop-sign",
+   "width_ft": 26,
+   "height_ft": [
+    1.5,
+    4.5
+   ],
+   "offset_ft": 0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "note": "the LED sign on the backstop behind the plate (allowed since 2022; size not published)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": 0,
+   "angle_to": 18,
+   "tiers": 1
+  },
+  {
+   "angle_from": 18,
+   "angle_to": 72,
+   "tiers": 0
+  },
+  {
+   "angle_from": 72,
+   "angle_to": 90,
+   "tiers": 1
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "rcf-fountains-0",
+   "kind": "fountains",
+   "angle_from": 53.5,
+   "angle_to": 62.0,
+   "distance": 439.1,
+   "count": 2,
+   "height": 54,
+   "note": "the Water Spectacular behind the right-centre and right-field porch seats: the jets rising from the raised pool (322 ft with the falls)"
+  },
+  {
+   "id": "rcf-fountains-1",
+   "kind": "fountains",
+   "angle_from": 62.0,
+   "angle_to": 70.0,
+   "distance": 427.8,
+   "count": 2,
+   "height": 58
+  },
+  {
+   "id": "rcf-fountains-2",
+   "kind": "fountains",
+   "angle_from": 70.0,
+   "angle_to": 77.5,
+   "distance": 414.2,
+   "count": 2,
+   "height": 50
+  },
+  {
+   "id": "lcf-fountains",
+   "kind": "fountains",
+   "angle_from": 25.0,
+   "angle_to": 36.0,
+   "distance": 438.7,
+   "count": 2,
+   "height": 46,
+   "note": "the left-centre fountains behind the outfield seats (1990-91)"
+  },
+  {
+   "id": "outfield-woods",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": -5,
+   "angle_to": 95,
+   "distance": 760,
+   "depth": 160,
+   "count": 5,
+   "height": 42,
+   "note": "the trees on the slopes beyond the outfield (the photos)"
+  },
+  {
+   "id": "kc-hills",
+   "kind": "hills",
+   "angle_from": -10,
+   "angle_to": 100,
+   "distance": 980,
+   "depth": 380,
+   "height": 70,
+   "count": 6,
+   "color": "#6f9452",
+   "note": "the green hills beyond the outfield and the interstate"
+  },
+  {
+   "id": "lf-hill-building",
+   "kind": "building",
+   "angle": 6,
+   "distance": 1400,
+   "width": 160,
+   "height": 90,
+   "color": "#bdb4a2",
+   "note": "the office buildings on the hill beyond left field (the photos)"
+  },
+  {
+   "id": "rf-hill-building",
+   "kind": "building",
+   "angle": 78,
+   "distance": 1500,
+   "width": 200,
+   "height": 60,
+   "color": "#c2b49c",
+   "note": "the low buildings on the hill beyond right field"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": {
+  "note": "Kauffman Stadium (the Royals 1973 on) as it stands 2009 to 2026: the 2007-09 renovation's park (the Hall of Fame, the outfield seats and concourse, CrownVision) with its 2026 wall where it plays. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2009 diagram and profile and from photographs, and are estimates unless the checklist says real.",
+  "structure": "#b9b5ad",
+  "seat": "#2456a6",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -75,
+    "note": "behind the plate (third-base half): the lower deck, the loge level, the upper deck cut back for the press box, the roof over its back (Clem's profile; the aerials)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 72,
+      "bottom": 66,
+      "top": 124,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     },
+     {
+      "front": 80,
+      "depth": 14,
+      "bottom": 44,
+      "top": 60,
+      "empty": "#28313d",
+      "fascia": "#28313d",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#b9b5ad"
+    },
+    "roof": {
+     "height": 138,
+     "front": 118,
+     "depth": 54,
+     "color": "#d9dadb",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -75,
+    "angle_to": -57,
+    "note": "the third-base side to where the roof ends: the upper deck full depth under the roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 104,
+      "bottom": 48,
+      "top": 125,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 129,
+     "color": "#b9b5ad"
+    },
+    "roof": {
+     "height": 138,
+     "front": 132,
+     "depth": 58,
+     "color": "#d9dadb",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": -57,
+    "angle_to": -30,
+    "note": "the third-base side past the roof: the upper deck open, the light rack over it on its white struts",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 104,
+      "bottom": 48,
+      "top": 125,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 129,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": -30,
+    "angle_to": -21,
+    "note": "the upper deck narrowing toward the left-field corner",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 84,
+      "bottom": 50,
+      "top": 110,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 114,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": -21,
+    "angle_to": -14,
+    "note": "the upper deck narrowing",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 58,
+      "bottom": 50,
+      "top": 94,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 98,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": -14,
+    "angle_to": -8,
+    "note": "the upper deck's point",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 32,
+      "bottom": 50,
+      "top": 74,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 78,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": -8,
+    "angle_to": -3,
+    "note": "past the upper deck's point: the lower deck and the loge to the pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 46,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": -3,
+    "angle_to": 0,
+    "note": "the lower deck at the left-field pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     }
+    ],
+    "back": {
+     "height": 31,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 4.5,
+    "note": "the left-field corner: the lower deck's seats wrap past the pole behind the short wall to the corner (Clem)",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 64,
+      "bottom": 7,
+      "top": 25,
+      "seat": "#2456a6"
+     }
+    ],
+    "back": {
+     "height": 29,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 4.5,
+    "angle_to": 16,
+    "note": "left field: the visitors' bullpen behind the wall (the 2026 seats beside it), the Hall of Fame behind (pieces)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 16,
+    "angle_to": 36.5,
+    "note": "left-centre: the outfield seats behind the wall, rising to the terrace and the fountain bar deck (the 2017 photos)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 34,
+      "bottom": 5,
+      "top": 17,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 20,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 36.5,
+    "angle_to": 53.5,
+    "note": "centre field: the green batter's eye and the board's stepped green base (pieces)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 53.5,
+    "angle_to": 74,
+    "note": "right-centre: the seats of the right-field porch behind the wall, the fountains rising behind them (the 2017 photos)",
+    "decks": [
+     {
+      "front": 3,
+      "depth": 30,
+      "bottom": 4,
+      "top": 11,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 2
+     }
+    ],
+    "back": {
+     "height": 0,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 74,
+    "angle_to": 86,
+    "note": "right field: the Royals' bullpen behind the wall, the fountain deck's seats above and behind it (the 2026 drink-rail seats)",
+    "decks": [
+     {
+      "front": 27,
+      "depth": 26,
+      "bottom": 11,
+      "top": 21,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 24,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 86,
+    "angle_to": 90,
+    "note": "the right-field corner: the lower deck's seats past the pole",
+    "decks": [
+     {
+      "front": 2,
+      "depth": 64,
+      "bottom": 7,
+      "top": 25,
+      "seat": "#2456a6"
+     }
+    ],
+    "back": {
+     "height": 29,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 93,
+    "note": "the lower deck at the right-field pole",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     }
+    ],
+    "back": {
+     "height": 31,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 93,
+    "angle_to": 98,
+    "note": "past the upper deck's point: the lower deck and the loge",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     }
+    ],
+    "back": {
+     "height": 46,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 98,
+    "angle_to": 104,
+    "note": "the upper deck's point",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 32,
+      "bottom": 50,
+      "top": 74,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 78,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 104,
+    "angle_to": 111,
+    "note": "the upper deck narrowing",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 58,
+      "bottom": 50,
+      "top": 94,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 98,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 111,
+    "angle_to": 120,
+    "note": "the upper deck narrowing",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 84,
+      "bottom": 50,
+      "top": 110,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 114,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 120,
+    "angle_to": 147,
+    "note": "the first-base side past the roof: the upper deck open, the light rack on its struts",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 104,
+      "bottom": 48,
+      "top": 125,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 129,
+     "color": "#b9b5ad"
+    }
+   },
+   {
+    "angle_from": 147,
+    "angle_to": 165,
+    "note": "the first-base side under the roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 84,
+      "depth": 104,
+      "bottom": 48,
+      "top": 125,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     }
+    ],
+    "back": {
+     "height": 129,
+     "color": "#b9b5ad"
+    },
+    "roof": {
+     "height": 138,
+     "front": 132,
+     "depth": 58,
+     "color": "#d9dadb",
+     "style": "canopy"
+    }
+   },
+   {
+    "angle_from": 165,
+    "angle_to": 225.01,
+    "note": "behind the plate (first-base half)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 90,
+      "bottom": 3,
+      "top": 27,
+      "seat": "#2456a6"
+     },
+     {
+      "front": 72,
+      "depth": 20,
+      "bottom": 33,
+      "top": 42,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 5
+     },
+     {
+      "front": 94,
+      "depth": 72,
+      "bottom": 66,
+      "top": 124,
+      "seat": "#2456a6",
+      "fascia": "#1c3f80",
+      "fascia_ft": 6
+     },
+     {
+      "front": 80,
+      "depth": 14,
+      "bottom": 44,
+      "top": 60,
+      "empty": "#28313d",
+      "fascia": "#28313d",
+      "fascia_ft": 3
+     }
+    ],
+    "back": {
+     "height": 64,
+     "color": "#b9b5ad"
+    },
+    "roof": {
+     "height": 138,
+     "front": 118,
+     "depth": 54,
+     "color": "#d9dadb",
+     "style": "canopy"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 36.5,
+    "material": "pad",
+    "color": "#1d3f7a",
+    "top": "none",
+    "note": "the blue padding (the LED fence display from 18 to 36 deg is a slot); no yellow line on the photos"
+   },
+   {
+    "angle_from": 36.5,
+    "angle_to": 53.5,
+    "material": "pad",
+    "color": "#2f6a52",
+    "top": "none",
+    "note": "the green centre-field wall in front of the batter's eye"
+   },
+   {
+    "angle_from": 53.5,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1d3f7a",
+    "top": "none",
+    "note": "the blue padding (the right-centre display from 54 to 72 deg a slot)"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3f8a3e",
+    "#4b9849"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 30,
+    "angle_deg": 45
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 12,
+    "angle_deg": 45
+   },
+   "dirt": "#a8653f",
+   "track": {
+    "width_ft": 15,
+    "color": "#a05c3a"
+   },
+   "note": "bluegrass cut in a diamond checker (the 2009 and 2017 photos); the dirt reddish brown; colours estimated"
+  },
+  "lights": [
+   {
+    "angle": 33.0,
+    "kind": "roof",
+    "height": 168.0,
+    "back": 79.7,
+    "width": 126.0,
+    "rows": 4
+   },
+   {
+    "angle": 57.0,
+    "kind": "roof",
+    "height": 168.0,
+    "back": 79.7,
+    "width": 126.0,
+    "rows": 4
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 10273506,
+    "hemiSky": 15265266,
+    "sun": 1.25,
+    "sunColor": 16773850
+   },
+   "dusk": {
+    "sky": 14725260,
+    "hemiSky": 15784648
+   }
+  },
+  "eye": {
+   "angle_from": 37,
+   "angle_to": 53,
+   "height": 10,
+   "depth": 6,
+   "color": "#2f6a52"
+  },
+  "drop_landmarks": [
+   "fountains",
+   "crown",
+   "outfield-hills",
+   "lights"
+  ],
+  "shapes": [
+   {
+    "id": "lights-3b-0-0",
+    "kind": "rim_lights",
+    "angle_from": -96.0,
+    "angle_to": -91.91,
+    "back": 128.0,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0,
+    "note": "the third-base rack of field lights: on the roof's front edge, then past the roof's end on its struts, two rows of lamps drawn (the real racks have four or five; the triangle budget) (Clem; photos); in short pieces that keep to the deck's top"
+   },
+   {
+    "id": "lights-3b-0-1",
+    "kind": "rim_lights",
+    "angle_from": -96.0,
+    "angle_to": -91.91,
+    "back": 128.0,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-1-0",
+    "kind": "rim_lights",
+    "angle_from": -92.21000000000001,
+    "angle_to": -87.96,
+    "back": 128.1,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-1-1",
+    "kind": "rim_lights",
+    "angle_from": -92.21000000000001,
+    "angle_to": -87.96,
+    "back": 128.1,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-2-0",
+    "kind": "rim_lights",
+    "angle_from": -88.26,
+    "angle_to": -84.02,
+    "back": 128.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-2-1",
+    "kind": "rim_lights",
+    "angle_from": -88.26,
+    "angle_to": -84.02,
+    "back": 128.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-3-0",
+    "kind": "rim_lights",
+    "angle_from": -84.32000000000001,
+    "angle_to": -80.07,
+    "back": 129.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-3-1",
+    "kind": "rim_lights",
+    "angle_from": -84.32000000000001,
+    "angle_to": -80.07,
+    "back": 129.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-4-0",
+    "kind": "rim_lights",
+    "angle_from": -80.37,
+    "angle_to": -76.13,
+    "back": 130.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-4-1",
+    "kind": "rim_lights",
+    "angle_from": -80.37,
+    "angle_to": -76.13,
+    "back": 130.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-5-0",
+    "kind": "rim_lights",
+    "angle_from": -76.43,
+    "angle_to": -72.17999999999999,
+    "back": 132.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-5-1",
+    "kind": "rim_lights",
+    "angle_from": -76.43,
+    "angle_to": -72.17999999999999,
+    "back": 132.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-6-0",
+    "kind": "rim_lights",
+    "angle_from": -72.48,
+    "angle_to": -68.24,
+    "back": 133.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-6-1",
+    "kind": "rim_lights",
+    "angle_from": -72.48,
+    "angle_to": -68.24,
+    "back": 133.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-7-0",
+    "kind": "rim_lights",
+    "angle_from": -68.54,
+    "angle_to": -64.28999999999999,
+    "back": 136.8,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-7-1",
+    "kind": "rim_lights",
+    "angle_from": -68.54,
+    "angle_to": -64.28999999999999,
+    "back": 136.8,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-8-0",
+    "kind": "rim_lights",
+    "angle_from": -64.59,
+    "angle_to": -60.35,
+    "back": 139.8,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-8-1",
+    "kind": "rim_lights",
+    "angle_from": -64.59,
+    "angle_to": -60.35,
+    "back": 139.8,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-9-0",
+    "kind": "rim_lights",
+    "angle_from": -60.65,
+    "angle_to": -56.410000000000004,
+    "back": 142.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-9-1",
+    "kind": "rim_lights",
+    "angle_from": -60.65,
+    "angle_to": -56.410000000000004,
+    "back": 142.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-10-0",
+    "kind": "rim_lights",
+    "angle_from": -56.71,
+    "angle_to": -52.46,
+    "back": 148.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-10-1",
+    "kind": "rim_lights",
+    "angle_from": -56.71,
+    "angle_to": -52.46,
+    "back": 148.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-11-0",
+    "kind": "rim_lights",
+    "angle_from": -52.76,
+    "angle_to": -48.52,
+    "back": 151.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-11-1",
+    "kind": "rim_lights",
+    "angle_from": -52.76,
+    "angle_to": -48.52,
+    "back": 151.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-12-0",
+    "kind": "rim_lights",
+    "angle_from": -48.82,
+    "angle_to": -44.57,
+    "back": 148.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-12-1",
+    "kind": "rim_lights",
+    "angle_from": -48.82,
+    "angle_to": -44.57,
+    "back": 148.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-13-0",
+    "kind": "rim_lights",
+    "angle_from": -44.87,
+    "angle_to": -40.63,
+    "back": 149.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-13-1",
+    "kind": "rim_lights",
+    "angle_from": -44.87,
+    "angle_to": -40.63,
+    "back": 149.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-14-0",
+    "kind": "rim_lights",
+    "angle_from": -40.93,
+    "angle_to": -36.68,
+    "back": 156.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-14-1",
+    "kind": "rim_lights",
+    "angle_from": -40.93,
+    "angle_to": -36.68,
+    "back": 156.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-15-0",
+    "kind": "rim_lights",
+    "angle_from": -36.98,
+    "angle_to": -32.74,
+    "back": 164.5,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-15-1",
+    "kind": "rim_lights",
+    "angle_from": -36.98,
+    "angle_to": -32.74,
+    "back": 164.5,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-16-0",
+    "kind": "rim_lights",
+    "angle_from": -33.04,
+    "angle_to": -28.790000000000003,
+    "back": 171.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-16-1",
+    "kind": "rim_lights",
+    "angle_from": -33.04,
+    "angle_to": -28.790000000000003,
+    "back": 171.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-17-0",
+    "kind": "rim_lights",
+    "angle_from": -29.09,
+    "angle_to": -25.0,
+    "back": 184.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-3b-17-1",
+    "kind": "rim_lights",
+    "angle_from": -29.09,
+    "angle_to": -25.0,
+    "back": 184.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-0-0",
+    "kind": "rim_lights",
+    "angle_from": 115.0,
+    "angle_to": 119.09,
+    "back": 184.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0,
+    "note": "the first-base rack of field lights: on the roof's front edge, then past the roof's end on its struts, two rows of lamps drawn (the real racks have four or five; the triangle budget) (Clem; photos); in short pieces that keep to the deck's top"
+   },
+   {
+    "id": "lights-1b-0-1",
+    "kind": "rim_lights",
+    "angle_from": 115.0,
+    "angle_to": 119.09,
+    "back": 184.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-1-0",
+    "kind": "rim_lights",
+    "angle_from": 118.78999999999999,
+    "angle_to": 123.04,
+    "back": 171.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-1-1",
+    "kind": "rim_lights",
+    "angle_from": 118.78999999999999,
+    "angle_to": 123.04,
+    "back": 171.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-2-0",
+    "kind": "rim_lights",
+    "angle_from": 122.74,
+    "angle_to": 126.98,
+    "back": 164.5,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-2-1",
+    "kind": "rim_lights",
+    "angle_from": 122.74,
+    "angle_to": 126.98,
+    "back": 164.5,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-3-0",
+    "kind": "rim_lights",
+    "angle_from": 126.67999999999999,
+    "angle_to": 130.93,
+    "back": 156.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-3-1",
+    "kind": "rim_lights",
+    "angle_from": 126.67999999999999,
+    "angle_to": 130.93,
+    "back": 156.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-4-0",
+    "kind": "rim_lights",
+    "angle_from": 130.63,
+    "angle_to": 134.87,
+    "back": 149.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-4-1",
+    "kind": "rim_lights",
+    "angle_from": 130.63,
+    "angle_to": 134.87,
+    "back": 149.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-5-0",
+    "kind": "rim_lights",
+    "angle_from": 134.57,
+    "angle_to": 138.82,
+    "back": 148.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-5-1",
+    "kind": "rim_lights",
+    "angle_from": 134.57,
+    "angle_to": 138.82,
+    "back": 148.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-6-0",
+    "kind": "rim_lights",
+    "angle_from": 138.51999999999998,
+    "angle_to": 142.76000000000002,
+    "back": 151.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-6-1",
+    "kind": "rim_lights",
+    "angle_from": 138.51999999999998,
+    "angle_to": 142.76000000000002,
+    "back": 151.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-7-0",
+    "kind": "rim_lights",
+    "angle_from": 142.46,
+    "angle_to": 146.71,
+    "back": 148.2,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-7-1",
+    "kind": "rim_lights",
+    "angle_from": 142.46,
+    "angle_to": 146.71,
+    "back": 148.2,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-8-0",
+    "kind": "rim_lights",
+    "angle_from": 146.41,
+    "angle_to": 150.65,
+    "back": 142.3,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-8-1",
+    "kind": "rim_lights",
+    "angle_from": 146.41,
+    "angle_to": 150.65,
+    "back": 142.3,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-9-0",
+    "kind": "rim_lights",
+    "angle_from": 150.35,
+    "angle_to": 154.59,
+    "back": 139.8,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-9-1",
+    "kind": "rim_lights",
+    "angle_from": 150.35,
+    "angle_to": 154.59,
+    "back": 139.8,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-10-0",
+    "kind": "rim_lights",
+    "angle_from": 154.29,
+    "angle_to": 158.54,
+    "back": 136.8,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-10-1",
+    "kind": "rim_lights",
+    "angle_from": 154.29,
+    "angle_to": 158.54,
+    "back": 136.8,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-11-0",
+    "kind": "rim_lights",
+    "angle_from": 158.23999999999998,
+    "angle_to": 162.48000000000002,
+    "back": 133.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-11-1",
+    "kind": "rim_lights",
+    "angle_from": 158.23999999999998,
+    "angle_to": 162.48000000000002,
+    "back": 133.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-12-0",
+    "kind": "rim_lights",
+    "angle_from": 162.18,
+    "angle_to": 166.43,
+    "back": 132.6,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-12-1",
+    "kind": "rim_lights",
+    "angle_from": 162.18,
+    "angle_to": 166.43,
+    "back": 132.6,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-13-0",
+    "kind": "rim_lights",
+    "angle_from": 166.13,
+    "angle_to": 170.37,
+    "back": 130.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-13-1",
+    "kind": "rim_lights",
+    "angle_from": 166.13,
+    "angle_to": 170.37,
+    "back": 130.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-14-0",
+    "kind": "rim_lights",
+    "angle_from": 170.07,
+    "angle_to": 174.32,
+    "back": 129.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-14-1",
+    "kind": "rim_lights",
+    "angle_from": 170.07,
+    "angle_to": 174.32,
+    "back": 129.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-15-0",
+    "kind": "rim_lights",
+    "angle_from": 174.01999999999998,
+    "angle_to": 178.26000000000002,
+    "back": 128.7,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-15-1",
+    "kind": "rim_lights",
+    "angle_from": 174.01999999999998,
+    "angle_to": 178.26000000000002,
+    "back": 128.7,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-16-0",
+    "kind": "rim_lights",
+    "angle_from": 177.96,
+    "angle_to": 182.21,
+    "back": 128.1,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-16-1",
+    "kind": "rim_lights",
+    "angle_from": 177.96,
+    "angle_to": 182.21,
+    "back": 128.1,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-17-0",
+    "kind": "rim_lights",
+    "angle_from": 181.91,
+    "angle_to": 186.0,
+    "back": 128.0,
+    "height": 145.0,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   },
+   {
+    "id": "lights-1b-17-1",
+    "kind": "rim_lights",
+    "angle_from": 181.91,
+    "angle_to": 186.0,
+    "back": 128.0,
+    "height": 148.4,
+    "color": "#d6d8da",
+    "lamp_color": "#fff8e6",
+    "lamps": "housing",
+    "step_deg": 7.0
+   }
+  ],
+  "pieces": [
+   {
+    "id": "strut-0",
+    "shape": "box",
+    "angle": -54,
+    "distance": 224.0,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.5,
+    "h": 2.4,
+    "pitch_deg": -72.8,
+    "color": "#eef0f0",
+    "note": "the white struts carrying the light rack past the roof's end, rising from the upper deck's rows (four a side)"
+   },
+   {
+    "id": "strut-1",
+    "shape": "box",
+    "angle": -48,
+    "distance": 236.3,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.8,
+    "h": 2.4,
+    "pitch_deg": -72.2,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-2",
+    "shape": "box",
+    "angle": -42,
+    "distance": 241.5,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.7,
+    "h": 2.4,
+    "pitch_deg": -72.3,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-3",
+    "shape": "box",
+    "angle": -36,
+    "distance": 257.8,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 79.1,
+    "h": 2.4,
+    "pitch_deg": -71.5,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-4",
+    "shape": "box",
+    "angle": 126,
+    "distance": 257.8,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 79.1,
+    "h": 2.4,
+    "pitch_deg": -71.5,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-5",
+    "shape": "box",
+    "angle": 132,
+    "distance": 241.5,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.7,
+    "h": 2.4,
+    "pitch_deg": -72.3,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-6",
+    "shape": "box",
+    "angle": 138,
+    "distance": 236.3,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.8,
+    "h": 2.4,
+    "pitch_deg": -72.2,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "strut-7",
+    "shape": "box",
+    "angle": 144,
+    "distance": 224.0,
+    "z": 106.0,
+    "w": 2.4,
+    "d": 78.5,
+    "h": 2.4,
+    "pitch_deg": -72.8,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower0-leg0",
+    "shape": "box",
+    "angle": 40.2,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0",
+    "note": "the left-centre light tower's four white legs"
+   },
+   {
+    "id": "tower0-leg1",
+    "shape": "box",
+    "angle": 35.5,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower0-leg2",
+    "shape": "box",
+    "angle": 30.5,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower0-leg3",
+    "shape": "box",
+    "angle": 25.8,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower1-leg0",
+    "shape": "box",
+    "angle": 64.2,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0",
+    "note": "the right-centre light tower's four white legs"
+   },
+   {
+    "id": "tower1-leg1",
+    "shape": "box",
+    "angle": 59.5,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower1-leg2",
+    "shape": "box",
+    "angle": 54.5,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "tower1-leg3",
+    "shape": "box",
+    "angle": 49.8,
+    "distance": 486.0,
+    "z": 0,
+    "w": 4.5,
+    "d": 4.5,
+    "h": 160.0,
+    "color": "#eef0f0"
+   },
+   {
+    "id": "cf-base-low",
+    "shape": "box",
+    "angle": 45,
+    "distance": 432,
+    "z": 0,
+    "w": 150,
+    "d": 20,
+    "h": 16,
+    "color": "#2f6a52",
+    "note": "the board's stepped green base: the wide low step behind the batter's eye"
+   },
+   {
+    "id": "cf-base-mid",
+    "shape": "box",
+    "angle": 45,
+    "distance": 440,
+    "z": 16,
+    "w": 116,
+    "d": 18,
+    "h": 12,
+    "color": "#2f6a52",
+    "note": "its second step"
+   },
+   {
+    "id": "cf-base-pedestal",
+    "shape": "box",
+    "angle": 45,
+    "distance": 457,
+    "z": 0,
+    "w": 92,
+    "d": 22,
+    "h": 42.0,
+    "color": "#2f6a52",
+    "note": "the green pedestal the board stands on (its curved shoulders drawn square)"
+   },
+   {
+    "id": "cf-board-back",
+    "shape": "box",
+    "angle": 45,
+    "distance": 458,
+    "z": 42.0,
+    "w": 91,
+    "d": 10,
+    "h": 107.0,
+    "color": "#262a33",
+    "note": "the board's dark housing behind its face"
+   },
+   {
+    "id": "crown-band",
+    "shape": "box",
+    "angle": 45,
+    "distance": 456.0,
+    "z": 148.0,
+    "w": 92,
+    "d": 6,
+    "h": 9,
+    "color": "#c9a23c",
+    "note": "the gold crown on top of the board (lit by night after Royals home runs on the real one)"
+   },
+   {
+    "id": "crown-point-0",
+    "shape": "cone",
+    "angle": 50.0,
+    "distance": 456.0,
+    "z": 157.0,
+    "w": 12,
+    "d": 5,
+    "h": 13,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-ball-0",
+    "shape": "cylinder",
+    "angle": 50.0,
+    "distance": 456.0,
+    "z": 170.0,
+    "w": 5,
+    "d": 5,
+    "h": 5,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-point-1",
+    "shape": "cone",
+    "angle": 47.5,
+    "distance": 456.0,
+    "z": 157.0,
+    "w": 12,
+    "d": 5,
+    "h": 18,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-ball-1",
+    "shape": "cylinder",
+    "angle": 47.5,
+    "distance": 456.0,
+    "z": 175.0,
+    "w": 5,
+    "d": 5,
+    "h": 5,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-point-2",
+    "shape": "cone",
+    "angle": 45.0,
+    "distance": 456.0,
+    "z": 157.0,
+    "w": 12,
+    "d": 5,
+    "h": 22,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-ball-2",
+    "shape": "cylinder",
+    "angle": 45.0,
+    "distance": 456.0,
+    "z": 179.0,
+    "w": 5,
+    "d": 5,
+    "h": 5,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-point-3",
+    "shape": "cone",
+    "angle": 42.5,
+    "distance": 456.0,
+    "z": 157.0,
+    "w": 12,
+    "d": 5,
+    "h": 18,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-ball-3",
+    "shape": "cylinder",
+    "angle": 42.5,
+    "distance": 456.0,
+    "z": 175.0,
+    "w": 5,
+    "d": 5,
+    "h": 5,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-point-4",
+    "shape": "cone",
+    "angle": 40.0,
+    "distance": 456.0,
+    "z": 157.0,
+    "w": 12,
+    "d": 5,
+    "h": 13,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "crown-ball-4",
+    "shape": "cylinder",
+    "angle": 40.0,
+    "distance": 456.0,
+    "z": 170.0,
+    "w": 5,
+    "d": 5,
+    "h": 5,
+    "color": "#c9a23c"
+   },
+   {
+    "id": "hof",
+    "shape": "box",
+    "angle": 9.0,
+    "distance": 448.0,
+    "z": 0,
+    "w": 118,
+    "d": 46,
+    "h": 36,
+    "color": "#cfcac0",
+    "finish": "windows",
+    "note": "the Royals Hall of Fame (2009) beyond the left-field corner behind the visitors' pen: two storeys, its suites on the first floor over sections 104-106 (From This Seat)"
+   },
+   {
+    "id": "hof-roof",
+    "shape": "box",
+    "angle": 9.0,
+    "distance": 448.0,
+    "z": 36,
+    "w": 122,
+    "d": 50,
+    "h": 2,
+    "color": "#8c8a86",
+    "note": "its roof"
+   },
+   {
+    "id": "lf-pavilion",
+    "shape": "box",
+    "angle": 19.5,
+    "distance": 470,
+    "z": 14,
+    "w": 70,
+    "d": 34,
+    "h": 1.5,
+    "color": "#e6e6e2",
+    "note": "the covered picnic pavilion's white roof behind the left-field seats (2000)"
+   },
+   {
+    "id": "rcf-pool-0",
+    "shape": "box",
+    "angle": 57.5,
+    "distance": 454.3,
+    "z": 0,
+    "w": 62,
+    "d": 30,
+    "h": 21.0,
+    "color": "#c8c2b4",
+    "turn_deg": 6,
+    "note": "the fountains' raised pools: a stone front wall about 15 ft high behind the porch seats (the arches and the panels on it), the pool on top"
+   },
+   {
+    "id": "rcf-water-0",
+    "shape": "box",
+    "angle": 57.5,
+    "distance": 454.3,
+    "z": 21.0,
+    "w": 59,
+    "d": 27,
+    "h": 0.4,
+    "color": "#3d86c0",
+    "turn_deg": 6
+   },
+   {
+    "id": "rcf-pool-1",
+    "shape": "box",
+    "angle": 66.0,
+    "distance": 442.8,
+    "z": 0,
+    "w": 66,
+    "d": 30,
+    "h": 21.0,
+    "color": "#c8c2b4",
+    "turn_deg": 0
+   },
+   {
+    "id": "rcf-water-1",
+    "shape": "box",
+    "angle": 66.0,
+    "distance": 442.8,
+    "z": 21.0,
+    "w": 63,
+    "d": 27,
+    "h": 0.4,
+    "color": "#3d86c0",
+    "turn_deg": 0
+   },
+   {
+    "id": "rcf-pool-2",
+    "shape": "box",
+    "angle": 74.0,
+    "distance": 428.8,
+    "z": 0,
+    "w": 54,
+    "d": 30,
+    "h": 21.0,
+    "color": "#c8c2b4",
+    "turn_deg": -6
+   },
+   {
+    "id": "rcf-water-2",
+    "shape": "box",
+    "angle": 74.0,
+    "distance": 428.8,
+    "z": 21.0,
+    "w": 51,
+    "d": 27,
+    "h": 0.4,
+    "color": "#3d86c0",
+    "turn_deg": -6
+   },
+   {
+    "id": "lcf-pool-3",
+    "shape": "box",
+    "angle": 30.5,
+    "distance": 453.7,
+    "z": 0,
+    "w": 74,
+    "d": 30,
+    "h": 21.0,
+    "color": "#c8c2b4",
+    "turn_deg": 0
+   },
+   {
+    "id": "lcf-water-3",
+    "shape": "box",
+    "angle": 30.5,
+    "distance": 453.7,
+    "z": 21.0,
+    "w": 71,
+    "d": 27,
+    "h": 0.4,
+    "color": "#3d86c0",
+    "turn_deg": 0
+   },
+   {
+    "id": "plume-0",
+    "shape": "cylinder",
+    "angle": 55.6,
+    "distance": 457.0,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 16,
+    "color": "#ffffff",
+    "glow": true,
+    "note": "the fixed plumes between the moving jets"
+   },
+   {
+    "id": "plume-1",
+    "shape": "cylinder",
+    "angle": 58.7,
+    "distance": 460.3,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 26,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-2",
+    "shape": "cylinder",
+    "angle": 61.8,
+    "distance": 451.0,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 20,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-3",
+    "shape": "cylinder",
+    "angle": 64.9,
+    "distance": 451.9,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 30,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-4",
+    "shape": "cylinder",
+    "angle": 68.0,
+    "distance": 440.4,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 18,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-5",
+    "shape": "cylinder",
+    "angle": 71.1,
+    "distance": 442.1,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 16,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-6",
+    "shape": "cylinder",
+    "angle": 74.2,
+    "distance": 430.5,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 26,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-7",
+    "shape": "cylinder",
+    "angle": 27.5,
+    "distance": 456.1,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 20,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "plume-8",
+    "shape": "cylinder",
+    "angle": 32.5,
+    "distance": 455.3,
+    "z": 21.0,
+    "w": 3.6,
+    "d": 3.6,
+    "h": 30,
+    "color": "#ffffff",
+    "glow": true
+   },
+   {
+    "id": "falls-0",
+    "shape": "face",
+    "angle": 55.0,
+    "distance": 441.1,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true,
+    "note": "the waterfalls spilling down the pools' stone fronts toward the seats (lit by night)"
+   },
+   {
+    "id": "falls-1",
+    "shape": "face",
+    "angle": 58.6,
+    "distance": 438.0,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-2",
+    "shape": "face",
+    "angle": 62.2,
+    "distance": 434.1,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-3",
+    "shape": "face",
+    "angle": 65.8,
+    "distance": 427.8,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-4",
+    "shape": "face",
+    "angle": 69.4,
+    "distance": 422.5,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-5",
+    "shape": "face",
+    "angle": 73.0,
+    "distance": 415.1,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-6",
+    "shape": "face",
+    "angle": 76.4,
+    "distance": 409.3,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-7",
+    "shape": "face",
+    "angle": 26.0,
+    "distance": 432.1,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-8",
+    "shape": "face",
+    "angle": 30.0,
+    "distance": 437.9,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "falls-9",
+    "shape": "face",
+    "angle": 34.0,
+    "distance": 441.2,
+    "z": 1,
+    "w": 15,
+    "d": 0.2,
+    "h": 20.0,
+    "color": "#e3eef6",
+    "glow": true
+   },
+   {
+    "id": "concourse-roof-0",
+    "shape": "box",
+    "angle": 58.5,
+    "distance": 470,
+    "z": 22,
+    "w": 90,
+    "d": 26,
+    "h": 1.6,
+    "color": "#e4e4e0",
+    "note": "the outfield concourse's white canopies behind the fountains (the 2009 renovation's 360-degree concourse)"
+   },
+   {
+    "id": "concourse-roof-1",
+    "shape": "box",
+    "angle": 68.0,
+    "distance": 452,
+    "z": 22,
+    "w": 90,
+    "d": 26,
+    "h": 1.6,
+    "color": "#e4e4e0"
+   },
+   {
+    "id": "concourse-roof-2",
+    "shape": "box",
+    "angle": 77.5,
+    "distance": 432,
+    "z": 22,
+    "w": 80,
+    "d": 26,
+    "h": 1.6,
+    "color": "#e4e4e0"
+   },
+   {
+    "id": "concourse-roof-3",
+    "shape": "box",
+    "angle": 24.0,
+    "distance": 462,
+    "z": 22,
+    "w": 80,
+    "d": 26,
+    "h": 1.6,
+    "color": "#e4e4e0"
+   },
+   {
+    "id": "rf-corner-bar",
+    "shape": "box",
+    "angle": 88.0,
+    "distance": 418,
+    "z": 0,
+    "w": 60,
+    "d": 40,
+    "h": 30,
+    "color": "#b4b0a8",
+    "finish": "windows",
+    "note": "the restaurant building at the right-field corner (Clem: indoor restaurants near both corners)"
+   },
+   {
+    "id": "flagpole-0",
+    "shape": "box",
+    "angle": 79.0,
+    "distance": 440.2,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 74,
+    "color": "#d8d8d8",
+    "note": "the flag poles beyond the right-field fountains (plain colours)"
+   },
+   {
+    "id": "flag-0",
+    "shape": "box",
+    "angle": 79.9,
+    "distance": 440.2,
+    "z": 64,
+    "w": 9,
+    "d": 0.3,
+    "h": 6,
+    "color": "#b22234"
+   },
+   {
+    "id": "flagpole-1",
+    "shape": "box",
+    "angle": 80.8,
+    "distance": 437.0,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 74,
+    "color": "#d8d8d8"
+   },
+   {
+    "id": "flag-1",
+    "shape": "box",
+    "angle": 81.7,
+    "distance": 437.0,
+    "z": 64,
+    "w": 9,
+    "d": 0.3,
+    "h": 6,
+    "color": "#1f4e9c"
+   },
+   {
+    "id": "flagpole-2",
+    "shape": "box",
+    "angle": 82.6,
+    "distance": 433.8,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 74,
+    "color": "#d8d8d8"
+   },
+   {
+    "id": "flag-2",
+    "shape": "box",
+    "angle": 83.5,
+    "distance": 433.8,
+    "z": 64,
+    "w": 9,
+    "d": 0.3,
+    "h": 6,
+    "color": "#1c2e6e"
+   }
+  ],
+  "backstop": {
+   "padding": "#1c3f80",
+   "height": 6
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+   "https://www.andrewclem.com/Baseball/KauffmanStadium.html",
+   "http://www.andrewclem.com/Baseball/Diag/KauffmanStadium.gif",
+   "https://www.ballparksofbaseball.com/ballparks/kauffman-stadium/",
+   "https://www.mlb.com/royals/ballpark/kauffman-stadium",
+   "https://www.mlb.com/press-release/press-release-royals-upgrade-crownvision",
+   "https://ballparkdigest.com/2020/12/11/royals-upgrade-kauffman-stadium-videoboards-for-2021/",
+   "https://www.daktronics.com/blog/kansas-city-royals-upgrade-crownvision-with-daktronics-hdr-technology",
+   "https://www.mlb.com/news/royals-moving-outfield-walls-at-kauffman-stadium",
+   "https://www.kshb.com/sports/kansas-city-royals-to-move-outfield-fences-in-at-kauffman-stadium-for-2026-season",
+   "https://www.kctv5.com/2026/03/30/kauffman-adds-200-new-seats-with-fence-adjustments/",
+   "https://statsapi.mlb.com/api/v1/venues/7?hydrate=fieldInfo,location",
+   "https://www.tickpick.com/blog/kansas-city-royals-seating-chart-with-seat-views",
+   "https://www.fromthisseat.com/blog/19911-breakdown-of-the-kauffman-stadium-seating-chart.html",
+   "https://sites.google.com/view/intheballparks/american/kauffman",
+   "https://commons.wikimedia.org/wiki/Category:Kauffman_Stadium"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "crown",
+     "title": "The crown board (CrownVision) on its stepped green base, the two light towers either side",
+     "x": 0.0,
+     "y": 452.0,
+     "z": 95,
+     "yaw": 0.0,
+     "pitch": 0.05,
+     "distance": 360
+    },
+    {
+     "id": "fountains",
+     "title": "The Water Spectacular behind the right-centre porch: the pool, its jets and falls, the fence display",
+     "x": 150.5,
+     "y": 392.1,
+     "z": 20,
+     "yaw": -0.38,
+     "pitch": 0.08,
+     "distance": 250
+    },
+    {
+     "id": "hof",
+     "title": "Left field: the Hall of Fame and its display behind the visitors' pen, the left-centre seats and fountains",
+     "x": -240.9,
+     "y": 344.0,
+     "z": 25,
+     "yaw": 0.6,
+     "pitch": 0.06,
+     "distance": 260
+    },
+    {
+     "id": "grandstand",
+     "title": "The grandstand from centre field: the three decks, the roof over the upper deck, the two light racks on their struts",
+     "x": 0.0,
+     "y": -60.0,
+     "z": 100,
+     "yaw": 3.14159,
+     "pitch": 0.05,
+     "distance": 400
+    },
+    {
+     "id": "lights3b",
+     "title": "The third-base light rack from the field: on the roof's front edge, then on its white struts over the open upper deck",
+     "x": -195.9,
+     "y": -17.1,
+     "z": 140,
+     "yaw": 2.149,
+     "pitch": -0.12,
+     "distance": 330
+    }
+   ],
+   "checklist": {
+    "real": [
+     "2026 on: 330 at the poles, 347 / 364 / 379 / 405 / 410 / 405 / 379 / 364 / 344 (the club's diagram, the MLB Stats API venue card), 8.5 ft, 10 ft in centre field (the club, KCTV5)",
+     "2009 to 2025: 330 at the poles, 356 / 373 / 389 (painted 387) / 405 / 410, 10 ft 'in most places' (the club's 2026 diagram's old column, MLB.com, KSHB); Seamheads 8 and the old file's 9 kept as alternates",
+     "The whole life: the Royals 1973 on; Royals Stadium 1973 to 2 July 1993, Kauffman Stadium since; five configurations (1973-94 12 ft, 1995-2003 moved in 10 ft and 9 ft, 2004-08 back out at 8 ft, 2009-25, 2026 on)",
+     "Elevation 856 ft and azimuth 46 (the MLB Stats API, Savant); backstop 45 (Clem's table; 60 at opening); foul ground 22,900 sq ft (Clem)",
+     "Pens: the Royals' in right field (sections 150-152), the visitors' in left (104-106) behind the wall, parallel to it since 2008 (TickPick, From This Seat, Clem); home dugout first base (sections 132-136, TickPick)",
+     "CrownVision 85 ft wide and 105 ft tall in the crown-topped structure in centre (the club's 2021 release, Ballpark Digest; Daktronics prints 84 x 104)",
+     "The Hall of Fame's display 108 x 20.5 ft (2021) and the two fence displays 127 x 7 ft (the club, Daktronics)",
+     "The Water Spectacular: 322 ft of fountains and falls behind right-centre (1973), extended to the left-field side 1990-91 (Wikipedia, Clem)",
+     "All-blue seats since 2000 (Clem); three decks pole to pole, the upper deck tapering to a point past each pole (Clem); the roof over the upper deck's back behind the plate (the aerials)",
+     "The field lights: a rack on each side on the roof's front edge running on past the roof's end on struts (Clem's text and diagram; the photos), and two outfield towers with a long bank on four legs (the photos, Clem's diagram)",
+     "Air refitted for the 2026 wall: Savant 2026 HR index 105 (target 101.7), 2021-25 83.3 (target 85.4); carry 1.007"
+    ],
+    "estimated": [
+     "The wall's curve: traced off Clem's 2009 diagram every 2.5 deg (about 1.7 ft a pixel), the corners placed at 4.5 / 85.5 deg; the 2026 wall is that curve moved in by the club's figures (no new diagram published), tapering from 10 ft at the alleys to nothing at the 405 points",
+     "Where the 10 ft centre-field stretch ends (the 405 points, 34.5 and 55.5 deg: the club's 'no change' stretch)",
+     "Every angle and depth of the decks (Clem's diagram and profile): the lower deck 90 ft deep to 27 ft, the loge 33 to 42 ft, the upper deck 84 ft back, about 104 ft deep from 48 to 125 ft down the lines and cut back behind the plate over the press and club level; the roof at 138 ft from -57 round to 147 deg",
+     "The racks' extent (-96 to -25 and 115 to 186 deg), height (145 ft), drawn in short pieces that keep to the deck's top, and the struts (four a side, every 6 deg); the towers at 33 and 57 deg, 482 ft, their banks 126 ft wide at 168 ft",
+     "The board's bottom (42 ft) and its base's steps; the crown's points and balls; the Hall of Fame's size and place; the fountains' pools (15 to 21 ft high), jets and falls; the concourse's canopies; the flags",
+     "Colours (photos): royal-blue seats and fascias, blue padding with no yellow line, the green centre wall and base, the pale concrete, the gold crown, the diamond-checker grass",
+     "Billboard slots' sizes where not published (wall pads, ribbons, the panels on the fountains, the terrace signs, the backstop sign, the Hall of Fame's letters and numbers)"
+    ],
+    "missing": [
+     "Wording and logos: the boards' and signs' letters, the Hall of Fame's name and the retired numbers, the club's mark on the base (D80); every billboard slot blank until Billy picks a style for real signage (CLAUDE.md rule 6)",
+     "The crown's strobes and the fountains' show after a Royals home run: `look.cues` can light a piece but has no strobe or water show (for the setup chat); the jets run all game as before",
+     "The racks drawn two rows of lamps (the real ones four or five) and the outfield towers' banks as one plain bank on four legs: the triangle budget",
+     "The struts are plain bars (the real ones are white trusses); the roof's ribs and the curved shoulders of the board's base drawn square: no truss shape and the budget",
+     "Arrowhead Stadium next door (nice): it stands straight behind the plate, about 1,200 ft back, hidden behind the grandstand from every game camera",
+     "The Buck O'Neil red seat behind the plate (nice): one seat, smaller than the crowd's cells",
+     "The Little K, the carousel and the outfield concourse's shops and statues: small and behind the outfield seats; the 2026 seats beside the visitors' pen and on the fountain deck are inside the drawn decks",
+     "The Hall of Fame's 2021 display is drawn in every season (it replaced a ribbon in 2021) and the 2026 seats in every season: look pieces carry no seasons"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The crown board (CrownVision) on its stepped green base, the two outfield light towers either side (must; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman2017.jpg"
+    },
+    {
+     "what": "The board, the towers and the fountains lit by night, the Hall of Fame in left (must; lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium_at_night,_2009.jpg"
+    },
+    {
+     "what": "The Water Spectacular behind the right-field porch: the pool, its jets and falls, the panels on its stone front (must; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Fountains_pano.JPG"
+    },
+    {
+     "what": "The grandstand's roof over the upper deck and the third-base light rack on its struts past the roof's end (should; lights)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium._Interleague.JPG"
+    },
+    {
+     "what": "Both light racks lit at dusk, from the right-field corner; the loge's LED ribbons (lights; billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium_pano_July_26_2019.jpg"
+    },
+    {
+     "what": "The roof, the racks on their struts, the towers and the board from the air (lights; should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium_08-31-2013.jpg"
+    },
+    {
+     "what": "The left-field corner: the Hall of Fame and its face behind the visitors' pen, the fence display in left-centre (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Left_Field_seats_at_Kauffman.JPG"
+    },
+    {
+     "what": "The upper deck tapering toward the corner, the open outfield, the hills beyond (should)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium,_Upper_Deck_seats.JPG"
+    },
+    {
+     "what": "The fountain seats and the left-centre terrace with its signs (billboards)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kauffman_Stadium,_Fountain_seats.JPG"
+    },
+    {
+     "what": "The 2026 wall and its new dimensions (the club's diagram; numbers)",
+     "url": "https://www.kshb.com/sports/kansas-city-royals-to-move-outfield-fences-in-at-kauffman-stadium-for-2026-season"
+    },
+    {
+     "what": "Clem's 2009 diagram (the wall's curve, the decks, the pens, the lights' extent)",
+     "url": "http://www.andrewclem.com/Baseball/Diag/KauffmanStadium.gif"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons KC 1973 on (no other club); two names (Royals Stadium 1973 to 2 July 1993, Kauffman Stadium since); five configurations with their real years (1973-94, 1995-2003, 2004-08 posted only with numbers and heights; 2009-25 and 2026 on researched); years_active and the 2009-25 configuration no longer clipped to 2015; Quick Play 2015, 2020, 2025 and 2026 and Franchise 2015 and 2026 play it in that season's configuration (shots/kauffmanstadium.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "2026: 330 / 347 / 364 / 379 / 405 / 410 / 405 / 379 / 364 / 344 / 330 (the club's diagram, the Stats API); 2009-25: 356 / 373 / 389 (painted 387, alt) / 405 / 410 (the club's diagram, MLB.com); heights 10 ft 2009-25 (MLB.com, KCTV5; Seamheads 8 and the old 9 in alt, audit #60 and section 3 settled), 8.5 ft with 10 in centre from 2026; the curve traced off Clem's 2009 diagram, corners at 4.5 and 85.5 deg; poles 40 ft flagged; foul ground 22,900 and backstop 45 (Clem; 60 in alt, audit #11); pens sourced (TickPick, From This Seat); elevation 856 and azimuth 46 (the Stats API; were 750 and none); air refitted: carry 1.007 (target 101.7 from Savant 2026; the fit run with --season 2026 so it loads the 2026 wall); SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "both musts drawn (the Water Spectacular: raised pools behind the right-centre porch and in left-centre with moving jets, fixed plumes and falls; the crown board on its stepped green base with the gold crown); the shoulds (the open outfield, the blue three-deck grandstand with the upper deck tapering past the poles and the roof over its back); lights as the real ones are: two racks on the roof's front edge running past its end on struts, two outfield towers with long banks on four white legs, lit by night; blue padding, the green centre wall, blue seats; billboard slots blank where the real ones are (CrownVision with the shared layout, the Hall of Fame's display, the two fence displays, pads, ribbons, the fountain panels, the terrace signs, the backstop); the generic stands, light towers, round crown and hills replaced (audit #59, #69, #70); the nices (Arrowhead, the red seat) listed as missing with why"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree in both configurations (2026: 91 wall rows, 1,726 sweep balls, 300 fouls, 143 off the wall, 34 robbed; 2009-25 in 2015: 1,624, 300, 153, 38; 0 misses); HR index 101.0 against 101.7 (2026 wall) and 81.5 against 85.4 (2009-25 wall), 6,000 games each (before: 95.9 and 85.2, 3,000); runs 104.9 and 100.4 (real 114 / 116.8 home-road and 104.9 / 107.3); booth dots Screenshots/hr_wall/kauffman_stadium_booth_dots.png (1,477 dots, 0 misses)"
+    },
+    "E": {
+     "state": "done",
+     "why": "taken in a game at the first pitch of the bottom of the 7th, pens staffed; the board-picture frame after Busch Stadium; the park's close views (the crown board, the fountains, left field and the Hall of Fame, the grandstand, the third-base rack); the photo links; the checklist and these boxes; the picker's picture replaced; the 2015 configuration's booth from the season spec (Screenshots/v11p22/season/)"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test, hr-audit (both configurations), the pinned suites (Kauffman's lines only); boards, boardpicture, boardlayout, signage, slots, depth, parks, features, look, review, cost, parkseason, parkpicker, homeparks, hrwall and the season spec (kauffmanstadium.spec.ts); then the full gate"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 217 calls, 17,176 triangles from the booth (budget 240 / 18,000; before 218 / 12,748); the whole frame 289 / 17,520. Cut to fit: the animated jets 18 to 8 (one call each), the racks two rows of lamps, fewer plumes, trees and hills"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md, STATE.md, LOG.md, build log plan/V11_BUILD_LOG_P22.md"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki",
+  "bob",
+  "clem-kc",
+  "clem-kc-diag",
+  "mlb-kc-2026",
+  "mlb-kc-news-2026",
+  "kshb-kc-2026",
+  "kctv-kc-2026",
+  "mlb-kc-ballpark",
+  "statsapi-venue-7"
+ ],
+ "number_sources": [
+  {
+   "key": "mlb-kc-2026",
+   "url": "https://www.mlb.com/press-release/royals-announce-new-dimensions-for-kauffman-stadium"
+  },
+  {
+   "key": "kctv-kc-2026b",
+   "url": "https://www.kctv5.com/2026/04/04/royals-move-outfield-fences-kauffman-stadium-first-time-decades/"
+  },
+  {
+   "key": "clem-stats",
+   "url": "https://andrewclem.com/Baseball/Stadium_statistics.html"
+  },
+  {
+   "key": "tickpick-kc",
+   "url": "https://www.tickpick.com/blog/kansas-city-royals-seating-chart-with-seat-views"
+  }
+ ],
+ "confidence": "high",
+ "confidence_note": "2026 on: 330 / 347 / 364 / 379 / 405 / 410 / 405 / 379 / 364 / 344 / 330 (the club's diagram, the MLB Stats API), 8.5 ft with 10 ft in centre (the club, KCTV5); 2009-2025: 356 / 373 / 389 (painted 387) / 405 / 410 at 10 ft (the club, MLB.com); the curve traced off Clem's 2009 diagram.",
+ "home_seasons": [
+  {
+   "club": "KC",
+   "name": "Kansas City Royals",
+   "from": 1973,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Royals Stadium",
+   "from": 1973,
+   "to": 1993,
+   "source": "https://en.wikipedia.org/wiki/Kauffman_Stadium"
+  },
+  {
+   "name": "Kauffman Stadium",
+   "from": 1993,
+   "to": null,
+   "source": "https://www.mlb.com/royals/ballpark/kauffman-stadium"
+  }
+ ]
+}

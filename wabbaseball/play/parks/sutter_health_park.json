@@ -1,0 +1,1874 @@
+{
+ "schema_version": 1,
+ "id": "sutter_health_park",
+ "name": "Sutter Health Park",
+ "generic_name": "Sacramento 2025-",
+ "team": "ATH",
+ "city": "West Sacramento, CA",
+ "opened": 2000,
+ "years_active": [
+  2025,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "Natural grass (the MLB Stats API's venue card, MLB.com, Wikipedia; the turf plan was dropped in October 2024; the sod replaced again for 2026, MLB.com). Clem's page says turf (out of date).",
+ "altitude_ft": 24,
+ "orientation": {
+  "bearing_deg": 46,
+  "estimated": false,
+  "note": "Home plate to centre field north-east, 46: the MLB Stats API's venue azimuth (venue 2529), and OpenStreetMap's field outline (way 32605513: the left-field line runs at 0.7, the right-field line at 91.0, their bisector 45.9). Clem's table says NE (58) and MLB.com's guide east-north-east; 58 is kept as the alternate. The Tower Bridge then stands just inside the right-field line, as every photo shows it."
+ },
+ "backstop_ft": 58,
+ "backstop": {
+  "estimated": false,
+  "source": "shp-about",
+  "alt": "Wikipedia 58; MeetStadium says the front row is 42 ft from the batter (the field-level seats behind the backstop)"
+ },
+ "foul_territory": {
+  "size": "small",
+  "area_sqft": 20400,
+  "area_estimated": true,
+  "area_source": "clem-ath",
+  "outline": {
+   "backstop_ft": 58,
+   "lf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 58,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 41.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 37.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 330.0,
+     "off_ft": 4,
+     "estimated": true
+    }
+   ],
+   "rf": [
+    {
+     "along_ft": 0.0,
+     "off_ft": 58,
+     "estimated": false
+    },
+    {
+     "along_ft": 45.0,
+     "off_ft": 41.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 90.0,
+     "off_ft": 37.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 150.0,
+     "off_ft": 29.2,
+     "estimated": true
+    },
+    {
+     "along_ft": 220.0,
+     "off_ft": 18.6,
+     "estimated": true
+    },
+    {
+     "along_ft": 325.0,
+     "off_ft": 4,
+     "estimated": true
+    }
+   ],
+   "fit_scale": 0.664,
+   "area_check_sqft": 20400
+  },
+  "lf_line_side_wall_ft": 4,
+  "rf_line_side_wall_ft": 4,
+  "side_wall_estimated": true,
+  "note": "no published area: about 20,400 sq ft read off Clem's 2025 diagram (the stands' front 75 ft off the line by the plate, 64 at 60 ft, 42 level with the bases, 21 at 150, 5 at 220), 'a very constricted foul territory' down the lines, more room between the plate and the dugouts (Clem); the grandstand meets the left-field pole, the berm runs past the right-field pole"
+ },
+ "bullpens": {
+  "location": "home: behind the low fence in right-centre, from the 380 jog to the corner between the pens; visitors: behind the low fence in right field, nearer the corner",
+  "in_play": false,
+  "visible": true,
+  "layout": "side-by-side",
+  "orientation": "parallel",
+  "assignment": "unknown",
+  "home": {
+   "side": "RCF",
+   "angle_from_deg": 59.5,
+   "angle_to_deg": 72,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the low fence in right-centre, from the 380 jog to the corner between the pens"
+  },
+  "visitor": {
+   "side": "RF",
+   "angle_from_deg": 72,
+   "angle_to_deg": 85,
+   "behind_wall": true,
+   "foul_territory": false,
+   "level": "field",
+   "where": "behind the low fence in right field, nearer the corner"
+  },
+  "spans": [
+   [
+    59.5,
+    72
+   ],
+   [
+    72,
+    85
+   ]
+  ],
+  "angles_estimated": true,
+  "source": "tickpick-ath",
+  "note": "both pens side by side behind the right-field fence in front of Home Run Hill (TickPick, In the Ballparks), each with a covered bench at its back (the ground rules' photos); the spans are Clem's 2025 diagram's (his BP marks); which club has which is not published"
+ },
+ "air": {
+  "temp_f": 80.0,
+  "humidity_pct": 42.7,
+  "roof_closed_share": 0.0,
+  "carry": 1.0053,
+  "carry_fit": {
+   "target_hr": 114,
+   "real_hr": 122.3,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "clamped": false
+  },
+  "estimated": [
+   "carry"
+  ],
+  "games": 156,
+  "seasons": [
+   2025,
+   2026
+  ],
+  "wind": {
+   "games": 156,
+   "speed_mph": 8.5,
+   "out_mph": 5.64,
+   "out_share": 0.66,
+   "in_share": 0.013,
+   "most_common": "Out To CF"
+  },
+  "note": "Open air in the Sacramento valley: the hottest park in the majors (80 F), dry (43 %), a delta breeze blowing out in two games of three. Only two seasons on record (2025, 2026); Savant carry +7 ft, all of it environment.",
+  "sources": [
+   "statsapi-weather",
+   "iem-SAC",
+   "savant-distance",
+   "savant-pf",
+   "parkair-fit"
+  ]
+ },
+ "climate": {
+  "temps_f": [
+   70,
+   78,
+   86,
+   92,
+   91,
+   86
+  ],
+  "wind_mph": 7,
+  "exposure": 1.1,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    2000,
+    2024
+   ],
+   "status": "not_researched",
+   "note": "Raley Field / Sutter Health Park as a Triple-A park only (the River Cats; not a big-league home): posted 330 / 403 / 325 (Wikipedia, the club) with the old centre-field scoreboard tower over the batter's eye, the bullpens behind the right-centre fence, grass berms in left and right (the surface in these years not researched: sources disagree on whether the River Cats played on turf before the A's natural grass of 2025). The wall's shape and heights in these seasons are not researched (the A's 2025 work rebuilt the bullpens and the batter's eye and set the fence to the 2025 outline; some sources say the left-field fence was moved back about 12 ft, not confirmed).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutter_Health_Park",
+    "https://sutterhealthpark.com/about-shp",
+    "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sutter_Health_Park_in_2024.jpg"
+   ]
+  },
+  {
+   "seasons": [
+    2025,
+    null
+   ],
+   "status": "researched",
+   "note": "The Triple-A park made over for the Athletics (2025), unchanged for 2026 (the 2026 ground rules repeat 2025's). The left-field wall is a broad arc from the 330 pole through the 380 marker to the 403 corner left of straightaway centre, the wall runs nearly straight across centre to a corner at about 50 deg, then straight in to the 380 jog in right-centre, where the wall drops from about 8 ft to the bullpens' 4.8 ft fence, two straight runs in front of the two bullpens, and the high wall (13.25 ft) for the last few degrees to the 325 pole (Clem; the ground rules' photos; Savant's heights). Every angle traced off Clem's 2025 diagram, the distances pinned to Savant's 2025 fence model; the markers MLB's.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 380,
+    "cf": 403,
+    "rcf": 380,
+    "rf_line": 325
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 7.92,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line",
+     "note": "the posted 330 (Savant 330.2)"
+    },
+    {
+     "angle_deg": 4.0,
+     "distance_ft": 341.4,
+     "height_ft": 7.92,
+     "x_ft": -224.0,
+     "y_ft": 257.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 8.0,
+     "distance_ft": 352.0,
+     "height_ft": 7.92,
+     "x_ft": -211.8,
+     "y_ft": 281.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 12.0,
+     "distance_ft": 359.1,
+     "height_ft": 7.61,
+     "x_ft": -195.6,
+     "y_ft": 301.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 16.0,
+     "distance_ft": 365.7,
+     "height_ft": 7.61,
+     "x_ft": -177.3,
+     "y_ft": 319.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 20.0,
+     "distance_ft": 372.7,
+     "height_ft": 7.61,
+     "x_ft": -157.5,
+     "y_ft": 337.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 24.0,
+     "distance_ft": 380.0,
+     "height_ft": 7.61,
+     "x_ft": -136.2,
+     "y_ft": 354.8,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "LCF 380",
+     "note": "the posted 380 (the ground rules) where the traced wall reads it"
+    },
+    {
+     "angle_deg": 27.0,
+     "distance_ft": 385.7,
+     "height_ft": 7.61,
+     "x_ft": -119.2,
+     "y_ft": 366.8,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Savant's left-field gap, 385.7 (Clem's diagram reads 395)"
+    },
+    {
+     "angle_deg": 30.0,
+     "distance_ft": 391.3,
+     "height_ft": 7.61,
+     "x_ft": -101.3,
+     "y_ft": 378.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 33.0,
+     "distance_ft": 396.8,
+     "height_ft": 7.61,
+     "x_ft": -82.5,
+     "y_ft": 388.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 35.5,
+     "distance_ft": 400.5,
+     "height_ft": 7.61,
+     "x_ft": -66.1,
+     "y_ft": 395.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram, pinned to Savant"
+    },
+    {
+     "angle_deg": 38.0,
+     "distance_ft": 403.0,
+     "height_ft": 7.9,
+     "x_ft": -49.1,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "CF 403",
+     "note": "the posted 403 at the corner left of straightaway centre where the arc ends (the ground rules' diagram and photo, Clem; Savant's deepest point 403.1)"
+    },
+    {
+     "angle_deg": 41.5,
+     "distance_ft": 402.1,
+     "height_ft": 7.9,
+     "x_ft": -24.6,
+     "y_ft": 401.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 401.3,
+     "height_ft": 7.9,
+     "x_ft": 0.0,
+     "y_ft": 401.3,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "straightaway centre: Savant's 401.3 (Clem's diagram reads 401)"
+    },
+    {
+     "angle_deg": 47.75,
+     "distance_ft": 401.1,
+     "height_ft": 7.9,
+     "x_ft": 19.2,
+     "y_ft": 400.7,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 50.5,
+     "distance_ft": 401.0,
+     "height_ft": 7.9,
+     "x_ft": 38.4,
+     "y_ft": 399.2,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the corner where the wall turns in toward right-centre"
+    },
+    {
+     "angle_deg": 54.88,
+     "distance_ft": 389.3,
+     "height_ft": 7.9,
+     "x_ft": 66.8,
+     "y_ft": 383.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 59.5,
+     "distance_ft": 380.0,
+     "height_ft": 4.8,
+     "x_ft": 95.1,
+     "y_ft": 367.9,
+     "estimated": false,
+     "height_estimated": false,
+     "angle_assumed": true,
+     "label": "RCF 380",
+     "note": "the posted 380 at the jog where the 8 ft wall ends and the bullpens' low fence begins (the ground rules' photos; Clem's corner)"
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 375.4,
+     "height_ft": 4.8,
+     "x_ft": 116.0,
+     "y_ft": 357.0,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Savant's right-field gap, 375.4, on the straight run in front of the first bullpen (Clem's diagram reads 373)"
+    },
+    {
+     "angle_deg": 67.45,
+     "distance_ft": 369.9,
+     "height_ft": 4.8,
+     "x_ft": 141.2,
+     "y_ft": 341.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 366.7,
+     "height_ft": 4.8,
+     "x_ft": 166.5,
+     "y_ft": 326.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the corner between the two bullpens"
+    },
+    {
+     "angle_deg": 74.95,
+     "distance_ft": 360.0,
+     "height_ft": 4.8,
+     "x_ft": 179.7,
+     "y_ft": 311.9,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 78.0,
+     "distance_ft": 354.3,
+     "height_ft": 4.8,
+     "x_ft": 193.0,
+     "y_ft": 297.1,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "Clem's diagram: the run in front of the second bullpen bends here"
+    },
+    {
+     "angle_deg": 81.4,
+     "distance_ft": 343.4,
+     "height_ft": 4.8,
+     "x_ft": 203.8,
+     "y_ft": 276.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.0,
+     "distance_ft": 333.8,
+     "height_ft": 13.25,
+     "x_ft": 214.6,
+     "y_ft": 255.7,
+     "estimated": true,
+     "height_estimated": false,
+     "note": "the high corner wall starts (the ground rules' right-field corner photos: one ad's length from the pole); Clem's diagram"
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 325.0,
+     "height_ft": 13.25,
+     "x_ft": 229.8,
+     "y_ft": 229.8,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line",
+     "note": "the posted 325 (Savant 324.5)"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    },
+    "rf": {
+     "distance_ft": 325.0,
+     "height_ft": 40.0,
+     "height_estimated": true
+    }
+   },
+   "features": [],
+   "history": [
+    {
+     "seasons": [
+      2025,
+      null
+     ],
+     "summary": "The Triple-A park made over for the Athletics (2025): a new two-storey A's clubhouse beyond the left-centre wall with the 195 ft ribbon board on its face and the Rooftop group deck, a new green batter's eye in centre, a new 75 ft 7 in x 31 ft 6 in board in right-centre on piers behind the wall, rebuilt covered bullpens side by side behind the right-field fence, natural grass. The wall: a broad arc from the 330 pole through the 380 marker to the 403 corner left of straightaway centre, a short straight run across centre, then two straight runs to the 380 jog and in front of the two bullpens, and the high corner wall at the 325 pole (Clem's 2025 diagram; Savant's 2025 fence model: 330.2 / 385.7 / 401.3 / 375.4 / 324.5, deepest 403.1, fair area 109,016 sq ft). Heights by Savant's model: about 8 ft from the left-field pole to the 380 jog in right-centre (7.9 / 7.6 / 7.9), 4.8 ft along the bullpens' fence, 13.25 ft at the right-field corner. The same field 2026 (the 2026 ground rules repeat 2025's; the sod replaced).",
+     "file_match": "matches (V11 P33): the 380 alleys as MLB's ground rules post them, the wall traced off Clem's 2025 diagram and pinned to Savant's 2025 fence model; the heights Savant's",
+     "sources": [
+      "https://img.mlbstatic.com/mlb-images/image/upload/mlb/sq9cctvv7452j9t4hw9j.pdf",
+      "https://img.mlbstatic.com/mlb-images/image/upload/mlb/fm5irwfqqadzhvszonzo.pdf",
+      "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025",
+      "http://www.andrewclem.com/Baseball/SutterHealthPark.html",
+      "https://statsapi.mlb.com/api/v1/venues/2529?hydrate=location,fieldInfo",
+      "https://www.mlb.com/news/featured/sutter-health-park-guide-capacity-seating-chart-parking-and-more",
+      "https://en.wikipedia.org/wiki/Sutter_Health_Park"
+     ]
+    }
+   ]
+  }
+ ],
+ "signage": [
+  {
+   "id": "rcf-board",
+   "kind": "main-board",
+   "angle_deg": 56.0,
+   "distance_ft": 437.0,
+   "width_ft": 75.6,
+   "height_ft": [
+    25.0,
+    56.5
+   ],
+   "led": true,
+   "content": "linescore",
+   "content_id": "rcf-board",
+   "note": "the main board, 75 ft 7 in x 31 ft 6 in (2025; GoVision, MLB.com), on its piers behind the right-centre wall: the game's line score"
+  },
+  {
+   "id": "lf-ribbon",
+   "kind": "video-board",
+   "angle_deg": 19.0,
+   "distance_ft": 429.4,
+   "width_ft": 195,
+   "height_ft": [
+    15.0,
+    20.5
+   ],
+   "base_ft": 14.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "lf-ribbon",
+   "note": "the ribbon board, 195 ft long (the old centre-field board's display moved here in 2025, GoVision), on the clubhouse's face over the left-field wall (the ground rules' photos); its height not published"
+  },
+  {
+   "id": "backstop-led-1",
+   "kind": "backstop-sign",
+   "width_ft": 8.3,
+   "height_ft": [
+    0.8,
+    3.3
+   ],
+   "offset_ft": -9.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "backstop-led",
+   "note": "the two LED displays at the foot of the backstop, each just over 8 ft wide (2025, GoVision); height not published"
+  },
+  {
+   "id": "backstop-led-2",
+   "kind": "backstop-sign",
+   "width_ft": 8.3,
+   "height_ft": [
+    0.8,
+    3.3
+   ],
+   "offset_ft": 9.0,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "backstop-led"
+  },
+  {
+   "id": "wall-pad-lf",
+   "kind": "wall-pad",
+   "angle_from_deg": 1.0,
+   "angle_to_deg": 37.5,
+   "height_ft": [
+    0.6,
+    7.3
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad pads on the left-field wall (the ground rules' photos: a run of full-height ad wraps on the padding)"
+  },
+  {
+   "id": "wall-pad-rcf",
+   "kind": "wall-pad",
+   "angle_from_deg": 50.8,
+   "angle_to_deg": 59.3,
+   "height_ft": [
+    0.6,
+    7.3
+   ],
+   "panel_ft": 40,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad pads on the right-centre wall under the board (the ground rules' photos)"
+  },
+  {
+   "id": "wall-pad-rf",
+   "kind": "wall-pad",
+   "angle_from_deg": 59.8,
+   "angle_to_deg": 84.8,
+   "height_ft": [
+    0.5,
+    4.4
+   ],
+   "panel_ft": 36,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad pads on the bullpens' low fence (the ground rules' right-field photos)"
+  },
+  {
+   "id": "wall-pad-rf-corner",
+   "kind": "wall-pad",
+   "angle_from_deg": 85.0,
+   "angle_to_deg": 90.0,
+   "height_ft": [
+    0.8,
+    12.8
+   ],
+   "panel_ft": 30,
+   "size_estimated": true,
+   "content": null,
+   "note": "the ad wrap on the high corner wall by the right-field pole (the ground rules' corner photos)"
+  },
+  {
+   "id": "lf-corner-mural",
+   "kind": "static-billboard",
+   "angle_deg": 0.5,
+   "distance_ft": 346.7,
+   "width_ft": 30,
+   "height_ft": [
+    11.0,
+    27.0
+   ],
+   "base_ft": 0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the big painted ad on the corner building's wall behind the left-field pole (the ground rules' pole photos)"
+  },
+  {
+   "id": "home-run-hill-sign",
+   "kind": "static-billboard",
+   "angle_deg": 64.0,
+   "distance_ft": 478.0,
+   "width_ft": 26,
+   "height_ft": [
+    16.0,
+    22.0
+   ],
+   "base_ft": 12.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the red sign on top of Home Run Hill that names it (the 2025 Angels game photo); no wording (D80)"
+  },
+  {
+   "id": "ribbon-suites-3b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": -128,
+   "angle_to_deg": -28,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-suites",
+   "note": "the signs along the suites' fascia on the third-base side (the 2024 photos; the 2025 work replaced static signs with digital ones, MLB.com)"
+  },
+  {
+   "id": "ribbon-suites-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 155,
+   "angle_to_deg": 218,
+   "thick_ft": 3,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-suites",
+   "note": "the same behind the plate on the first-base side"
+  },
+  {
+   "id": "ribbon-club-1b",
+   "kind": "ribbon",
+   "tier": 1,
+   "angle_from_deg": 120,
+   "angle_to_deg": 150,
+   "thick_ft": 2.5,
+   "led": true,
+   "size_estimated": true,
+   "content": null,
+   "content_id": "ribbon-club",
+   "note": "the signs along the 200-level club's front on the first-base side"
+  },
+  {
+   "id": "press-letters",
+   "kind": "rooftop-sign",
+   "angle_deg": 225,
+   "distance_ft": 164,
+   "width_ft": 60,
+   "height_ft": [
+    58.0,
+    63.0
+   ],
+   "base_ft": 56.0,
+   "size_estimated": true,
+   "content": null,
+   "note": "the park's name in letters on the press level's face behind the plate (the 2024 photos; no wording, D80)"
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 2
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 90,
+   "tiers": 0
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 2
+  },
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "home-run-hill",
+   "kind": "berm",
+   "angle_from": 51.5,
+   "angle_to": 90,
+   "beyond": 26,
+   "depth": 118,
+   "height": 16,
+   "note": "Home Run Hill, the grass berm behind the bullpens and the board (Clem; the club: general admission lawn)",
+   "distance": 424.3
+  },
+  {
+   "id": "home-run-hill-corner",
+   "kind": "berm",
+   "angle_from": 90,
+   "angle_to": 104,
+   "beyond": 12,
+   "depth": 52,
+   "height": 10,
+   "note": "the berm running on past the right-field pole to the end of the first-base stands (Clem, the 2023 aerial)",
+   "distance": 337.0
+  },
+  {
+   "id": "hill-oaks",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": 53,
+   "angle_to": 102,
+   "beyond": 150,
+   "depth": 70,
+   "count": 16,
+   "height": 52,
+   "note": "the big trees along the top and back of Home Run Hill (Clem draws them; every photo)",
+   "distance": 544.3
+  },
+  {
+   "id": "lf-trees",
+   "kind": "trees",
+   "style": "broadleaf",
+   "angle_from": -8,
+   "angle_to": 48,
+   "beyond": 210,
+   "depth": 120,
+   "count": 12,
+   "height": 46,
+   "note": "the trees of West Sacramento beyond the left-field buildings",
+   "distance": 612.9
+  },
+  {
+   "id": "west-sac",
+   "kind": "skyline",
+   "angle_from": -12,
+   "angle_to": 44,
+   "distance": 1150,
+   "depth": 600,
+   "heights": [
+    30,
+    62
+   ],
+   "count": 8,
+   "seed": 33,
+   "palette": [
+    "#b9b2a4",
+    "#a7a196",
+    "#c7bfae",
+    "#9e9a90"
+   ],
+   "note": "West Sacramento's low blocks and apartments beyond left field (the 2023 aerial)"
+  },
+  {
+   "id": "downtown",
+   "kind": "skyline",
+   "angle_from": 87,
+   "angle_to": 114,
+   "distance": 3300,
+   "depth": 2200,
+   "heights": [
+    120,
+    430
+   ],
+   "count": 14,
+   "seed": 52,
+   "palette": [
+    "#9fb0bf",
+    "#b9c0c4",
+    "#c8c0ae",
+    "#8a9fb2"
+   ],
+   "note": "downtown Sacramento across the river beyond right field and the first-base side: the towers on Capitol Mall to about 430 ft, the arena, the Capitol beyond (OpenStreetMap)"
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "3B",
+ "look": {
+  "note": "Sutter Health Park (the Athletics 2025 on) as it stands in 2025 and 2026. Sizes with a source are in `sources`; angles, deck depths and heights are read from Clem's 2025 diagram, the ground rules' photos and the aerials, and are estimates unless the checklist says real.",
+  "structure": "#cfcac0",
+  "seat": "#1d4a3c",
+  "stands": [
+   {
+    "angle_from": -135,
+    "angle_to": -60,
+    "note": "behind the plate, third-base side: the one deck of about 30 rows (Clem), the suites and the press box in the level on top, its flat white roof over them (the aerials)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#1d4a3c"
+     },
+     {
+      "front": 88,
+      "depth": 14,
+      "bottom": 41,
+      "top": 44,
+      "seat": "#1d4a3c",
+      "fascia": "#2c393f",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 64,
+     "front": 82,
+     "depth": 36,
+     "color": "#e9e5da",
+     "style": "flat",
+     "trim": "#1d4a3c",
+     "trim_ft": 2
+    },
+    "back": {
+     "height": 60,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": -60,
+    "angle_to": -26,
+    "note": "the third-base side: the deck, the suites' level going on toward the corner, the roof shading the top rows (the shade guides: 'the upper grandstand on the third-base side has roof coverage')",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 84,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4a3c"
+     },
+     {
+      "front": 82,
+      "depth": 12,
+      "bottom": 37,
+      "top": 40,
+      "seat": "#1d4a3c",
+      "fascia": "#2c393f",
+      "fascia_ft": 8
+     }
+    ],
+    "roof": {
+     "height": 56,
+     "front": 70,
+     "depth": 34,
+     "color": "#e9e5da",
+     "style": "flat",
+     "trim": "#1d4a3c",
+     "trim_ft": 2
+    },
+    "back": {
+     "height": 52,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": -26,
+    "angle_to": -6,
+    "note": "the third-base side toward the corner: the deck under the roof's last stretch, the covered picnic area at the concourse's end",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 74,
+      "bottom": 3,
+      "top": 25,
+      "seat": "#1d4a3c"
+     }
+    ],
+    "roof": {
+     "height": 44,
+     "front": 56,
+     "depth": 28,
+     "color": "#e9e5da",
+     "style": "flat",
+     "trim": "#1d4a3c",
+     "trim_ft": 2
+    },
+    "back": {
+     "height": 40,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": -6,
+    "angle_to": 0,
+    "note": "the end of the bowl at the left-field pole: the stands come right to the pole (Clem), the corner building behind",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 56,
+      "bottom": 3,
+      "top": 20,
+      "seat": "#1d4a3c"
+     }
+    ],
+    "back": {
+     "height": 26,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": 0,
+    "angle_to": 90,
+    "note": "the outfield: no seats behind the wall (the clubhouse, the eye, the board, the pens and the berm are pieces and landmarks)",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": 90,
+    "angle_to": 104,
+    "note": "the right-field corner past the pole: Home Run Hill's grass runs on to the end of the stands (Clem), no seats",
+    "decks": [],
+    "back": {
+     "height": 0,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": 104,
+    "angle_to": 118,
+    "note": "the end of the first-base stands: the porch under its green roof (the 2023 aerial; In the Ballparks: 'a porch area with an awning')",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 52,
+      "bottom": 3,
+      "top": 19,
+      "seat": "#1d4a3c"
+     },
+     {
+      "front": 46,
+      "depth": 20,
+      "bottom": 24,
+      "top": 27,
+      "seat": "#1d4a3c",
+      "fascia": "#2f5b46",
+      "fascia_ft": 3
+     }
+    ],
+    "roof": {
+     "height": 38,
+     "front": 44,
+     "depth": 30,
+     "color": "#2f5b46",
+     "style": "flat"
+    },
+    "back": {
+     "height": 36,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": 118,
+    "angle_to": 152,
+    "note": "the first-base side: the deck, the 200-level club (sections 201 to 206) behind it under the long green metal roof (the 2023 and 2024 aerials)",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 84,
+      "bottom": 3,
+      "top": 28,
+      "seat": "#1d4a3c"
+     },
+     {
+      "front": 76,
+      "depth": 22,
+      "bottom": 32,
+      "top": 37,
+      "seat": "#1d4a3c",
+      "fascia": "#2c393f",
+      "fascia_ft": 4
+     }
+    ],
+    "roof": {
+     "height": 50,
+     "front": 68,
+     "depth": 34,
+     "color": "#2f5b46",
+     "style": "flat"
+    },
+    "back": {
+     "height": 46,
+     "color": "#cfcac0"
+    }
+   },
+   {
+    "angle_from": 152,
+    "angle_to": 225.01,
+    "note": "behind the plate, first-base side: the deck, the suites and the press box on top, the white roof",
+    "decks": [
+     {
+      "front": 0,
+      "depth": 92,
+      "bottom": 3,
+      "top": 31,
+      "seat": "#1d4a3c"
+     },
+     {
+      "front": 88,
+      "depth": 14,
+      "bottom": 41,
+      "top": 44,
+      "seat": "#1d4a3c",
+      "fascia": "#2c393f",
+      "fascia_ft": 9
+     }
+    ],
+    "roof": {
+     "height": 64,
+     "front": 82,
+     "depth": 36,
+     "color": "#e9e5da",
+     "style": "flat",
+     "trim": "#1d4a3c",
+     "trim_ft": 2
+    },
+    "back": {
+     "height": 60,
+     "color": "#cfcac0"
+    }
+   }
+  ],
+  "wall": [
+   {
+    "angle_from": 0,
+    "angle_to": 59.5,
+    "material": "pad",
+    "color": "#1f4a3b",
+    "top": "none",
+    "note": "dark green padding about 8 ft (Savant), no yellow line (the ground rules' photos: the yellow is on the poles and the markers)"
+   },
+   {
+    "angle_from": 59.5,
+    "angle_to": 85,
+    "material": "pad",
+    "color": "#1f4a3b",
+    "top": "none",
+    "note": "the bullpens' low padded fence, 4.8 ft (Savant), from the 380 jog; the chain-link over it is not drawn"
+   },
+   {
+    "angle_from": 85,
+    "angle_to": 90,
+    "material": "pad",
+    "color": "#1f4a3b",
+    "top": "none",
+    "note": "the high wall in the right-field corner, 13.25 ft (Savant), an ad wrapped on it (a wall pad slot)"
+   }
+  ],
+  "surface": {
+   "grass": [
+    "#3d8c3f",
+    "#4a9a49"
+   ],
+   "mow": {
+    "pattern": "checker",
+    "width_ft": 18,
+    "angle_deg": 0
+   },
+   "infield_mow": {
+    "pattern": "checker",
+    "width_ft": 9,
+    "angle_deg": 0
+   },
+   "dirt": "#b37452",
+   "track": {
+    "width_ft": 15,
+    "color": "#a3573f"
+   },
+   "note": "natural grass (the Stats API, MLB.com) cut in a checkerboard (the 2024 photos); the red-brown warning track and infield dirt of the ground rules' photos; colours estimated"
+  },
+  "lights": [
+   {
+    "angle": -100,
+    "kind": "tower",
+    "height": 118,
+    "back": 104,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": -55,
+    "kind": "tower",
+    "height": 112,
+    "back": 98,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": -12,
+    "kind": "tower",
+    "height": 110,
+    "back": 92,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": 14,
+    "kind": "tower",
+    "height": 112,
+    "back": 150,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": 47,
+    "kind": "tower",
+    "height": 112,
+    "back": 120,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": 99,
+    "kind": "tower",
+    "height": 110,
+    "back": 70,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": 150,
+    "kind": "tower",
+    "height": 112,
+    "back": 98,
+    "width": 20,
+    "rows": 3
+   },
+   {
+    "angle": 196,
+    "kind": "tower",
+    "height": 118,
+    "back": 104,
+    "width": 20,
+    "rows": 3
+   }
+  ],
+  "lighting": {
+   "day": {
+    "sky": 11061734,
+    "hemiSky": 15659242,
+    "sun": 1.25,
+    "sunColor": 16773332
+   },
+   "dusk": {
+    "sky": 14722167,
+    "hemiSky": 15783615
+   },
+   "night": {
+    "sky": 726052,
+    "hemiSky": 8029860
+   }
+  },
+  "eye": {
+   "angle_from": 38.2,
+   "angle_to": 50.3,
+   "height": 36,
+   "depth": 6,
+   "color": "#2e5944"
+  },
+  "drop_landmarks": [
+   "berm",
+   "valley-oaks",
+   "tower-bridge",
+   "sacramento",
+   "lights"
+  ],
+  "pieces": [
+   {
+    "id": "lf-corner-building",
+    "shape": "box",
+    "angle": 0.5,
+    "beyond": 31,
+    "z": 0,
+    "w": 36,
+    "d": 30,
+    "h": 30,
+    "color": "#7b3a33",
+    "finish": "brick",
+    "note": "the maroon building just past the left-field pole (the ground rules' pole photos: its wall carries a big mural ad)"
+   },
+   {
+    "id": "ath-clubhouse-building",
+    "shape": "box",
+    "angle": 19.0,
+    "distance": 447.0,
+    "z": 0,
+    "w": 204,
+    "d": 34,
+    "h": 30,
+    "color": "#4b4f55",
+    "finish": "grid",
+    "note": "the A's two-storey clubhouse (2025) beyond the left-centre wall (Forst, LV Sports Biz; Clem's 2025 diagram), its dark grey face to the field carrying the ribbon board"
+   },
+   {
+    "id": "ath-clubhouse-roof",
+    "shape": "box",
+    "angle": 19.0,
+    "distance": 447.0,
+    "z": 30,
+    "w": 206,
+    "d": 36,
+    "h": 1.5,
+    "color": "#8e9196"
+   },
+   {
+    "id": "eye-club-building",
+    "shape": "box",
+    "angle": 34.6,
+    "beyond": 16,
+    "z": 0,
+    "w": 36,
+    "d": 26,
+    "h": 22,
+    "color": "#cdb595",
+    "finish": "plain",
+    "note": "the tan stucco club beside the batter's eye on its left (the ground rules' centre-field photos; the open-air club 'flanked by a green wall at the edge of the outfield', MLB.com)"
+   },
+   {
+    "id": "eye-club-balcony",
+    "shape": "box",
+    "angle": 34.6,
+    "beyond": 4,
+    "z": 12,
+    "w": 32,
+    "d": 1,
+    "h": 3.5,
+    "color": "#2d3236",
+    "note": "its balcony's rail over the wall"
+   },
+   {
+    "id": "eye-club-canopy",
+    "shape": "box",
+    "angle": 34.6,
+    "beyond": 15,
+    "z": 22,
+    "w": 38,
+    "d": 28,
+    "h": 1.2,
+    "color": "#e7e2d4"
+   },
+   {
+    "id": "rcf-board-pier-0",
+    "shape": "box",
+    "angle": 52.1,
+    "distance": 444.0,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 25.0,
+    "color": "#2b2e31",
+    "note": "the new piers under the board (2025, GoVision: 'new piers and catwalks'); the black metal pole beyond the wall the ground rules name"
+   },
+   {
+    "id": "rcf-board-pier-1",
+    "shape": "box",
+    "angle": 56.0,
+    "distance": 443.0,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 25.0,
+    "color": "#2b2e31"
+   },
+   {
+    "id": "rcf-board-pier-2",
+    "shape": "box",
+    "angle": 59.9,
+    "distance": 444.0,
+    "z": 0,
+    "w": 3,
+    "d": 3,
+    "h": 25.0,
+    "color": "#2b2e31"
+   },
+   {
+    "id": "rcf-board-catwalk",
+    "shape": "box",
+    "angle": 56.0,
+    "distance": 440.0,
+    "z": 22.5,
+    "w": 79.6,
+    "d": 5,
+    "h": 1,
+    "color": "#3a3e42",
+    "note": "the catwalk along the board's foot"
+   },
+   {
+    "id": "bp-shelter-roof-0",
+    "shape": "box",
+    "angle": 65.8,
+    "distance": 392.7,
+    "z": 9,
+    "w": 46,
+    "d": 9,
+    "h": 0.8,
+    "color": "#264a3c",
+    "note": "the covered bench at the back of each bullpen (the ground rules' right-field photos: a green roof on posts)"
+   },
+   {
+    "id": "bp-shelter-back-0",
+    "shape": "box",
+    "angle": 65.8,
+    "distance": 396.7,
+    "z": 0,
+    "w": 46,
+    "d": 1,
+    "h": 9,
+    "color": "#2a4f40"
+   },
+   {
+    "id": "bp-shelter-roof-1",
+    "shape": "box",
+    "angle": 78.5,
+    "distance": 373.6,
+    "z": 9,
+    "w": 44,
+    "d": 9,
+    "h": 0.8,
+    "color": "#264a3c"
+   },
+   {
+    "id": "bp-shelter-back-1",
+    "shape": "box",
+    "angle": 78.5,
+    "distance": 377.6,
+    "z": 0,
+    "w": 44,
+    "d": 1,
+    "h": 9,
+    "color": "#2a4f40"
+   },
+   {
+    "id": "hill-flagpole-0",
+    "shape": "box",
+    "angle": 67.0,
+    "distance": 458.3,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 72,
+    "color": "#d8dbde",
+    "note": "the two flag poles on Home Run Hill (the 2025 Angels game photo); plain colours, no flag's design"
+   },
+   {
+    "id": "hill-flag-0",
+    "shape": "face",
+    "angle": 67.4,
+    "distance": 458.3,
+    "z": 62,
+    "w": 6,
+    "d": 0.2,
+    "h": 4,
+    "color": "#b22234"
+   },
+   {
+    "id": "hill-flagpole-1",
+    "shape": "box",
+    "angle": 69.5,
+    "distance": 456.2,
+    "z": 0,
+    "w": 0.8,
+    "d": 0.8,
+    "h": 72,
+    "color": "#d8dbde"
+   },
+   {
+    "id": "hill-flag-1",
+    "shape": "face",
+    "angle": 69.9,
+    "distance": 456.2,
+    "z": 62,
+    "w": 6,
+    "d": 0.2,
+    "h": 4,
+    "color": "#1f4f8f"
+   },
+   {
+    "id": "ziggurat-building-0",
+    "shape": "box",
+    "angle": 51.0,
+    "distance": 1610.0,
+    "z": 0,
+    "w": 300,
+    "d": 150,
+    "h": 30,
+    "color": "#d9cdb2",
+    "finish": "windows",
+    "note": "the Ziggurat, the stepped eleven-storey office building beyond centre field (OpenStreetMap; the 2025 Angels game photo)"
+   },
+   {
+    "id": "ziggurat-building-1",
+    "shape": "box",
+    "angle": 51.5,
+    "distance": 1628.0,
+    "z": 30,
+    "w": 254,
+    "d": 126,
+    "h": 30,
+    "color": "#cfc2a5",
+    "finish": "windows"
+   },
+   {
+    "id": "ziggurat-building-2",
+    "shape": "box",
+    "angle": 52.0,
+    "distance": 1646.0,
+    "z": 60,
+    "w": 208,
+    "d": 102,
+    "h": 30,
+    "color": "#d9cdb2",
+    "finish": "windows"
+   },
+   {
+    "id": "ziggurat-building-3",
+    "shape": "box",
+    "angle": 52.5,
+    "distance": 1664.0,
+    "z": 90,
+    "w": 162,
+    "d": 78,
+    "h": 30,
+    "color": "#cfc2a5",
+    "finish": "windows"
+   },
+   {
+    "id": "ziggurat-building-4",
+    "shape": "box",
+    "angle": 53.0,
+    "distance": 1682.0,
+    "z": 120,
+    "w": 116,
+    "d": 54,
+    "h": 30,
+    "color": "#d9cdb2",
+    "finish": "windows"
+   },
+   {
+    "id": "tower-bridge-leg-0l",
+    "shape": "box",
+    "angle": 84.2,
+    "distance": 1554.3,
+    "z": 0,
+    "w": 7,
+    "d": 16,
+    "h": 156,
+    "color": "#d2a634",
+    "note": "the Tower Bridge's lift towers, 160 ft, gold (OpenStreetMap's lift span; the city), their legs either side of the roadway"
+   },
+   {
+    "id": "tower-bridge-leg-0r",
+    "shape": "box",
+    "angle": 82.2,
+    "distance": 1578.2,
+    "z": 0,
+    "w": 7,
+    "d": 16,
+    "h": 156,
+    "color": "#d2a634"
+   },
+   {
+    "id": "tower-bridge-top-0",
+    "shape": "box",
+    "angle": 83.2,
+    "distance": 1566.0,
+    "z": 140,
+    "w": 70,
+    "d": 22,
+    "h": 20,
+    "color": "#d2a634",
+    "turn_deg": -22.0
+   },
+   {
+    "id": "tower-bridge-leg-1l",
+    "shape": "box",
+    "angle": 86.9,
+    "distance": 1756.6,
+    "z": 0,
+    "w": 7,
+    "d": 16,
+    "h": 156,
+    "color": "#d2a634"
+   },
+   {
+    "id": "tower-bridge-leg-1r",
+    "shape": "box",
+    "angle": 85.1,
+    "distance": 1777.8,
+    "z": 0,
+    "w": 7,
+    "d": 16,
+    "h": 156,
+    "color": "#d2a634"
+   },
+   {
+    "id": "tower-bridge-top-1",
+    "shape": "box",
+    "angle": 86.0,
+    "distance": 1767.0,
+    "z": 140,
+    "w": 70,
+    "d": 22,
+    "h": 20,
+    "color": "#d2a634",
+    "turn_deg": -22.0
+   },
+   {
+    "id": "tower-bridge-span",
+    "shape": "box",
+    "angle": 84.7,
+    "distance": 1666.0,
+    "z": 34,
+    "w": 56,
+    "d": 221,
+    "h": 24,
+    "color": "#d2a634",
+    "turn_deg": -22.0,
+    "note": "the lift span between the towers (lowered), a truss over the roadway"
+   },
+   {
+    "id": "tower-bridge-approach",
+    "shape": "box",
+    "angle": 80.4,
+    "distance": 1420,
+    "z": 28,
+    "w": 52,
+    "d": 300,
+    "h": 14,
+    "color": "#d2a634",
+    "turn_deg": -22.0,
+    "note": "the fixed span from the West Sacramento bank"
+   }
+  ],
+  "backstop": {
+   "padding": "#1f4a3b",
+   "height": 4
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sutter_Health_Park",
+   "http://www.andrewclem.com/Baseball/SutterHealthPark.html",
+   "http://www.andrewclem.com/Baseball/Diag/SutterHealthPark.png",
+   "https://img.mlbstatic.com/mlb-images/image/upload/mlb/sq9cctvv7452j9t4hw9j.pdf",
+   "https://img.mlbstatic.com/mlb-images/image/upload/mlb/fm5irwfqqadzhvszonzo.pdf",
+   "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025",
+   "https://statsapi.mlb.com/api/v1/venues/2529?hydrate=location,fieldInfo",
+   "https://ravepubs.com/govision-sutter-health-park-mlb-upgrade",
+   "https://www.mlb.com/news/athletics-announce-sutter-health-park-upgrades",
+   "https://www.mlb.com/news/featured/sutter-health-park-guide-capacity-seating-chart-parking-and-more",
+   "https://www.ballparksofbaseball.com/ballparks/sutter-health-park/",
+   "https://sites.google.com/view/intheballparks/american/raley",
+   "https://www.tickpick.com/blog/athletics-seating-chart-with-seat-views/",
+   "https://www.openstreetmap.org/way/32605513",
+   "https://www.openstreetmap.org/way/1188495689",
+   "https://commons.wikimedia.org/wiki/Category:Sutter_Health_Park"
+  ],
+  "review": {
+   "views": [
+    {
+     "id": "board",
+     "title": "Right-centre: the 75 x 31.5 ft board on its piers behind the wall, the green batter's eye beside it, Home Run Hill",
+     "x": 67.3,
+     "y": 424.7,
+     "z": 40,
+     "yaw": -0.157,
+     "pitch": 0.04,
+     "distance": 330
+    },
+    {
+     "id": "hill",
+     "title": "Right field: the bullpens behind the low fence with their covered benches, Home Run Hill and its trees, the flag poles, the high corner wall",
+     "x": 190.7,
+     "y": 374.2,
+     "z": 18,
+     "yaw": -0.471,
+     "pitch": 0.04,
+     "distance": 270
+    },
+    {
+     "id": "lf",
+     "title": "Left field: the A's clubhouse beyond the wall with the 195 ft ribbon board and the Rooftop, the corner building past the pole",
+     "x": -197.2,
+     "y": 370.8,
+     "z": 24,
+     "yaw": 0.489,
+     "pitch": 0.04,
+     "distance": 330
+    },
+    {
+     "id": "eye",
+     "title": "Centre field: the tall green batter's eye, the club beside it, the 403 corner",
+     "x": -21.5,
+     "y": 409.4,
+     "z": 24,
+     "yaw": 0.052,
+     "pitch": 0.04,
+     "distance": 260
+    },
+    {
+     "id": "grandstand",
+     "title": "The one deck from pole to pole, the suites and press level on top under the white roof, the first-base club under its green roof",
+     "x": 0.0,
+     "y": 60.0,
+     "z": 40,
+     "yaw": 3.14159,
+     "pitch": -0.06,
+     "distance": 420
+    },
+    {
+     "id": "bridge",
+     "title": "Beyond right field: the gold Tower Bridge over Home Run Hill's trees, downtown Sacramento across the river",
+     "x": 1006.9,
+     "y": 1243.4,
+     "z": 90,
+     "yaw": -0.681,
+     "pitch": -0.02,
+     "distance": 1100
+    }
+   ],
+   "checklist": {
+    "real": [
+     "Home of the Athletics from 2025 (the first home game March 31, 2025), three seasons with an option for a fourth while the Las Vegas park is built; the Sacramento River Cats' park since May 15, 2000; six 2026 A's home games were played at Las Vegas Ballpark (June 8 to 14), six more are scheduled there in 2027 (Wikipedia, MLB.com, KNPR, News 3 LV)",
+     "Names: Raley Field 2000 to 2019, Sutter Health Park from 2020 (Wikipedia, Clem)",
+     "Posted 330 / 380 / 403 / 380 / 325: the lines and centre in every source (the club, MLB.com, the Stats API's venue card), the 380 alleys on MLB's 2025 and 2026 ground rules and the Stats API (the old file estimated 375; audit section 3)",
+     "Savant's 2025 fence model (the same for 2026): 330.2 / 385.7 / 401.3 / 375.4 / 324.5 at the lines, the gaps and centre, deepest 403.1, fair area 109,016 sq ft; the wall here gives 108,968",
+     "Wall heights by Savant's model: 7.92 ft at the left-field line, 7.61 in the left-field gap, 7.90 in centre, 4.80 in the right-field gap (the bullpens' fence), 13.25 at the right-field line (the high corner wall); no club figure (the old file had 8 ft everywhere, flagged)",
+     "Elevation 24 ft and azimuth 46 (the MLB Stats API, venue 2529); OpenStreetMap's field outline puts the foul lines at 0.7 and 91.0 deg, their bisector 45.9; Clem's 58 (NE) kept as the alternate (was 58, estimated)",
+     "Natural grass (the Stats API, MLB.com, Wikipedia; the 2026 sod replaced, MLB.com); the file said artificial turf",
+     "Backstop 58 ft (the club, Wikipedia)",
+     "The A's dugout on the third-base side, sections 117 to 119; the visitors' on the first-base side (TickPick); the file had first base",
+     "Both bullpens side by side behind the right-field fence (TickPick, In the Ballparks; Clem's BP marks), covered benches at their backs (the ground rules' photos)",
+     "The board 75 ft 7 in x 31 ft 6 in in right-centre on new piers and catwalks (GoVision, MLB.com, 2025); the 195 ft ribbon board (the old centre-field display moved, GoVision); two LED backstop displays just over 8 ft wide (GoVision)",
+     "The ground rules: the walls above the padding in the corners in play, the post caps behind the wall and the black pole beyond the centre-field wall (the board's) out of play, the right-field pole in play from the ground to the metal pole",
+     "One deck of about 30 rows from the left-field pole round past first base, 10,624 fixed seats, a second level of club seats and 36 suites behind the infield, grass berms behind the walls, 14,014 with the lawn (Clem, Wikipedia, Ballparks of Baseball)",
+     "Home Run Hill, the general-admission grass berm behind the right-field bullpens (MLB.com, TickPick); the Tower Bridge (gold) and downtown beyond right field (the club, MLB.com, Ballparks of Baseball); OpenStreetMap places the bridge's lift span 1,566 to 1,767 ft out at 83 to 86 deg, the Ziggurat 1,610 ft out at 51, Capitol Mall's towers 3,400 ft out at about 100",
+     "Air: 156 home games 2025 and 2026 (the Stats API box scores, IEM SAC): 80 F, 43 % humidity, a breeze out to centre in two games of three; Savant HR 112 (2025) and 133 (2026), runs 117 and 130; the HR target 114.0 (122.3 regressed for two seasons and centred)"
+    ],
+    "estimated": [
+     "Every wall angle between the markers: traced off Clem's 2025 diagram (1.66 ft a pixel from his 403; the arc in left, the 403 corner at 38 deg, the corner at 50.5, the 380 jog at 59.5, the corner between the pens at 72, the bend at 78, the high corner wall from 85) and pinned to Savant's five points (Clem's left-field arc reads about 9 ft deeper at the gap than Savant's: Savant is used, its fair area agrees)",
+     "Where each height changes: at the wall's corners (the 380 jog for the bullpens' fence, one ad's length from the right-field pole for the high wall: the ground rules' photos)",
+     "Foul ground about 20,400 sq ft read off Clem's diagram (the stands' front 75 ft off the line by the plate, 42 level with the bases, 5 at 220: 'very constricted' down the lines); no published figure (the file had 24,000)",
+     "The deck's depth and rake, the suites' level, the roofs' heights and extents: read off the 2023 and 2024 aerials and Clem's profile",
+     "The board's place (51 to 61 deg, 427 to 446 ft: Clem's diagram) and height on its piers (the 2025 game photo); the ribbon's height on the clubhouse",
+     "The clubhouse's place (Clem's 2025 diagram: about 6 to 32 deg, some 55 ft beyond the wall), its height (two storeys), the Rooftop on it",
+     "Eight light towers where the 2023 and 2024 aerials show poles (two each side of the grandstand, one at each end of the stands, one behind the clubhouse, one behind the batter's eye), their heights",
+     "The batter's eye about 36 ft tall (four and a half pads high in the ground rules' photo), 38 to 50 deg",
+     "Home Run Hill's height and depth, the trees, the flag poles; the Tower Bridge's towers 160 ft and the Ziggurat's steps",
+     "Colours: the dark green seats and padding, the cream structure, the white and green roofs, the red-brown track (photos)"
+    ],
+    "missing": [
+     "Wording and logos: every billboard and the board's frame blank (D80, settle pass 21); the 42 roundel on the left-field wall, the distance numbers, the names on the corner building's mural",
+     "The chain-link fence over the bullpens' low wall and the safety netting to the poles: a fence a ball would stop on is not in play here, and the netting is not drawn at any park",
+     "The vineyard by the right-field wall, the playground and courts behind right field, the long tent beyond the first-base side, the parking: behind the berm or the stands, out of every camera",
+     "The Sacramento River: behind the levee and the trees, not seen from the field",
+     "The Capitol's dome (about 6,000 ft out behind the first-base side): too small at that range; the skyline stands for downtown",
+     "The opening in the batter's eye for the gate, the River Cats' old clubhouse and offices behind left field: hidden behind the clubhouse or too small",
+     "Fireworks over Home Run Hill: no fireworks cue yet (the setup chat's)"
+    ]
+   },
+   "photos": [
+    {
+     "what": "The board in right-centre behind the wall, the batter's eye, Home Run Hill, its flags and trees, the Ziggurat beyond (must; the main board; billboards), 2025",
+     "url": "https://commons.wikimedia.org/wiki/File:Angels_Game_in_Sacramento_(54532351300).jpg"
+    },
+    {
+     "what": "The ground rules' photos: every wall section, the corners, the poles, the batter's eye, the board behind the right-centre wall, the bullpens' covered benches, the backstop LEDs (must; billboards), 2025",
+     "url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/sq9cctvv7452j9t4hw9j.pdf"
+    },
+    {
+     "what": "The 2026 ground rules (the same rules and walls)",
+     "url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/fm5irwfqqadzhvszonzo.pdf"
+    },
+    {
+     "what": "The one-deck bowl, the suites and press level, the first-base pavilion, Home Run Hill and the berm past the pole, the light towers, from beyond right field (must; lights), 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Sutter_Health_Park_aerial_view_2023_(Quintin_Soloviev).jpg"
+    },
+    {
+     "what": "The whole park from straight above: the bowl, the roofs, the bullpens, the berm and its trees, the light towers' shadows (must; lights), 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sutter_Health_Park_in_2024.jpg"
+    },
+    {
+     "what": "The grandstand from the old centre-field board: the deck, the suites and press level, the roofs, four of the towers (must; lights), 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Sutter_Health_Park_in_Sacramento,_CA.jpg"
+    },
+    {
+     "what": "Clem's 2025 diagram: the wall, the bullpens, the berm, the board's line (the wall's shape)",
+     "url": "http://www.andrewclem.com/Baseball/SutterHealthPark.html"
+    },
+    {
+     "what": "The Tower Bridge and downtown from the stands (should), the old Raley Field",
+     "url": "https://commons.wikimedia.org/wiki/File:City_Skyline_Raley_Field.JPG"
+    },
+    {
+     "what": "The 2025 board and backstop displays (billboards)",
+     "url": "https://ravepubs.com/govision-sutter-health-park-mlb-upgrade"
+    }
+   ],
+   "standard": {
+    "A": {
+     "state": "done",
+     "why": "home_seasons ATH 2025 on (the River Cats 2000 on, the 2026 and 2027 Las Vegas homestands, the Mountain Lions 2012 noted); both names, Raley Field 2000-2019 and Sutter Health Park 2020 on; two configurations: 2000-2024 (the Triple-A field, not researched) and 2025 on (researched); nothing clipped; Quick Play 2025 and 2026 and Franchise 2025 and 2026 play it, the A's 2015 and 2024 stay at the Coliseum (shots/sutterhealthpark.spec.ts)"
+    },
+    "B": {
+     "state": "done",
+     "why": "posted 330 / 380 / 403 / 380 / 325 in two sources each (the ground rules, the Stats API, the club, MLB.com); the 380 alleys settled (audit section 3: the file had 375); every angle traced off Clem's 2025 diagram and pinned to Savant's 2025 fence model (its fair area matched within 0.1 %); heights by span from Savant (was 8 ft everywhere, estimated); poles 40 ft flagged; foul ground 20,400 (Clem's diagram, estimated; was 24,000) and backstop 58 (the club); pens sourced (TickPick, Clem), the assignment unknown; elevation 24 and orientation 46 (the Stats API, OpenStreetMap; was 20 and 58 estimated); surface grass (was turf); air refitted, carry 1.005, target 114.0; SOURCES.md rows"
+    },
+    "C": {
+     "state": "done",
+     "why": "every must drawn: Home Run Hill behind the bullpens with its trees and the berm past the pole, the gold Tower Bridge beyond right field, the one-deck bowl pole to pole with the suites' level on top; the shoulds: the tall green batter's eye, the 75 x 31.5 ft board in right-centre with the shared layout, downtown's skyline; the nice: the Ziggurat beyond centre, the bullpens' covered benches; lights as the real ones are: eight towers where the aerials show them (the generic set gone); billboard slots: the board, the 195 ft ribbon on the A's clubhouse, the backstop LEDs, the wall pads, the corner wall's wrap, the corner building's mural, the hill's sign, the suites' and club's ribbons, the press level's letters; dark green padding with no yellow line, green seats; home dugout third base; the old skyline at 25 to 60 deg (downtown is beyond right field) and the generic berm gone (audit #59)"
+    },
+    "D": {
+     "state": "done",
+     "why": "TBD_FULL hr-audit clean at every degree; the HR index 113.3 against the target 114.0 (6,000 games, band 8; 113.3 before), runs 106.9 (106.2 before; Savant 117 and 130); the booth dots in Screenshots/hr_wall/sutter_health_park_booth_dots.png"
+    },
+    "E": {
+     "state": "done",
+     "why": "the sheet taken in a game at the bottom of the 7th, pens staffed; the board-picture frame after another park; the look's views (the board, right field and the hill, left field and the clubhouse, the eye, the grandstand, the bridge); the photo links; the checklist and these boxes; the picker's picture replaced"
+    },
+    "F": {
+     "state": "done",
+     "why": "build and validate --strict; look.test (Sutter Health Park joins the look parks), the HR audit, review, boards, depth, parks, features, signage, slots, the cost spec, boardpicture, the season test (sutterhealthpark.spec), the three pinned suites (only this park's game hash moved); boardlayout, boardpicture and signage's generic-board checks moved to the neutral park; the full gate before the merge"
+    },
+    "G": {
+     "state": "done",
+     "why": "the park's own share 206 calls and 13,180 triangles (budget 240 / 18,000; was 201 / 11,124); inside 10 % of Yankee Stadium's share"
+    },
+    "H": {
+     "state": "done",
+     "why": "SOURCES.md rows, the decision in DECISIONS.md at the merge (rule 9), STATE.md, LOG.md, the build log plan/V11_BUILD_LOG_P33.md and the report"
+    }
+   }
+  }
+ },
+ "sources": [
+  "wiki-ath",
+  "clem-ath",
+  "statsapi-venue-2529",
+  "gr-ath-2025",
+  "gr-ath-2026",
+  "savant-dims-ath",
+  "mlb-ath-guide",
+  "osm-ath"
+ ],
+ "number_sources": [
+  {
+   "key": "savant-dims-ath",
+   "url": "https://baseballsavant.mlb.com/leaderboard/statcast-park-factors?type=dimensions&year=2025&batSide=&stat=index_wOBA&condition=All&rolling=1&parks=all"
+  },
+  {
+   "key": "shp-about",
+   "url": "https://sutterhealthpark.com/about-shp"
+  },
+  {
+   "key": "tickpick-ath",
+   "url": "https://www.tickpick.com/blog/athletics-seating-chart-with-seat-views/"
+  },
+  {
+   "key": "clem-ath",
+   "url": "http://www.andrewclem.com/Baseball/SutterHealthPark.html"
+  }
+ ],
+ "confidence": "medium",
+ "confidence_note": "The markers (330 / 380 / 403 / 380 / 325) from MLB's 2025 and 2026 ground rules and the Stats API; the wall's shape traced off Clem's 2025 diagram and pinned to Savant's 2025 fence model (its five points and its fair area, matched within 0.1 %); the heights Savant's (no club figure).",
+ "home_seasons": [
+  {
+   "club": "ATH",
+   "name": "Athletics",
+   "from": 2025,
+   "to": null
+  }
+ ],
+ "names_by_year": [
+  {
+   "name": "Raley Field",
+   "from": 2000,
+   "to": 2019,
+   "source": "https://en.wikipedia.org/wiki/Sutter_Health_Park"
+  },
+  {
+   "name": "Sutter Health Park",
+   "from": 2020,
+   "to": null,
+   "source": "https://en.wikipedia.org/wiki/Sutter_Health_Park"
+  }
+ ]
+}

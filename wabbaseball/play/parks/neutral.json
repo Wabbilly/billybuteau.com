@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "id": "neutral",
+ "name": "Neutral Park",
+ "generic_name": "Neutral Park",
+ "team": null,
+ "city": "Nowhere",
+ "opened": null,
+ "years_active": [
+  1871,
+  null
+ ],
+ "roof": "open",
+ "surface": "grass",
+ "surface_note": "",
+ "altitude_ft": 0,
+ "orientation": {
+  "bearing_deg": 67,
+  "estimated": false,
+  "note": "ENE per MLB Rule 2.01 recommendation."
+ },
+ "backstop_ft": 55,
+ "backstop": null,
+ "foul_territory": {
+  "size": "average",
+  "lf_line_side_wall_ft": 55,
+  "rf_line_side_wall_ft": 55,
+  "note": "Defined, not measured."
+ },
+ "bullpens": {
+  "location": "beyond the LF and RF walls",
+  "in_play": false,
+  "visible": false
+ },
+ "air": null,
+ "climate": {
+  "temps_f": [
+   64,
+   70,
+   77,
+   81,
+   80,
+   74
+  ],
+  "wind_mph": 7.5,
+  "exposure": 1.0,
+  "estimated": true
+ },
+ "configurations": [
+  {
+   "seasons": [
+    1871,
+    null
+   ],
+   "status": "researched",
+   "note": "Symmetric 330 / 375 / 400 / 375 / 330 with 8 ft walls everywhere, a smooth arc between the posted points, sea level, open air, grass, 55 ft backstop, average foul territory, ENE orientation (MLB Rule 2.01). 330/375/400 is close to the 2015-2026 league median for the lines, alleys and CF, and 8 ft is the most common wall height, so a neutral game plays like a typical park rather than a big or small one. Pairs with league_env_neutral.json from the ratings export.",
+   "posted": {
+    "lf_line": 330,
+    "lcf": 375,
+    "cf": 400,
+    "rcf": 375,
+    "rf_line": 330
+   },
+   "wall": [
+    {
+     "angle_deg": 0.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": -233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LF line"
+    },
+    {
+     "angle_deg": 4.5,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": -220.2,
+     "y_ft": 257.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 9.0,
+     "distance_ft": 348.0,
+     "height_ft": 8.0,
+     "x_ft": -204.5,
+     "y_ft": 281.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 13.5,
+     "distance_ft": 357.0,
+     "height_ft": 8.0,
+     "x_ft": -186.5,
+     "y_ft": 304.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 18.0,
+     "distance_ft": 366.0,
+     "height_ft": 8.0,
+     "x_ft": -166.2,
+     "y_ft": 326.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 22.5,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": -143.5,
+     "y_ft": 346.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "LCF"
+    },
+    {
+     "angle_deg": 27.0,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": -117.4,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 31.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": -89.9,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 36.0,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": -61.0,
+     "y_ft": 385.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 40.5,
+     "distance_ft": 395.0,
+     "height_ft": 8.0,
+     "x_ft": -31.0,
+     "y_ft": 393.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 45.0,
+     "distance_ft": 400.0,
+     "height_ft": 8.0,
+     "x_ft": 0.0,
+     "y_ft": 400.0,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "CF"
+    },
+    {
+     "angle_deg": 49.5,
+     "distance_ft": 395.0,
+     "height_ft": 8.0,
+     "x_ft": 31.0,
+     "y_ft": 393.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 54.0,
+     "distance_ft": 390.0,
+     "height_ft": 8.0,
+     "x_ft": 61.0,
+     "y_ft": 385.2,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 58.5,
+     "distance_ft": 385.0,
+     "height_ft": 8.0,
+     "x_ft": 89.9,
+     "y_ft": 374.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 63.0,
+     "distance_ft": 380.0,
+     "height_ft": 8.0,
+     "x_ft": 117.4,
+     "y_ft": 361.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 67.5,
+     "distance_ft": 375.0,
+     "height_ft": 8.0,
+     "x_ft": 143.5,
+     "y_ft": 346.5,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RCF"
+    },
+    {
+     "angle_deg": 72.0,
+     "distance_ft": 366.0,
+     "height_ft": 8.0,
+     "x_ft": 166.2,
+     "y_ft": 326.1,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 76.5,
+     "distance_ft": 357.0,
+     "height_ft": 8.0,
+     "x_ft": 186.5,
+     "y_ft": 304.4,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 81.0,
+     "distance_ft": 348.0,
+     "height_ft": 8.0,
+     "x_ft": 204.5,
+     "y_ft": 281.5,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 85.5,
+     "distance_ft": 339.0,
+     "height_ft": 8.0,
+     "x_ft": 220.2,
+     "y_ft": 257.8,
+     "estimated": true,
+     "height_estimated": false
+    },
+    {
+     "angle_deg": 90.0,
+     "distance_ft": 330.0,
+     "height_ft": 8.0,
+     "x_ft": 233.3,
+     "y_ft": 233.3,
+     "estimated": false,
+     "height_estimated": false,
+     "label": "RF line"
+    }
+   ],
+   "foul_poles": {
+    "lf": {
+     "distance_ft": 330.0,
+     "height_ft": 40,
+     "height_estimated": false
+    },
+    "rf": {
+     "distance_ft": 330.0,
+     "height_ft": 40,
+     "height_estimated": false
+    }
+   },
+   "features": []
+  }
+ ],
+ "signage": [
+  {
+   "id": "wall-band-lf",
+   "kind": "wall-band",
+   "angle_from_deg": 0,
+   "angle_to_deg": 38,
+   "height_ft": [
+    2.5,
+    6.5
+   ],
+   "panel_ft": 24,
+   "default": "#3A4A6B",
+   "palette": [
+    "#3A4A6B",
+    "#9AA4B8",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "wall-band-rf",
+   "kind": "wall-band",
+   "angle_from_deg": 52,
+   "angle_to_deg": 90,
+   "height_ft": [
+    2.5,
+    6.5
+   ],
+   "panel_ft": 24,
+   "default": "#3A4A6B",
+   "palette": [
+    "#3A4A6B",
+    "#9AA4B8",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-upper-lf",
+   "kind": "facade",
+   "tier": 2,
+   "angle_from_deg": -60,
+   "angle_to_deg": 38,
+   "panel_ft": 40,
+   "default": "#9AA4B8",
+   "palette": [
+    "#9AA4B8",
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-upper-rf",
+   "kind": "facade",
+   "tier": 2,
+   "angle_from_deg": 52,
+   "angle_to_deg": 150,
+   "panel_ft": 40,
+   "default": "#9AA4B8",
+   "palette": [
+    "#9AA4B8",
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-bleachers-lf",
+   "kind": "facade",
+   "tier": 1,
+   "angle_from_deg": 0,
+   "angle_to_deg": 38,
+   "panel_ft": 32,
+   "default": "#9AA4B8",
+   "palette": [
+    "#9AA4B8",
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-bleachers-rf",
+   "kind": "facade",
+   "tier": 1,
+   "angle_from_deg": 52,
+   "angle_to_deg": 90,
+   "panel_ft": 32,
+   "default": "#9AA4B8",
+   "palette": [
+    "#9AA4B8",
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-home",
+   "kind": "facade",
+   "tier": 1,
+   "angle_from_deg": -110,
+   "angle_to_deg": -60,
+   "panel_ft": 40,
+   "default": "#3A4A6B",
+   "palette": [
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "facade-home-rf",
+   "kind": "facade",
+   "tier": 1,
+   "angle_from_deg": 150,
+   "angle_to_deg": 200,
+   "panel_ft": 40,
+   "default": "#3A4A6B",
+   "palette": [
+    "#3A4A6B",
+    "#F2F2EE"
+   ],
+   "content": null
+  },
+  {
+   "id": "cf-board",
+   "kind": "board",
+   "angle_deg": 45,
+   "distance_ft": 440.0,
+   "width_ft": 64,
+   "height_ft": [
+    36.0,
+    60.0
+   ],
+   "default": "#1C2633",
+   "palette": [
+    "#1C2633",
+    "#3A4A6B"
+   ],
+   "content": "linescore",
+   "note": "the app draws the game's line score on it"
+  },
+  {
+   "id": "pole-banner-lf",
+   "kind": "pole-banner",
+   "side": "lf",
+   "height_ft": [
+    26.0,
+    34.0
+   ],
+   "width_ft": 5,
+   "default": "#9AA4B8",
+   "content": null
+  },
+  {
+   "id": "pole-banner-rf",
+   "kind": "pole-banner",
+   "side": "rf",
+   "height_ft": [
+    26.0,
+    34.0
+   ],
+   "width_ft": 5,
+   "default": "#9AA4B8",
+   "content": null
+  }
+ ],
+ "stands": [
+  {
+   "angle_from": -135,
+   "angle_to": 0,
+   "tiers": 4
+  },
+  {
+   "angle_from": 0,
+   "angle_to": 38,
+   "tiers": 2
+  },
+  {
+   "angle_from": 38,
+   "angle_to": 52,
+   "tiers": 0
+  },
+  {
+   "angle_from": 52,
+   "angle_to": 90,
+   "tiers": 2
+  },
+  {
+   "angle_from": 90,
+   "angle_to": 225,
+   "tiers": 4
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lights",
+   "kind": "lights",
+   "palette": [
+    "-40",
+    "5",
+    "30",
+    "60",
+    "85",
+    "130"
+   ]
+  }
+ ],
+ "roof_display": {
+  "state": "none"
+ },
+ "home_dugout": "1B",
+ "look": null,
+ "sources": [
+  "defined"
+ ],
+ "number_sources": [],
+ "confidence": "high",
+ "confidence_note": "Defined by us, not measured."
+}
