@@ -1,5 +1,5 @@
 // written by scripts/web-build.mjs: the web build's cache (one per build; a new build drops the old one)
-const CACHE = "wabb-b62010454ce2";
+const CACHE = "wabb-64e4f7352a8b";
 const FRESH = /(\/|index\.html|web-index\.json|sw\.js|privacy|privacy\.html|_events\/flags)$/;
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
@@ -15,7 +15,7 @@ self.addEventListener("fetch", (e) => {
     e.respondWith(fetch(req).then((r) => { if (r.ok) { const c = r.clone(); caches.open(CACHE).then((k) => k.put(req, c)); } return r; }).catch(() => caches.match(req).then((r) => r || Response.error())));
     return;
   }
-  // music streams by range from the network; everything else: the cache first, then the network (kept for next time)
-  if (path.endsWith(".mp3")) return;
+  // music and the studio intro stream by range from the network; everything else: the cache first, then the network (kept for next time)
+  if (/\.mp[34]$/.test(path)) return;
   e.respondWith(caches.open(CACHE).then((k) => k.match(req).then((hit) => hit || fetch(req).then((r) => { if (r.ok) k.put(req, r.clone()); return r; }))));
 });
