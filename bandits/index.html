@@ -25,9 +25,8 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 /* home: the sign is the title, so the page only adds a small menu beside it */
 #start{position:fixed;inset:0;z-index:10;opacity:0;transition:opacity .3s}#start.on{opacity:1}#start.gone{opacity:0;pointer-events:none}
 #start h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#home{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#home button{position:absolute;outline:0;padding:0}
+#home{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#home button,#home a{position:absolute;outline:0;padding:0}
 #msg{display:none;position:absolute;left:0;right:0;bottom:40%;text-align:center;padding:0 24px;font-size:20px}.bad #msg{display:block}.bad #home{display:none}
-#bye{position:fixed;inset:0;z-index:40;background:#070606;display:grid;place-content:center;justify-items:center;gap:20px;text-align:center;padding:24px}#bye p{font-size:22px;color:var(--dim)}#bye button{font-weight:700;font-size:21px;min-height:48px;padding:8px 14px;color:var(--cream);text-decoration:underline;text-underline-offset:5px}#bye button:hover{color:#ff8a5c}
 .go{background:var(--red);color:var(--cream);font-weight:700;font-size:21px;letter-spacing:.03em;padding:14px 28px 13px;border-radius:3px;transition:background .15s,transform .15s}.go:hover:not(:disabled){background:#de3529}.go:active{transform:translateY(1px)}.go:disabled{background:#4a2a24;color:#c9a99b;cursor:default}
 .seg{display:inline-flex;border:1.5px solid rgba(251,241,220,.38);border-radius:3px;overflow:hidden}.seg button{padding:10px 14px 9px;color:var(--dim)}.seg button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
 /* in the room */
@@ -69,7 +68,7 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 .talking #tabb,.talking #tix,.talking #tip{opacity:.0;pointer-events:none}.talking #say p{font-size:23px}.talking #say{bottom:calc(7vh + env(safe-area-inset-bottom))}
 .gm{position:fixed;inset:0;z-index:5;pointer-events:none}.gm button,.gm input,.gm [data-on]{pointer-events:auto}.gm.out{z-index:7}.gm.out button{position:absolute;left:calc(14px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));padding:10px 14px;background:rgba(20,16,14,.72);font-size:17px}.held #touch{display:none}body:not(.m-touch) .gm.out{display:none}
 /* where a controller is: always easy to see */
-.m-pad .paper :focus,.m-pad #bye :focus,.fx{outline:3px solid var(--gold)!important;outline-offset:3px;border-radius:4px}.m-pad .mn .it:focus{background:#f7dfc3;outline-offset:-2px}.m-pad .paper .seg :focus{outline-offset:-3px}.m-pad:has(.scrim) #tip{z-index:13;left:auto;right:calc(22px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));transform:none;background:rgba(10,6,5,.78);padding:6px 12px 5px;border-radius:5px}.m-pad:has(.mn) #tip{left:50%;right:auto;transform:translateX(-50%)}.keys .hd{grid-column:1/-1;margin-top:10px;opacity:.75}
+.m-pad .paper :focus,.fx{outline:3px solid var(--gold)!important;outline-offset:3px;border-radius:4px}.m-pad .mn .it:focus{background:#f7dfc3;outline-offset:-2px}.m-pad .paper .seg :focus{outline-offset:-3px}.m-pad:has(.scrim) #tip{z-index:13;left:auto;right:calc(22px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));transform:none;background:rgba(10,6,5,.78);padding:6px 12px 5px;border-radius:5px}.m-pad:has(.mn) #tip{left:50%;right:auto;transform:translateX(-50%)}.keys .hd{grid-column:1/-1;margin-top:10px;opacity:.75}
 /* the studio intro, on top of everything while the bar loads */
 #studio{position:fixed;inset:0;z-index:50;background:#0d0e13;overflow:hidden;touch-action:none;transition:opacity .45s}#studio img,#studio video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#studio img{opacity:0}#studio.logo img{opacity:1}#studio video{opacity:0}#studio.on video{opacity:1}#studio.logo video{opacity:0;transition:opacity .12s}
 #studio.tall{background:linear-gradient(#0c0b10 35%,#061017 65%)}#studio.whole img,#studio.whole video{transform:scale(var(--k));transition:transform .45s;-webkit-mask-image:linear-gradient(transparent,#000 8% 92%,transparent);mask-image:linear-gradient(transparent,#000 8% 92%,transparent)}#studio.gone{opacity:0;pointer-events:none}
@@ -81,7 +80,7 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 @media (max-width:720px){#say{bottom:auto;top:calc(66px + env(safe-area-inset-top))}.talking #say{bottom:auto;top:calc(26px + env(safe-area-inset-top))}#talk{right:0;left:0;width:auto;top:auto;bottom:0;transform:none;padding:16px 18px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(8,6,6,.86) 60%,transparent)}#talk .op{max-height:44vh}#talk .op button{padding-top:11px;padding-bottom:10px}#say p{font-size:18px}.cols{grid-template-columns:1fr;padding:4px 22px 10px}.ft{padding:10px 16px 18px;flex-wrap:wrap}.mn .ft{flex-wrap:nowrap}.mn .ft .go{padding:12px 20px 11px;font-size:19px}.paper .hd{padding:14px 52px 0}#tip{bottom:calc(224px + env(safe-area-inset-bottom));font-size:17px}.it{padding:9px 4px 8px}}
 /* every screen: --z makes the menus and captions grow on big monitors, fingers get bigger things to press, and phones held sideways get two columns */
 :root{--z:1}@media (min-width:1800px) and (min-height:900px){:root{--z:1.2}}@media (min-width:2400px) and (min-height:1200px){:root{--z:1.5}}@media (min-width:3400px) and (min-height:1700px){:root{--z:2.1}}
-.paper,#talk,#tabb,#tip,#say,#note,#score,#bye>*{zoom:var(--z)}
+.paper,#talk,#tabb,#tip,#say,#note,#score{zoom:var(--z)}
 .slip>.x,.set>.x{background:inherit;border-radius:50%}
 @media (pointer:coarse){.seg button{min-height:44px}.set label{min-height:50px}.set input[type=range]{height:44px}.set input[type=checkbox]{width:30px;height:30px}.set [data-s=tone] button{width:44px!important;height:44px!important}.x{width:46px;height:46px;right:10px;top:8px}.lnk{min-height:44px}.chip{min-height:44px;padding:8px 14px}.slip .tips button{min-height:46px}#talk .op button{min-height:46px;align-content:center}.mn .it{padding:8px 6px}}
 @media (max-width:380px){.set>.bd{padding:18px 16px 20px}.set label,.set .r{font-size:16px;gap:10px}.set .seg button{padding:7px 8px 6px;font-size:15px}.set [data-s=tone] button{width:36px!important}.mn .ft{gap:8px}.mn .ft .lnk{font-size:15px;text-align:left}.mn .it .n{font-size:16.5px}}
@@ -123,8 +122,7 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 <div id="talk" class="hide" role="group" aria-label="Conversation"></div>
 <div id="over"></div>
 <section id="start"><h1>Bandits Burger &amp; Dive</h1>
-<nav id="home" aria-label="Main menu"><button id="go" disabled aria-label="Play"></button><div id="hTime" role="group" aria-label="Time of day"></div><button id="hName"></button><button id="hSet" aria-label="Settings"></button><button id="hExit" aria-label="Exit"></button></nav><p id="msg" role="alert"></p></section>
-<section id="bye" class="hide" aria-label="Closed"><p>Good night. You can close this tab.</p><button id="byeBack">Go back</button></section>
+<nav id="home" aria-label="Main menu"><button id="go" disabled aria-label="Play"></button><div id="hTime" role="group" aria-label="Time of day"></div><button id="hName"></button><button id="hSet" aria-label="Settings"></button><a id="hExit" href="https://wabbilly.com/" aria-label="Back to wabbilly.com"></a></nav><p id="msg" role="alert"></p></section>
 <div id="studio"></div><script src="js/studio.js"></script>
 <script type="module" src="js/main.js"></script>
 </body></html>

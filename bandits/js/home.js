@@ -25,7 +25,7 @@ export class Home {
     const L = this.L = new Letters(G, HOURS, NAMES), T = $('#hTime'); T.innerHTML = HOURS.map((k) => `<button data-k="${k}" aria-label="${NAMES[k]}"></button>`).join('');
     this.hit = { go: $('#go'), name: $('#hName'), set: $('#hSet'), exit: $('#hExit') }; for (const b of T.children) { this.hit[b.dataset.k] = b; b.onclick = () => G.apply('time', b.dataset.k); }
     for (const k in this.hit) { const b = this.hit[k], hot = (v) => () => { if (v) L.hot = k; else if (L.hot === k) L.hot = null; const h = v && NAMES[k] ? k : null; if (h !== L.peek) { L.peek = h; if (L.go.face) L.label(); this.aim(); } }; b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hot(1)(); }); b.addEventListener('pointerleave', hot(0)); b.addEventListener('focus', () => { if (b.matches(':focus-visible') || G.pad.on) hot(1)(); }); b.addEventListener('blur', hot(0)); }
-    $('#hName').onclick = () => this.hour(1); $('#hSet').onclick = () => G.ui.settings(); $('#hExit').onclick = () => this.exit(); $('#byeBack').onclick = () => this.back(); L.ready.then(() => this.place());
+    $('#hName').onclick = () => this.hour(1); $('#hSet').onclick = () => G.ui.settings(); $('#hExit').onclick = (e) => this.exit(e); addEventListener('pageshow', (e) => { if (e.persisted && this.mode === 'out') { G.dip = 0; this.mode = 'home'; this.t = 0; } }); /* the browser's own Back button finds the page as it was left */ L.ready.then(() => this.place());
     addEventListener('keydown', (e) => this.keys(e)); this.sync();
   }
   hour(d) { const i = HOURS.indexOf(this.G.set.time); this.G.apply('time', HOURS[(i + d + HOURS.length) % HOURS.length]); }
@@ -33,6 +33,7 @@ export class Home {
   keys(e) {
     if (this.mode !== 'home' || !this.shown || this.G.ui.open || e.ctrlKey || e.metaKey || e.altKey) return; const row = [$('#go'), $('#hName'), $('#hSet'), $('#hExit')], n = row.length, a = document.activeElement, i = row.indexOf(a.closest?.('#hTime') ? row[1] : a);
     if (i < 0 && (e.code === 'Enter' || e.code === 'Space')) { e.preventDefault(); $('#go').click(); return; }
+    if (e.code === 'Space' && a.id === 'hExit') { e.preventDefault(); a.click(); return; } // a link does not answer to Space by itself
     if (e.code === 'ArrowDown' || e.code === 'ArrowUp') { e.preventDefault(); row[i < 0 ? 0 : (i + (e.code === 'ArrowDown' ? 1 : n - 1)) % n].focus(); }
     if (i < 2 && (e.code === 'ArrowLeft' || e.code === 'ArrowRight')) { e.preventDefault(); this.hour(e.code === 'ArrowLeft' ? -1 : 1); }
   }
@@ -64,12 +65,11 @@ export class Home {
   }
   /** the page is there: the sign catches, then the menu comes up */
   show() { if (this.shown) return; this.shown = true; this.t = 0; $('#start').classList.add('on'); }
-  /** exit: the sign and the letters go out, then the street. a page can't close its own tab in most browsers, so it says so and leaves a way back */
-  exit() {
-    const G = this.G; if (this.mode !== 'home') return; this.mode = 'out'; this.t = 0; G.unlock(); G.snd.c && G.snd.play('chain', null, .8); setTimeout(() => { G.dip = 1; }, this.still ? 0 : 420);
-    clearTimeout(this.bt); this.bt = setTimeout(() => { G.asleep = 1; try { window.close(); } catch { } $('#bye').classList.remove('hide'); $('#byeBack').focus({ preventScroll: true }); }, 1150);
+  /** back to wabbilly.com: the sign and the letters go out, then the street, and the site opens in this tab. inside another page (the test copy on claude.ai) the link opens a tab of its own */
+  exit(e) {
+    const G = this.G; if (window.top !== window || e.ctrlKey || e.metaKey || e.shiftKey) { $('#hExit').target = '_blank'; return; } e.preventDefault(); if (this.mode !== 'home') return; this.mode = 'out'; this.t = 0; G.unlock(); G.snd.c && G.snd.play('chain', null, .8); setTimeout(() => { G.dip = 1; }, this.still ? 0 : 200);
+    setTimeout(() => { location.href = $('#hExit').href; }, this.still ? 200 : 800);
   }
-  back() { const G = this.G; if (this.mode !== 'out') return; $('#bye').classList.add('hide'); G.asleep = 0; G.dip = 0; this.mode = 'home'; this.t = 0; }
   /** out of the bar and back to the sign, from wherever you are: sitting, talking, holding something, in the middle of a job. your tab stays open, orders nobody has started on are taken off it */
   leave() {
     const G = this.G; if (!G.playing || this.off) return; this.off = 1; G.unlock(); G.dip = 1; setTimeout(() => {

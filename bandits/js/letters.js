@@ -34,20 +34,20 @@ export class Letters {
     this.go = new Word(.30, .026); this.name = new Word(.088, .012); this.set = new Word(.088, .012); this.exit = new Word(.088, .012); this.in.add(this.go.g, this.name.g, this.set.g, this.exit.g);
     const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(54, 48, 4, 64, 64, 60); g.addColorStop(0, '#fff'); g.addColorStop(.5, '#e4e4e4'); g.addColorStop(.88, '#a2a2a2'); g.addColorStop(1, '#6e6e6e'); x.fillStyle = g; x.beginPath(); x.arc(64, 64, 58, 0, 7); x.fill(); const t = tex(c);
     this.lamps = hours.map((k) => { const m = new THREE.Mesh(new THREE.CircleGeometry(.030, 40), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, depthTest: false })), cup = new THREE.Mesh(new THREE.CylinderGeometry(.038, .038, .014, 40), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, depthTest: false })); cup.rotation.x = PI / 2; m.position.z = .013; cup.position.z = .005; cup.renderOrder = 51; m.renderOrder = 53; const o = new THREE.Group(); o.add(cup, m); this.in.add(o); return { k, o, m, cup, v: 0 }; });
-    this.ready = document.fonts.load('700 100px Sai', 'Play Settings Exit').then(() => { this.go.set('Play'); this.set.set('Settings'); this.exit.set('Exit'); this.label(); this.lay(); if (!this.gone) G.add(this.root); });
+    this.ready = document.fonts.load('700 100px Sai', 'Play Settings Back to wabbilly.com').then(() => { this.go.set('Play'); this.set.set('Settings'); this.exit.set('Back to wabbilly.com'); this.label(); this.lay(); if (!this.gone) G.add(this.root); });
   }
   label() { this.name.set(this.names[this.peek || this.G.set.time] || 'Night'); }
   /** one column: the way in, the six lamps, the hour they are set to, settings, and the way out.
       row = how tall a line is, wide = how far the lamps spread. the screen decides both (home.js), so a thumb always has room */
-  lay(row = this.row || .122, wide = this.wide || 0) {
-    const cap = this.go.size * .70, w = this.wide = max(wide, this.go.w), y1 = -cap - .034 - row * .5; this.row = row; this.go.g.position.set(0, -cap, 0); this.lamps.forEach((l, i) => l.o.position.set(.038 + (w - .076) * i / 5, y1, 0));
-    [this.name, this.set, this.exit].forEach((o, i) => o.g.position.set(0, y1 - row * (i + 1) - .032, 0)); this.high = cap + .034 + row * 4;
+  lay(row = this.row || .122, wide = this.lw || 0) {
+    const cap = this.go.size * .70, w = this.lw = max(wide, this.go.w), y1 = -cap - .034 - row * .5; this.row = row; this.go.g.position.set(0, -cap, 0); this.lamps.forEach((l, i) => l.o.position.set(.038 + (w - .076) * i / 5, y1, 0));
+    [this.name, this.set, this.exit].forEach((o, i) => o.g.position.set(0, y1 - row * (i + 1) - .032, 0)); this.high = cap + .034 + row * 4; this.wide = max(w, this.exit.w);
   }
   /** at: the point on the sign's plane the block hangs from. side = its right edge middle, else its top middle */
   place(at, side, k = 1) { const p = B(...at), r = new THREE.Vector3(R2, 0, -R2), u = new THREE.Vector3(0, 1, 0), n = new THREE.Vector3(R2, 0, R2), w = this.wide || .6; this.root.matrix.makeBasis(r, u, n).setPosition(p); this.in.scale.setScalar(k); this.in.position.set(side ? -w * k : -w * k / 2, side ? (this.high || .7) * k / 2 : 0, 0); this.root.updateMatrixWorld(true); this.k = k; }
   /** where to press for each thing: whole lines, touching each other, so there is nothing to miss between them */
   rects() {
-    const c = this.go.size * .7, h = this.row / 2, y1 = this.lamps[0].o.position.y, W = this.wide, p = (W - .076) / 10, R = { go: [-.03, -c - .034, max(W, this.go.w) + .03, .05] };
+    const c = this.go.size * .7, h = this.row / 2, y1 = this.lamps[0].o.position.y, W = this.lw, p = (W - .076) / 10, R = { go: [-.03, -c - .034, max(W, this.go.w) + .03, .05] };
     this.lamps.forEach((l) => { const x = l.o.position.x; R[l.k] = [x - p, y1 - h, x + p, y1 + h]; }); ['name', 'set', 'exit'].forEach((k, i) => { const y = y1 - this.row * (i + 1); R[k] = [-.03, y - h, max(this[k].w, W * .6) + .03, y + h]; }); return R;
   }
   step(dt, shown, t, leaving) {
