@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Billy Buteau</title>
-<meta name="description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.">
+<meta name="description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.">
 <link rel="canonical" href="https://wabbilly.com/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://wabbilly.com/"><meta property="og:title" content="Billy Buteau"><meta property="og:description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more."><meta property="og:image" content="https://wabbilly.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta property="og:url" content="https://wabbilly.com/"><meta property="og:title" content="Billy Buteau"><meta property="og:description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more."><meta property="og:image" content="https://wabbilly.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0d0f12">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <style>html{background:#0d0f12}body{margin:0;background:#0d0f12 linear-gradient(#1aa7d4,#1aa7d4) 0 0/100% calc(100vh - 48px) no-repeat}x-dc{display:none}</style>
@@ -14,11 +14,11 @@
 <script src="dc-runtime.js"></script>
 </head>
 <body>
-<noscript><h1>Billy Buteau</h1><p>Games, apps and websites by Billy Buteau in New York: Wabbaseball, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.</p><p><a href="https://wabbilly.com/wabbaseball/">Wabbaseball</a> · <a href="https://whatchannelaretheyankeeson.com">What Channel Are The Yankees On</a> · <a href="https://github.com/Wabbilly">GitHub</a></p></noscript>
+<noscript><h1>Billy Buteau</h1><p>Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.</p><p><a href="https://wabbilly.com/wabbaseball/">Wabbaseball</a> · <a href="https://wabbilly.com/bandits/">Bandits</a> · <a href="https://whatchannelaretheyankeeson.com">What Channel Are The Yankees On</a> · <a href="https://github.com/Wabbilly">GitHub</a></p></noscript>
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Bebas+Neue&amp;family=Fira+Code:wght@400;500&amp;family=Oswald:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;600;700&amp;family=Saira+Stencil+One&amp;family=Sora:wght@400;700&amp;family=Special+Elite&amp;family=VT323&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Bebas+Neue&amp;family=Fira+Code:wght@400;500&amp;family=Oswald:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;600;700&amp;family=Saira+Stencil+One&amp;family=Sora:wght@400;700&amp;family=Special+Elite&amp;family=VT323&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
 @property --srx{syntax:'<number>';inherits:true;initial-value:10}
 @property --sry{syntax:'<number>';inherits:true;initial-value:-12}
@@ -507,6 +507,79 @@ button{font-family:inherit}
 .bb-hw .bb-ttl{background:linear-gradient(90deg,#3b1258 0%,#6a2b8f 58%,#ff8a2a 100%) !important}
 .bb-hw .bb-h2{text-shadow:3px 3px 0 #5b2a86 !important}
 
+/* Bandits: the real corner of Bedford and Leroy at dusk, filmed out of the simulator. The tile is the front of the bar itself. Its four taps open one
+   after another and fill the tile with beer, the head stands over the rim, and when it has been drunk the bar is behind it. A finger is left in the
+   bottom that slops about when the page moves. BD draws the beer, bdFrame() runs it. Reduced motion or no 3D: the bar is simply open */
+.bb-scene-bd{--top:clamp(214px,calc(var(--sh) * .37),372px);--tap:clamp(168px,24vw,292px);padding:var(--top) 12px clamp(60px,8vw,104px);overflow:hidden;background:#232c3f}
+.bb-focus.bb-scene-bd .bb-bg{animation:none}
+.bb-tint-bd{background:#232c3f}
+.bb-bd-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#4c5f86,#2b3448 30%,#16181e 60%)}
+/* anchored at the real sign (32.6% 40%), so it always hangs just over the tile */
+.bb-bd-pl{position:absolute;left:50%;top:calc(var(--top) - 24px);width:max(100%,calc(var(--top) * 4.5));aspect-ratio:2880/1900;margin-left:-50%;translate:0 -32.84%;background:0 0/100% 100% no-repeat;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+[data-near] .bb-bd-pl{background-image:url(a/05b263c46c.webp)}
+.bb-bd-pl b{position:absolute;left:31.25%;top:17.368%;width:10.4167%;height:15.789%;background:0 0/100% 100% no-repeat;opacity:0}
+[data-near] .bb-bd-pl b{background-image:url(a/99f06c1143.webp)}
+[data-bd=wait] .bb-bd-pl b{opacity:1}
+[data-bd=go] .bb-bd-pl b{animation:bb-bd-catch .62s linear both}
+@keyframes bb-bd-catch{0%,22%{opacity:1}23%,38%{opacity:.1}39%,66%{opacity:1}67%,100%{opacity:0}}
+.bb-bd-fog{position:absolute;left:-10%;top:calc(var(--top) - 170px);width:220%;height:240px;background:0 0/50% 100% repeat-x;opacity:.20;filter:brightness(1.5);animation:bb-bd-drift 74s linear infinite}
+[data-near] .bb-bd-fog{background-image:url(a/2c354ecca2.webp)}
+.bb-bd-taps{position:absolute;z-index:0;right:40px;bottom:100%;width:var(--tap);aspect-ratio:730/520;overflow:hidden;pointer-events:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.45))}
+.bb-bd-taps img{position:absolute;left:0;top:0;display:block;width:100%;height:auto}
+.bb-bd-taps b{position:absolute;top:0;width:15.068%;height:62.5%;background:0 0/400% 100% no-repeat;transform-origin:50% 98%}
+[data-near] .bb-bd-taps b{background-image:url(a/c66209e361.webp)}
+.bb-bd-cv{position:absolute;left:0;top:0;z-index:3;display:block;pointer-events:none}
+.bb-focus .bb-card.bb-bd-card{animation:none}
+.bb-bd-card{position:relative}
+.bb-th-bd{--bg:#2a110a;--fg:#2a1712;--mut:#6d5140;--acc:#c8291f;--accfg:#fff6e4;--line:#c8963f;font-size:18px;padding:52px 12px 66px;background-color:var(--bg);background-position:50% 0;background-size:auto 100%;background-repeat:repeat-x}
+[data-near] .bb-th-bd{background-image:linear-gradient(180deg,rgba(18,6,3,0) 60px,rgba(18,6,3,.30) 100px,rgba(18,6,3,.52)),url(a/f2ed25d7e4.webp)}
+[data-bd=wait] .bb-th-bd>*,[data-bd=go]:not([data-full]) .bb-th-bd>*{opacity:0;pointer-events:none}
+/* the sign off the corner. Its tubes are still catching when the beer goes down */
+.bb-bd-ttl{position:relative;display:block;width:min(100%,276px);aspect-ratio:1018/970;margin:0 auto;filter:drop-shadow(0 8px 12px rgba(0,0,0,.6))}
+.bb-bd-ttl::before{content:'';position:absolute;inset:-22%;background:radial-gradient(50% 34% at 50% 32%,rgba(255,96,58,.42),rgba(255,96,58,0)),radial-gradient(52% 34% at 50% 72%,rgba(255,242,214,.30),rgba(255,242,214,0));pointer-events:none}
+.bb-bd-ttl img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.bb-bd-ttl img+img{opacity:0}
+[data-lit] .bb-bd-ttl img+img{animation:bb-bd-tube 1.5s linear both}
+[data-lit] .bb-bd-ttl::before{animation:bb-bd-glow 1.5s linear both}
+@keyframes bb-bd-tube{0%,18%{opacity:1}19%,27%{opacity:.35}28%,58%{opacity:1}59%,66%{opacity:.2}67%,74%{opacity:.7}75%,100%{opacity:0}}
+@keyframes bb-bd-glow{0%,58%{opacity:.1}59%,66%{opacity:.8}67%,74%{opacity:.3}75%,100%{opacity:1}}
+.bb-th-bd .bb-ar-ti{padding:14px 8px 4px}
+.bb-th-bd .bb-ar-tx{position:relative;align-items:center;gap:14px;padding:4px 8px 6px}
+/* the copy is an order ticket, the way the game hands them to you */
+.bb-bd-tk{position:relative;box-sizing:border-box;width:min(100%,348px);padding:13px 18px 21px;background:linear-gradient(180deg,rgba(120,84,40,.12),rgba(120,84,40,0) 26px),#f7ecd2;color:#2a1712;font-family:'Courier Prime','Courier New',monospace;rotate:-1.1deg;clip-path:polygon(0 0,100% 0,100% calc(100% - 7px),95% 100%,90% calc(100% - 7px),85% 100%,80% calc(100% - 7px),75% 100%,70% calc(100% - 7px),65% 100%,60% calc(100% - 7px),55% 100%,50% calc(100% - 7px),45% 100%,40% calc(100% - 7px),35% 100%,30% calc(100% - 7px),25% 100%,20% calc(100% - 7px),15% 100%,10% calc(100% - 7px),5% 100%,0 calc(100% - 7px))}
+.bb-bd-tk p{margin:0}
+.bb-bd-tk .bb-kick{padding-bottom:8px;border-bottom:3px solid #c8291f;color:#2a1712;font:700 16px/1.25 'Courier Prime','Courier New',monospace;letter-spacing:0;text-transform:none}
+.bb-bd-tk .bb-bio{padding-top:9px;color:#2a1712;font:400 18px/1.35 'Courier Prime','Courier New',monospace;text-wrap:balance}
+/* the button is the lit half of the sign */
+.bb-bd-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:4px 20px 3px;border:4px solid #241a12;border-radius:26px;background:radial-gradient(80% 90% at 50% 40%,#ff9068,#ea5038);box-shadow:0 0 22px rgba(255,98,58,.38),0 4px 10px rgba(0,0,0,.5);color:#fff4e0;font:700 22px/1 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.05em;text-transform:uppercase;text-shadow:0 2px 2px rgba(110,24,8,.6);cursor:pointer}
+.bb-bd-btn:hover,.bb-bd-btn:focus-visible{filter:brightness(1.12)}
+.bb-in .bb-bd-btn:focus-visible{outline:3px solid #ffd98c;outline-offset:3px}
+.bb-bd-btn:active{translate:0 1px}
+.bb-th-bd .bb-ar-reel{display:grid;grid-template-columns:minmax(0,1fr)}
+.bb-th-bd .bb-reel,.bb-th-bd .bb-capbar{grid-area:1/1}
+.bb-th-bd .bb-reel{align-self:start;border:0;outline:5px solid #b98a3c;outline-offset:0;box-shadow:0 0 0 7px #4d3412,0 0 0 8px #e6c27a,0 12px 26px 6px rgba(0,0,0,.6)}
+.bb-th-bd .bb-ar-reel{padding:14px 16px 14px}
+.bb-th-bd .bb-capbar{align-self:center;justify-content:space-between;margin:0;z-index:3;pointer-events:none}
+.bb-th-bd .bb-cap{display:none}
+.bb-th-bd .bb-rb{border:0;background:rgba(24,10,5,.62);color:#fbf1dc;pointer-events:auto}
+.bb-th-bd .bb-rb:hover,.bb-th-bd .bb-rb:focus-visible{background:#c8291f}
+/* the next picture is poured in over the last one */
+.bb-rt-pour .bb-sl.bb-prev{visibility:visible}
+.bb-rt-pour .bb-sl.bb-on{animation:bb-bd-in .7s cubic-bezier(.35,.1,.3,1) both}
+@keyframes bb-bd-in{0%{clip-path:polygon(0 100%,25% 100%,50% 100%,75% 100%,100% 100%,100% 100%,0 100%)}30%{clip-path:polygon(0 78%,25% 70%,50% 76%,75% 66%,100% 74%,100% 100%,0 100%)}60%{clip-path:polygon(0 36%,25% 46%,50% 36%,75% 44%,100% 34%,100% 100%,0 100%)}100%{clip-path:polygon(0 0,25% 0,50% 0,75% 0,100% 0,100% 100%,0 100%)}}
+@media (max-width:819px){.bb-bd-taps{right:10px}.bb-bd-pl{margin-left:calc(var(--top) * -1.88)}.bb-bd-ttl{width:min(76%,270px)}}
+@media (min-width:820px){
+.bb-th-bd{grid-template-columns:minmax(0,4.4fr) minmax(0,6.6fr);padding:62px 30px 74px 26px;background-size:100% 100%}
+.bb-th-bd .bb-ar-ti{padding:10px 8px 6px}
+.bb-th-bd .bb-ar-tx{padding:6px 8px 8px}
+.bb-th-bd .bb-ar-reel{padding:20px 10px 16px 20px;align-self:center}
+}
+@keyframes bb-bd-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+/* this tile has no window round it: it is the front of the bar */
+.bb-card.bb-bd-card{padding:0!important;background:none!important;box-shadow:0 3px 10px rgba(0,0,0,.34),0 26px 60px rgba(0,0,0,.46)!important}
+.bb-bd-card>.bb-ttl{display:none!important}
+.bb-in.bb-th-bd{margin-top:0;box-shadow:none}
+a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
 /* Cross Country Courier: Z: the game's own car and raider, filmed out of the game, on a stretch of its own desert road that runs
    along the top of the window. It waits until the tile is in the lower half of the screen, then plays in real time: the car tears in with a raider
    on its tail, the side gunner fires, the truck goes over, the car slides to a stop and its dust rolls down the window as it opens.
@@ -706,6 +779,10 @@ button{font-family:inherit}
                 <div aria-hidden="true" class="bb-cc-road"></div>
               </sc-if>
 
+              <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
+                <div aria-hidden="true" class="bb-bd-bg"><i class="bb-bd-pl"><b></b></i><i class="bb-bd-fog"></i></div>
+              </sc-if>
+
               <sc-if value="{{f.isWabb}}" hint-placeholder-val="{{ false }}">
                 <div aria-hidden="true" class="bb-pin">
                   <div class="bb-park">
@@ -780,6 +857,9 @@ button{font-family:inherit}
               </sc-if>
 
               <article class="{{f.cardCls}}" style="padding: 3px; background: #d4d0c8; box-shadow: inset -1px -1px #404040, inset 1px 1px #d4d0c8, inset -2px -2px #808080, inset 2px 2px #ffffff, 6px 6px 0 rgba(0,0,0,0.35)">
+                <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
+                  <div aria-hidden="true" class="bb-bd-taps"><img loading="lazy" decoding="async" src="a/57677d5f92.webp" alt="" width="730" height="946"><b style="left:4.13%;background-position:0 0"></b><b style="left:30.08%;background-position:33.333% 0"></b><b style="left:56.03%;background-position:66.667% 0"></b><b style="left:82.15%;background-position:100% 0"></b></div>
+                </sc-if>
                 <sc-if value="{{f.hw}}" hint-placeholder-val="{{ false }}"><svg class="bb-web bb-web-l" aria-hidden="true" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"><path d="M0 0 L64 6 M0 0 L58 30 M0 0 L42 50 M0 0 L22 62 M0 0 L5 64"/><path d="M13 1 Q11 6 12 6 Q9 10 10 12 Q6 13 5 15 Q2 15 1 16"/><path d="M28 3 Q24 10 26 13 Q20 20 21 25 Q14 27 11 32 Q5 32 2 33"/><path d="M44 4 Q38 15 40 21 Q31 31 32 38 Q22 41 17 47 Q8 48 3 49"/><path d="M60 6 Q52 21 55 28 Q42 42 42 50 Q30 54 22 61 Q11 62 4 63"/></g></svg><svg class="bb-web bb-web-r" aria-hidden="true" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"><path d="M0 0 L64 6 M0 0 L58 30 M0 0 L42 50 M0 0 L22 62 M0 0 L5 64"/><path d="M13 1 Q11 6 12 6 Q9 10 10 12 Q6 13 5 15 Q2 15 1 16"/><path d="M28 3 Q24 10 26 13 Q20 20 21 25 Q14 27 11 32 Q5 32 2 33"/><path d="M44 4 Q38 15 40 21 Q31 31 32 38 Q22 41 17 47 Q8 48 3 49"/><path d="M60 6 Q52 21 55 28 Q42 42 42 50 Q30 54 22 61 Q11 62 4 63"/></g><path d="M47 0 V30" stroke="#dddddd" stroke-opacity="0.7" stroke-width="0.8"/><g fill="#1a1418"><circle cx="47" cy="33" r="3.2"/><circle cx="47" cy="29.5" r="1.8"/></g><path d="M44 31 L40 28 M44 33 L39 33 M44 35 L40 38 M50 31 L54 28 M50 33 L55 33 M50 35 L54 38" stroke="#1a1418" stroke-width="0.9"/></svg></sc-if>
                 <div class="bb-ttl" style="display: flex; align-items: center; gap: 8px; height: 28px; padding: 0 8px; background: linear-gradient(90deg, #0a246a 0%, #24509c 62%, #a6caf0 100%); color: #ffffff; font-weight: 700; font-size: 15px">
                   <img class="bb-px" src="{{f.ico}}" alt="" width="18" height="18" style="flex: 0 0 auto; display: block; width: 18px; height: 18px">
@@ -831,6 +911,9 @@ button{font-family:inherit}
                     </sc-if>
                     <sc-if value="{{f.isCourier}}" hint-placeholder-val="{{ false }}">
                       <h3 style="margin: 0"><img class="bb-cc-logo" loading="lazy" decoding="async" src="a/6cf6c41563.webp" alt="Cross Country Courier: Z" width="932" height="427"></h3>
+                    </sc-if>
+                    <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
+                      <h3 class="bb-bd-ttl"><img loading="lazy" decoding="async" src="a/75f959bdf3.webp" alt="Bandits Burger and Dive" width="1018" height="970"><img loading="lazy" decoding="async" src="a/9575af7a71.webp" alt="" width="1018" height="970"></h3>
                     </sc-if>
                     <sc-if value="{{f.isRecruit}}" hint-placeholder-val="{{ false }}">
                       <h3 class="bb-rc-h">
@@ -897,6 +980,10 @@ button{font-family:inherit}
 
                   <!-- left, under the title: the brief -->
                   <div class="bb-ar-tx">
+                    <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
+                      <div class="bb-bd-tk"><p class="bb-kick">{{f.tag}}</p><p class="bb-bio">{{f.bio}}</p></div>
+                      <a class="bb-bd-btn" href="{{f.url}}">{{f.cta}}</a>
+                    </sc-if>
                     <sc-if value="{{f.stdTx}}" hint-placeholder-val="{{ true }}">
                       <p class="bb-kick">{{f.tag}}</p>
                       <p class="bb-bio">{{f.bio}}</p>
@@ -940,6 +1027,9 @@ button{font-family:inherit}
               </div>
               <sc-if value="{{f.isCourier}}" hint-placeholder-val="{{ false }}">
                 <canvas id="bb-cc" aria-hidden="true" class="bb-cc-cv"></canvas>
+              </sc-if>
+              <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
+                <canvas id="bb-bd" aria-hidden="true" class="bb-bd-cv"></canvas>
               </sc-if>
             </section>
           </sc-if>
@@ -1101,9 +1191,67 @@ button{font-family:inherit}
 // public site key of the bot check. Both empty: the form only shows a notice and nothing leaves the page.
 const BB_CONTACT_API = "";
 const BB_TURNSTILE_KEY = "";
-const BB_X = {"09f6f99e149860a92d3642004a3d987c":"webp","0e5cbe801cbc05c7cdc381f1750da564":"webp","0f3bb0075bf1c63b9995b6fce186914f":"png","10c2fbf744221cfee9410044e623edc7":"webp","137a68ff89f4030355b2e4d10ee8fb41":"webp","15be73c769891b92e8d09d833e674f91":"png","1b7d397d50b95755470ef26c87f9e334":"jpg","224f798d2364d64aace02eac84e44710":"png","226a61f21936d6d2971ff9deaf8cc2d4":"webp","2673bfe6bf289018e0c9ae6a32de7993":"webp","27d26a68cec652024776453fb327c05e":"png","284093d6c92006ab64229f7ccc37c069":"jpg","285e01e6de0b4636b4793d681c9e77a2":"webp","28fc7bc8d72ba0ec9e3735ef52f9937a":"webp","32354dc03a1182a2a347ffaaa587d82a":"webp","350ab6a2cec9f1f21247669deee2e559":"png","36afc702ac2eb3bb74c81693d579e733":"webp","37d3c95f812737def5b54bf1fb6793c3":"png","397437e0027b3bb425f9f94bc2bc5010":"jpg","5225148f50b26f65c875729f09a3180a":"png","566656171c18ed044acab1febc68e5c3":"png","578c20fae33698719015b4e19d0736d7":"png","57fe371da3d86be2393a52f43d3ca5db":"png","59fa2a9441713a9ad7237e3c69e0bc32":"png","61140aef461146b61517429989904ae4":"webp","646fbefff7e48c30f93da7bacd5f19a5":"png","648b1e4e2e76630faf9c0ab5fd235e9e":"png","6cf6c41563e7f477cbc1a3e9b4717724":"webp","718adf88a7f94cb1afa7251f01cd3eab":"webp","81ba3f960bf2a3b784be575c82613f02":"png","821c69f293d3f439d4c9ae07703a6223":"png","894df854b277852bd2953f36a853eb87":"png","8a9366e16c37a1c6f3d8b4ee371c9b20":"png","9cf55ec60ec9e66ee9623be476714214":"webp","a03f12273d29bd6a3cd32510d17733d2":"png","a227ae43bea7272aa7e26938bf31a060":"webp","a24c85d6c7af83f7a9cfaafdb93b9a54":"webp","a9134b7f73138351318cb6ef634d7a36":"png","aeca25a2fe7b496b77a754fcb26f7bcc":"webp","b35384b69f2d40a878956dbc5ac3b07a":"jpg","bdc92cdcff23d2c0b7989908c6114c62":"png","be2569d537ba6e9e2be764fa3dadb700":"png","bfab20df3bb6072858eade72862d2459":"webp","c0fd778a679200be60d8ed01f763ef2b":"woff2","c4a96ed5c896e38167257d85dab74113":"webp","ca18e09ea9d43f23129e26e1282f3198":"webp","cc86868bf7f9239efb4d254cce39b1ab":"png","d475ca66553bd5401923a43c84a0fc95":"webp","dc4d05c49e833a87add90f6d62296291":"webp","e195bbf7f75b9ebcaf713b6d8d002dd5":"jpg","e4b42ecbcab72e556e2d3a57ceaa8afc":"png","e53d62b26a0d8a7d3f48f559618ffd1d":"png","e7ee402edc028e53eb3c1b7013c7ba92":"webp","ea05d6f16ac76a82851db6cb0a6f6831":"png","ec7cdd97ce377577cdbb845a1de29e81":"png","ed2eb71f15d998482afdf271896a9e79":"png","f22391d95562bc7c63cdeff75b3c5ca1":"jpg","f98d6768cc2715c9fdfeb4055e217f1b":"png","5c6a9a35a7006598bbb4ccf2ac11f4f9":"webp","ce6e0345b6d79e6b268b1bcb0fe59faa":"webp","2aab6a3e47ca108daeb64db7861bc81c":"webp","43911432d93eab017155c7f2c99d273b":"webp","7b0ab2f0aa2fd7e072e2647e621901b5":"webp"};
+const BB_X = {"09f6f99e149860a92d3642004a3d987c":"webp","0e5cbe801cbc05c7cdc381f1750da564":"webp","0f3bb0075bf1c63b9995b6fce186914f":"png","10c2fbf744221cfee9410044e623edc7":"webp","137a68ff89f4030355b2e4d10ee8fb41":"webp","15be73c769891b92e8d09d833e674f91":"png","1b7d397d50b95755470ef26c87f9e334":"jpg","224f798d2364d64aace02eac84e44710":"png","226a61f21936d6d2971ff9deaf8cc2d4":"webp","2673bfe6bf289018e0c9ae6a32de7993":"webp","27d26a68cec652024776453fb327c05e":"png","284093d6c92006ab64229f7ccc37c069":"jpg","285e01e6de0b4636b4793d681c9e77a2":"webp","28fc7bc8d72ba0ec9e3735ef52f9937a":"webp","32354dc03a1182a2a347ffaaa587d82a":"webp","350ab6a2cec9f1f21247669deee2e559":"png","36afc702ac2eb3bb74c81693d579e733":"webp","37d3c95f812737def5b54bf1fb6793c3":"png","397437e0027b3bb425f9f94bc2bc5010":"jpg","5225148f50b26f65c875729f09a3180a":"png","566656171c18ed044acab1febc68e5c3":"png","578c20fae33698719015b4e19d0736d7":"png","57fe371da3d86be2393a52f43d3ca5db":"png","59fa2a9441713a9ad7237e3c69e0bc32":"png","61140aef461146b61517429989904ae4":"webp","646fbefff7e48c30f93da7bacd5f19a5":"png","648b1e4e2e76630faf9c0ab5fd235e9e":"png","6cf6c41563e7f477cbc1a3e9b4717724":"webp","718adf88a7f94cb1afa7251f01cd3eab":"webp","81ba3f960bf2a3b784be575c82613f02":"png","821c69f293d3f439d4c9ae07703a6223":"png","894df854b277852bd2953f36a853eb87":"png","8a9366e16c37a1c6f3d8b4ee371c9b20":"png","9cf55ec60ec9e66ee9623be476714214":"webp","a03f12273d29bd6a3cd32510d17733d2":"png","a227ae43bea7272aa7e26938bf31a060":"webp","a24c85d6c7af83f7a9cfaafdb93b9a54":"webp","a9134b7f73138351318cb6ef634d7a36":"png","aeca25a2fe7b496b77a754fcb26f7bcc":"webp","b35384b69f2d40a878956dbc5ac3b07a":"jpg","bdc92cdcff23d2c0b7989908c6114c62":"png","be2569d537ba6e9e2be764fa3dadb700":"png","bfab20df3bb6072858eade72862d2459":"webp","c0fd778a679200be60d8ed01f763ef2b":"woff2","c4a96ed5c896e38167257d85dab74113":"webp","ca18e09ea9d43f23129e26e1282f3198":"webp","cc86868bf7f9239efb4d254cce39b1ab":"png","d475ca66553bd5401923a43c84a0fc95":"webp","dc4d05c49e833a87add90f6d62296291":"webp","e195bbf7f75b9ebcaf713b6d8d002dd5":"jpg","e4b42ecbcab72e556e2d3a57ceaa8afc":"png","e53d62b26a0d8a7d3f48f559618ffd1d":"png","e7ee402edc028e53eb3c1b7013c7ba92":"webp","ea05d6f16ac76a82851db6cb0a6f6831":"png","ec7cdd97ce377577cdbb845a1de29e81":"png","ed2eb71f15d998482afdf271896a9e79":"png","f22391d95562bc7c63cdeff75b3c5ca1":"jpg","f98d6768cc2715c9fdfeb4055e217f1b":"png","5c6a9a35a7006598bbb4ccf2ac11f4f9":"webp","ce6e0345b6d79e6b268b1bcb0fe59faa":"webp","2aab6a3e47ca108daeb64db7861bc81c":"webp","43911432d93eab017155c7f2c99d273b":"webp","7b0ab2f0aa2fd7e072e2647e621901b5":"webp","05b263c46c008c97e6a765228c8fa609":"webp","99f06c11437407b19350986d528e9753":"webp","2c354ecca2e47b20c3557c81cbac4307":"webp","c66209e361b2d6dfc47e4af8e58c2798":"webp","f2ed25d7e4caad3a0000e4d0d4235ec1":"webp","57677d5f92c7ff03c30ece52207f0143":"webp","75f959bdf3bc4c60bd58d6b48348e144":"webp","9575af7a7121b7ab49c4a4c73eb84db3":"webp","f8ebc9bc781cf0879dd507b45f6b04cd":"png","62a7aadf885e7f16d725e5f4ad9603a6":"webp","ed0357d8fd9e6d5650e68d0b65951ce5":"webp","3ec484c2a6d808ba9edde4d73b995cf2":"webp","c236348e0939bb3a31b6c90f55fdf28e":"webp","80ea572f16778fd55991331a6e27b369":"webp"};
 const BB_A = (id) => 'a/' + String(id).slice(0, 10) + '.' + (BB_X[id] || 'png');
-const DEFAULT_PLAN = [{"t": "top"}, {"t": "head", "id": "games"}, {"t": "scene", "id": "wabbaseball", "g": "games"}, {"t": "scene", "id": "courier", "g": "games"}, {"t": "scene", "id": "fbfl", "g": "games"}, {"t": "head", "id": "apps"}, {"t": "scene", "id": "skipman", "g": "apps"}, {"t": "scene", "id": "yankees", "g": "apps"}, {"t": "card"}, {"t": "shut"}];
+const DEFAULT_PLAN = [{"t": "top"}, {"t": "head", "id": "games"}, {"t": "scene", "id": "wabbaseball", "g": "games"}, {"t": "scene", "id": "bandits", "g": "games"}, {"t": "scene", "id": "courier", "g": "games"}, {"t": "scene", "id": "fbfl", "g": "games"}, {"t": "head", "id": "apps"}, {"t": "scene", "id": "skipman", "g": "apps"}, {"t": "scene", "id": "yankees", "g": "apps"}, {"t": "card"}, {"t": "shut"}];
+// Bandits: the beer. One flat picture drawn by a shader: four streams, a body of beer that fills the tile, a head of foam, and what clings to the
+// glass on the way down. bdFrame() runs the taps and the level; the numbers here are css pixels, measured from the tile's bottom left corner
+const BD = (() => {
+  const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const FS = `precision highp float;
+uniform vec2 O,C;uniform float D,T,L,F,A,B,E,LA,LM,SY,K,FR;uniform vec4 TX,HD,TL;
+float h1(float n){return fract(sin(n*127.1)*43758.5453);}
+vec2 h2(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=h2(i).x,b=h2(i+vec2(1,0)).x,c=h2(i+vec2(0,1)).x,d=h2(i+vec2(1,1)).x;return mix(mix(a,b,f.x),mix(c,d,f.x),f.y);}
+float fb(vec2 p){return vn(p)*.5+vn(p*2.03+7.)*.28+vn(p*4.1+3.)*.15+vn(p*8.3)*.07;}
+vec2 wo(vec2 p){vec2 i=floor(p),f=fract(p);float a=9.,b=9.;for(int y=-1;y<2;y++)for(int x=-1;x<2;x++){vec2 g=vec2(x,y),o=h2(i+g),r=g+o*.86-f;float d=dot(r,r);if(d<a){b=a;a=d;}else if(d<b)b=d;}return sqrt(vec2(a,b));}
+float surf(float x){float u=x/C.x;return L+A*(u-.5)*C.x+B*cos(6.2832*u)+E*cos(12.566*u+.6)+K*(sin(x*.031+T*4.1)*2.2+sin(x*.073-T*6.7)*1.1);}
+float bub(vec2 p,float s,float v,float n){vec2 q=vec2(p.x+sin(p.y*.045+n)*2.,p.y-T*v)/s,i=floor(q),f=fract(q);vec2 r=h2(i+n);if(r.x<.62)return 0.;float R=.10+.20*r.y*r.y,d=length(f-.5-(r-.5)*.5);return smoothstep(R,R-.09,d)*(.35+.65*smoothstep(R*.35,R,d))*(1.-.6*smoothstep(R*.9,0.,length(f-.5-(r-.5)*.5-vec2(-.25,.3)*R)));}
+void main(){
+  vec2 p=gl_FragCoord.xy/D+O;vec4 o=vec4(0.);float px=1./D,u=p.x/C.x,s=surf(clamp(p.x,0.,C.x)),ins=smoothstep(-px,px,p.x)*smoothstep(-px,px,C.x-p.x);
+  float bump=0.,plume=0.;
+  for(int i=0;i<4;i++){float x=i==0?TX.x:i==1?TX.y:i==2?TX.z:TX.w,hd=i==0?HD.x:i==1?HD.y:i==2?HD.z:HD.w,tl=i==0?TL.x:i==1?TL.y:i==2?TL.z:TL.w;
+    float on=smoothstep(18.,-18.,hd-s)*smoothstep(-8.,30.,tl-s);float dx=p.x-x;bump+=on*exp(-dx*dx/900.);float dp=max(0.,s-p.y),w=16.+dp*.42;plume+=on*exp(-dx*dx/(w*w))*exp(-dp/(60.+L*.45));}
+  // beer
+  if(ins>0.&&p.y<s+2.&&L>.5){float d=s-p.y,h=max(L,40.);vec3 c=mix(vec3(.985,.69,.165),vec3(.72,.325,.03),smoothstep(0.,h*1.05,d));
+    c*=.86+.30*exp(-pow((u-.5)*2.2,2.));c+=vec3(.16,.10,.02)*(fb(vec2(p.x*.006+T*.05,p.y*.0022))-.45);
+    float ed=min(p.x,C.x-p.x);c*=1.-.40*exp(-ed*ed/140.);c+=vec3(.42,.30,.10)*exp(-pow(ed-5.,2.)/3.);c*=1.-.35*exp(-p.y*p.y/220.);
+    float b=bub(p,9.,46.,1.)*.75+bub(p,15.,64.,5.)*.9+bub(p,25.,88.,9.)*step(90.,C.y*.3+L);c+=vec3(1.,.86,.52)*b*(.36+.5*plume);
+    float sw=fb(vec2(p.x*.022,p.y*.017+T*1.5)+fb(p*.013-T*.4)*2.2);float cl=smoothstep(.12,.92,sw+.10*vn(p*.16+vec2(0.,-T*3.)));c=mix(c,vec3(1.,.90,.64),clamp(plume*1.35*cl,0.,.86));c+=vec3(.10,.08,.04)*plume*(vn(p*.33+vec2(0.,T*5.))-.5);
+    float al=smoothstep(-1.,1.,d);o=vec4(c,1.)*al;}
+  // foam
+  float rag=fb(vec2(p.x*.017,T*.35))*.62+fb(vec2(p.x*.055+9.,T*.6))*.38,ft=s+F*(.62+.62*rag)+bump*(9.+F*.42),fbm=s-F*(.30+.75*fb(vec2(p.x*.03,p.y*.045-T*.9)));
+  float lip=C.y-1.;if(ft>lip){float e=min(p.x,C.x-p.x),dome=lip+(ft-lip)*sqrt(clamp(e/70.,0.,1.));ft=dome;}
+  if(ins>0.&&F>.4){float m=smoothstep(ft+px,ft-px,p.y)*smoothstep(fbm-3.,fbm+5.,p.y);if(m>0.){float g1=wo(p*.17+vec2(0.,-T*.10)).x,g2=wo(p*.40+5.).x,big=wo(p*.060+vec2(2.,-T*.05)).x,q=clamp((p.y-fbm)/max(ft-fbm,1.),0.,1.);
+    vec3 f=mix(vec3(.93,.77,.46),vec3(1.,.968,.88),smoothstep(0.,.55,q));f*=.94+.07*smoothstep(.85,.15,g1)*(.4+.6*vn(p*.05))+.035*smoothstep(.8,.2,g2);f*=1.-.10*smoothstep(.20,.11,big)*smoothstep(.06,.12,big)*smoothstep(.75,.2,q);f*=.97+.05*fb(p*.035);f*=1.-.16*smoothstep(8.,0.,ft-p.y)*(1.-smoothstep(3.,0.,ft-p.y));f*=1.-.10*smoothstep(24.,0.,min(p.x,C.x-p.x));o=mix(o,vec4(min(f,1.),1.),m);}}
+  // lacing and the last thin film, left on the glass as it goes down
+  if(LA>.003&&ins>0.&&p.y>ft-2.&&p.y<LM){float up=p.y-ft,n=fb(vec2(p.x*.011+3.,p.y*.026)),y2=p.y+(1.-LA)*26.,hole=smoothstep(.06,.42,wo(vec2(p.x,y2)*.105).x),band=smoothstep(.46,.80,fb(vec2(p.x*.0085+3.,y2*.020))+.09*sin(y2*.043+n*4.));float a=band*(.80+.20*hole)*(.72+.28*vn(vec2(p.x,y2)*.3))*LA*.62;a=max(a,.55*exp(-up/26.)*LA);vec3 f=mix(vec3(1.,.95,.82),vec3(.98,.78,.36),exp(-up/40.)*.6);a*=smoothstep(LM,LM-24.,p.y);a=clamp(a,0.,.92);o=o+vec4(f,1.)*a*(1.-o.a);}
+  // the streams, in front of everything until they meet the beer
+  for(int i=0;i<4;i++){float x=i==0?TX.x:i==1?TX.y:i==2?TX.z:TX.w,hd=i==0?HD.x:i==1?HD.y:i==2?HD.z:HD.w,tl=i==0?TL.x:i==1?TL.y:i==2?TL.z:TL.w;if(tl<=hd)continue;
+    float bt=max(hd,surf(x)+F*.35),fall=clamp((SY-p.y)/260.,0.,1.),w=FR*(1.-.30*fall)+.7*sin(p.y*.09+T*34.+float(i))*fall,dx=(p.x-x-sin(p.y*.012-T*9.+float(i)*2.)*1.1*fall)/w;
+    w*=smoothstep(-2.,14.,p.y-bt)*smoothstep(1.,-9.,p.y-tl)*.35+.65;float m=smoothstep(1.,1.-1.5*px/w*1.4,abs(dx))*step(bt,p.y)*step(p.y,min(tl,SY));
+    if(m>0.){vec3 c=i==0?vec3(.86,.36,.07):i==1?vec3(1.,.80,.36):i==2?vec3(.98,.70,.17):vec3(.95,.56,.08);float v=vn(vec2(dx*2.6+float(i)*9.,p.y*.020+T*11.));c*=.80+.42*v;c+=vec3(.55,.45,.25)*exp(-pow((dx+.38)/.16,2.))+vec3(.22,.14,.04)*exp(-pow((dx-.55)/.14,2.));c*=1.-.30*pow(abs(dx),4.);o=mix(o,vec4(min(c,1.),1.),m);}}
+  gl_FragColor=o;}`;
+  const make = (cv) => {
+    const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'low-power' }); if (!gl) return null;
+    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(o)); return o; };
+    const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr); if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(pr));
+    gl.useProgram(pr); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
+    const U = {}; ['O', 'C', 'D', 'T', 'L', 'F', 'A', 'B', 'E', 'LA', 'LM', 'SY', 'K', 'FR', 'TX', 'HD', 'TL'].forEach((n) => { U[n] = gl.getUniformLocation(pr, n); }); gl.disable(gl.BLEND);
+    return { draw: (s) => {
+      const w = Math.round(s.w * s.d), h = Math.round(s.h * s.d); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } gl.viewport(0, 0, w, h);
+      gl.uniform2f(U.O, s.ox, s.oy); gl.uniform2f(U.C, s.cw, s.ch); ['D', 'T', 'L', 'F', 'A', 'B', 'E', 'LA', 'LM', 'SY', 'K', 'FR'].forEach((n) => gl.uniform1f(U[n], s[n === 'D' ? 'd' : n])); ['TX', 'HD', 'TL'].forEach((n) => gl.uniform4fv(U[n], s[n])); gl.drawArrays(gl.TRIANGLES, 0, 3);
+    } };
+  };
+  const cl = (x) => Math.max(0, Math.min(1, x)), sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+  // seconds: the sign catches, the taps go down one after another, the tile fills, the head stands over the rim, and then somebody drinks it
+  const OPEN = [0.42, 0.55, 0.68, 0.81], SHUT = [1.98, 2.04, 2.10, 2.16], FULL = 2.3, SIP = 2.62, DOWN = 3.72, END = 5.3;
+  const angle = (i, t) => 58 * (sm(OPEN[i], OPEN[i] + 0.2, t) - sm(SHUT[i], SHUT[i] + 0.16, t));
+  const fall = (dt) => (dt <= 0 ? 0 : 420 * dt + 1650 * dt * dt);
+  const level = (t, ch, rest) => { const k = cl((t - 0.80) / (FULL - 0.80)), up = ch * (0.10 * k + 0.90 * k * k * (3 - 2 * k)); if (t < SIP) return up; const q = cl((t - SIP) / (DOWN - SIP)); return ch + (rest - ch) * (q < 0.5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2); };
+  const foam = (t, rest) => t < 0.8 ? 0 : t < SIP ? 10 + 34 * sm(0.8, 1.9, t) : 44 + (rest - 44) * sm(SIP, DOWN + 0.2, t);
+  return { make: make, OPEN: OPEN, SHUT: SHUT, FULL: FULL, SIP: SIP, DOWN: DOWN, END: END, angle: angle, fall: fall, level: level, foam: foam, sm: sm };
+})();
 class Component extends DCLogic {
   componentDidMount() {
     if (super.componentDidMount) super.componentDidMount();
@@ -1189,6 +1337,7 @@ class Component extends DCLogic {
         if (!(ms - this._nearAt < 300)) { this._nearAt = ms; for (const el of document.querySelectorAll('.bb-scene:not([data-near])')) { const n = el.getBoundingClientRect(); if (n.top < window.innerHeight * 3.5) el.setAttribute('data-near', ''); } }
         this.koFrame(ms);
         this.ccFrame(ms);
+        this.bdFrame(ms);
         if (watch('bb-flap', 'flap') && this._vis.flap) this.flapTick(ms);
         const cv = watch('bb-sea', 'sea');
         if (!cv || !cv.getContext || !this._vis.sea) return;
@@ -1256,6 +1405,52 @@ class Component extends DCLogic {
     const w2 = Math.round(W * d), h2 = Math.round(h * d); if (cv.width !== w2 || cv.height !== h2) { cv.width = w2; cv.height = h2; cv.style.height = h + 'px'; }
     const g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w2, h2); g.setTransform(d, 0, 0, d, 0, 0);
     this.ccDraw(g, k, { t: t, u: u, W: W, L: c.left - r.left, cw: c.width, ch: c.height, gy: ct - u * 0.5, H: H, h: h, loop: loop });
+  }
+  // Bandits: the taps are shut until the tile is in the lower half of the screen, then they open and it is all played in real time.
+  // Without 3D, or with reduced motion, the bar is simply there
+  bdFrame(ms) {
+    const cv = document.getElementById('bb-bd'), k = this._bd || (this._bd = { el: null, st: '' });
+    if (!cv) { k.el = null; return; }
+    const el = cv.parentElement;
+    if (k.el !== el) { Object.assign(k, { el: el, st: '', ms: 0, v: 0, eng: null, box: null, a: 0, va: 0, b: 0, vb: 0, e: 0, ve: 0, rest: 0, card: el.querySelector('.bb-bd-card'), taps: el.querySelector('.bb-bd-taps') }); k.hs = k.taps ? [].slice.call(k.taps.querySelectorAll('b')) : []; for (let p = el.parentElement; p; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowY)) { k.box = p; break; } }
+    if (!k.box || !k.card || !k.taps) return;
+    const H = k.box.clientHeight; if (H < 50) { k.ms = 0; return; }
+    const r = el.getBoundingClientRect(), top = k.box.getBoundingClientRect().top, c = k.card.getBoundingClientRect(), y0 = (r.top - top) / H, y = (c.top - top) / H, dt = Math.min(250, ms - k.ms) / 1000;
+    const v0 = k.v; if (k.ms && dt > 0) k.v += ((k.y - y) / dt - k.v) * 0.3;
+    k.y = y; k.ms = ms;
+    const set = (v) => { if (k.st === v) return; k.st = v; if (v) el.setAttribute('data-bd', v); else el.removeAttribute('data-bd'); if (v !== 'go') { el.removeAttribute('data-full'); k.hs.forEach((h) => { h.style.transform = ''; }); if (v) el.removeAttribute('data-lit'); } };
+    const calm = this._calm || !el.classList.contains('bb-focus'), far = y0 > 2.2 || (r.bottom - top) / H < -1.2;
+    if (far) { if (y0 > 1 && !calm && !k.dead) set('wait'); else set(''); return; }
+    if (!k.eng && !k.dead && !calm) { try { k.eng = BD.make(cv); if (k.eng) cv.addEventListener('webglcontextlost', () => { k.dead = true; }, { once: true }); } catch (e) { k.eng = null; } if (!k.eng) k.dead = true; }
+    if (k.dead || calm) { set(''); if (cv.style.display !== 'none') cv.style.display = 'none'; return; }
+    if (k.st === '') { if (y0 > 1) set('wait'); }
+    else if (k.st === 'wait') { if (y < 0.62 + Math.max(0, Math.min(0.16, k.v * 0.18))) { if (y > -0.25) { k.t = 0; k.t0 = -9; k.a = k.va = k.b = k.vb = k.e = k.ve = 0; set('go'); this.setState((s) => ({ reel: Object.assign({}, s.reel, { bandits: { i: 0, p: -1, k: 0 } }) })); } else set(''); } }
+    else if (y0 > 1) set('wait');
+    if (r.bottom < top || r.top > top + H) return;
+    const W = c.width, CH = c.height, go = k.st === 'go', S = BD, q = k.taps.getBoundingClientRect(), up = q.bottom - (q.top + q.width * 0.6496), rest = Math.min(30, 20 + W * 0.01);
+    let t = 99; if (go) { k.t += dt * Math.max(y < -0.1 ? 5 : y < 0.04 ? 1.7 : 1, 1 + 2.4 * Math.max(0, Math.min(1.5, k.v))); t = k.t; if (t >= S.END) { set(''); t = 99; } }
+    // the beer slops about: three standing waves on springs, pushed by the page, the pointer, the taps and the last gulp
+    { const n = Math.max(1, Math.ceil(dt / 0.02)), h = dt / n, jolt = Math.max(-3, Math.min(3, k.v - v0)), ptr = this._ptr || {}, over = Date.now() - (ptr.t || 0) < 120 && ptr.x > c.left && ptr.x < c.right && ptr.y > c.top && ptr.y < c.bottom, pv = over && k.px != null && dt > 0 ? Math.max(-2600, Math.min(2600, (ptr.x - k.px) / dt)) : 0; k.px = over ? ptr.x : null;
+      k.va += jolt * 0.10 * Math.sin(ms / 700) + pv * 0.000052; k.vb += jolt * 46; k.ve -= jolt * 30;
+      if (go && t > S.OPEN[0] + 0.3 && t < S.SHUT[3]) { k.vb += Math.sin(ms / 61) * 9 * dt * 60 * 0.16; k.ve += Math.sin(ms / 43) * 8 * dt * 60 * 0.16; }
+      if (go && k.t0 < S.DOWN && t >= S.DOWN) { k.va -= 0.30; k.vb += 60; k.ve -= 34; }
+      for (let i = 0; i < n; i++) { k.va += (-27 * k.a - 1.3 * k.va) * h; k.a += k.va * h; k.vb += (-64 * k.b - 2.0 * k.vb) * h; k.b += k.vb * h; k.ve += (-121 * k.e - 2.6 * k.ve) * h; k.e += k.ve * h; } }
+    const L = S.level(Math.min(t, 50), CH, rest), F = S.foam(Math.min(t, 50), 5), pull = go && t > S.SIP && t < S.DOWN ? Math.sin(Math.PI * (t - S.SIP) / (S.DOWN - S.SIP)) : 0;
+    let a = k.a, b = k.b, e = k.e; const roomy = Math.max(6, Math.min(L * 0.62, 60)), sum = Math.abs(a) * W / 2 + Math.abs(b) + Math.abs(e); if (sum > roomy) { const f = roomy / sum; a *= f; b *= f; e *= f; k.a *= 0.96; k.b *= 0.96; k.e *= 0.96; }
+    a += pull * Math.min(0.17, 90 / W);
+    if (go) {
+      k.hs.forEach((h, i) => { const g = S.angle(i, t).toFixed(1); if (h._g !== g) { h._g = g; h.style.transform = g === '0.0' ? '' : 'perspective(' + Math.round(q.width * 1.5) + 'px) rotateX(-' + g + 'deg)'; } });
+      el.toggleAttribute('data-full', t > S.FULL + 0.12); if (t > S.SIP + 0.12) el.setAttribute('data-lit', '');
+      [[0.12, 'buzz', 1], [S.OPEN[0], 'tap', 1], [S.OPEN[0] + 0.12, 'pour', 1], [S.OPEN[1], 'tap', 0.8], [S.OPEN[2], 'tap', 0.8], [S.OPEN[3], 'tap', 0.8], [S.SHUT[0], 'tap', 0.7], [S.SHUT[3], 'tap', 0.7], [S.SIP + 0.05, 'gulp', 1], [S.DOWN + 0.05, 'clink', 1]].forEach((s) => { if (k.t0 < s[0] && t >= s[0] && t < s[0] + 0.3) this.sndPlay(s[1], { v: s[2] }); }); k.t0 = t;
+    }
+    if (k.st === 'wait') { if (cv.style.display !== 'none') cv.style.display = 'none'; return; }
+    if (!go) { if (c.bottom < top || c.bottom - 90 > top + H || ms - k.rest < 30) return; k.rest = ms; }
+    if (cv.style.display === 'none') cv.style.display = '';
+    const d = Math.min(W > 900 ? 1.35 : 1.75, window.devicePixelRatio || 1), ph = go ? CH + Math.max(up + 6, 74) : 84, px = (n, v) => { v = v.toFixed(1) + 'px'; if (cv.style[n] !== v) cv.style[n] = v; };
+    px('left', c.left - r.left); px('top', c.bottom - r.top - ph); px('width', W); px('height', ph);
+    const X = [0.1166, 0.3761, 0.6356, 0.8968].map((f) => q.left - c.left + q.width * f), SY = CH + up + 2, HD = [], TL = [];
+    for (let i = 0; i < 4; i++) { const s0 = S.OPEN[i] + 0.09, s1 = S.SHUT[i] + 0.08; HD.push(go && t > s0 ? SY - S.fall(t - s0) : SY + 40); TL.push(go && t > s0 ? SY - S.fall(t - s1) : -99); }
+    k.eng.draw({ w: W, h: ph, d: d, ox: 0, oy: 0, cw: W, ch: CH, T: (ms / 1000) % 1000, L: L, F: F, A: a, B: b, E: e, K: go ? 1 - S.sm(S.SHUT[3], S.SHUT[3] + 0.8, t) * 0.75 : 0.25, LA: go ? S.sm(S.SIP, S.SIP + 0.2, t) * (1 - S.sm(S.DOWN + 0.1, S.END - 0.1, t)) : 0, LM: CH, SY: SY, FR: Math.max(3.4, q.width * 0.0215), TX: X, HD: HD, TL: TL });
   }
   ccDraw(g, k, o) {
     const P = k.pic, t = o.t, u = o.u, end = t === 99, T = end ? 3.95 : t, gy = o.gy;
@@ -1483,6 +1678,11 @@ class Component extends DCLogic {
       if (k === 'launch') hiss(t0, 0.4, 900, 220, 0.14 * v);
       else if (k === 'boom') { hiss(t0, 1.2, 1300, 90, 0.6 * v); const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.setValueAtTime(68, t0); os.frequency.exponentialRampToValueAtTime(36, t0 + 0.5); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.42 * v, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.6); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + 0.65); }
       else if (k === 'crackle') for (let i = 0; i < 16; i++) hiss(t0 + Math.random() * 1.2, 0.05, 2600, 2600, 0.07 * v, 'highpass');
+      else if (k === 'pour') { hiss(t0, 2.0, 420, 1500, 0.30 * v, 'bandpass'); hiss(t0 + 0.1, 1.9, 2600, 4200, 0.07 * v, 'highpass'); for (let i = 0; i < 26; i++) { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + 0.2 + i * 0.07 + Math.random() * 0.04, f = 260 + i * 16 + Math.random() * 120; os.frequency.setValueAtTime(f, at); os.frequency.exponentialRampToValueAtTime(f * 1.9, at + 0.05); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.05 * v, at + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.06); os.connect(g); g.connect(out); os.start(at); os.stop(at + 0.07); } }
+      else if (k === 'tap') { hiss(t0, 0.05, 1800, 900, 0.22 * v, 'bandpass'); hiss(t0 + 0.04, 0.04, 700, 400, 0.18 * v); }
+      else if (k === 'gulp') { for (let i = 0; i < 4; i++) { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + i * 0.25; os.frequency.setValueAtTime(150, at); os.frequency.exponentialRampToValueAtTime(330, at + 0.09); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.20 * v, at + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.13); os.connect(g); g.connect(out); os.start(at); os.stop(at + 0.15); } }
+      else if (k === 'clink') { [2093, 3322, 5274].forEach((f, i) => { const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.value = f; g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.07 * v / (i + 1), t0 + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.55 - i * 0.12); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + 0.6); }); hiss(t0, 0.04, 900, 500, 0.2 * v); }
+      else if (k === 'buzz') { [0, 0.2].forEach((o, i) => { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + o, len = i ? 0.45 : 0.07; os.type = 'sawtooth'; os.frequency.value = 120; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.035 * v, at + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, at + len); os.connect(g); g.connect(out); os.start(at); os.stop(at + len + 0.02); }); }
     } catch (e) {}
   }
   sndBells() {
@@ -2565,7 +2765,13 @@ class Component extends DCLogic {
       file: 'CrossCountryCourierZ.exe', short: 'Cross Country Courier Z', name: 'Cross Country Courier: Z', type: 'Mobile game', status: 'In development',
       line: 'Haul packages and trailers across a zombie-infested America.',
       bio: 'Haul packages and trailers across a post-apocalyptic, zombie-infested America using real interstate highways and city-based depots.', url: '', cta: 'COMING TO iOS AND ANDROID' });
-    const ORDER = ['bokin', 'wabbaseball', 'commander', 'fbfl', 'courier', 'skipman', 'yankees', 'recruiting', 'software'];
+    P.push({ id: 'bandits', th: 'bd', rt: 'pour', ico: B('f8ebc9bc781cf0879dd507b45f6b04cd'),
+      sp: ['', '', '', '', '', ''],
+      slides: [['62a7aadf885e7f16d725e5f4ad9603a6', 'the corner of Bedford and Leroy'], ['ed0357d8fd9e6d5650e68d0b65951ce5', 'a stool at the bar, with a burger and a High Wife'], ['3ec484c2a6d808ba9edde4d73b995cf2', 'making cocktails behind the bar'], ['c236348e0939bb3a31b6c90f55fdf28e', 'the grill and the fryer'], ['80ea572f16778fd55991331a6e27b369', 'the salad station']],
+      file: 'Bandits.exe', short: 'Bandits', name: 'Bandits', type: 'Bar simulator', status: 'Out now',
+      line: 'The bar on Bedford and Leroy, open one more night.',
+      bio: 'Bedford and Leroy. One more night.', url: 'https://wabbilly.com/bandits/', cta: 'Play in browser' });
+    const ORDER = ['bokin', 'wabbaseball', 'commander', 'fbfl', 'courier', 'bandits', 'skipman', 'yankees', 'recruiting', 'software'];
     P.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
     const N = P.length;
 
@@ -2602,6 +2808,7 @@ class Component extends DCLogic {
       const isFbfl = p.id === 'fbfl';
       const isCourier = p.id === 'courier';
       const isSoft = p.id === 'software';
+      const isBandits = p.id === 'bandits';
       const cur = n ? p.slides[c.i] : null;
       const capNum = !n ? '' : isYk ? 'CH ' + (c.i + 1) : isWabb ? 'CAM ' + (c.i + 1) : isCommander ? 'FEED ' + (c.i + 1) + '/' + n : isFbfl ? 'RD ' + (c.i + 1) : (c.i + 1) + '/' + n;
       return Object.assign({}, p, {
@@ -2612,21 +2819,21 @@ class Component extends DCLogic {
         hasShot: n > 0,
         noShot: n === 0,
         shotAlt: 'Screenshot of ' + p.name,
-        flat: !isCommander && !isWabb && !isFbfl && !isCourier,
+        flat: !isCommander && !isWabb && !isFbfl && !isCourier && !isBandits,
         ancCls: 'bb-anchor' + (isFbfl ? ' bb-has-ko' : ''),
         hasBg: !isWabb,
         stageCls: isWabb ? 'bb-stage bb-stage-wb' : 'bb-stage',
         sp0: B(p.sp[0]), sp1: B(p.sp[1]), sp2: B(p.sp[2]), sp3: B(p.sp[3]),
-        sceneCls: 'bb-scene' + (isCommander ? ' bb-scene-ic' : '') + (isWabb ? ' bb-scene-wb' : '') + (isCourier ? ' bb-scene-cc' : '') + (focus ? ' bb-focus' : ''),
+        sceneCls: 'bb-scene' + (isCommander ? ' bb-scene-ic' : '') + (isWabb ? ' bb-scene-wb' : '') + (isCourier ? ' bb-scene-cc' : '') + (isBandits ? ' bb-scene-bd' : '') + (focus ? ' bb-focus' : ''),
         bgCls: 'bb-bg bb-tint-' + p.th,
         inCls: 'bb-in bb-th-' + p.th,
-        isYk: isYk, isWabb: isWabb, isCommander: isCommander, isSkip: isSkip, isBokin: isBokin, isRecruit: isRecruit, isFbfl: isFbfl, isCourier: isCourier, isSoft: isSoft, isAsk: isRecruit || isSoft, hasKick: isSoft, askKick: isSoft ? 'Service \u00b7 Open' : '',
+        isYk: isYk, isWabb: isWabb, isCommander: isCommander, isSkip: isSkip, isBokin: isBokin, isRecruit: isRecruit, isFbfl: isFbfl, isCourier: isCourier, isBandits: isBandits, isSoft: isSoft, isAsk: isRecruit || isSoft, hasKick: isSoft, askKick: isSoft ? 'Service \u00b7 Open' : '',
         ask: () => set({ reason: isSoft ? 'Software Design/Integration' : 'Recruiting/Staffing Support', reasonErr: false, reasonOpen: false }),
         roles: isRecruit ? 'Roles include cardiologist, gastroenterologist, neurologist, psychiatrist, OB/GYN, hospitalist, anesthesiologist, radiologist, general surgeon, primary care physician, nurse practitioner, physician assistant, CRNA and more.' : '',
-        cardCls: 'bb-card' + (isCommander ? ' bb-o-blast' : isSkip ? ' bb-o-dl' : isBokin ? ' bb-o-pop' : isWabb ? ' bb-o-fade' : isFbfl ? ' bb-ko-card' : isCourier ? ' bb-cc-card' : ''),
+        cardCls: 'bb-card' + (isCommander ? ' bb-o-blast' : isSkip ? ' bb-o-dl' : isBokin ? ' bb-o-pop' : isWabb ? ' bb-o-fade' : isFbfl ? ' bb-ko-card' : isCourier ? ' bb-cc-card' : isBandits ? ' bb-bd-card' : ''),
         titleLink: isYk,
         titlePlain: !isYk,
-        stdTx: !isSkip && !isRecruit && !isSoft,
+        stdTx: !isSkip && !isRecruit && !isSoft && !isBandits,
         hasReel: n > 0,
         reelCls: 'bb-reel bb-rt-' + p.rt + (isYk ? ' bb-an bb-tvon' : ''),
         s0: slot(0), s1: slot(1), s2: slot(2), s3: slot(3), s4: slot(4), s5: slot(5),

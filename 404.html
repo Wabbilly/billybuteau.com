@@ -11,9 +11,11 @@ if (/^\/wabbaseball(\/|$)/i.test(location.pathname)) {
   const p = location.pathname, low = p.replace(/^\/wabbaseball(\/(play|leaders|privacy)(?=\/|$))?/i, m => m.toLowerCase());
   if (low !== p) location.replace(low + (low === '/wabbaseball' ? '/' : '') + location.search + location.hash);
 }
+// the same for Bandits: only its first part, the files inside keep their names
+if (/^\/bandits(\/|$)/i.test(location.pathname) && !location.pathname.startsWith('/bandits/')) location.replace('/bandits/' + location.pathname.slice(9) + location.search + location.hash);
 </script>
 <link rel="icon" href="/icon.png">
 <style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;gap:20px;align-items:center;justify-content:center;background:#0d0f12;color:#f2efe4;font:18px/1.5 sans-serif;text-align:center}a{color:#ffb000}</style>
 </head>
-<body><div>There is no page here.</div><div><a href="/">wabbilly.com</a> &nbsp; <a href="/wabbaseball/">Wabbaseball</a></div></body>
+<body><div>There is no page here.</div><div><a href="/">wabbilly.com</a> &nbsp; <a href="/wabbaseball/">Wabbaseball</a> &nbsp; <a href="/bandits/">Bandits</a></div></body>
 </html>
