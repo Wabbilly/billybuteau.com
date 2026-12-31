@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { DRINKS, isMartiniMonday } from './items.js';
 import { FOOD } from './food.js';
 import { RECORDS } from './sound.js';
+import { tunes } from './tunes.js';
 import { SPECS, specText } from './shift.js';
 import { TONES } from './arms.js';
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -92,5 +93,7 @@ export class UI {
   credits() {
     this.sheet(`<h2>Credits</h2><div class="cr"><p>Rebuilt from photos of the room at 44 Bedford St. Every face, name and line in here is made up.</p><p><b>People</b><br>Rocketbox avatars, copyright (c) 2020 Microsoft, used under the MIT License. Full text in LICENSES.txt.</p><p><b>Surfaces and street things</b><br>Photo scans by ambientCG and Poly Haven, CC0.</p><p><b>Your hands</b><br>MakeHuman, CC0.</p><p><b>Lettering</b><br>Norican, Saira and Courier Prime, SIL Open Font License.</p></div>`, 'set');
   }
-  records(cb) { const s = this.sheet(`<h2>Pick a record</h2>${RECORDS.map((r, i) => `<div class="r"><span><b>${esc(r.name)}</b><br><small>${esc(r.by)}</small></span><button class="lnk" data-i="${i}">${this.G.snd.track === i ? 'Playing' : 'Put it on'}</button></div>`).join('')}`, 'set'); for (const b of s.querySelectorAll('[data-i]')) b.onclick = () => { this.close(true); cb(+b.dataset.i); }; }
+  /** the tablet behind the bar */
+  tunes() { return tunes(this); }
+  records(cb) { const s = this.sheet(`<h2>Pick a record</h2>${RECORDS.map((r, i) => `<div class="r"><span><b>${esc(r.name)}</b><br><small>${esc(r.by)}</small></span><button class="lnk" data-i="${i}">${this.G.snd.track === i && !this.G.snd.quiet ? 'Playing' : 'Put it on'}</button></div>`).join('')}`, 'set'); for (const b of s.querySelectorAll('[data-i]')) b.onclick = () => { this.close(true); cb(+b.dataset.i); }; }
 }

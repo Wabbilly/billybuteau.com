@@ -79,13 +79,19 @@ export class Games {
   has(id) { return !!this.mod[id]; }
   /** ?game=bar puts you straight at the station */
   async start(id) { const s = STATIONS[id], P = this.G.P; if (!s) return; P.x = s.at[0]; P.y = s.at[1]; P.z = 0; P.yaw = s.face; P.pitch = -18; await this.enter(id); }
-  guard(f) { try { return f(); } catch (e) { console.error('The mini game stopped:', e); const id = this.on; this.leave(true); this.mod[id] = null; this.none[id] = 1; } }
+  /** one mistake in a game is not a reason to throw you out of it. only when it keeps failing for a couple of seconds does it stop, and then it can be started afresh. twice in one visit, and the plain version of the job takes over */
+  guard(f) {
+    try { return f(); } catch (e) {
+      const t = this.G.t, L = this.errs = (this.errs || []).filter((q) => t - q < 3); if (!L.length || t - (this.errAt ?? -9) > 3) { console.error('The mini game slipped:', e); this.errAt = t; } L.push(t); if (L.length < 90 || !this.on) return;
+      const id = this.on; console.error('The mini game stopped:', e); this.errs = []; this.leave(true); this.mod[id] = null; this.fails = { ...this.fails, [id]: (this.fails?.[id] || 0) + 1 }; if (this.fails[id] > 1) this.none[id] = 1; else this.busy[id] = null; this.G.ui.note('Something jammed back there. Try it again in a second.', 4);
+    }
+  }
   async enter(id) {
     const g = await this.load(id), G = this.G, c = this.st[id]; if (!g || this.on) return false; const s = STATIONS[id]; if (G.P.seat) G.P.stand(); G.P.tw = 1; G.P.x = s.at[0]; G.P.y = s.at[1]; G.P.z = 0; G.P.vx = G.P.vy = 0; G.P.yaw = s.face; G.P.pitch = -18;
     this.on = id; c.root.visible = true; c.ui.layer = document.createElement('div'); c.ui.layer.className = 'gm'; document.body.append(c.ui.layer); { const q = c.out = document.createElement('div'); q.className = 'gm out'; q.innerHTML = '<button>Step away</button>'; q.firstChild.onclick = () => this.leave(); document.body.append(q); } c.tipL = null; c.cursor.hide = false; c.tickets.length = 0; G.crowd.work?.(id, true); this.guard(() => g.enter && g.enter()); return true;
   }
   leave(broke) {
-    const id = this.on; if (!id) return; const g = this.mod[id], c = this.st[id], G = this.G; if (!broke) try { g.leave && g.leave(); } catch (e) { console.error(e); } this.on = null; this.pd = 0; this.hold(null); c.hands.rest(); c.ui.layer?.remove(); c.ui.layer = null; c.out?.remove(); c.out = null; c.root.visible = false; c.spare(true); for (const t of c.tickets) t.t.s = 'new'; c.tickets.length = 0; G.crowd.work?.(id, false); if (this.out_ > 0) G.notice.did('shift_' + id); this.out_ = 0;
+    const id = this.on; if (!id) return; const g = this.mod[id], c = this.st[id], G = this.G; try { g.leave && g.leave(); } catch (e) { console.error(e); } this.on = null; this.pd = 0; this.hold(null); c.hands.rest(); c.ui.layer?.remove(); c.ui.layer = null; c.out?.remove(); c.out = null; c.root.visible = false; c.spare(true); for (const t of c.tickets) t.t.s = 'new'; c.tickets.length = 0; G.crowd.work?.(id, false); if (this.out_ > 0) G.notice.did('shift_' + id); this.out_ = 0;
   }
   hold(v) { const G = this.G; if (v && !this.view) { this.eye.p.copy(G.cam.position); this.eye.q.copy(G.cam.quaternion); this.eye.f = G.cam.fov; } const was = this.view; this.view = v; document.body.classList.toggle('held', !!v); if (v && !was) { const c = this.st[this.on].cursor; c.x = c.y = 0; c.down = false; } if (!v) this.dot(null); }
   /** you changed from thumbs to a controller, or the other way, in the middle of a job. a game that keeps its own buttons hears about it through input(kind) */

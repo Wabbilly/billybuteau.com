@@ -7,6 +7,8 @@ import { damp } from './crowd.js';
 import { floorAt } from './player.js';
 import { Shift } from './shift.js';
 import { Doors } from './doors.js';
+import { TUNES } from './sound.js';
+import { Tablet } from './tunes.js';
 import { zone } from './nav.js';
 const { sin, cos, PI, hypot, max, min, abs, random, atan2, floor } = Math, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), R = (a, b) => a + random() * (b - a), pick = (L) => L[random() * L.length | 0];
 const DV = V(), DP = V(), TV = ['tv0', 'tv1', 'tv2', 'tv3'], big_ = (k) => k === 'tv0' || k === 'tv3';
@@ -23,7 +25,8 @@ export class Props {
       th(() => B(6.5, 1.26, 2.40), 2.3, .22, () => (L.neonA ? 'Pull the chain, sign off' : 'Pull the chain, sign on'), () => this.neon('neonA', 'neon_pour')), th(() => B(6.5, 1.26, 1.46), 2.3, .22, () => (L.neonB ? 'Pull the chain, sign off' : 'Pull the chain, sign on'), () => this.neon('neonB', 'neon_steal')),
       th(() => B(2.26 - .0, 0, 0).add(V(0, 0, 0)) && B(1.12, 1.0, 1.72), 1.9, .22, () => (L.arc0 ? 'Lamp off' : 'Lamp on'), () => { L.arc0 = L.arc1 = L.arc0 ? 0 : 1; S.play('switch'); G.relight(); G.notice.did('lamp'); }), th(() => B(5.34, 1.12, 1.72), 1.9, .22, () => (L.arc1 ? 'Lamp off' : 'Lamp on'), () => { L.arc0 = L.arc1 = L.arc1 ? 0 : 1; S.play('switch'); G.relight(); G.notice.did('lamp'); }),
       th(n('disco'), 3.2, .2, () => (this.ball ? 'Stop the disco' : 'Disco'), () => this.disco()), th(n('fan'), 2.4, .3, () => (this.fan ? 'Fan off' : 'Fan on'), () => { this.fan = this.fan ? 0 : 1; S.play('chain', n('fan')()); G.notice.did('fan'); }),
-      th(() => B(6.45, 2.13, 1.46), 1.9, .14, 'Pick a record', () => G.ui.records((i) => { S.playTrack(i); G.ui.note(`Now playing: ${['Side A, Friday', 'Warm Booth', 'Crinkle Cut', 'Last Call, Love'][i]}`); G.notice.did('record'); })),
+      th(() => B(6.45, 2.13, 1.46), 1.9, .14, 'Pick a record', () => G.ui.records((i) => { S.playTrack(i); G.ui.note(`Now playing: ${TUNES[i].name}`); G.notice.did('record'); })),
+      th(() => B(6.40, 8.72, 1.10), 2.4, .17, 'Change the music', () => G.ui.tunes()),
       th(n('handset'), 1.7, .1, () => (this.phone ? 'Hang up' : 'Pick up the phone'), () => this.call()), th(n('dial'), 1.6, .06, 'Dial', () => this.dial(), { on: () => this.phone === 1 }),
       th(() => B(6.36, 5.0, 1.42), 1.5, .07, () => 'Dim the house lights', () => { const D = [1, .62, .34]; L.dim = D[(D.indexOf(L.dim) + 1) % 3] || 1; this.knob.rotation.x = { 1: 0, .62: -1.3, .34: -2.4 }[L.dim] || 0; S.play('switch'); G.relight(); G.notice.did('dim'); }),
       th(() => B(...G.W.D.spots.dart), 4.2, .24, 'Throw darts', () => this.darts(), { mini: 1, on: () => !this.dartsYou && !P().held && P().x > 2.2 && P().x < 4.1 && P().y > 5.6 && !P().seat }),
@@ -32,7 +35,7 @@ export class Props {
       th(() => B(-.95, -2.55, 1.55), 1.7, .16, 'Read the flyers', () => { const L = this.fly_ ||= ['Missing: one raccoon. Answers to nothing.', 'Open mic, Thursdays, bring your own stool.', 'Guitar lessons. Beginners only. The teacher is also a beginner.', 'Lost: left glove. Will trade for right glove.', 'Roommate wanted. Must like drums. Must be drums.', 'Found: one raccoon. Please come get him. Please.', 'Piano, free, fourth floor, no elevator, good luck.']; this.fi = (this.fi ?? -1) + 1; G.ui.note(L[this.fi % L.length], 4); G.notice.did('flyer'); }),
       th(() => B(0.05, 11.3, .9), 0, 0, '', null, { on: () => false }),
     ];
-    this.things.push(...this.sh.things); this.plate(); this.grade(); this.screens();
+    this.things.push(...this.sh.things); this.plate(); this.grade(); this.screens(); this.tab = new Tablet(G);
   }
   ready() { this.coil(); }
   /** a door you use yourself: knock if somebody is in there, otherwise push it, or pull it shut */
@@ -64,7 +67,7 @@ export class Props {
   tips() { if (this.dartsYou) return [['E', this.G.in.hold ? 'Let go' : 'Hold to aim, let go to throw']]; return this.sh.tips(); }
   solids() { return this.doors.boxes(); }
   neon(k, n) { const L = this.G.light; L[k] = L[k] ? 0 : 1; this.G.snd.play('chain', this.N[n].getWorldPosition(V())); this.G.notice.did('neon'); if (L[k]) { this.fk = { n, t: 0, k }; } this.G.relight(); }
-  disco() { this.ball = this.ball ? 0 : 1; this.G.snd.play('switch'); const L = this.G.light; this.G.notice.did(this.ball ? 'disco' : 'discoff'); if (this.ball) { this.od = L.dim; L.dim = min(L.dim, .5); if (this.G.snd.track !== 0) this.G.snd.playTrack(0); this.G.ui.note('Lights down. It’s Friday somewhere.'); } else L.dim = this.od || 1; this.G.relight(); }
+  disco() { this.ball = this.ball ? 0 : 1; this.G.snd.play('switch'); const L = this.G.light; this.G.notice.did(this.ball ? 'disco' : 'discoff'); if (this.ball) { this.od = L.dim; L.dim = min(L.dim, .5); if (this.G.snd.track !== 0 && !this.G.snd.quiet && !this.G.snd.tune.song) this.G.snd.playTrack(0); /* what you picked on the tablet stays on, and off stays off */ this.G.ui.note('Lights down. It’s Friday somewhere.'); } else L.dim = this.od || 1; this.G.relight(); }
   // ---- screens: one feed on all four. The painted pictures in tv.js only stand in until it has loaded ----------------
   screens() {
     this.chan = { tv0: 0, tv1: 1, tv2: 2, tv3: 0 }; this.scr = {}; for (const k of TV) { if (!this.N[k]) continue;
@@ -129,7 +132,7 @@ export class Props {
     if (!m.visible) return; const run = R.s === 2 ? 0 : 1; m.position.set(R.x, -.27 + run * Math.abs(Math.sin(G.t * 21)) * .012, -R.y); m.rotation.set(R.s === 2 ? -.10 + Math.sin(G.t * 9) * .05 : Math.sin(G.t * 21) * .07, R.yaw + Math.PI / 2, 0, 'YXZ'); m.userData.relight();
   }
   update(dt) {
-    const G = this.G, P = G.P, N = this.N, S = G.snd; this.T += dt; const c = G.cam.position;
+    const G = this.G, P = G.P, N = this.N, S = G.snd; this.T += dt; const c = G.cam.position; this.tab.update(dt);
     this.open = min(1, max(abs(this.doors.front.a), abs(this.doors.side.a)) / 1.3); if (this.cord && (this.phone || this.dg || (this.cs = (this.cs || 0) + dt) < 2)) { if (this.phone) this.cs = 0; this.draw(); }
     this.fv = damp(this.fv, this.fan ? 3.4 : 0, .8, dt); N.fan.rotation.y += this.fv * dt; this.bk = damp(this.bk, this.ball, 2, dt); this.spin += dt * (.10 + this.bk * .42); N.disco.rotation.y = this.spin; G.W.U.uDiscoA.value = this.spin; G.W.U.uDisco.value = this.bk * 2.6 + (G.day ? .04 : .20);
     // neon that needs a second to catch

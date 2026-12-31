@@ -42,5 +42,9 @@ MakeHuman base mesh and skins (https://www.makehumancommunity.org), CC0.
 Lettering
 Norican, Saira, Courier Prime: SIL Open Font License 1.1.
 
+Wabbaseball soundtrack
+The 19 songs in audio/wabb and the picture img/wabbaseball.png come from Wabbaseball,
+the baseball game by Wabbilly (https://wabbilly.com/wabbaseball/).
+
 3D library
 three.js, MIT License, copyright (c) three.js authors, shipped with the game in js/three.module.min.js.

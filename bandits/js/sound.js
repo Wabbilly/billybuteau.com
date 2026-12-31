@@ -1,9 +1,15 @@
 // Everything you hear. Music loops are files; the rest is made on the spot.
 import * as THREE from 'three';
+import { PHONE } from './world.js';
 const { random, min, max, PI, sin, exp } = Math, R = (a, b) => a + random() * (b - a);
 export const RECORDS = [{ id: 'disco', name: 'Side A, Friday', by: 'The Leroy Street Band' }, { id: 'soul', name: 'Warm Booth', by: 'Nadine & the Late Shift' }, { id: 'boogie', name: 'Crinkle Cut', by: 'Fast Eddie Trio' }, { id: 'slow', name: 'Last Call, Love', by: 'The Bedfords' }];
+/** the Wabbaseball soundtrack: the game's own files, names and running order (its assets/music/TRACKLIST.md). the names are spelled the way the game spells them */
+export const WABB = [['full16', 'Theme'], ['full25', 'Doubleheader'], ['full19', 'Seventh Heaven'], ['full06', 'Rain Delay'], ['full11', 'October'], ['full03', 'Synth of Dreams'], ['full15', 'Closer'], ['full13', 'Bannanas'], ['full20', 'Dust Devil'], ['full01', 'Night Shift'], ['full07', 'RallyCapz'], ['full22', 'Glass Stadium'], ['full02', 'Brass Knuckles'], ['full04', 'MRKTCP'], ['full17', 'Away'], ['full05', 'Nior Post'], ['full09', '80s in the 8th'], ['full10', 'Moneyball'], ['full26', 'Outro']].map(([f, name]) => ({ id: `wabb/${f}`, name, by: 'Wabbaseball soundtrack', song: 1 }));
+/** everything the tablet behind the bar can play. records first, so 0 to 3 are still the records */
+export const TUNES = [...RECORDS, ...WABB];
+const MIX = 3; // seconds two songs of the soundtrack overlap, as in the game
 export class Sound {
-  constructor() { this.c = null; this.vol = { all: .85, music: .55, fx: .9 }; this.loops = {}; this.track = 0; this.ins = 0; this.ear = new THREE.Vector3(); this.buf = {}; this.buzz = 0; }
+  constructor() { this.c = null; this.vol = { all: .85, music: .55, fx: .9 }; this.loops = {}; this.track = 0; this.quiet = false; this.from = 0; this.ask = 0; this.tp = {}; this.ins = 0; this.ear = new THREE.Vector3(); this.buf = {}; this.buzz = 0; }
   get ok() { return this.c && this.c.state === 'running'; }
   async start() {
     if (this.c) { this.c.resume?.(); return; } const C = window.AudioContext || window.webkitAudioContext; if (!C) return; let c; try { c = this.c = new C(); } catch { return; } c.resume?.();
@@ -14,21 +20,44 @@ export class Sound {
     const n = this.noise = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = random() * 2 - 1; this.brown = c.createBuffer(1, c.sampleRate * 4, c.sampleRate); { const b = this.brown.getChannelData(0); let l = 0; for (let i = 0; i < b.length; i++) { l = (l + .02 * (random() * 2 - 1)) / 1.02; b[i] = l * 3.5; } }
     // the street: a low wash
     this.st = g(0, this.out); { const s = this.src(this.brown, true), f = this.filt('lowpass', 420); s.connect(f); f.connect(this.st); s.start(); }
-    const load = async (k) => { try { const a = await (await fetch(`audio/${k}.mp3`)).arrayBuffer(); this.buf[k] = await c.decodeAudioData(a); } catch { } }; await Promise.all([load(RECORDS[this.track].id), load('murmur')]); this.playTrack(this.track, true); if (this.buf.murmur) { const s = this.src(this.buf.murmur, true); s.connect(this.crowd); s.start(); } for (const r of RECORDS) if (!this.buf[r.id]) load(r.id); this.levels();
+    const load = async (k) => { try { const a = await (await fetch(`audio/${k}.mp3`)).arrayBuffer(); this.buf[k] = await c.decodeAudioData(a); } catch { } }; await Promise.all([this.tape(this.tune).catch(() => { }), load('murmur')]); if (!this.quiet && !this.cur) this.playTrack(this.track, true, { at: this.from }); if (this.buf.murmur) { const s = this.src(this.buf.murmur, true); s.connect(this.crowd); s.start(); } for (const r of RECORDS) if (!this.buf[r.id]) load(r.id); this.levels();
   }
   src(b, loop) { const s = this.c.createBufferSource(); s.buffer = b; s.loop = !!loop; return s; }
   filt(t, f, q = .7) { const n = this.c.createBiquadFilter(); n.type = t; n.frequency.value = f; n.Q.value = q; return n; }
   levels() { if (!this.c) return; const t = this.c.currentTime; this.out.gain.setTargetAtTime(this.vol.all, t, .05); this.fx.gain.setTargetAtTime(this.vol.fx, t, .05); }
   /** 0 = out on the kerb, 1 = in the room; door 0..1 open */
   room(ins, door, near = 0, late = 0) { if (!this.c) return; const t = this.c.currentTime, k = max(ins, door * .55), v = this.vol.music; this.mlp.frequency.setTargetAtTime((220 + 15000 * k ** 2.2) * (1 - this.buzz * .55), t, .12); this.mg.gain.setTargetAtTime(v * (.22 + .78 * k), t, .12); this.crowd.gain.setTargetAtTime(1.15 * (.5 + .5 * ins), t, .2); this.st.gain.setTargetAtTime((1 - ins * .93) * .5, t, .2); this.rg.gain.setTargetAtTime(.05 + .15 * ins, t, .2); }
-  async playTrack(i, now) {
-    this.track = (i + RECORDS.length) % RECORDS.length; if (!this.c) return; const r = RECORDS[this.track]; let b = this.buf[r.id]; if (!b) { try { b = this.buf[r.id] = await this.c.decodeAudioData(await (await fetch(`audio/${r.id}.mp3`)).arrayBuffer()); } catch { return; } } const t = this.c.currentTime; if (this.cur) { const o = this.cur; o.g.gain.setTargetAtTime(0, t, .12); o.s.stop(t + .8); } if (this.track !== RECORDS.indexOf(r)) return;
-    const g = this.c.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(1, t + (now ? 0 : 1.1), .15); g.connect(this.mus); const s = this.src(b, true); s.connect(g); s.start(t + (now ? 0 : 1.0)); this.cur = { s, g }; if (!now) this.crackle();
+  /** what is on, or would be if the music were on */
+  get tune() { return TUNES[this.track]; }
+  /** the next one of its kind: a record after a record, a song after a song, and round again */
+  after(i, d = 1) { const a = i < RECORDS.length ? 0 : RECORDS.length, n = i < RECORDS.length ? RECORDS.length : WABB.length; return a + (i - a + d + n) % n; }
+  /** one song, ready to play. records stay in memory. soundtrack songs are big, so only the one playing and the next are kept, and phones get them at a lower rate */
+  tape(r) {
+    if (this.buf[r.id]) return Promise.resolve(this.buf[r.id]); const c = this.c, O = window.OfflineAudioContext;
+    return this.tp[r.id] ||= (async () => { try { const q = await fetch(`audio/${r.id}.mp3`); if (!q.ok) throw new Error(`${r.id}: ${q.status}`); return this.buf[r.id] = await (r.song && PHONE && O ? new O(2, 1, 32000) : c).decodeAudioData(await q.arrayBuffer()); } finally { delete this.tp[r.id]; } })();
   }
+  /** put something on. now = without the pause between two records. at = seconds in. mix = come in under the last seconds of the song before */
+  async playTrack(i, now, { at = 0, mix = 0 } = {}) {
+    this.track = (i % TUNES.length + TUNES.length) % TUNES.length; this.quiet = false; this.from = at; if (!this.c) return; const r = this.tune, id = ++this.ask; this.busy = !this.buf[r.id]; let b; try { b = await this.tape(r); } catch (e) { console.warn('music', e); if (id !== this.ask) return; this.busy = false; this.bad = this.c.currentTime; if (this.cur && !this.cur.over) { const q = this.cur; this.track = q.i; setTimeout(() => { q.next = 0; }, 1500); } else if (r.song) this.playTrack(0, true); return; }
+    if (id !== this.ask) return; this.busy = false; const c = this.c, t = c.currentTime, wait = now ? 0 : r.song ? .15 : 1; if (this.cur) this.fade(this.cur, mix ? MIX : 0);
+    const g = c.createGain(), s = this.src(b, !r.song), v = r.song ? 1.06 : 1; g.gain.setValueAtTime(0, t); if (mix) g.gain.linearRampToValueAtTime(v, t + MIX); else g.gain.setTargetAtTime(v, t + (now ? 0 : wait + .1), .15); g.connect(this.mus); s.connect(g); s.start(t + wait, at); const q = this.cur = { s, g, i: this.track, song: !!r.song, len: b.duration, t0: t + wait, p: at, n: t + wait }; s.onended = () => { q.over = 1; g.disconnect(); }; if (!now && !r.song) this.crackle();
+    for (const k in this.buf) if (k.startsWith('wabb/') && k !== r.id && (!r.song || k !== TUNES[this.after(this.track)].id)) delete this.buf[k];
+  }
+  /** let go of what is playing. T = seconds it takes, 0 = quickly */
+  fade(o, T) { const t = this.c.currentTime, g = o.g.gain; try { if (T) { g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(0, t + T); o.s.stop(t + T + .1); } else { g.setTargetAtTime(0, t, .12); o.s.stop(t + .8); } } catch { } }
+  /** the music off, or on again from where it was */
+  music(on) { if (on === !this.quiet) return; if (on) { this.playTrack(this.track, true, { at: this.from }); return; } this.from = this.pos(); this.quiet = true; this.ask++; this.busy = false; if (this.cur) { this.fade(this.cur, .25); this.cur = null; } }
+  /** how far in, in seconds */
+  pos() { const q = this.cur; return !q ? this.from : q.song ? min(q.p, q.len) : q.p % q.len; }
+  get length() { return this.cur?.len || this.buf[this.tune.id]?.duration || 0; }
   crackle() { this.n(1.1, { f: 3000, q: .3, v: .05, type: 'highpass' }); for (let i = 0; i < 14; i++) this.n(.012, { f: R(900, 4000), q: 2, v: R(.05, .2), t: R(0, 1.2) }); }
-  tick(dt, buzz, time) { this.buzz = buzz; if (this.cur && this.c) this.cur.s.playbackRate.value = 1 - buzz * .035 + buzz * .025 * sin(time * .7); }
+  tick(dt, buzz, time) {
+    this.buzz = buzz; const q = this.cur; if (!q || !this.c) return; const k = 1 - buzz * .035 + buzz * .025 * sin(time * .7), n = this.c.currentTime; q.s.playbackRate.value = k; q.p += max(0, n - q.n) * k; q.n = max(q.n, n); if (!q.song || q.next) return;
+    // the soundtrack runs on by itself. the next song is fetched early and comes in under the end of this one
+    const nx = this.after(q.i), left = q.len - q.p; if (left < 30 && !q.pre) { q.pre = 1; this.tape(TUNES[nx]).catch(() => { }); } if (left < MIX + .2 || q.over) { q.next = 1; this.playTrack(nx, true, { mix: 1 }); }
+  }
   // ---- building blocks --------------------------------------------------------------------------------------
-  dest(at, v) { const c = this.c, g = c.createGain(); g.gain.value = v; if (at) { const d = at.distanceTo(this.ear), p = c.createStereoPanner ? c.createStereoPanner() : null; g.gain.value = v / (1 + d * d * .16); if (p) { const r = this.right || { x: 1, z: 0 }, dx = at.x - this.ear.x, dz = at.z - this.ear.z, l = Math.hypot(dx, dz) || 1; p.pan.value = max(-.85, min(.85, (dx * r.x + dz * r.z) / l * min(1, l * .8))); g.connect(p); p.connect(this.fx); return g; } } g.connect(this.fx); return g; }
+  dest(at, v) { const c = this.c, g = c.createGain(); if (!Number.isFinite(v)) v = 0; if (at && !Number.isFinite(at.x + at.y + at.z)) at = null; g.gain.value = v; if (at) { const d = at.distanceTo(this.ear), p = c.createStereoPanner ? c.createStereoPanner() : null; g.gain.value = v / (1 + d * d * .16); if (p) { const r = this.right || { x: 1, z: 0 }, dx = at.x - this.ear.x, dz = at.z - this.ear.z, l = Math.hypot(dx, dz) || 1; p.pan.value = max(-.85, min(.85, (dx * r.x + dz * r.z) / l * min(1, l * .8))); g.connect(p); p.connect(this.fx); return g; } } g.connect(this.fx); return g; }
   n(dur, { f = 1000, q = 1, v = .3, type = 'bandpass', t = 0, a = .003, f2, at, brown, hold = 0 } = {}) { if (!this.c) return; const c = this.c, T = c.currentTime + t, s = this.src(brown ? this.brown : this.noise, true), b = this.filt(type, f, q), g = c.createGain(); if (f2) b.frequency.exponentialRampToValueAtTime(f2, T + dur); g.gain.setValueAtTime(0, T); g.gain.linearRampToValueAtTime(1, T + a); if (hold) g.gain.setValueAtTime(1, T + hold); g.gain.exponentialRampToValueAtTime(.001, T + dur); s.connect(b); b.connect(g); g.connect(this.dest(at, v)); s.start(T, R(0, 1.5)); s.stop(T + dur + .05); }
   t(f, dur, { v = .2, type = 'sine', t = 0, f2, a = .002, at } = {}) { if (!this.c) return; const c = this.c, T = c.currentTime + t, o = c.createOscillator(), g = c.createGain(); o.type = type; o.frequency.setValueAtTime(f, T); if (f2) o.frequency.exponentialRampToValueAtTime(f2, T + dur); g.gain.setValueAtTime(0, T); g.gain.linearRampToValueAtTime(1, T + a); g.gain.exponentialRampToValueAtTime(.001, T + dur); o.connect(g); g.connect(this.dest(at, v)); o.start(T); o.stop(T + dur + .05); }
   /** a running sound you can stop: pour, tap, shake, faucet, sizzle, tone */

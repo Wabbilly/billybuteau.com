@@ -24,7 +24,7 @@ export class Talk {
   // ---- how a conversation runs ----------------------------------------------------------------------------------------------------
   // a script yields: {tell} somebody says it, {ask} you choose, or a function to call. the choices come up while the last line is still being said, so nobody waits for them
   open(a, how = '') {
-    const G = this.G; if (this.on || a.gone) return; if (a.id === 's4' && a.busy && how !== 'called') { G.svc.waved = 1; a.look(() => G.cam.position); a.gt = 1.5; a.say(deal(HANDS)); return; } // her hands are full: she comes back to you
+    const G = this.G; if (this.on || a.gone || G.games?.on) return; if (a.id === 's4' && a.busy && how !== 'called') { G.svc.waved = 1; a.look(() => G.cam.position); a.gt = 1.5; a.say(deal(HANDS)); return; } // her hands are full: she comes back to you
     this.t0 = performance.now(); this.who = a; this.how = how; a.halt = a.busy ? 0 : 1; a.look(() => G.cam.position); a.gt = 1e6; this.on = this.script(a); this.L = null; this.wait = 0; this.my = 0; this.line_ = this.you = ''; this.saidL = []; this.lh = null; this.cur = null; document.body.classList.add('talking'); const [n, r] = WHO[a.id] || ['Regular', G.crowd.desc(a)]; this.el.innerHTML = `<div class="nm"><b>${esc(n)}</b><i>${esc(r)}</i></div><div class="ln" aria-live="polite"></div><div class="od"></div><div class="op" role="group" aria-label="What to say"></div><div class="fo"></div>`; this.el.classList.remove('hide'); G.in.f = G.in.s = 0; this.next();
   }
   leave(say) {
@@ -69,7 +69,7 @@ export class Talk {
   // ---- small helpers for the scripts ----------------------------------------------------------------------------------------------------
   /** is this line true right now? */
   fits(w, a) {
-    if (!w) return true; const G = this.G, out = a.y < -.28 || a.x < -.28, m = G.notice.mem.heard, T = { in: !out, out, bar: a.seat?.kind === 'bar', table: a.seat?.kind === 'table', booth: !!a.seat?.id.startsWith('green'), day: !!G.day, night: !G.day, mate: !!a.mate?.seat && Math.hypot(a.mate.x - a.x, a.mate.y - a.y) < 2.2, disco: !!G.props.ball, drink: a.drink?.level > .05, wife: a.drink?.key === 'highwife', darts: !a.seat && !out };
+    if (!w) return true; const G = this.G, out = a.y < -.28 || a.x < -.28, m = G.notice.mem.heard, T = { in: !out, out, bar: a.seat?.kind === 'bar', table: a.seat?.kind === 'table', booth: !!a.seat?.id.startsWith('green'), day: !!G.day, night: !G.day, mate: !!a.mate?.seat && Math.hypot(a.mate.x - a.x, a.mate.y - a.y) < 2.2, disco: !!G.props.ball, music: !G.snd.quiet, drink: a.drink?.level > .05, wife: a.drink?.key === 'highwife', darts: !a.seat && !out };
     return w.split(' ').every((t) => { const no = t[0] === '!'; if (no) t = t.slice(1); let q = /^heard(\d)$/.exec(t), v = q ? m[`${a.id}.${q[1]}`] : /^[ps]\d+\.\d$/.test(t) ? m[t] : T[t]; return !!v !== no; });
   }
   /** something this person has to say, in an order that does not repeat until they run out */
