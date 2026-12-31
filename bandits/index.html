@@ -37,7 +37,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 #say{position:fixed;left:50%;bottom:calc(3vh + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(760px,90vw);pointer-events:none;z-index:4;text-align:center}#say p{font-size:20px;line-height:1.32;color:#f7f1e2;text-shadow:0 0 2px #000,0 1px 2px #000,0 0 12px rgba(0,0,0,.85)}#say i{font-style:normal;font-size:14px;color:rgba(247,241,226,.62);margin-right:9px}
 #note{position:fixed;left:50%;bottom:calc(27vh + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:88vw;text-align:center;font-size:19px;text-shadow:0 1px 3px #000,0 0 16px #000;pointer-events:none;opacity:0;transition:opacity .3s;z-index:5}#note.on{opacity:1}
 #tabb{position:fixed;right:calc(16px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));z-index:8;display:flex;gap:8px;align-items:flex-start}
-.chip{background:rgba(20,13,11,.62);border-radius:3px;padding:8px 12px 7px;font-size:16px;color:var(--cream)}.chip:hover{background:rgba(60,30,24,.8)}.chip b{color:var(--gold);font-weight:700;margin-left:6px;font-variant-numeric:tabular-nums}
+.chip{background:rgba(20,13,11,.62);border-radius:3px;padding:8px 12px 7px;font-size:16px;color:var(--cream)}.chip kbd{display:none;font:inherit;font-size:14px;font-weight:700;line-height:1.2;padding:1px 6px 0;margin:-2px 7px -1px 0;border:1.5px solid rgba(251,241,220,.6);border-radius:4px}.m-keys:not(.held) .chip kbd{display:inline-block}.chip:hover{background:rgba(60,30,24,.8)}.chip b{color:var(--gold);font-weight:700;margin-left:6px;font-variant-numeric:tabular-nums}
 #tix{position:fixed;left:calc(16px + env(safe-area-inset-left));top:calc(14px + env(safe-area-inset-top));display:flex;gap:10px;z-index:4;pointer-events:none;flex-wrap:wrap;max-width:70vw}.tk{background:var(--paper);color:var(--ink);font:400 14px/1.25 Cou,monospace;padding:9px 11px 8px;width:150px;box-shadow:0 5px 14px rgba(0,0,0,.4)}.tk strong{display:block;font-size:15px}.tk i{display:block;height:3px;background:var(--red);margin-top:6px;transform-origin:left}
 #pourm{position:fixed;left:50%;bottom:calc(13vh - 26px);width:150px;margin-left:-75px;height:7px;border:1.5px solid rgba(251,241,220,.8);border-radius:4px;z-index:4;pointer-events:none}#pourm i{display:block;height:100%;background:var(--gold)}#pourm em{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--tom)}
 /* paper: menu, tab, settings */
@@ -117,7 +117,7 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 <div id="say" aria-live="polite"></div>
 <div id="dot" class="hide"></div><div id="tip"></div><div id="note" role="status"></div><div id="pourm" class="hide"><i></i><em></em></div>
 <div id="tix"></div><div id="score" class="hide"></div>
-<div id="tabb" class="hide"><button class="chip" id="bTab">Tab<b>$0</b></button><button class="chip" id="bSet" aria-label="Settings">Settings</button></div>
+<div id="tabb" class="hide"><button class="chip" id="bTab">Tab<b>$0</b></button><button class="chip" id="bSet" aria-label="Settings" aria-keyshortcuts="X"><kbd>X</kbd>Settings</button></div>
 <div id="touch" class="hide"><div id="stick"><i></i></div><button class="tb" id="bUse">Use</button><button class="tb hide" id="bSip">Sip</button><button class="tb hide" id="bPut">Put down</button><button class="tb hide" id="bAsk">Call the waitress</button></div>
 <div id="talk" class="hide" role="group" aria-label="Conversation"></div>
 <div id="over"></div>
