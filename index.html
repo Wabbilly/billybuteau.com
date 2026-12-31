@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Billy Buteau</title>
-<meta name="description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.">
+<meta name="description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Antler Pines, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.">
 <link rel="canonical" href="https://wabbilly.com/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://wabbilly.com/"><meta property="og:title" content="Billy Buteau"><meta property="og:description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more."><meta property="og:image" content="https://wabbilly.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta property="og:url" content="https://wabbilly.com/"><meta property="og:title" content="Billy Buteau"><meta property="og:description" content="Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Antler Pines, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more."><meta property="og:image" content="https://wabbilly.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0d0f12">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <style>html{background:#0d0f12}body{margin:0;background:#0d0f12 linear-gradient(#1aa7d4,#1aa7d4) 0 0/100% calc(100vh - 48px) no-repeat}x-dc{display:none}</style>
@@ -14,11 +14,11 @@
 <script src="dc-runtime.js"></script>
 </head>
 <body>
-<noscript><h1>Billy Buteau</h1><p>Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.</p><p><a href="https://wabbilly.com/wabbaseball/">Wabbaseball</a> · <a href="https://wabbilly.com/bandits/">Bandits</a> · <a href="https://whatchannelaretheyankeeson.com">What Channel Are The Yankees On</a> · <a href="https://github.com/Wabbilly">GitHub</a></p></noscript>
+<noscript><h1>Billy Buteau</h1><p>Games, apps and websites by Billy Buteau in New York: Wabbaseball, Bandits, Antler Pines, Five Borough Fight Club, Cross Country Courier: Z, SkipMan and more.</p><p><a href="https://wabbilly.com/wabbaseball/">Wabbaseball</a> · <a href="https://wabbilly.com/bandits/">Bandits</a> · <a href="https://whatchannelaretheyankeeson.com">What Channel Are The Yankees On</a> · <a href="https://github.com/Wabbilly">GitHub</a></p></noscript>
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Bebas+Neue&amp;family=Fira+Code:wght@400;500&amp;family=Oswald:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;600;700&amp;family=Saira+Stencil+One&amp;family=Sora:wght@400;700&amp;family=Special+Elite&amp;family=VT323&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Bebas+Neue&amp;family=Fira+Code:wght@400;500&amp;family=Oswald:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;600;700&amp;family=Saira+Stencil+One&amp;family=Sora:wght@400;700&amp;family=Special+Elite&amp;family=VT323&amp;family=Bevan&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
 @property --srx{syntax:'<number>';inherits:true;initial-value:10}
 @property --sry{syntax:'<number>';inherits:true;initial-value:-12}
@@ -75,15 +75,15 @@ button{font-family:inherit}
 .bb-tint-sw{background:#10243a}
 
 .bb-tint-ic{background:#0a2412}
-.bb-card{position:relative;z-index:1}
+.bb-card{position:relative;z-index:1;box-shadow:0 3px 10px rgba(0,0,0,.34),0 26px 60px rgba(0,0,0,.46)}
 .bb-stage{max-width:1040px;margin:0 auto}
 .bb-stage-wb{position:relative;z-index:1;padding:calc(var(--sh) * .72) 12px calc(var(--sh) * .5)}
 .bb-anchor{position:relative;--drop:clamp(110px,26vh,260px);--hit:clamp(170px,26vh,240px)}
 .bb-mark{position:absolute;left:0;top:0;display:block;width:1px;height:1px;visibility:hidden;pointer-events:none}
 .bb-fx{display:none;position:absolute;pointer-events:none}
 
-/* each window keeps its Windows frame; inside, it wears the project's own look */
-.bb-in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"ti" "reel" "tx";margin-top:3px;background-color:var(--bg);color:var(--fg);box-shadow:inset 1px 1px #808080,inset -1px -1px #ffffff}
+/* a tile has no frame: only the project's own look, lifted off the page by its shadow */
+.bb-in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"ti" "reel" "tx";background-color:var(--bg);color:var(--fg)}
 .bb-ar-ti{grid-area:ti;min-width:0;padding:18px 16px 8px}
 .bb-ar-reel{grid-area:reel;min-width:0;padding:8px 10px}
 .bb-ar-tx{grid-area:tx;min-width:0;padding:8px 16px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
@@ -108,6 +108,8 @@ button{font-family:inherit}
 .bb-bio{margin:0;line-height:1.5;color:var(--fg)}
 .bb-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;box-sizing:border-box;border:2px solid var(--acc);background:var(--acc);color:var(--accfg);font-family:inherit;font-size:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer}
 .bb-cta:hover,.bb-cta:focus-visible{background:transparent;color:var(--acc)}
+.bb-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.bb-tr{gap:9px}
 /* Wabbaseball's two buttons: the yellow pixel button from the game's own site, filled and outlined */
 @font-face{font-family:"Wabb Pixel";src:url(a/c0fd778a67.woff2) format("woff2");font-display:swap}
 .bb-wbtns{display:flex;gap:16px;align-self:stretch;padding:4px 8px 8px 2px}
@@ -171,10 +173,10 @@ button{font-family:inherit}
 .bb-spin{display:block;aspect-ratio:1;background-repeat:no-repeat;background-size:1200% 800%;animation:bb-spx 1.0625s steps(12,jump-none) infinite,bb-spy 8.5s steps(8,jump-none) infinite}
 @keyframes bb-spx{from{background-position-x:0%}to{background-position-x:100%}}
 @keyframes bb-spy{from{background-position-y:0%}to{background-position-y:100%}}
-.bb-spin-ac130{background-image:url(a/5098a6b973.png)}
-.bb-spin-f16{background-image:url(a/3bf03021be.png)}
-.bb-spin-tank{background-image:url(a/551b5e20dc.png)}
-.bb-spin-team{background-image:url(a/a70677c947.png)}
+.bb-spin-ac130{background-image:url(a/6603873627.webp)}
+.bb-spin-f16{background-image:url(a/10af8f8359.webp)}
+.bb-spin-tank{background-image:url(a/2798b646f9.webp)}
+.bb-spin-team{background-image:url(a/640482afb3.webp)}
 .bb-p0{top:12px;left:max(3%,calc(50% - 560px))}
 .bb-p1{top:16px;right:max(4%,calc(50% - 540px))}
 .bb-p2{bottom:14px;left:max(8%,calc(50% - 510px))}
@@ -186,11 +188,11 @@ button{font-family:inherit}
    and the window opens out of the blast */
 .bb-tgt{inset:-12px;z-index:1;background:linear-gradient(#ffc857,#ffc857) left top/28px 3px no-repeat,linear-gradient(#ffc857,#ffc857) left top/3px 28px no-repeat,linear-gradient(#ffc857,#ffc857) right top/28px 3px no-repeat,linear-gradient(#ffc857,#ffc857) right top/3px 28px no-repeat,linear-gradient(#ffc857,#ffc857) left bottom/28px 3px no-repeat,linear-gradient(#ffc857,#ffc857) left bottom/3px 28px no-repeat,linear-gradient(#ffc857,#ffc857) right bottom/28px 3px no-repeat,linear-gradient(#ffc857,#ffc857) right bottom/3px 28px no-repeat}
 .bb-jet{left:50%;top:0;translate:-50% -50%;z-index:6;width:clamp(170px,44vw,300px)}
-.bb-jetf{aspect-ratio:1;background:url(a/386dc0d8b7.png) 0 0/1600% 100% no-repeat}
+.bb-jetf{aspect-ratio:1;background:url(a/6306e78865.webp) 0 0/1600% 100% no-repeat}
 .bb-bomb{left:50%;top:0;translate:-50% -50%;z-index:5;width:44px;height:44px}
 .bb-boom{left:50%;top:var(--hit);z-index:4;width:0;height:0}
 .bb-boom i{position:absolute;left:0;top:0;display:block;translate:-50% -50%;opacity:0}
-.bb-boom .bb-b-spr{width:min(118vw,680px);aspect-ratio:4/5;translate:-50% -88%;transform-origin:50% 88%;background:url(a/8d0a3f3085.png) 0 0/800% 500% no-repeat;image-rendering:crisp-edges;image-rendering:pixelated}
+.bb-boom .bb-b-spr{width:min(118vw,680px);aspect-ratio:4/5;translate:-50% -88%;transform-origin:50% 88%;background:url(a/8f935bfb56.webp) 0 0/800% 500% no-repeat;image-rendering:crisp-edges;image-rendering:pixelated}
 .bb-b-flash{width:130vmax;height:130vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0 7%,rgba(255,224,150,.75) 18%,rgba(255,140,40,.3) 38%,rgba(255,140,40,0) 60%)}
 .bb-b-glow{width:90vmin;height:90vmin;border-radius:50%;background:radial-gradient(circle,rgba(255,150,50,.55) 0 20%,rgba(255,120,30,.22) 45%,rgba(255,120,30,0) 68%)}
 .bb-b-ring{width:60vmin;height:60vmin;box-sizing:border-box;border:5px solid #f3eee0;border-radius:50%}
@@ -240,7 +242,7 @@ button{font-family:inherit}
 @keyframes bb-wfade{0%,56%{opacity:0}70%,100%{opacity:1}}
 
 /* SkipMan: the window downloads in block by block over a level meter */
-@keyframes bb-open-dl{0%,26%{clip-path:inset(0 -8px 100% 0);animation-timing-function:steps(10,end)}56%,100%{clip-path:inset(0 -8px -8px 0)}}
+@keyframes bb-open-dl{0%,26%{clip-path:inset(0 -8px 100% 0);animation-timing-function:steps(10,end)}56%,100%{clip-path:inset(-90px)}}
 .bb-eq{position:absolute;left:0;right:0;bottom:0;z-index:0;height:46%;display:flex;align-items:flex-end;justify-content:center;gap:1.2%;opacity:.5;pointer-events:none}
 .bb-eq span{flex:0 1 4.6%;height:100%;transform-origin:50% 100%;background:repeating-linear-gradient(0deg,#00ff41 0 6px,transparent 6px 8px);animation:bb-eq 1s steps(5,end) infinite alternate}
 .bb-eq span:nth-child(3n){animation-duration:.7s}
@@ -257,6 +259,8 @@ button{font-family:inherit}
 .bb-th-fb{--bg:#121815;--fg:#f1ebdc;--mut:#b3b8ac;--acc:#d8414c;--accfg:#ffffff;--line:#5b6358;font-family:'Oswald','Arial Narrow',sans-serif;font-size:17px;background-image:linear-gradient(180deg,rgba(227,176,75,.07),rgba(227,176,75,0) 45%)}
 .bb-th-fb .bb-cta{background:#c4303c;border-color:#c4303c}
 .bb-th-fb .bb-cta:hover,.bb-th-fb .bb-cta:focus-visible{background:transparent;border-color:#e3b04b;color:#e3b04b}
+.bb-th-fb .bb-cta.bb-tr{background:transparent;border-color:#e3b04b;color:#e3b04b}
+.bb-th-fb .bb-cta.bb-tr:hover,.bb-th-fb .bb-cta.bb-tr:focus-visible{background:#e3b04b;color:#14100a}
 .bb-th-fb .bb-kick{color:#e3b04b}
 .bb-fc-logo{display:block;width:min(100%,420px);height:auto;margin:0 auto}
 /* nothing under the photos: the arrows sit on the picture, and what each one shows is in its alt text */
@@ -288,7 +292,7 @@ button{font-family:inherit}
 [data-ko] .bb-ko-pan,[data-ko] .bb-ko-men{will-change:transform}
 [data-ko] .bb-ko-f{animation:bb-ko-idle 0.68s steps(1,end) infinite}
 .bb-focus .bb-card.bb-ko-card{animation:none}
-[data-ko=wait] .bb-ko-card{transform:translateY(calc(var(--kf) - 4px));clip-path:inset(0 -8px calc(100% - 34px) 0)}
+[data-ko=wait] .bb-ko-card{transform:translateY(calc(var(--kf) - 4px));clip-path:inset(0 -8px calc(100% - 12px) 0)}
 .bb-focus [data-ko=go] .bb-card.bb-ko-card{animation:bb-ko-open 2.05s linear both}
 [data-ko=go] .bb-ko{animation:bb-ko-out 2.05s linear both}
 [data-ko=go] .bb-ko-pan{animation:bb-ko-pan 2.05s linear both}
@@ -311,7 +315,7 @@ button{font-family:inherit}
 @keyframes bb-ko-spark{0%,20.65%{opacity:0;transform:scale(.4)}21.14%{opacity:1;transform:scale(1.25)}22.85%{opacity:.9;transform:scale(.8)}24.55%,100%{opacity:0;transform:scale(.5)}}
 @keyframes bb-ko-ring{0%,22.11%{opacity:0;transform:scale(.05)}22.60%{opacity:1;transform:scale(.16)}28.46%{opacity:1;transform:scale(.27);animation-timing-function:cubic-bezier(.1,.6,.3,1)}46.02%,100%{opacity:0;transform:scale(1.25)}}
 @keyframes bb-ko-ring2{0%,25.04%{opacity:0;transform:scale(.05)}25.53%{opacity:1;transform:scale(.1);animation-timing-function:cubic-bezier(.15,.6,.3,1)}48.94%,100%{opacity:0;transform:scale(.95)}}
-@keyframes bb-ko-open{0%,21.14%{transform:translateY(calc(var(--kf) - 4px));clip-path:inset(0 -8px calc(100% - 34px) 0)}23.09%{transform:translate(5px,calc(var(--kf) + 4px))}25.04%{transform:translate(-4px,calc(var(--kf) - 8px))}28.46%{transform:translateY(calc(var(--kf) - 2px));clip-path:inset(0 -8px calc(100% - 34px) 0);animation-timing-function:cubic-bezier(.3,.1,.2,1)}43.09%{transform:translateY(-12px)}48.94%{transform:none;clip-path:inset(0 -8px -8px 0)}53.66%{transform:none}55.61%{transform:translateY(7px)}58.54%{transform:translateY(-3px)}61.46%,100%{transform:none;clip-path:inset(0 -8px -8px 0)}}
+@keyframes bb-ko-open{0%,21.14%{transform:translateY(calc(var(--kf) - 4px));clip-path:inset(0 -8px calc(100% - 12px) 0)}23.09%{transform:translate(5px,calc(var(--kf) + 4px))}25.04%{transform:translate(-4px,calc(var(--kf) - 8px))}28.46%{transform:translateY(calc(var(--kf) - 2px));clip-path:inset(0 -8px calc(100% - 12px) 0);animation-timing-function:cubic-bezier(.3,.1,.2,1)}43.09%{transform:translateY(-12px)}48.94%{transform:none;clip-path:inset(-90px)}53.66%{transform:none}55.61%{transform:translateY(7px)}58.54%{transform:translateY(-3px)}61.46%,100%{transform:none;clip-path:inset(-90px)}}
 
 /* Bokin: the window pops up like a speech bubble, and so do the neighbors' tags */
 .bb-o-pop{transform-origin:14% 100%}
@@ -386,9 +390,7 @@ button{font-family:inherit}
 .bb-focus .bb-tvon{animation-name:bb-tvon}
 }
 
-/* title bar that is a link; SkipMan's site list and its GitHub button; the paper card at the bottom */
-.bb-tlink{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#ffffff;text-decoration:underline;text-underline-offset:3px;line-height:28px}
-.bb-tlink:hover,.bb-tlink:focus-visible{color:#ffe58a}
+/* SkipMan's site list and its GitHub button; the paper card at the bottom */
 .bb-sites{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;color:var(--fg);font-size:16px}
 .bb-sites li::before{content:"> ";color:#00ff41}
 .bb-ghbtn{flex-direction:column;align-items:flex-start;gap:6px;padding:10px 18px 12px;text-transform:none;letter-spacing:0}
@@ -487,9 +489,9 @@ button{font-family:inherit}
 
 /* holidays: the clock's countdown, and October's takeover of the whole desktop (Oct 1 through Nov 1) */
 .bb-cd{font-weight:700;color:#b00000}
-.bb-web{position:absolute;top:31px;z-index:2;display:block;width:64px;height:64px;pointer-events:none}
-.bb-web-l{left:3px}
-.bb-web-r{right:3px;transform:scaleX(-1)}
+.bb-web{position:absolute;top:0;z-index:2;display:block;width:64px;height:64px;pointer-events:none}
+.bb-web-l{left:0}
+.bb-web-r{right:0;transform:scaleX(-1)}
 .bb-hw{cursor:url(a/f98d6768cc.png) 0 0,auto}
 .bb-hw a,.bb-hw button{cursor:url(a/0f3bb0075b.png) 5 0,pointer}
 .bb-hw input,.bb-hw textarea{cursor:text}
@@ -507,6 +509,107 @@ button{font-family:inherit}
 .bb-hw .bb-ttl{background:linear-gradient(90deg,#3b1258 0%,#6a2b8f 58%,#ff8a2a 100%) !important}
 .bb-hw .bb-h2{text-shadow:3px 3px 0 #5b2a86 !important}
 
+/* Antler Pines: a dark motel room with fog light leaking round the door. The man in the deer's head chops his way in and what is left of
+   the door is the edge of the tile. The door, the splinters and the man are real 3D, drawn by AP on one canvas; apFrame() runs it.
+   The look is the game's Steam cover: its sign is the title, its killer and two marshals
+   stand in the fog (cut from the cover), and the police lights are red on the left and blue on the right. He tilts his head and is gone when the pointer gets near. Reduced motion: door already open */
+.bb-scene-ap{--top:clamp(200px,calc(var(--sh) * .36),360px);--hh:clamp(220px,calc(var(--top) * 1.06),372px);padding:var(--top) 12px clamp(60px,8vw,104px);overflow:hidden;background:#0b0f10}
+.bb-focus.bb-scene-ap .bb-bg{animation:none}
+.bb-tint-ap{background:#0b0f10}
+.bb-ap-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bb-ap-w{position:absolute;left:50%;top:calc(var(--top) + 40px);width:max(104%,calc(var(--top) * 4.2));aspect-ratio:2400/1060;translate:-50% -60.4%;background:0 0/100% 100% no-repeat;transform:translate3d(calc(var(--px,0) * 1px),0,0)}
+.bb-ap-near{transform:translate3d(calc(var(--px,0) * 3.4px),0,0) scale(1.05)}
+[data-near] .bb-ap-far{background-image:url(a/8f03cba494.webp)}
+[data-near] .bb-ap-near{background-image:url(a/43ff1d3581.webp)}
+[data-near] .bb-ap-fog{background-image:url(a/2c354ecca2.webp)}
+.bb-ap-cop{position:absolute;left:50%;top:calc(var(--top) - 330px);width:660px;height:520px;margin-left:-640px;background:radial-gradient(50% 50% at 50% 50%,rgba(170,20,14,.24),rgba(150,18,12,.09) 45%,rgba(200,34,26,0));animation:bb-ap-cop 2.73s ease-in-out infinite alternate}
+.bb-ap-cop2{margin-left:-40px;background:radial-gradient(50% 50% at 50% 50%,rgba(38,60,170,.24),rgba(32,52,150,.09) 45%,rgba(50,74,214,0));animation-delay:-2.73s}
+@keyframes bb-ap-cop{from{opacity:.22}to{opacity:1}}
+.bb-ap-men{position:absolute;left:50%;top:calc(var(--top) - var(--hh) * .455);width:calc(var(--hh) * .49);aspect-ratio:440/405;margin-left:-236px;background:0 0/100% 100% no-repeat;opacity:.92}
+.bb-ap-him{position:absolute;left:50%;top:calc(var(--top) - var(--hh) * .735);height:var(--hh);width:calc(var(--hh) * .553);margin-left:calc(var(--hh) * -.2765);transform-origin:50% 73.5%;opacity:0;transition:opacity 1.2s ease-in-out}
+.bb-ap-him b{position:absolute;inset:0;background:0 0/100% 100% no-repeat}
+.bb-ap-him b+b{transform-origin:51% 50%;transform:rotate(calc(var(--hd,0) * 1deg))}
+[data-near] .bb-ap-him b{background-image:url(a/e95ff6565d.webp)}
+[data-near] .bb-ap-him b+b{background-image:url(a/c998808189.webp)}
+[data-near] .bb-ap-men{background-image:url(a/5b5e842c0b.webp)}
+.bb-ap-him.bb-ap-there{opacity:var(--deep,1)}
+.bb-ap-him.bb-ap-gone{transition-duration:.34s}
+.bb-ap-bough{position:absolute;left:0;top:0;width:clamp(230px,30vw,440px);aspect-ratio:390/210;background:0 0/100% 100% no-repeat}
+[data-near] .bb-ap-bough{background-image:url(a/fd586ecb34.webp)}
+.bb-ap-fog{position:absolute;left:-10%;top:calc(var(--top) - 150px);width:220%;height:250px;background:0 0/50% 100% repeat-x;opacity:.42;animation:bb-ap-drift 64s linear infinite;transition:opacity .5s}
+.bb-ap-fog2{top:calc(var(--top) - 84px);height:200px;opacity:.6;animation-duration:41s;animation-direction:reverse}
+.bb-ap-thick .bb-ap-fog{opacity:1}
+@keyframes bb-ap-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.bb-ap-post{position:absolute;display:none;width:104px;aspect-ratio:260/372;background:0 0/300% 100% no-repeat;filter:brightness(.72) saturate(.8) drop-shadow(0 6px 7px rgba(0,0,0,.6));transform-origin:50% 0;animation:bb-ap-flap 5.2s ease-in-out infinite}
+[data-near] .bb-ap-post{background-image:url(a/0d59bb884b.webp)}
+.bb-ap-p1{left:calc((100% - 1040px) / 4 - 52px);top:calc(var(--top) + 116px);rotate:-3deg}
+.bb-ap-p2{right:calc((100% - 1040px) / 4 - 34px);top:calc(var(--top) + 62px);rotate:2.4deg;background-position:50% 0;animation-delay:-1.7s}
+.bb-ap-p3{right:calc((100% - 1040px) / 4 - 74px);top:calc(var(--top) + 224px);rotate:-4deg;background-position:100% 0;animation-delay:-3.4s}
+@keyframes bb-ap-flap{0%,52%,100%{transform:perspective(420px) rotateX(0) skewX(0)}60%{transform:perspective(420px) rotateX(13deg) skewX(1.6deg)}68%{transform:perspective(420px) rotateX(3deg) skewX(-.6deg)}77%{transform:perspective(420px) rotateX(18deg) skewX(2.2deg)}90%{transform:perspective(420px) rotateX(2deg) skewX(0)}}
+@media (min-width:1300px){.bb-ap-post{display:block}}
+@media (max-width:819px){.bb-ap-men{left:0;margin-left:-14px}.bb-ap-cop{margin-left:-560px}.bb-ap-cop2{margin-left:-90px}}
+.bb-ap-dark{position:absolute;inset:0;background:#050606;opacity:0}
+/* film grain over all of it */
+[data-near] .bb-ap-bg::after{content:'';position:absolute;inset:0;background:url(a/2bd0485360.webp);opacity:.09}
+.bb-ap-cv{position:absolute;left:0;top:0;z-index:3;display:block;width:100%;pointer-events:none}
+.bb-focus .bb-card.bb-ap-card{animation:none}
+[data-ap=wait] .bb-ap-card,[data-ap=shut] .bb-ap-card{opacity:0}
+[data-ap=wait] .bb-ap-dark,[data-ap=shut] .bb-ap-dark{opacity:1}
+.bb-th-ap{--bg:#080a0b;--fg:#ece3cc;--mut:#a3a8a4;--acc:#f0b258;--accfg:#14100a;--line:#262b2c;font-family:'Special Elite','Courier New',monospace;font-size:19px;padding:40px 12px 126px;background-image:radial-gradient(62% 92% at 0 100%,rgba(120,16,12,.24),rgba(120,16,12,0)),radial-gradient(62% 92% at 100% 100%,rgba(26,42,120,.26),rgba(26,42,120,0))}
+/* the sign off the cover. The lamps are out until the door is down, then they catch, and the board is still swinging */
+.bb-ap-ttl{position:relative;display:block;width:min(100%,440px);aspect-ratio:1016/680;margin:0 auto}
+.bb-ap-ttl img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.bb-ap-bd{transform-origin:50% 14%;animation:bb-ap-sway 7s ease-in-out infinite alternate}
+.bb-ap-ttl i{position:absolute;left:28.4%;top:20.5%;width:66%;height:74%;margin-left:-33%;pointer-events:none;background:radial-gradient(9% 5% at 50% 4%,rgba(255,236,178,.95),rgba(255,206,120,0)),radial-gradient(50% 62% at 50% 0,rgba(255,196,96,.42),rgba(255,180,80,0))}
+.bb-ap-ttl i+i{left:77.5%}
+[data-ap]:not([data-cut]) .bb-ap-bd{filter:brightness(.3) saturate(.65);animation:none}
+[data-ap]:not([data-cut]) .bb-ap-ttl i{opacity:0}
+[data-cut] .bb-ap-bd{animation:bb-ap-jolt 4.4s linear,bb-ap-sway 7s 4.4s ease-in-out infinite alternate}
+[data-cut] .bb-ap-ttl i{animation:bb-ap-lamp .9s linear both}
+[data-cut] .bb-ap-ttl i+i{animation-delay:.16s}
+@keyframes bb-ap-sway{from{transform:rotate(-.5deg)}to{transform:rotate(.5deg)}}
+@keyframes bb-ap-jolt{0%{transform:rotate(-5.4deg);filter:brightness(.3) saturate(.65);animation-timing-function:ease-in-out}8%{filter:brightness(.92)}13%{transform:rotate(4.3deg);filter:brightness(.55) saturate(.8);animation-timing-function:ease-in-out}20%{filter:none}28%{transform:rotate(-3.2deg);animation-timing-function:ease-in-out}44%{transform:rotate(2.3deg);animation-timing-function:ease-in-out}60%{transform:rotate(-1.6deg);animation-timing-function:ease-in-out}78%{transform:rotate(1deg);animation-timing-function:ease-in-out}100%{transform:rotate(-.5deg)}}
+@keyframes bb-ap-lamp{0%,14%{opacity:0}30%{opacity:.85}52%{opacity:.25}70%,100%{opacity:1}}
+.bb-th-ap .bb-ar-ti{padding:10px 8px 8px}
+.bb-th-ap .bb-ar-tx{align-items:center;text-align:center;gap:10px;padding-bottom:10px}
+.bb-th-ap .bb-kick{color:var(--acc);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:17px;font-weight:700;letter-spacing:.09em}
+.bb-th-ap .bb-bio{line-height:1.4;text-wrap:balance}
+.bb-th-ap .bb-ar-reel{display:grid;grid-template-columns:minmax(0,1fr)}
+.bb-th-ap .bb-reel,.bb-th-ap .bb-capbar{grid-area:1/1}
+.bb-th-ap .bb-reel{align-self:start;border-color:var(--line)}
+.bb-th-ap .bb-capbar{align-self:center;justify-content:space-between;margin:0;z-index:3;pointer-events:none}
+.bb-th-ap .bb-cap{display:none}
+.bb-th-ap .bb-rb{border:0;background:rgba(8,10,11,.6);pointer-events:auto}
+.bb-th-ap .bb-rb:hover,.bb-th-ap .bb-rb:focus-visible{background:#2f6a3f}
+/* the button is a small board painted by the same hand. It raps twice under the pointer */
+.bb-ap-key{display:inline-flex;align-items:center;justify-content:center;min-height:56px;margin-top:4px;padding:5px 24px 3px;border:0;box-shadow:inset 0 0 0 4px #2a5e37,inset 0 0 0 6px #e8c98c,0 5px 14px rgba(0,0,0,.5);background:linear-gradient(180deg,rgba(255,206,110,.34),rgba(255,206,110,0) 46%),linear-gradient(180deg,rgba(8,16,10,0) 49%,rgba(8,16,10,.75) 49% 51.5%,rgba(8,16,10,0) 51.5%),repeating-linear-gradient(0deg,rgba(10,30,16,.2) 0 1px,rgba(0,0,0,0) 1px 5px),#2a5e37;color:#f6d79a;font-family:Bevan,Rockwell,Georgia,serif;font-size:20px;line-height:1;text-shadow:2px 2px 0 #8a2a1a;cursor:pointer}
+.bb-ap-key:hover,.bb-ap-key:focus-visible{background-color:#35784a;color:#ffe9b8}
+/* the trailer: the same board in bare wood */
+.bb-th-ap .bb-ctas{justify-content:center;margin-top:4px}
+.bb-ap-key{box-sizing:border-box;margin-top:0;padding-left:18px;padding-right:18px}
+.bb-ap-tr{gap:9px;padding-left:15px;padding-right:15px;background-color:#46311f;box-shadow:inset 0 0 0 4px #46311f,inset 0 0 0 6px #b98d55,0 5px 14px rgba(0,0,0,.5);text-decoration:none}
+.bb-ap-tr:hover,.bb-ap-tr:focus-visible{background-color:#5c4330}
+@media (max-width:460px){.bb-ctas{gap:8px}.bb-th-fb .bb-cta{padding:0 15px}.bb-th-ap .bb-ar-tx{padding-left:4px;padding-right:4px}.bb-ap-key{padding-left:12px;padding-right:12px;font-size:17px}}
+@media (max-width:380px){.bb-ap-key{padding-left:10px;padding-right:10px;font-size:16px}}
+/* the small one, nailed to the corner of the frame: the door shuts and he comes again */
+.bb-ap-kn{position:absolute;right:22px;bottom:92px;z-index:1;min-height:30px;padding:3px 11px 1px;border:0;background:linear-gradient(180deg,rgba(0,0,0,0) 49%,rgba(0,0,0,.6) 49% 53%,rgba(0,0,0,0) 53%),#2b211a;box-shadow:inset 0 0 0 1px #5d4a36,0 3px 8px rgba(0,0,0,.6);color:#bda27a;font-family:Bevan,Rockwell,Georgia,serif;font-size:13px;line-height:1;cursor:pointer}
+[data-flat] .bb-ap-kn{display:none}
+@media (prefers-reduced-motion:reduce){.bb-ap-kn{display:none}}
+.bb-ap-kn::after{content:'';position:absolute;inset:-9px -8px}
+.bb-ap-kn:hover,.bb-ap-kn:focus-visible{background-color:#46352a;color:#ffe0ab;animation:bb-ap-rap .9s ease-in-out infinite}
+.bb-in .bb-ap-kn:focus-visible{outline:2px solid #ffd98c;outline-offset:3px}
+.bb-in .bb-ap-key:focus-visible{outline:3px solid #ffd98c;outline-offset:3px}
+@keyframes bb-ap-rap{0%,34%,100%{transform:none}5%{transform:translateY(3px) rotate(-1.2deg)}11%{transform:none}17%{transform:translateY(3px) rotate(1deg)}23%{transform:none}}
+/* the next picture comes out of the fog */
+.bb-rt-fog .bb-sl.bb-on{animation:bb-ap-in .8s ease-out both}
+@keyframes bb-ap-in{from{opacity:0;filter:brightness(1.7) contrast(.4) blur(7px)}to{opacity:1;filter:none}}
+@media (min-width:820px){
+.bb-th-ap{grid-template-columns:minmax(0,5fr) minmax(0,6.6fr);padding:50px 34px 108px 26px}
+.bb-th-ap .bb-ar-ti{padding:12px 14px 8px}
+.bb-ap-kn{right:36px;bottom:100px}
+.bb-th-ap .bb-ar-tx{padding:4px 14px 8px}
+.bb-th-ap .bb-ar-reel{padding:12px 0 8px 14px}
+}
 /* Bandits: the real corner of Bedford and Leroy at dusk, filmed out of the simulator. The tile is the front of the bar itself. Its four taps open one
    after another and fill the tile with beer, the head stands over the rim, and when it has been drunk the bar is behind it. A finger is left in the
    bottom that slops about when the page moves. BD draws the beer, bdFrame() runs it. Reduced motion or no 3D: the bar is simply open */
@@ -522,7 +625,7 @@ button{font-family:inherit}
 [data-bd=wait] .bb-bd-pl b{opacity:1}
 [data-bd=go] .bb-bd-pl b{animation:bb-bd-catch .62s linear both}
 @keyframes bb-bd-catch{0%,22%{opacity:1}23%,38%{opacity:.1}39%,66%{opacity:1}67%,100%{opacity:0}}
-.bb-bd-fog{position:absolute;left:-10%;top:calc(var(--top) - 170px);width:220%;height:240px;background:0 0/50% 100% repeat-x;opacity:.20;filter:brightness(1.5);animation:bb-bd-drift 74s linear infinite}
+.bb-bd-fog{position:absolute;left:-10%;top:calc(var(--top) - 170px);width:220%;height:240px;background:0 0/50% 100% repeat-x;opacity:.20;filter:brightness(1.5);animation:bb-ap-drift 74s linear infinite}
 [data-near] .bb-bd-fog{background-image:url(a/2c354ecca2.webp)}
 .bb-bd-taps{position:absolute;z-index:0;right:40px;bottom:100%;width:var(--tap);aspect-ratio:730/520;overflow:hidden;pointer-events:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.45))}
 .bb-bd-taps img{position:absolute;left:0;top:0;display:block;width:100%;height:auto}
@@ -555,6 +658,7 @@ button{font-family:inherit}
 .bb-bd-btn:hover,.bb-bd-btn:focus-visible{filter:brightness(1.12)}
 .bb-in .bb-bd-btn:focus-visible{outline:3px solid #ffd98c;outline-offset:3px}
 .bb-bd-btn:active{translate:0 1px}
+a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
 .bb-th-bd .bb-ar-reel{display:grid;grid-template-columns:minmax(0,1fr)}
 .bb-th-bd .bb-reel,.bb-th-bd .bb-capbar{grid-area:1/1}
 .bb-th-bd .bb-reel{align-self:start;border:0;outline:5px solid #b98a3c;outline-offset:0;box-shadow:0 0 0 7px #4d3412,0 0 0 8px #e6c27a,0 12px 26px 6px rgba(0,0,0,.6)}
@@ -574,12 +678,6 @@ button{font-family:inherit}
 .bb-th-bd .bb-ar-tx{padding:6px 8px 8px}
 .bb-th-bd .bb-ar-reel{padding:20px 10px 16px 20px;align-self:center}
 }
-@keyframes bb-bd-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-/* this tile has no window round it: it is the front of the bar */
-.bb-card.bb-bd-card{padding:0!important;background:none!important;box-shadow:0 3px 10px rgba(0,0,0,.34),0 26px 60px rgba(0,0,0,.46)!important}
-.bb-bd-card>.bb-ttl{display:none!important}
-.bb-in.bb-th-bd{margin-top:0;box-shadow:none}
-a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
 /* Cross Country Courier: Z: the game's own car and raider, filmed out of the game, on a stretch of its own desert road that runs
    along the top of the window. It waits until the tile is in the lower half of the screen, then plays in real time: the car tears in with a raider
    on its tail, the side gunner fires, the truck goes over, the car slides to a stop and its dust rolls down the window as it opens.
@@ -628,7 +726,6 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
 .bb-focus:not([data-near]) :is(.bb-ko-f,.bb-cc-road,.bb-train,.bb-wpit,.bb-wbat,.bb-jetf,.bb-b-spr,.bb-spin-ac130,.bb-spin-f16,.bb-spin-tank,.bb-spin-team){background-image:none}
 /* a sideways swipe turns the screenshots, up and down still scrolls the page */
 .bb-reel{touch-action:pan-y}
-.bb-tlink{padding:9px 0;margin:-9px 0}
 /* notch, rounded corners and home indicator */
 .bb-tbar{flex-basis:var(--tb) !important;padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px) !important}
 .bb-menu{left:env(safe-area-inset-left,0px) !important;bottom:var(--tb) !important}
@@ -783,6 +880,10 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
                 <div aria-hidden="true" class="bb-bd-bg"><i class="bb-bd-pl"><b></b></i><i class="bb-bd-fog"></i></div>
               </sc-if>
 
+              <sc-if value="{{f.isAntler}}" hint-placeholder-val="{{ false }}">
+                <div aria-hidden="true" class="bb-ap-bg"><i class="bb-ap-w bb-ap-far"></i><i class="bb-ap-cop"></i><i class="bb-ap-cop bb-ap-cop2"></i><i class="bb-ap-fog"></i><i class="bb-ap-men"></i><i class="bb-ap-him"><b></b><b></b></i><i class="bb-ap-fog bb-ap-fog2"></i><i class="bb-ap-w bb-ap-near"></i><i class="bb-ap-bough"></i><i class="bb-ap-post bb-ap-p1"></i><i class="bb-ap-post bb-ap-p3"></i><i class="bb-ap-post bb-ap-p2"></i><i class="bb-ap-dark"></i></div>
+              </sc-if>
+
               <sc-if value="{{f.isWabb}}" hint-placeholder-val="{{ false }}">
                 <div aria-hidden="true" class="bb-pin">
                   <div class="bb-park">
@@ -856,21 +957,11 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
                 </div>
               </sc-if>
 
-              <article class="{{f.cardCls}}" style="padding: 3px; background: #d4d0c8; box-shadow: inset -1px -1px #404040, inset 1px 1px #d4d0c8, inset -2px -2px #808080, inset 2px 2px #ffffff, 6px 6px 0 rgba(0,0,0,0.35)">
+              <article class="{{f.cardCls}}">
                 <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
                   <div aria-hidden="true" class="bb-bd-taps"><img loading="lazy" decoding="async" src="a/57677d5f92.webp" alt="" width="730" height="946"><b style="left:4.13%;background-position:0 0"></b><b style="left:30.08%;background-position:33.333% 0"></b><b style="left:56.03%;background-position:66.667% 0"></b><b style="left:82.15%;background-position:100% 0"></b></div>
                 </sc-if>
                 <sc-if value="{{f.hw}}" hint-placeholder-val="{{ false }}"><svg class="bb-web bb-web-l" aria-hidden="true" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"><path d="M0 0 L64 6 M0 0 L58 30 M0 0 L42 50 M0 0 L22 62 M0 0 L5 64"/><path d="M13 1 Q11 6 12 6 Q9 10 10 12 Q6 13 5 15 Q2 15 1 16"/><path d="M28 3 Q24 10 26 13 Q20 20 21 25 Q14 27 11 32 Q5 32 2 33"/><path d="M44 4 Q38 15 40 21 Q31 31 32 38 Q22 41 17 47 Q8 48 3 49"/><path d="M60 6 Q52 21 55 28 Q42 42 42 50 Q30 54 22 61 Q11 62 4 63"/></g></svg><svg class="bb-web bb-web-r" aria-hidden="true" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"><path d="M0 0 L64 6 M0 0 L58 30 M0 0 L42 50 M0 0 L22 62 M0 0 L5 64"/><path d="M13 1 Q11 6 12 6 Q9 10 10 12 Q6 13 5 15 Q2 15 1 16"/><path d="M28 3 Q24 10 26 13 Q20 20 21 25 Q14 27 11 32 Q5 32 2 33"/><path d="M44 4 Q38 15 40 21 Q31 31 32 38 Q22 41 17 47 Q8 48 3 49"/><path d="M60 6 Q52 21 55 28 Q42 42 42 50 Q30 54 22 61 Q11 62 4 63"/></g><path d="M47 0 V30" stroke="#dddddd" stroke-opacity="0.7" stroke-width="0.8"/><g fill="#1a1418"><circle cx="47" cy="33" r="3.2"/><circle cx="47" cy="29.5" r="1.8"/></g><path d="M44 31 L40 28 M44 33 L39 33 M44 35 L40 38 M50 31 L54 28 M50 33 L55 33 M50 35 L54 38" stroke="#1a1418" stroke-width="0.9"/></svg></sc-if>
-                <div class="bb-ttl" style="display: flex; align-items: center; gap: 8px; height: 28px; padding: 0 8px; background: linear-gradient(90deg, #0a246a 0%, #24509c 62%, #a6caf0 100%); color: #ffffff; font-weight: 700; font-size: 15px">
-                  <img class="bb-px" src="{{f.ico}}" alt="" width="18" height="18" style="flex: 0 0 auto; display: block; width: 18px; height: 18px">
-                  <sc-if value="{{f.titleLink}}" hint-placeholder-val="{{ false }}">
-                    <a class="bb-tlink" href="{{f.url}}" target="_blank" rel="noopener">{{f.file}}</a>
-                  </sc-if>
-                  <sc-if value="{{f.titlePlain}}" hint-placeholder-val="{{ true }}">
-                    <span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{f.file}}</span>
-                  </sc-if>
-                </div>
-
                 <div class="{{f.inCls}}">
 
                   <!-- left: the title in the project's own look -->
@@ -914,6 +1005,9 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
                     </sc-if>
                     <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
                       <h3 class="bb-bd-ttl"><img loading="lazy" decoding="async" src="a/75f959bdf3.webp" alt="Bandits Burger and Dive" width="1018" height="970"><img loading="lazy" decoding="async" src="a/9575af7a71.webp" alt="" width="1018" height="970"></h3>
+                    </sc-if>
+                    <sc-if value="{{f.isAntler}}" hint-placeholder-val="{{ false }}">
+                      <h3 class="bb-ap-ttl"><img class="bb-ap-bd" loading="lazy" decoding="async" src="a/ac832e4f8f.webp" alt="Antler Pines" width="1016" height="680"><img loading="lazy" decoding="async" src="a/af5d82989b.webp" alt="" width="1016" height="680"><i></i><i></i></h3>
                     </sc-if>
                     <sc-if value="{{f.isRecruit}}" hint-placeholder-val="{{ false }}">
                       <h3 class="bb-rc-h">
@@ -991,7 +1085,19 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
                         <a class="bb-cta" href="{{f.url}}" target="_blank" rel="noopener">{{f.cta}}</a>
                       </sc-if>
                       <sc-if value="{{f.noUrl}}" hint-placeholder-val="{{ false }}">
-                        <button type="button" class="bb-cta" onClick="{{f.nope}}">{{f.cta}}</button>
+                        <div class="bb-ctas">
+                          <button type="button" class="bb-cta" onClick="{{f.nope}}">{{f.cta}}</button>
+                          <sc-if value="{{f.hasTrailer}}" hint-placeholder-val="{{ false }}">
+                            <a class="bb-cta bb-tr" href="{{f.trailer}}" target="_blank" rel="noopener" aria-label="{{f.trailerLbl}}"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 11 12"><path d="M0 0l11 6-11 6z" fill="currentColor"/></svg>Trailer</a>
+                          </sc-if>
+                        </div>
+                      </sc-if>
+                      <sc-if value="{{f.isAntler}}" hint-placeholder-val="{{ false }}">
+                        <div class="bb-ctas">
+                          <button type="button" class="bb-ap-key" onClick="{{f.nope}}">{{f.cta}}</button>
+                          <a class="bb-ap-key bb-ap-tr" href="{{f.trailer}}" target="_blank" rel="noopener" aria-label="{{f.trailerLbl}}"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 11 12"><path d="M0 0l11 6-11 6z" fill="currentColor"/></svg>Trailer</a>
+                        </div>
+                        <button type="button" class="bb-ap-kn" aria-label="Knock on the door" onClick="{{f.knock}}">Knock</button>
                       </sc-if>
                       <sc-if value="{{f.isWabb}}" hint-placeholder-val="{{ false }}">
                         <div class="bb-wbtns">
@@ -1030,6 +1136,9 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
               </sc-if>
               <sc-if value="{{f.isBandits}}" hint-placeholder-val="{{ false }}">
                 <canvas id="bb-bd" aria-hidden="true" class="bb-bd-cv"></canvas>
+              </sc-if>
+              <sc-if value="{{f.isAntler}}" hint-placeholder-val="{{ false }}">
+                <canvas id="bb-ap" aria-hidden="true" class="bb-ap-cv"></canvas>
               </sc-if>
             </section>
           </sc-if>
@@ -1133,7 +1242,7 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
           <div style="padding: 14px 12px 12px; display: flex; flex-direction: column; align-items: center; gap: 12px">
             <div style="display: flex; align-items: center; gap: 12px; align-self: stretch">
               <svg width="36" height="32" viewBox="0 0 18 16" shape-rendering="crispEdges" style="flex: 0 0 auto"><path d="M8 0h2v2h1v2h1v2h1v2h1v2h1v2h1v2h1v2H1v-2h1v-2h1v-2h1V8h1V6h1V4h1V2h1z" fill="#000000"/><path d="M8 2h2v2h1v2h1v2h1v2h1v2h1v2H3v-2h1v-2h1V8h1V6h1V4h1z" fill="#ffd400"/><rect x="8" y="5" width="2" height="5" fill="#000000"/><rect x="8" y="11" width="2" height="2" fill="#000000"/></svg>
-              <span style="min-width: 0; font-size: 15px"><strong>Not yet.</strong> {{e.name}} is still in development.</span>
+              <span style="min-width: 0; font-size: 15px"><strong>Not yet.</strong> {{e.name}} {{e.wait}}</span>
             </div>
             <span style="display: inline-flex; align-items: center; justify-content: center; min-width: 76px; min-height: 44px; background: #d4d0c8; font-weight: 600; box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #d4d0c8, 0 0 0 1px #000000">OK</span>
           </div>
@@ -1144,7 +1253,7 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
         <div style="padding: 14px 12px 12px; display: flex; flex-direction: column; align-items: center; gap: 12px">
           <div style="display: flex; align-items: center; gap: 12px; align-self: stretch">
             <svg aria-hidden="true" width="36" height="32" viewBox="0 0 18 16" shape-rendering="crispEdges" style="flex: 0 0 auto"><path d="M8 0h2v2h1v2h1v2h1v2h1v2h1v2h1v2h1v2H1v-2h1v-2h1v-2h1V8h1V6h1V4h1V2h1z" fill="#000000"/><path d="M8 2h2v2h1v2h1v2h1v2h1v2h1v2H3v-2h1v-2h1V8h1V6h1V4h1z" fill="#ffd400"/><rect x="8" y="5" width="2" height="5" fill="#000000"/><rect x="8" y="11" width="2" height="2" fill="#000000"/></svg>
-            <span style="min-width: 0; font-size: 15px"><strong>Not yet.</strong> {{errTop.name}} is still in development.</span>
+            <span style="min-width: 0; font-size: 15px"><strong>Not yet.</strong> {{errTop.name}} {{errTop.wait}}</span>
           </div>
           <button type="button" onClick="{{closeErr}}" style="min-width: 76px; min-height: 44px; border: 0; background: #d4d0c8; color: #000000; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #d4d0c8, 0 0 0 1px #000000">OK</button>
         </div>
@@ -1189,11 +1298,14 @@ a.bb-bd-btn,a.bb-bd-btn:hover{color:#fff4e0;text-decoration:none}
 <script type="text/x-dc" data-dc-script data-props='{"holiday":{"editor":"enum","default":"Today","options":["Today", "Christmas lights", "Christmas Eve", "Christmas Day", "New Year&#39;s Eve", "NYE countdown", "New Year&#39;s Day", "Fourth of July", "Halloween season", "Halloween night", "Thanksgiving", "Valentine&#39;s Day", "Easter"],"section":"Holidays"},"wallpaper":{"editor":"color","default":"#3a6ea5","options":["#3a6ea5","#008080","#5a4a8a","#2f5f2f"]},"rotate":{"editor":"boolean","default":true,"section":"Motion"},"focus":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":390,"height":844}}'>
 // Request Contact. Where the form posts once the backend is online (backend/contact in the site's repo), and the
 // public site key of the bot check. Both empty: the form only shows a notice and nothing leaves the page.
-const BB_CONTACT_API = "";
-const BB_TURNSTILE_KEY = "";
-const BB_X = {"09f6f99e149860a92d3642004a3d987c":"webp","0e5cbe801cbc05c7cdc381f1750da564":"webp","0f3bb0075bf1c63b9995b6fce186914f":"png","10c2fbf744221cfee9410044e623edc7":"webp","137a68ff89f4030355b2e4d10ee8fb41":"webp","15be73c769891b92e8d09d833e674f91":"png","1b7d397d50b95755470ef26c87f9e334":"jpg","224f798d2364d64aace02eac84e44710":"png","226a61f21936d6d2971ff9deaf8cc2d4":"webp","2673bfe6bf289018e0c9ae6a32de7993":"webp","27d26a68cec652024776453fb327c05e":"png","284093d6c92006ab64229f7ccc37c069":"jpg","285e01e6de0b4636b4793d681c9e77a2":"webp","28fc7bc8d72ba0ec9e3735ef52f9937a":"webp","32354dc03a1182a2a347ffaaa587d82a":"webp","350ab6a2cec9f1f21247669deee2e559":"png","36afc702ac2eb3bb74c81693d579e733":"webp","37d3c95f812737def5b54bf1fb6793c3":"png","397437e0027b3bb425f9f94bc2bc5010":"jpg","5225148f50b26f65c875729f09a3180a":"png","566656171c18ed044acab1febc68e5c3":"png","578c20fae33698719015b4e19d0736d7":"png","57fe371da3d86be2393a52f43d3ca5db":"png","59fa2a9441713a9ad7237e3c69e0bc32":"png","61140aef461146b61517429989904ae4":"webp","646fbefff7e48c30f93da7bacd5f19a5":"png","648b1e4e2e76630faf9c0ab5fd235e9e":"png","6cf6c41563e7f477cbc1a3e9b4717724":"webp","718adf88a7f94cb1afa7251f01cd3eab":"webp","81ba3f960bf2a3b784be575c82613f02":"png","821c69f293d3f439d4c9ae07703a6223":"png","894df854b277852bd2953f36a853eb87":"png","8a9366e16c37a1c6f3d8b4ee371c9b20":"png","9cf55ec60ec9e66ee9623be476714214":"webp","a03f12273d29bd6a3cd32510d17733d2":"png","a227ae43bea7272aa7e26938bf31a060":"webp","a24c85d6c7af83f7a9cfaafdb93b9a54":"webp","a9134b7f73138351318cb6ef634d7a36":"png","aeca25a2fe7b496b77a754fcb26f7bcc":"webp","b35384b69f2d40a878956dbc5ac3b07a":"jpg","bdc92cdcff23d2c0b7989908c6114c62":"png","be2569d537ba6e9e2be764fa3dadb700":"png","bfab20df3bb6072858eade72862d2459":"webp","c0fd778a679200be60d8ed01f763ef2b":"woff2","c4a96ed5c896e38167257d85dab74113":"webp","ca18e09ea9d43f23129e26e1282f3198":"webp","cc86868bf7f9239efb4d254cce39b1ab":"png","d475ca66553bd5401923a43c84a0fc95":"webp","dc4d05c49e833a87add90f6d62296291":"webp","e195bbf7f75b9ebcaf713b6d8d002dd5":"jpg","e4b42ecbcab72e556e2d3a57ceaa8afc":"png","e53d62b26a0d8a7d3f48f559618ffd1d":"png","e7ee402edc028e53eb3c1b7013c7ba92":"webp","ea05d6f16ac76a82851db6cb0a6f6831":"png","ec7cdd97ce377577cdbb845a1de29e81":"png","ed2eb71f15d998482afdf271896a9e79":"png","f22391d95562bc7c63cdeff75b3c5ca1":"jpg","f98d6768cc2715c9fdfeb4055e217f1b":"png","5c6a9a35a7006598bbb4ccf2ac11f4f9":"webp","ce6e0345b6d79e6b268b1bcb0fe59faa":"webp","2aab6a3e47ca108daeb64db7861bc81c":"webp","43911432d93eab017155c7f2c99d273b":"webp","7b0ab2f0aa2fd7e072e2647e621901b5":"webp","05b263c46c008c97e6a765228c8fa609":"webp","99f06c11437407b19350986d528e9753":"webp","2c354ecca2e47b20c3557c81cbac4307":"webp","c66209e361b2d6dfc47e4af8e58c2798":"webp","f2ed25d7e4caad3a0000e4d0d4235ec1":"webp","57677d5f92c7ff03c30ece52207f0143":"webp","75f959bdf3bc4c60bd58d6b48348e144":"webp","9575af7a7121b7ab49c4a4c73eb84db3":"webp","f8ebc9bc781cf0879dd507b45f6b04cd":"png","62a7aadf885e7f16d725e5f4ad9603a6":"webp","ed0357d8fd9e6d5650e68d0b65951ce5":"webp","3ec484c2a6d808ba9edde4d73b995cf2":"webp","c236348e0939bb3a31b6c90f55fdf28e":"webp","80ea572f16778fd55991331a6e27b369":"webp"};
+const BB_CONTACT_API = '';
+const BB_TURNSTILE_KEY = '';
+const BB_X = {"052b8a951176a5c5128fc16a0fc14a24":"png","0811ce3ccc6ca4fe7e7a646936d8ffb4":"png","09f6f99e149860a92d3642004a3d987c":"webp","0cc9ad8cc28e0d95d377cbc0b0189398":"webp","0e5cbe801cbc05c7cdc381f1750da564":"webp","10c2fbf744221cfee9410044e623edc7":"webp","137a68ff89f4030355b2e4d10ee8fb41":"webp","15be73c769891b92e8d09d833e674f91":"png","1b7d397d50b95755470ef26c87f9e334":"jpg","1bafbccc34d2d3c5bfdbd0d50bf86e36":"png","224f798d2364d64aace02eac84e44710":"png","2657b9fda87ece1b9558f36155779e68":"webp","2673bfe6bf289018e0c9ae6a32de7993":"webp","27d26a68cec652024776453fb327c05e":"png","27d7893669c9125209c7787dbf03f6dd":"webp","284093d6c92006ab64229f7ccc37c069":"jpg","285e01e6de0b4636b4793d681c9e77a2":"webp","2aab6a3e47ca108daeb64db7861bc81c":"webp","2b89b263031a0a9f31eaf28b2d005725":"webp","2d6a96ad36354299d7b1270bff60584e":"png","31afc4a2360b9ba22e18f425e582bb9f":"png","36afc702ac2eb3bb74c81693d579e733":"webp","37d3c95f812737def5b54bf1fb6793c3":"png","390faffe10a594c529ef8261c03291b0":"png","397437e0027b3bb425f9f94bc2bc5010":"jpg","3ec484c2a6d808ba9edde4d73b995cf2":"webp","419209e8814200ae14c7f00ab7d2046e":"png","43911432d93eab017155c7f2c99d273b":"webp","4d6a98a1558d3ca2589fc9539e6ad8d1":"webp","5225148f50b26f65c875729f09a3180a":"png","578c20fae33698719015b4e19d0736d7":"png","579feb073e23140dabf1b177dbeaee20":"webp","57fe371da3d86be2393a52f43d3ca5db":"png","59fa2a9441713a9ad7237e3c69e0bc32":"png","5c6a9a35a7006598bbb4ccf2ac11f4f9":"webp","62a7aadf885e7f16d725e5f4ad9603a6":"webp","6427253a85b89e97c8240236eb634bc7":"webp","646fbefff7e48c30f93da7bacd5f19a5":"png","6b63c4a9b40d94f051c9a215a1579f92":"webp","718adf88a7f94cb1afa7251f01cd3eab":"webp","749f8d68dd26520a43366401c76c070e":"webp","7adca47c2ce149286ea400545699359a":"png","7b0ab2f0aa2fd7e072e2647e621901b5":"webp","7e5da50c75a5cc0b9b52b9dde46c84b7":"webp","7f892fd8a3a8fe587371b1bf27c48091":"png","80ea572f16778fd55991331a6e27b369":"webp","81ba3f960bf2a3b784be575c82613f02":"png","821c69f293d3f439d4c9ae07703a6223":"png","8a4f262d36b9b4bf3ca4486e959a03e9":"png","8f03cba494a58a2ead22b6d3bd225bbe":"webp","9789f9b5f4ac41efce0c238f8469fcac":"webp","9cf55ec60ec9e66ee9623be476714214":"webp","9d699b147bb111dd9ab32d873dc2c160":"png","9ffa70797d06fcc512ca46c7a99601e7":"png","a03f12273d29bd6a3cd32510d17733d2":"png","a227ae43bea7272aa7e26938bf31a060":"webp","a24c85d6c7af83f7a9cfaafdb93b9a54":"webp","a9134b7f73138351318cb6ef634d7a36":"png","aeca25a2fe7b496b77a754fcb26f7bcc":"webp","af88ad0e5946dbde4ebea161ead48fea":"png","b059e1a712f4502ef39dc53f66868879":"webp","b35384b69f2d40a878956dbc5ac3b07a":"jpg","b98683b623771a7e090430dafdd48b2a":"webp","bc961c84bbded1158d031aeeb413c858":"png","bdc92cdcff23d2c0b7989908c6114c62":"png","be2569d537ba6e9e2be764fa3dadb700":"png","bfab20df3bb6072858eade72862d2459":"webp","c236348e0939bb3a31b6c90f55fdf28e":"webp","c642e7c7cf655b6f67e888fc9e32d69b":"png","ca18e09ea9d43f23129e26e1282f3198":"webp","cc86868bf7f9239efb4d254cce39b1ab":"png","ce6e0345b6d79e6b268b1bcb0fe59faa":"webp","d475ca66553bd5401923a43c84a0fc95":"webp","ddde35fa400adb2a0554f8252972dee1":"png","e195bbf7f75b9ebcaf713b6d8d002dd5":"jpg","e7ee402edc028e53eb3c1b7013c7ba92":"webp","ea05d6f16ac76a82851db6cb0a6f6831":"png","ec7cdd97ce377577cdbb845a1de29e81":"png","ed0357d8fd9e6d5650e68d0b65951ce5":"webp","ed2eb71f15d998482afdf271896a9e79":"png","eec7f69f047f6d8e362c464395078d9e":"png","f22391d95562bc7c63cdeff75b3c5ca1":"jpg","f4bf5799d829f42882cf875b31dfc277":"png","f8ebc9bc781cf0879dd507b45f6b04cd":"png"};
 const BB_A = (id) => 'a/' + String(id).slice(0, 10) + '.' + (BB_X[id] || 'png');
-const DEFAULT_PLAN = [{"t": "top"}, {"t": "head", "id": "games"}, {"t": "scene", "id": "wabbaseball", "g": "games"}, {"t": "scene", "id": "bandits", "g": "games"}, {"t": "scene", "id": "courier", "g": "games"}, {"t": "scene", "id": "fbfl", "g": "games"}, {"t": "head", "id": "apps"}, {"t": "scene", "id": "skipman", "g": "apps"}, {"t": "scene", "id": "yankees", "g": "apps"}, {"t": "card"}, {"t": "shut"}];
+const DEFAULT_PLAN = [{"t": "top"}, {"t": "head", "id": "games"}, {"t": "scene", "id": "courier", "g": "games"}, {"t": "scene", "id": "fbfl", "g": "games"}, {"t": "scene", "id": "antler", "g": "games"}, {"t": "head", "id": "browser"}, {"t": "scene", "id": "wabbaseball", "g": "browser"}, {"t": "scene", "id": "bandits", "g": "browser"}, {"t": "head", "id": "apps"}, {"t": "scene", "id": "skipman", "g": "apps"}, {"t": "scene", "id": "yankees", "g": "apps"}, {"t": "card"}];
+// Antler Pines: the door and the man behind it, in real time. His head and his machete are pictures of real 3D (the mask off the cover,
+// sculpted, with real fur, turned through ten steps) standing in the scene, and the door is cut into some 300 splinters that fly on the graphics card.
+// Lengths are css pixels, x right, y down, z toward the reader; the picture's middle is the hole he makes
 // Bandits: the beer. One flat picture drawn by a shader: four streams, a body of beer that fills the tile, a head of foam, and what clings to the
 // glass on the way down. bdFrame() runs the taps and the level; the numbers here are css pixels, measured from the tile's bottom left corner
 const BD = (() => {
@@ -1251,6 +1363,198 @@ void main(){
   const level = (t, ch, rest) => { const k = cl((t - 0.80) / (FULL - 0.80)), up = ch * (0.10 * k + 0.90 * k * k * (3 - 2 * k)); if (t < SIP) return up; const q = cl((t - SIP) / (DOWN - SIP)); return ch + (rest - ch) * (q < 0.5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2); };
   const foam = (t, rest) => t < 0.8 ? 0 : t < SIP ? 10 + 34 * sm(0.8, 1.9, t) : 44 + (rest - 44) * sm(SIP, DOWN + 0.2, t);
   return { make: make, OPEN: OPEN, SHUT: SHUT, FULL: FULL, SIP: SIP, DOWN: DOWN, END: END, angle: angle, fall: fall, level: level, foam: foam, sm: sm };
+})();
+const AP = (() => {
+  const D = 1150, T1 = 0.28, T2 = 0.70, T3 = 1.14, T4 = 2.62, END = 4.4;
+  const VP = 'precision highp float;uniform vec2 R,C;vec4 proj(vec3 p){float w=max(' + D + '.-p.z,1.);vec2 s=C+(p.xy-C)*' + D + './w;return vec4((s.x/R.x*2.-1.)*w,(1.-s.y/R.y*2.)*w,1.0161*w-80.65,w);}';
+  // the same drifting noise everywhere; gone() is the fog thinning out in rags, 1 = still thick
+  const NZ = 'uniform vec4 B;uniform vec2 C;uniform float melt,K;float h(vec2 a){return fract(sin(dot(a,vec2(12.9898,78.233)))*43758.5453);}float vn(vec2 a){vec2 i=floor(a),f=fract(a);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}' +
+    'vec3 pol(float x){float p=.20*sin(K*2.3);return mix(mix(vec3(1.,.27,.20)*(1.+p),vec3(.34,.37,.42),smoothstep(-1.05,-.02,x)),vec3(.33,.49,1.)*(1.-p),smoothstep(.02,1.10,x));}' +
+    'float fb(vec2 p){return vn(p)*.5+vn(p*2.1+7.)*.27+vn(p*4.3+3.)*.15+vn(p*8.7)*.08;}float gone(vec2 q){float n=fb(q/vec2(150.,95.)+vec2(K*.3,-K*.18))+.22*(distance(q,C)/max(B.z,B.w)-.4);return smoothstep(melt*1.5-.42,melt*1.5-.10,n);}';
+  // ---- the door: every corner of a splinter knows its middle, when it lets go and how it leaves
+  const DV = VP + 'attribute vec3 p,n,c,v,w;attribute vec3 m;uniform float T;uniform vec3 I[4];varying vec2 q;varying vec3 N;varying vec4 k;' +
+    'vec3 rot(vec3 a,vec3 u,float t){float s=sin(t),o=cos(t);return a*o+cross(u,a)*s+u*dot(u,a)*(1.-o);}' +
+    'void main(){float t=max(0.,T-c.z),l=length(w);vec3 o=vec3(c.xy,-5.5),a=p-o,u=l>0.?w/l:vec3(0.,0.,1.);float th=l*(1.-exp(-1.1*t))/1.1;a=rot(a,u,th);N=rot(n,u,th);' +
+    'vec3 P=o+a+v*(1.-exp(-.9*t))/.9+vec3(0.,820.*t*t,0.);' +
+    'if(t<=0.){if(m.x>1.5)P=vec3(0.,0.,9e3);for(int i=0;i<4;i++){float e=T-I[i].z,d=distance(c.xy,I[i].xy);if(e>0.)P.z+=(i==2?26.:15.)*exp(-d/210.)*exp(-e*8.)*sin(e*46.-d*.025);}}' +
+    'q=p.xy;k=vec4(m,t);gl_Position=proj(P);}';
+  const DF = 'precision highp float;uniform sampler2D X,A;uniform float open,rest,T;varying vec2 q;varying vec3 N;varying vec4 k;' + NZ +
+    'void main(){vec3 n=normalize(N);vec2 g=vec2(fract(q.y/330.+q.x*.0011),fract(q.x/62.));vec3 wood=texture2D(A,vec2(.504+g.x*.492,.902+g.y*.094)).rgb;' +
+    'float d=distance(q,C),glow=open*exp(-d/330.),raw=max(k.y*step(' + T3 + ',T),k.z*step(' + T4 + ',T)),torn=smoothstep(.42,.60,raw+.34*(vn(q*vec2(.16,.035))-.5)+.12*(vn(q*vec2(.7,.1))-.5));' +
+    'vec3 paint=texture2D(X,(q-B.xy)/B.zw).rgb;vec3 back=pol((q.x-C.x)/(B.z*.36)),warm=vec3(.74,.80,.92);vec3 c;' +
+    'float key=max(0.,dot(n,normalize(vec3(-.42,-.55,.72)))),away=max(0.,-n.z),side=1.-abs(n.z);' +
+    'if(k.x<.5){c=paint*(.62+.55*key+glow*.35)+paint*back*glow*.9+back*glow*glow*.05;vec3 r=wood*(.42+.80*key)+back*glow*.10;c=mix(c,r,torn);c*=1.-.35*smoothstep(.30,.44,raw)*(1.-torn);}' +
+    'else{c=wood*(.26+.66*key)+wood*warm*(side*.55+away*.30)*open*(.40+glow)+back*away*open*.30;}' +
+    'gl_FragColor=vec4(c*mix(1.,.72,rest),1.);}';
+  // ---- the man: skin of glued paper, a warm lamp in front of him and the fog's light behind
+  const MV = VP + 'attribute vec3 p,n;attribute vec3 t;uniform mat4 M;varying vec3 N,V;varying vec3 u;varying float z;void main(){vec4 a=M*vec4(p,1.);z=a.z;N=mat3(M[0].xyz,M[1].xyz,M[2].xyz)*n;V=vec3((C-a.xy)*.8,' + D + '.-a.z);u=t;gl_Position=proj(a.xyz);}';
+  const MF = 'precision highp float;uniform sampler2D A;uniform vec2 R;uniform float fog,lamp,dpr;varying vec3 N,V;varying vec3 u;varying float z;' + NZ +
+    'void main(){vec2 q=vec2(gl_FragCoord.x/dpr,R.y-gl_FragCoord.y/dpr);if(z<4.&&(q.x<B.x||q.y<B.y||q.x>B.x+B.z||q.y>B.y+B.w))discard;float al=melt>0.?gone(q):1.;if(al<.01)discard;' +
+    'vec3 n=normalize(N),v=normalize(V),b=texture2D(A,u.xy).rgb;if(dot(n,v)<0.)n=-n;' +
+    'float l=dot(b,vec3(.33)),wet=smoothstep(.10,.03,l);vec3 K1=normalize(vec3(-.66,-.30,.68)),B1=normalize(vec3(.80,-.38,-.50)),B2=normalize(vec3(-.84,-.18,-.48));' +
+    'float d=clamp(dot(n,K1)*.90+.10,0.,1.),e=1.-max(0.,dot(n,v)),rim=pow(e,2.4);vec3 H=normalize(K1+v);float s=pow(max(0.,dot(n,H)),mix(22.,46.,wet))*mix(.10,1.0,wet);' +
+    'vec3 c=pow(b,vec3(1.30))*vec3(1.26,1.24,1.22);c=c*max(0.,lamp-1.)*vec3(1.15,1.2,1.25)+c*(d*vec3(1.42,1.26,1.06)*lamp*(.35+.65*d)+vec3(.20,.22,.27)*(.6-.4*n.y))*u.z+s*vec3(1.,.92,.78)*lamp;' +
+    'float p=.20*sin(K*2.3),b1=max(0.,dot(n,B1)),b2=max(0.,dot(n,B2));c+=(rim*vec3(.10,.11,.13)+vec3(.34,.50,1.)*(1.-p)*(rim*1.55+.26)*b1+vec3(1.,.24,.16)*(1.+p)*(rim*1.75+.34)*b2)*(.35+.65*u.z)*(1.-.45*wet);gl_FragColor=vec4(mix(c,vec3(.47,.50,.56),fog)*al,al);}';
+  // ---- a flat picture standing in the scene, placed by a matrix: two frames of an atlas, one fading into the other
+  const PV = VP + 'attribute vec2 p;uniform mat4 M;uniform vec4 Q;varying vec2 u;varying float z;void main(){vec4 a=M*vec4(mix(Q.xy,Q.zw,p*.5+.5),0.,1.);z=a.z;u=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=proj(a.xyz);}';
+  const PF = 'precision highp float;uniform sampler2D A;uniform vec4 U1,U2;uniform vec2 R;uniform float mx,fog,lamp,dpr,al;varying vec2 u;varying float z;' + NZ +
+    'void main(){vec2 q=vec2(gl_FragCoord.x/dpr,R.y-gl_FragCoord.y/dpr);if(z<4.&&(q.x<B.x||q.y<B.y||q.x>B.x+B.z||q.y>B.y+B.w))discard;vec4 c=mix(texture2D(A,U1.xy+U1.zw*u),texture2D(A,U2.xy+U2.zw*u),mx);float k=al*(melt>0.?gone(q):1.);if(c.a*k<.004)discard;' +
+    'float p=.16*sin(K*2.3);c.rgb*=lamp*mix(vec3(1.+p,1.,1.),vec3(1.,1.,1.-p),u.x);gl_FragColor=vec4(mix(c.rgb,vec3(.30,.33,.38)*c.a,fog),c.a)*k;}';
+  // ---- light: the fog behind the door, the shafts through the hole, what leaks round a shut door
+  const LV = 'attribute vec2 p;varying vec2 q;uniform vec2 R;void main(){q=vec2(p.x*.5+.5,.5-p.y*.5)*R;gl_Position=vec4(p,.999,1.);}';
+  const LF = 'precision highp float;uniform sampler2D W;uniform float mode,a,S;varying vec2 q;' + NZ +
+    'void main(){vec2 o=q-C;float r=length(o);if(mode<.5){if(q.x<B.x||q.y<B.y||q.x>B.x+B.z||q.y>B.y+B.w)discard;' +
+    'float f=fb(vec2(q.x/210.+K*.16,q.y/120.-K*.05)),g=exp(-r*r/(S*S*1.5));vec3 w=texture2D(W,vec2(.5+o.x/2300.,.52+o.y/1015.)).rgb;vec3 c=mix(w*1.15+vec3(.012,.016,.02),pol(o.x/(S*1.25))*.62,clamp(.10+g*.80+(f-.5)*.55,0.,1.));' +
+    'float k=melt>0.?gone(q):1.;gl_FragColor=vec4(c*k,k);}' +
+    'else if(mode<1.5){vec2 d=o/max(r,1.);float z=pow(vn(d*4.2+vec2(K*.05,K*.12)),2.)*.8+pow(vn(d*11.-vec2(K*.09,3.)),3.)*.9;float x=z*exp(-r/(S*2.1))*smoothstep(S*.25,S*.95,r)*a*(.75+.5*fb(q/90.+K*.2));gl_FragColor=vec4(pol(o.x/(S*2.2))*x*.40,0.);}' +
+    'else{vec2 m=B.xy+B.zw*.5,d=abs(q-m)-B.zw*.5;float e=length(max(d,0.))+min(max(d.x,d.y),0.),lo=smoothstep(B.y,B.y+B.w,q.y),g=fb(vec2(q.x/110.+K*.22,q.y/70.-K*.4));float x=(e>-3.?exp(-abs(e)/2.2)*.55:0.)*smoothstep(.36,.62,g)+(e>0.?exp(-e/20.)*.34*smoothstep(.30,.66,g)+exp(-e/110.)*.17:0.);x*=a*(.30+.95*lo*lo);gl_FragColor=vec4(pol(o.x/(B.z*.42))*x,0.);}}';
+  let sd = 5; const R1 = () => (sd = (sd * 16807) % 2147483647) / 2147483647, rr = (a, b) => a + (b - a) * R1();
+  const c01 = (x) => x < 0 ? 0 : x > 1 ? 1 : x, mix = (a, b, t) => a + (b - a) * t, ss = (a, b, x) => { x = c01((x - a) / (b - a)); return x * x * (3 - 2 * x); }, eo = (x) => 1 - Math.pow(1 - c01(x), 3), back = (x) => { x = c01(x) - 1; return 1 + 2.4 * x * x * x + 1.4 * x * x; };
+  // ---- shapes. Regions of the picture atlas: [u, v, w, h]
+  const REG = { cloth: [0, 0.5469, 0.5, 0.4531] };
+  const cr = (P, t) => { const n = P.length - 1, x = Math.min(n - 1e-6, Math.max(0, t * n)), i = Math.floor(x), f = x - i, g = (k) => P[Math.max(0, Math.min(n, k))], a = g(i - 1), b = g(i), c = g(i + 1), d = g(i + 2); return b.map((_, k) => 0.5 * (2 * b[k] + (c[k] - a[k]) * f + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * f * f + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * f * f * f)); };
+  class Mesh {
+    constructor() { this.v = []; this.i = []; }
+    grid(nu, nv, at, reg, ao, flip) { // at(u, v) -> [x, y, z]; normals come from its neighbours
+      const g = REG[reg], b = this.v.length / 9, e = 1e-3;
+      for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) { const u = i / nu, v = j / nv, p = at(u, v), a = at(u + e, v), a2 = at(u - e, v), c = at(u, Math.min(1, v + e)), c2 = at(u, Math.max(0, v - e)); const s = [a[0] - a2[0], a[1] - a2[1], a[2] - a2[2]], t = [c[0] - c2[0], c[1] - c2[1], c[2] - c2[2]]; let n = [s[1] * t[2] - s[2] * t[1], s[2] * t[0] - s[0] * t[2], s[0] * t[1] - s[1] * t[0]]; const l = (Math.hypot(...n) || 1) * (flip ? -1 : 1); n = n.map((x) => x / l); this.v.push(...p, ...n, g[0] + g[2] * (0.004 + 0.992 * u), g[1] + g[3] * (0.006 + 0.988 * v), ao ? ao(p, u, v) : 1); }
+      for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) { const a = b + j * (nu + 1) + i, c = a + nu + 1; this.i.push(a, c, c + 1, a, c + 1, a + 1); }
+      return this;
+    }
+    loft(K, nu, nv, reg, o = {}) { const p = o.p || 1, f = o.map || ((x) => x), b = (s) => Math.sign(s) * Math.pow(Math.abs(s), p); return this.grid(nu, nv, (u, v) => { const r = cr(K, v), a = Math.PI + u * Math.PI * 2; return f([b(Math.sin(a)) * Math.max(0, r[1]) + (r[3] || 0), r[0], b(Math.cos(a)) * Math.max(0, r[2]) + (r[4] || 0)]); }, reg, o.ao, o.flip); }
+    tube(P, rad, nu, nv, reg, o = {}) { const q = P.map((p, i) => [...p, rad[i]]), flat = o.flat || 1, pw = o.p || 1, sg = (x) => Math.sign(x) * Math.pow(Math.abs(x), pw); return this.grid(nu, nv, (u, v) => { const c = cr(q, v), a = cr(q, Math.min(1, v + 0.01)), b = cr(q, Math.max(0, v - 0.01)); let d = [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; const l = Math.hypot(...d) || 1; d = d.map((x) => x / l); const h = Math.abs(d[2]) > 0.9 ? [0, 1, 0] : [0, 0, 1]; let s = [d[1] * h[2] - d[2] * h[1], d[2] * h[0] - d[0] * h[2], d[0] * h[1] - d[1] * h[0]]; const m = Math.hypot(...s) || 1; s = s.map((x) => x / m); const t = [s[1] * d[2] - s[2] * d[1], s[2] * d[0] - s[0] * d[2], s[0] * d[1] - s[1] * d[0]], w = u * Math.PI * 2, r = Math.max(0.0005, c[3]); return [0, 1, 2].map((k) => c[k] + r * (sg(Math.cos(w)) * s[k] + sg(Math.sin(w)) * t[k] * flat)); }, reg, o.ao); }
+  }
+  function bodyMesh() {
+    const m = new Mesh();
+    m.loft([[1.80, 0.09, 0.09, 0, 0], [1.735, 0.112, 0.108, 0, -0.005], [1.695, 0.18, 0.128, 0, -0.015], [1.645, 0.262, 0.148, 0, -0.015], [1.58, 0.312, 0.17, 0, -0.005], [1.48, 0.325, 0.195, 0, 0.01], [1.36, 0.305, 0.195, 0, 0.015], [1.20, 0.27, 0.175, 0, 0.012], [1.0, 0.262, 0.172, 0, 0.012]], 40, 26, 'cloth', { p: 0.9, ao: ([x, y, z]) => 0.35 + 0.65 * ss(0.05, 0.24, Math.hypot(x, z)) });
+    m.tube([[-0.225, 1.655, -0.01], [-0.30, 1.60, -0.012], [-0.355, 1.50, -0.014], [-0.39, 1.38, -0.03], [-0.415, 1.26, -0.04], [-0.44, 1.10, 0.04]], [0.07, 0.10, 0.10, 0.09, 0.083, 0.07], 18, 20, 'cloth');
+    return m;
+  }
+  // ---- cutting the door. A Voronoi pattern pulled long down the grain, so every piece is a splinter
+  function shards(W, L, C, S) {
+    const { x: X, y: Y, w, h } = L, K = 10, P = [], cell = Math.sqrt(w * h * K / Math.min(300, Math.max(190, w * h / 1500)));
+    sd = 1994;
+    const inH = (x, y) => Math.pow(Math.abs(x - C[0]) / S.rx, 2.6) + Math.pow(Math.abs(y - C[1]) / S.ry, 2.6);
+    for (let gx = X * K + cell * 0.5; gx < (X + w) * K; gx += cell) for (let gy = Y + cell * 0.5; gy < Y + h; gy += cell) P.push([(gx + rr(-0.48, 0.48) * cell) / K, gy + rr(-0.48, 0.48) * cell]);
+    // finer pieces round the hole and along the rim, where they show
+    for (let i = 0; i < 70; i++) { const a = rr(0, 6.283), q = rr(0.92, 1.16); P.push([C[0] + Math.cos(a) * S.rx * q, C[1] + Math.sin(a) * S.ry * q]); }
+    const nt = Math.round(w / 15); for (let i = 0; i < nt; i++) for (const s of [0, 1]) { const u = X + (i + rr(0.1, 0.9)) * w / nt; P.push([u, s ? Y + h - rr(2, S.top * 0.7) : Y + rr(2, S.top)]); if (i % 3) P.push([u + rr(-6, 6), s ? Y + h - S.top * rr(1.7, 2.6) : Y + S.top * rr(2.0, 3.0)]); }
+    const ns = Math.round(h / 46); for (let i = 0; i < ns; i++) for (const s of [0, 1]) P.push([s ? X + w - rr(2, 7) : X + rr(2, 7), Y + (i + rr(0.1, 0.9)) * h / ns]);
+    const V = [], Q = P.filter((p) => p[0] > X && p[0] < X + w && p[1] > Y && p[1] < Y + h);
+    const slit = [[C[0] - S.rx * 0.20, C[1] - S.ry * 0.10, S.ry * 0.52, 0.16], [C[0] + S.rx * 0.30, C[1] + S.ry * 0.02, S.ry * 0.66, -0.20]];
+    const push = (p, n, c, v, o, m) => V.push(p[0], p[1], p[2], n[0], n[1], n[2], c[0], c[1], c[2], v[0], v[1], v[2], o[0], o[1], o[2], m[0], m[1], m[2]);
+    const TH = 8;
+    const solid = (poly, c, v, o, kind, raw) => {
+      const n = poly.length;
+      for (let i = 1; i < n - 1; i++) for (const j of [0, i, i + 1]) push([poly[j][0], poly[j][1], 0], [0, 0, 1], c, v, o, raw ? [kind, ...raw(poly[j])] : [kind, 0, 0]);
+      for (let i = 0; i < n; i++) { const a = poly[i], b = poly[(i + 1) % n], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, N = [(b[1] - a[1]) / l, -(b[0] - a[0]) / l, 0], q = [[a, 0], [a, -TH], [b, -TH], [a, 0], [b, -TH], [b, 0]]; for (const [p, z] of q) push([p[0], p[1], z], N, c, v, o, [kind + 1, 0, 0]); }
+      for (let i = 1; i < n - 1; i++) for (const j of [0, i + 1, i]) push([poly[j][0], poly[j][1], -TH], [0, 0, -1], c, v, o, [kind + 1, 0, 0]);
+    };
+    let n = 0;
+    for (let i = 0; i < Q.length; i++) {
+      let poly = [[X * K, Y], [(X + w) * K, Y], [(X + w) * K, Y + h], [X * K, Y + h]]; const px = Q[i][0] * K, py = Q[i][1];
+      const near = [], far = cell * 3.4; for (let j = 0; j < Q.length; j++) { const u = Q[j][0] * K - px, q = Q[j][1] - py; if (u < far && u > -far && q < far && q > -far) near.push([u * u + q * q, j]); } near.sort((a, b) => a[0] - b[0]);
+      for (let q = 1; q < near.length; q++) {
+        let rad = 0; for (const p of poly) rad = Math.max(rad, (p[0] - px) ** 2 + (p[1] - py) ** 2); if (near[q][0] > rad * 4) break;
+        const o = Q[near[q][1]], ox = o[0] * K, oy = o[1], mx = (px + ox) / 2, my = (py + oy) / 2, dx = ox - px, dy = oy - py, f = (p) => (p[0] - mx) * dx + (p[1] - my) * dy, out = [];
+        for (let a = 0; a < poly.length; a++) { const A = poly[a], B = poly[(a + 1) % poly.length], fa = f(A), fb = f(B); if (fa <= 0) out.push(A); if (fa * fb < 0) { const t = fa / (fa - fb); out.push([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]); } }
+        poly = out; if (poly.length < 3) break;
+      }
+      if (poly.length < 3) continue;
+      poly = poly.map((p) => [p[0] / K, p[1]]); let cx = 0, cy = 0; for (const p of poly) { cx += p[0]; cy += p[1]; } cx /= poly.length; cy /= poly.length;
+      poly = poly.map((p) => [p[0] + Math.sign(p[0] - cx) * 0.35, p[1] + Math.sign(p[1] - cy) * 0.35]);
+      const dx = cx - C[0], dy = cy - C[1], f = inH(cx, cy), top = py - Y, bot = Y + h - py, sidew = Math.min(px / K - X, X + w - px / K);
+      const rim = top <= S.top || bot <= S.top * 0.7 || sidew < S.side;
+      let t = 0, v, o; const dir = Math.hypot(dx, dy) || 1;
+      const s1 = slit.findIndex((s) => Math.abs(cx - s[0] - (cy - s[1]) * s[3]) < 7 && Math.abs(cy - s[1]) < s[2] * 0.8);
+      if (s1 >= 0 && f < 0.9) { t = (s1 ? T2 : T1) + rr(0, 0.02); v = [rr(-260, 260), rr(-520, -60), rr(260, 900)]; o = [rr(-9, 9), rr(-7, 7), rr(-9, 9)]; }
+      else if (f < 1 + rr(-0.14, 0.14) && !rim) { t = T3 + 0.05 * f + rr(0, 0.02); v = [dx / S.rx * rr(160, 520) + rr(-90, 90), dy / S.ry * rr(120, 420) - rr(120, 520), rr(380, 1250)]; o = [rr(-10, 10), rr(-6, 6), rr(-10, 10)]; }
+      else if (rim) { t = 99; v = o = [0, 0, 0]; }
+      else { t = T4 + Math.abs(dx - S.rx * 0.6) / 3400 + Math.abs(dy) / 5200 + rr(0, 0.05); v = [dx / dir * rr(140, 560) + rr(-120, 120), dy / dir * rr(60, 320) - rr(140, 560), rr(120, 1100)]; o = [rr(-6, 6), rr(-5, 5), rr(-7, 7)]; }
+      const lim = Math.min(1, w / 700);
+      v = [v[0] * mix(0.55, 1, lim), v[1], v[2]];
+      const rawH = (p) => (t < T3 + 0.2 ? 0.25 : 1) * ss(1.42, 0.98, inH(p[0], p[1]));
+      const rawR = (p) => rim ? Math.max(ss(S.top * 0.55, S.top * 1.5, Math.min(p[1] - Y, Math.min(p[0] - X, X + w - p[0]) < S.side * 1.6 ? 1e3 : p[1] - Y)) * (cy < Y + h / 2 ? 1 : 0), ss(S.top * 0.35, S.top * 1.1, Y + h - p[1]) * (cy >= Y + h / 2 && sidew > S.side ? 1 : 0), ss(S.side * 0.5, S.side * 1.5, Math.min(p[0] - X, X + w - p[0])) * (top > S.top && bot > S.top ? 1 : 0)) : 0;
+      solid(poly, [cx, cy, t], v, o, 0, (p) => [rawH(p), rawR(p)]); n++;
+    }
+    // chips that were never anything but chips: they only exist once they are loose
+    const chips = (k, t, at, sp, sz) => { for (let i = 0; i < k; i++) { const x = at[0] + rr(-1, 1) * at[2], y = at[1] + rr(-1, 1) * at[3], l = rr(0.35, 1) * sz, ww = l * rr(0.05, 0.17), a = rr(-0.5, 0.5), c = Math.cos(a), s = Math.sin(a), q = [[-ww, -l], [ww * 0.6, -l * 0.7], [ww, l * 0.5], [ww * 0.1, l], [-ww * 0.8, l * 0.4]].map(([u, v]) => [x + u * c - v * s, y + u * s + v * c]); solid(q, [x, y, t + rr(0, 0.05)], [rr(-1, 1) * sp + (x - C[0]) * 1.2, rr(-1.25, 0.35) * sp, rr(0.2, 1.7) * sp], [rr(-16, 16), rr(-16, 16), rr(-16, 16)], 2, null); } };
+    chips(40, T1, [slit[0][0], slit[0][1], 8, S.ry * 0.30], 460, 24); chips(44, T2, [slit[1][0], slit[1][1], 9, S.ry * 0.36], 520, 28); chips(90, T3, [C[0], C[1], S.rx * 0.8, S.ry * 0.8], 640, 34); chips(70, T4, [C[0], C[1], w * 0.42, h * 0.42], 620, 36);
+    return { data: new Float32Array(V), slit: slit, n: n };
+  }
+  const mul = (a, b) => { const o = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { let s = 0; for (let k = 0; k < 4; k++) s += a[k * 4 + i] * b[j * 4 + k]; o[j * 4 + i] = s; } return o; };
+  const tr = (x, y, z) => [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x, y, z, 1], sc = (x, y, z) => [x, 0, 0, 0, 0, y, 0, 0, 0, 0, z, 0, 0, 0, 0, 1];
+  const rx = (a) => { const c = Math.cos(a), s = Math.sin(a); return [1, 0, 0, 0, 0, c, s, 0, 0, -s, c, 0, 0, 0, 0, 1]; }, ry = (a) => { const c = Math.cos(a), s = Math.sin(a); return [c, 0, -s, 0, 0, 1, 0, 0, s, 0, c, 0, 0, 0, 0, 1]; }, rz = (a) => { const c = Math.cos(a), s = Math.sin(a); return [c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]; };
+  const chain = (...m) => m.reduce(mul);
+  // keys: [time, value...], eased between
+  const key = (K, t) => { if (t <= K[0][0]) return K[0].slice(1); for (let i = 1; i < K.length; i++) if (t <= K[i][0]) { const a = K[i - 1], b = K[i], e = b[b.length - 1], x = (t - a[0]) / (b[0] - a[0]), f = e === 'o' ? eo(x) : e === 'b' ? back(x) : e === 'i' ? x * x * x : x * x * (3 - 2 * x); return a.slice(1).map((v, k) => typeof v === 'number' && typeof b[k + 1] === 'number' ? mix(v, b[k + 1], f) : v); } return K[K.length - 1].slice(1); };
+
+  function make(cv, pic) {
+    const gl = cv.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true, powerPreference: 'high-performance' }); if (!gl) return null;
+    const prog = (v, f, at) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS) && !gl.isContextLost()) throw Error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); } at.forEach((a, i) => gl.bindAttribLocation(p, i, a)); gl.linkProgram(p); const u = {}; return { p: p, u: (n) => n in u ? u[n] : (u[n] = gl.getUniformLocation(p, n)) }; };
+    const A = prog(DV, DF, ['p', 'n', 'c', 'v', 'w', 'm']), B = prog(MV, MF, ['p', 'n', 't']), E = prog(LV, LF, ['p']), F = prog(PV, PF, ['p']);
+    const tex = (img, unit, mip, alpha) => { const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t); const pot = (v) => (v & (v - 1)) === 0; gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, !!alpha); const f = alpha ? gl.RGBA : gl.RGB; gl.texImage2D(gl.TEXTURE_2D, 0, f, f, gl.UNSIGNED_BYTE, img); if (mip && pot(img.naturalWidth || img.width) && pot(img.naturalHeight || img.height)) { gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); } else gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); };
+    tex(pic.man, 0, true); tex(pic.door, 1); tex(pic.woods, 2); tex(pic.killer, 3, false, true);
+    const vb = (d) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, d, gl.STATIC_DRAW); return b; };
+    const up = (m) => { const o = { v: vb(new Float32Array(m.v)), i: gl.createBuffer(), n: m.i.length }; gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, o.i); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(m.i), gl.STATIC_DRAW); return o; };
+    const body = up(bodyMesh()), quad = vb(new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]));
+    let L = null, door = null, W = 0, H = 0, C = [0, 0], S = null;
+    const attr = (n, sizes) => { let o = 0; const st = sizes.reduce((a, b) => a + b, 0) * 4; for (let i = 0; i < 6; i++) if (i < sizes.length) { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, sizes[i], gl.FLOAT, false, st, o); o += sizes[i] * 4; } else gl.disableVertexAttribArray(i); };
+    const layout = (w, h, card, d, hole) => {
+      const k = [w, card.x, card.y, card.w, card.h, hole].map(Math.round).join(); W = w; H = h; const pw = Math.round(w * d), ph = Math.round(h * d); if (cv.width !== pw || cv.height !== ph) { cv.width = pw; cv.height = ph; }
+      if (k === L) return; L = k; const c = card, wide = c.w > 620;
+      S = { rx: wide ? Math.min(168, c.w * 0.17) : c.w * 0.37, ry: wide ? Math.min(c.h * 0.42, 190) : Math.min(c.h * 0.28, c.w * 0.60), top: wide ? 27 : 20, side: wide ? 13 : 7, wide: wide, c: c };
+      C = [c.x + c.w * (wide ? 0.5 : 0.47), c.y + hole]; if (door) gl.deleteBuffer(door.b); const q = shards(w, c, C, S); door = { b: vb(q.data), n: q.data.length / 18, slit: q.slit, pieces: q.n };
+    };
+    const man = (o, M, P) => { gl.uniformMatrix4fv(B.u('M'), false, M); gl.bindBuffer(gl.ARRAY_BUFFER, o.v); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, o.i); attr(0, [3, 3, 3]); gl.drawElements(gl.TRIANGLES, o.n, gl.UNSIGNED_SHORT, 0); };
+    const light = (mode, a, T) => { gl.useProgram(E.p); gl.uniform1f(E.u('mode'), mode); gl.uniform1f(E.u('a'), a); gl.uniform1f(E.u('melt'), mode ? 0 : a); gl.uniform1f(E.u('K'), T); gl.uniform1f(E.u('S'), S.rx * 0.5 + S.ry * 0.5); gl.uniform2f(E.u('R'), W, H); gl.uniform2f(E.u('C'), C[0], C[1]); gl.uniform4f(E.u('B'), S.c.x, S.c.y, S.c.w, S.c.h); gl.uniform1i(E.u('W'), 2); gl.bindBuffer(gl.ARRAY_BUFFER, quad); attr(0, [2]); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+    // t < 0 is a shut door, t > END is what is left of it; look = where his head turns, -1..1
+    const draw = (t, clock, look, rattle) => {
+      if (!S || gl.isContextLost()) return; gl.viewport(0, 0, cv.width, cv.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.enable(gl.DEPTH_TEST);
+      const over = t >= END, k = S.rx / 168, wide = S.wide; let show = null, p = null, melt = 0;
+      const hit = (a) => t > a ? Math.exp(-(t - a) * 7) * Math.sin((t - a) * 58) : 0, sh = (hit(T1) * 3 + hit(T2) * 4 + hit(T3) * 8 + hit(T4) * 10) * (over ? 0 : 1);
+      if (!over && t > T1 - 0.02) {
+        melt = t < T4 + 0.10 ? 0 : 0.18 + eo((t - T4 - 0.10) / 1.15) * 0.92;
+        if (melt < 1.05) { gl.depthMask(false); light(0, melt, clock); gl.depthMask(true); }
+        if (t < T4 + 0.95) {
+          // he comes out of the fog with his head turned, finds you, and lets it sink over to one side before he swings. [x, y, z, step of the turn, roll]
+          p = key([[0, 0, -30, -420, 0, 0.0], [T3 - 0.06, 14, -34, -360, 0, 0.12], [T3 + 0.17, -10, -58, 34, 1.3, -0.16, 'b'], [T3 + 0.52, 0, -66, 44, 6, 0.0, 's'], [T3 + 0.78, 0, -66, 50, 6.6, 0.01, 's'], [T3 + 1.18, 10, -58, 84, 8.4, 0.24, 's'], [T4 - 0.10, 12, -56, 98, 9, 0.27, 's'], [T4 + 0.07, -26, -44, 156, 5, -0.18, 'o'], [T4 + 0.32, -10, -48, -40, 4, -0.08, 's'], [T4 + 0.95, 10, -40, -760, 6, 0, 's']], t);
+          const fog = ss(-120, -620, p[2]) * 0.94;
+          gl.useProgram(B.p); gl.uniform2f(B.u('R'), W, H); gl.uniform2f(B.u('C'), C[0], C[1]); gl.uniform1i(B.u('A'), 0); gl.uniform1f(B.u('fog'), fog); gl.uniform1f(B.u('lamp'), 0.62 * mix(0.25, 1.0, ss(-200, 30, p[2]))); gl.uniform1f(B.u('melt'), melt); gl.uniform1f(B.u('K'), clock); gl.uniform1f(B.u('dpr'), cv.width / W); gl.uniform4f(B.u('B'), S.c.x, S.c.y, S.c.w, S.c.h);
+          const sz = 560 * k * (wide ? 1 : 1.02), br = Math.sin(clock * 2.1);
+          man(body, chain(tr(C[0] + p[0] * k + sh, C[1] + (p[1] + (wide ? 104 : 118)) * k + br * 1.6, Math.min(p[2] - 60, -150)), sc(sz, -sz, sz), tr(0, -0.70, 0), rx(0.14), ry((p[3] - 6) * 0.03), tr(0, -1.205, 0)));
+          show = () => {
+            gl.useProgram(F.p); gl.uniform2f(F.u('R'), W, H); gl.uniform2f(F.u('C'), C[0], C[1]); gl.uniform1i(F.u('A'), 3); gl.uniform1f(F.u('melt'), melt); gl.uniform1f(F.u('K'), clock); gl.uniform1f(F.u('dpr'), cv.width / W); gl.uniform4f(F.u('B'), S.c.x, S.c.y, S.c.w, S.c.h); gl.bindBuffer(gl.ARRAY_BUFFER, quad); attr(0, [2]); gl.depthMask(false);
+            const pic_ = (M, Q, a, b, mx, al) => { gl.uniformMatrix4fv(F.u('M'), false, M); gl.uniform4f(F.u('Q'), Q[0], Q[1], Q[2], Q[3]); gl.uniform4f(F.u('U1'), a[0], a[1], a[2], a[3]); gl.uniform4f(F.u('U2'), b[0], b[1], b[2], b[3]); gl.uniform1f(F.u('mx'), mx); gl.uniform1f(F.u('al'), al); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+            // the head: a frame is 62 cm high, the scene 12.3 px to the cm
+            const f = Math.max(0, Math.min(8.999, p[3])), i = Math.floor(f), hh = pic.atlas.head, cell = (n) => [(n % hh.nx) * hh.sx, Math.floor(n / hh.nx) * hh.sy, hh.w, hh.h], hz = 12.3 * k * (wide ? 1 : 1.03), sway = Math.sin(clock * 1.3);
+            gl.uniform1f(F.u('fog'), fog); gl.uniform1f(F.u('lamp'), mix(0.18, 1.12, ss(-220, 30, p[2])));
+            if (t > T3 - 0.2) pic_(chain(tr(C[0] + p[0] * k + sh, C[1] + p[1] * k + br * 1.6, p[2]), sc(hz, -hz, hz), tr(0, -6, 0), rz(-p[4] - sway * 0.010 - (look || 0) * 0.05), tr(0, 6, 0)), hh.q, cell(i), cell(i + 1), ss(0.3, 0.7, f - i), 1);
+            // the machete: through the door twice, up beside his head, then right across the door
+            const at = (t) => {
+              if (t < T3 - 0.16) { const i = t < (T1 + T2) / 2 + 0.06 ? 0 : 1, a = i ? T2 : T1, q = door.slit[i], z = key([[a - 0.10, -640], [a + 0.015, -286, 'i'], [a + 0.17, -300, 's'], [a + 0.40, -760, 'i']], t)[0]; return chain(tr(q[0] + sh * 2, q[1] + q[2] * (0.72 + 0.9 * c01((t - a + 0.1) / 0.27)), z), sc(hz, -hz, hz), rz(-q[3]), rx(0.95), ry(0.62), tr(0, -5, 0)); }
+              const q = key([[T3 - 0.16, 230, 210, -260, -0.10, 0.5, 0.2], [T3 + 0.34, 186, 150, 30, 0.10, 0.30, 0.10, 'b'], [T4 - 0.44, 180, 144, 40, 0.06, 0.26, 0.10, 's'], [T4 - 0.09, 262, 30, 90, -0.55, 0.2, 0.24, 's'], [T4 + 0.10, -300, 150, 330, 1.75, -0.2, 0.45, 'i'], [T4 + 0.30, -420, 260, 120, 2.3, -0.2, 0.4, 'o'], [T4 + 0.95, -420, 360, -500, 2.4, 0, 0.3, 's']], t); return chain(tr(C[0] + q[0] * k * (wide ? 1 : 0.86) + sh, C[1] + q[1] * k + br * 2, q[2]), sc(hz, -hz, hz), rz(-q[3]), ry(q[4]), rx(q[5]));
+            }, b = pic.atlas.blade, fast = t > T4 - 0.06 && t < T4 + 0.26;
+            gl.uniform1f(F.u('fog'), t < T4 + 0.3 ? 0 : fog); gl.uniform1f(F.u('lamp'), t < T3 - 0.16 ? 1.5 : 1.1);
+            if (fast) for (const [d, a] of [[0.056, 0.14], [0.042, 0.22], [0.028, 0.32], [0.014, 0.5]]) pic_(at(t - d), b.q, b.uv, b.uv, 0, a);
+            pic_(at(t), b.q, b.uv, b.uv, 0, 1); gl.depthMask(true);
+          };
+        }
+      }
+      // the door itself
+      gl.useProgram(A.p); gl.uniform2f(A.u('R'), W, H); gl.uniform2f(A.u('C'), C[0], C[1]); gl.uniform1f(A.u('T'), over ? 60 : t); gl.uniform1f(A.u('melt'), 0); gl.uniform1f(A.u('K'), over ? 0 : clock); gl.uniform1i(A.u('X'), 1); gl.uniform1i(A.u('A'), 0);
+      const q = door.slit; gl.uniform3fv(A.u('I'), [q[0][0], q[0][1], over ? 99 : T1, q[1][0], q[1][1], over ? 99 : T2, C[0], C[1], over ? 99 : T3, C[0], C[1], rattle ? rattle : 99]);
+      const a = pic.door.naturalWidth / pic.door.naturalHeight, c = S.c, r = c.w / c.h, bw = r > a ? c.w : c.h * a, bh = r > a ? c.w / a : c.h; gl.uniform4f(A.u('B'), c.x + (c.w - bw) / 2, c.y + (c.h - bh) * (wide ? 0.25 : 0.12), bw, bh);
+      const open = over ? 0 : 0.10 * ss(T1, T1 + 0.08, t) + 0.14 * ss(T2, T2 + 0.08, t) + 0.76 * ss(T3, T3 + 0.12, t); gl.uniform1f(A.u('open'), over ? 0 : open * (1 - ss(T4 + 0.7, END, t))); gl.uniform1f(A.u('rest'), over ? 1 : ss(T4 + 0.5, END, t));
+      gl.bindBuffer(gl.ARRAY_BUFFER, door.b); attr(0, [3, 3, 3, 3, 3, 3]); gl.drawArrays(gl.TRIANGLES, 0, door.n);
+      if (show) show();
+      gl.disable(gl.DEPTH_TEST);
+      if (!over) { const leak = (t < 0 ? 0.62 + 0.10 * Math.sin(clock * 1.7) + 0.06 * Math.sin(clock * 5.3) : mix(0.62, 1.0, ss(0, T3, t))) * (1 - ss(T3 + 0.2, T4 + 0.3, t)); if (leak > 0.01) light(2, leak, clock); const ray = 0.55 * ss(T1, T1 + 0.1, t) * (1 - ss(T1 + 0.2, T1 + 0.5, t) * 0.6) + 0.35 * ss(T2, T2 + 0.1, t) + 0.75 * ss(T3, T3 + 0.15, t); if (ray > 0.01 && t < T4 + 0.8) light(1, ray * (1 - ss(T4, T4 + 0.8, t)), clock); }
+      gl.enable(gl.DEPTH_TEST);
+    };
+    return { layout: layout, draw: draw, door: (img) => { pic.door = img; tex(img, 1); L = null; }, gl: gl, END: END, info: () => ({ C: C, S: S, pieces: door && door.pieces, verts: door && door.n }) };
+  }
+  return { make: make, END: END, T: [T1, T2, T3, T4] };
 })();
 class Component extends DCLogic {
   componentDidMount() {
@@ -1338,6 +1642,7 @@ class Component extends DCLogic {
         this.koFrame(ms);
         this.ccFrame(ms);
         this.bdFrame(ms);
+        this.apFrame(ms);
         if (watch('bb-flap', 'flap') && this._vis.flap) this.flapTick(ms);
         const cv = watch('bb-sea', 'sea');
         if (!cv || !cv.getContext || !this._vis.sea) return;
@@ -1406,6 +1711,53 @@ class Component extends DCLogic {
     const g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w2, h2); g.setTransform(d, 0, 0, d, 0, 0);
     this.ccDraw(g, k, { t: t, u: u, W: W, L: c.left - r.left, cw: c.width, ch: c.height, gy: ct - u * 0.5, H: H, h: h, loop: loop });
   }
+  ccDraw(g, k, o) {
+    const P = k.pic, t = o.t, u = o.u, end = t === 99, T = end ? 3.95 : t, gy = o.gy;
+    const c01 = (x) => x < 0 ? 0 : x > 1 ? 1 : x, mix = (a, b, q) => a + (b - a) * q, out = (x) => 1 - Math.pow(1 - c01(x), 3), ss = (a, b, x) => { x = c01((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+    const fr = (p, cols, rows, i, x, y, w, h) => { const sw = p.i.naturalWidth / cols, sh = p.i.naturalHeight / rows; g.drawImage(p.i, (i % cols) * sw, Math.floor(i / cols) * sh, sw, sh, x, y, w, h); };
+    // where things are: the country slides past, the car and the truck hold their place in the picture, then all of it comes to rest
+    const pan = Math.min(16 * u, Math.max(0, 40 * u - o.W)), roll = (q) => q < 1.7 ? 0.459 * q : q < 2.66 ? 0.78 + 0.459 * (q - 1.7) - 0.239 * (q - 1.7) * (q - 1.7) : 1;
+    const sky = (q) => pan * (0.5 - Math.min(1, roll(q)));
+    const carEnd = o.L + o.cw - 3.3 * u, hold = Math.min(o.L + o.cw * 0.5 + 2.6 * u, carEnd), hulk = o.L + Math.max(2.5 * u, o.cw * 0.2), tail = hold - 6.3 * u;
+    const carX = (q) => mix(mix(-4 * u, hold, out(q / 0.8)), carEnd, out((q - 1.62) / 1.05));
+    const raiX = (q) => mix(mix(-6 * u, tail, out((q - 0.2) / 0.8)), hulk, out((q - 1.62) / 0.95)) + Math.sin(Math.PI * c01((q - 1.5) / 0.9)) * 0.9 * u;
+    const cf = end ? 41 : T < 1.7 ? Math.floor(c01(T / 1.7) * 13.99) : Math.min(41, 14 + Math.floor((T - 1.7) / 0.95 * 28));
+    const car = (x) => { if (cf === 41) g.drawImage(P.fin.i, x - 3.5 * u, gy - 2.5 * u, 7 * u, 3.5 * u); else fr(P.car, 6, 7, cf, x - 3.5 * u, gy - 2.5 * u, 7 * u, 3.5 * u); };
+    const rf = T < 0.92 ? Math.floor(c01(T / 0.92) * 8.99) : T < 1.48 ? 9 + Math.floor((T - 0.92) / 0.56 * 5.99) : 15 + Math.floor((T - 1.48) / 1.07 * 20);
+    const hit = T - 1.5, shk = !end && hit > 0 && hit < 0.5 ? (1 - hit / 0.5) * u * 0.16 : 0, sx = shk * Math.sin(T * 91), sy = shk * Math.cos(T * 77);
+    if (!end) { k.road.style.willChange = 'transform'; k.road.style.transform = 'translate3d(' + (sky(T) + sx).toFixed(1) + 'px,' + sy.toFixed(1) + 'px,0)'; }
+    g.save(); g.translate(sx, sy);
+    const cx = carX(T), rx = raiX(T);
+    const puff = (x, y, s, q, a, flip, turn) => { if (q <= 0 || q >= 1) return; g.save(); g.globalAlpha = a; g.translate(x, y); if (turn) g.rotate(turn); if (flip) g.scale(-1, 1); fr(P.dust, 5, 4, Math.min(19, Math.floor(q * 20)), -s / 2, -s / 2, s, s); g.restore(); };
+    // rubber laid down in the slide
+    g.lineCap = 'round'; for (const side of [0, 1]) { g.beginPath(); let n = 0; for (let q = 1.66; q <= Math.min(T, 2.62); q += 0.04) { const y = (12 + 56 * ss(1.7, 2.25, q) - 22 * ss(2.2, 2.6, q)) * Math.PI / 180, x = carX(q) + sky(T) - sky(q) - Math.cos(y) * 1.5 * u - side * Math.sin(y) * 1.1 * u, z = gy + 0.02 * u - Math.sin(y) * 0.32 * u + side * 0.24 * u; if (n++) g.lineTo(x, z); else g.moveTo(x, z); } g.strokeStyle = 'rgba(20,16,15,.42)'; g.lineWidth = 0.13 * u; g.stroke(); }
+    // dust off the back wheels stays where it was thrown up
+    if (!end) for (let i = 0; i < 46; i++) { const b = 0.1 + i * 0.058; if (b > T || b > 2.5) break; const big = b > 1.68, l = big ? 1.25 : 0.62, q = (T - b) / l, s = (big ? 4.4 : 1.7 + (i % 3) * 0.4) * u; puff(carX(b) - 1.9 * u + sky(T) - sky(b), gy - (big ? 0.75 : 0.32) * u, s, q, big ? 0.72 : 0.6, i % 2, (i % 5 - 2) * 0.3); if (b > 0.35 && b < 1.5) puff(raiX(b) - 1.7 * u + sky(T) - sky(b), gy - 0.35 * u, s, q, 0.6, i % 2 === 0, (i % 4 - 2) * 0.3); }
+    // the raider: chase, wreck, then the burnt-out truck
+    if (end || T >= 2.55) fr(P.hulk, 6, 3, end ? o.loop : Math.floor((T - 2.55) * 12) % 18, hulk - 5 * u, gy - 4.75 * u, 10 * u, 5.75 * u);
+    else fr(P.raider, 7, 5, Math.min(34, rf), rx - 5 * u, gy - 4.75 * u, 10 * u, 5.75 * u);
+    // the gunner's rounds, from the end of the barrel to the hood
+    const mx = cx - 0.92 * u, my = gy - 0.83 * u, hx = rx + 1.5 * u, hy = gy - 0.98 * u;
+    car(cx);
+    if (!end && T > 0.55 && T < 1.56) {
+      g.globalCompositeOperation = 'lighter'; g.lineCap = 'round';
+      for (let i = 0; i < 3; i++) { const q = (T * 9.5 + i / 3) % 1, a = Math.max(0, q - 0.3), ax = mix(mx, hx, a), ay = mix(my, hy, a), bx = mix(mx, hx, q), by = mix(my, hy, q), gr = g.createLinearGradient(ax, ay, bx, by); gr.addColorStop(0, 'rgba(255,150,40,0)'); gr.addColorStop(1, 'rgba(255,232,160,1)'); g.strokeStyle = gr; g.lineWidth = 0.1 * u; g.beginPath(); g.moveTo(ax, ay); g.lineTo(bx, by); g.stroke(); }
+      if ((T * 19) % 1 < 0.62) { const s = (0.8 + 0.3 * Math.sin(T * 60)) * u, gr = g.createRadialGradient(mx, my, 0, mx, my, s); gr.addColorStop(0, 'rgba(255,246,214,1)'); gr.addColorStop(0.22, 'rgba(255,196,84,.85)'); gr.addColorStop(1, 'rgba(255,120,20,0)'); g.fillStyle = gr; g.fillRect(mx - s, my - s, s * 2, s * 2); }
+      g.globalCompositeOperation = 'source-over';
+    }
+    if (!end && hit > -0.02 && hit < 0.5) { const q = c01(hit / 0.5), a = Math.pow(1 - q, 1.7), x = rx + 0.6 * u, y = gy - 1.1 * u, s = mix(5, 13, out(q * 1.6)) * u, gr = g.createRadialGradient(x, y, 0, x, y, s); g.globalCompositeOperation = 'lighter'; gr.addColorStop(0, 'rgba(255,240,205,' + a + ')'); gr.addColorStop(0.25, 'rgba(255,170,70,' + a * 0.75 + ')'); gr.addColorStop(1, 'rgba(255,90,10,0)'); g.fillStyle = gr; g.fillRect(x - s, y - s, s * 2, s * 2); g.globalCompositeOperation = 'source-over'; }
+    // its wheel, hood and door come at the screen
+    if (!end && hit > 0 && hit < 1.15) for (const b of [[0, 3.4, -3.2, 6.5, 1.0], [1, -1.6, -4.4, 5.2, 1.12], [2, 7.2, -1.2, 9.5, 0.86]]) { const q = hit / b[4]; if (q >= 1) continue; const s = mix(1.5, b[3], q * q) * u, x = rx + 0.8 * u + b[1] * u * q * 1.5, y = gy - 1.2 * u + b[2] * u * Math.sin(Math.PI * Math.min(1, q * 0.62)) + q * q * q * 7.5 * u; g.globalAlpha = c01((1 - q) * 6); fr(P.bits, 12, 3, b[0] * 12 + Math.floor(hit * 26) % 12, x - s / 2, y - s / 2, s, s); g.globalAlpha = 1; }
+    // the slide throws up a wall of dust that rolls from the car across the window, and the window opens behind it
+    if (!end) {
+      const S = Math.max(8.5 * u, Math.min(o.H * 0.46, 420)), low = Math.min(o.ch, o.H * 0.62), n = Math.max(4, Math.ceil(o.cw / (S * 0.42)));
+      for (let i = 0; i < n; i++) for (let j = 0; j < 2; j++) { const f = i / (n - 1), b = 1.95 + f * 0.26 + j * 0.07 + (i % 2) * 0.03, q = (T - b) / 1.62; if (q <= 0) continue; const e = out(q * 2.1), tx = o.L + o.cw * (1 - f) - 0.6 * u, ty = gy + u * 0.4 + low * (j ? 0.72 : 0.2) + (i % 2 ? 1 : -1) * low * 0.06; puff(mix(carEnd - u, tx, e), mix(gy - 0.4 * u, ty, e), S * (1.22 + (i % 3) * 0.12), q, 1, (i + j) % 2, ((i * 7 + j * 3) % 6 - 3) * 0.5); }
+      const w = ss(2.62, 3.12, T); k.card.style.opacity = w > 0 ? '1' : '0'; k.card.style.clipPath = w >= 1 ? '' : 'inset(-2px -90px ' + ((1 - w) * 100).toFixed(2) + '% -90px)';
+      // the car stays in front of its own dust
+      if (T > 2.2) { g.globalAlpha = ss(2.2, 3.0, T); car(cx); g.globalAlpha = 1; }
+    }
+    g.restore();
+  }
   // Bandits: the taps are shut until the tile is in the lower half of the screen, then they open and it is all played in real time.
   // Without 3D, or with reduced motion, the bar is simply there
   bdFrame(ms) {
@@ -1452,52 +1804,61 @@ class Component extends DCLogic {
     for (let i = 0; i < 4; i++) { const s0 = S.OPEN[i] + 0.09, s1 = S.SHUT[i] + 0.08; HD.push(go && t > s0 ? SY - S.fall(t - s0) : SY + 40); TL.push(go && t > s0 ? SY - S.fall(t - s1) : -99); }
     k.eng.draw({ w: W, h: ph, d: d, ox: 0, oy: 0, cw: W, ch: CH, T: (ms / 1000) % 1000, L: L, F: F, A: a, B: b, E: e, K: go ? 1 - S.sm(S.SHUT[3], S.SHUT[3] + 0.8, t) * 0.75 : 0.25, LA: go ? S.sm(S.SIP, S.SIP + 0.2, t) * (1 - S.sm(S.DOWN + 0.1, S.END - 0.1, t)) : 0, LM: CH, SY: SY, FR: Math.max(3.4, q.width * 0.0215), TX: X, HD: HD, TL: TL });
   }
-  ccDraw(g, k, o) {
-    const P = k.pic, t = o.t, u = o.u, end = t === 99, T = end ? 3.95 : t, gy = o.gy;
-    const c01 = (x) => x < 0 ? 0 : x > 1 ? 1 : x, mix = (a, b, q) => a + (b - a) * q, out = (x) => 1 - Math.pow(1 - c01(x), 3), ss = (a, b, x) => { x = c01((x - a) / (b - a)); return x * x * (3 - 2 * x); };
-    const fr = (p, cols, rows, i, x, y, w, h) => { const sw = p.i.naturalWidth / cols, sh = p.i.naturalHeight / rows; g.drawImage(p.i, (i % cols) * sw, Math.floor(i / cols) * sh, sw, sh, x, y, w, h); };
-    // where things are: the country slides past, the car and the truck hold their place in the picture, then all of it comes to rest
-    const pan = Math.min(16 * u, Math.max(0, 40 * u - o.W)), roll = (q) => q < 1.7 ? 0.459 * q : q < 2.66 ? 0.78 + 0.459 * (q - 1.7) - 0.239 * (q - 1.7) * (q - 1.7) : 1;
-    const sky = (q) => pan * (0.5 - Math.min(1, roll(q)));
-    const carEnd = o.L + o.cw - 3.3 * u, hold = Math.min(o.L + o.cw * 0.5 + 2.6 * u, carEnd), hulk = o.L + Math.max(2.5 * u, o.cw * 0.2), tail = hold - 6.3 * u;
-    const carX = (q) => mix(mix(-4 * u, hold, out(q / 0.8)), carEnd, out((q - 1.62) / 1.05));
-    const raiX = (q) => mix(mix(-6 * u, tail, out((q - 0.2) / 0.8)), hulk, out((q - 1.62) / 0.95)) + Math.sin(Math.PI * c01((q - 1.5) / 0.9)) * 0.9 * u;
-    const cf = end ? 41 : T < 1.7 ? Math.floor(c01(T / 1.7) * 13.99) : Math.min(41, 14 + Math.floor((T - 1.7) / 0.95 * 28));
-    const car = (x) => { if (cf === 41) g.drawImage(P.fin.i, x - 3.5 * u, gy - 2.5 * u, 7 * u, 3.5 * u); else fr(P.car, 6, 7, cf, x - 3.5 * u, gy - 2.5 * u, 7 * u, 3.5 * u); };
-    const rf = T < 0.92 ? Math.floor(c01(T / 0.92) * 8.99) : T < 1.48 ? 9 + Math.floor((T - 0.92) / 0.56 * 5.99) : 15 + Math.floor((T - 1.48) / 1.07 * 20);
-    const hit = T - 1.5, shk = !end && hit > 0 && hit < 0.5 ? (1 - hit / 0.5) * u * 0.16 : 0, sx = shk * Math.sin(T * 91), sy = shk * Math.cos(T * 77);
-    if (!end) { k.road.style.willChange = 'transform'; k.road.style.transform = 'translate3d(' + (sky(T) + sx).toFixed(1) + 'px,' + sy.toFixed(1) + 'px,0)'; }
-    g.save(); g.translate(sx, sy);
-    const cx = carX(T), rx = raiX(T);
-    const puff = (x, y, s, q, a, flip, turn) => { if (q <= 0 || q >= 1) return; g.save(); g.globalAlpha = a; g.translate(x, y); if (turn) g.rotate(turn); if (flip) g.scale(-1, 1); fr(P.dust, 5, 4, Math.min(19, Math.floor(q * 20)), -s / 2, -s / 2, s, s); g.restore(); };
-    // rubber laid down in the slide
-    g.lineCap = 'round'; for (const side of [0, 1]) { g.beginPath(); let n = 0; for (let q = 1.66; q <= Math.min(T, 2.62); q += 0.04) { const y = (12 + 56 * ss(1.7, 2.25, q) - 22 * ss(2.2, 2.6, q)) * Math.PI / 180, x = carX(q) + sky(T) - sky(q) - Math.cos(y) * 1.5 * u - side * Math.sin(y) * 1.1 * u, z = gy + 0.02 * u - Math.sin(y) * 0.32 * u + side * 0.24 * u; if (n++) g.lineTo(x, z); else g.moveTo(x, z); } g.strokeStyle = 'rgba(20,16,15,.42)'; g.lineWidth = 0.13 * u; g.stroke(); }
-    // dust off the back wheels stays where it was thrown up
-    if (!end) for (let i = 0; i < 46; i++) { const b = 0.1 + i * 0.058; if (b > T || b > 2.5) break; const big = b > 1.68, l = big ? 1.25 : 0.62, q = (T - b) / l, s = (big ? 4.4 : 1.7 + (i % 3) * 0.4) * u; puff(carX(b) - 1.9 * u + sky(T) - sky(b), gy - (big ? 0.75 : 0.32) * u, s, q, big ? 0.72 : 0.6, i % 2, (i % 5 - 2) * 0.3); if (b > 0.35 && b < 1.5) puff(raiX(b) - 1.7 * u + sky(T) - sky(b), gy - 0.35 * u, s, q, 0.6, i % 2 === 0, (i % 4 - 2) * 0.3); }
-    // the raider: chase, wreck, then the burnt-out truck
-    if (end || T >= 2.55) fr(P.hulk, 6, 3, end ? o.loop : Math.floor((T - 2.55) * 12) % 18, hulk - 5 * u, gy - 4.75 * u, 10 * u, 5.75 * u);
-    else fr(P.raider, 7, 5, Math.min(34, rf), rx - 5 * u, gy - 4.75 * u, 10 * u, 5.75 * u);
-    // the gunner's rounds, from the end of the barrel to the hood
-    const mx = cx - 0.92 * u, my = gy - 0.83 * u, hx = rx + 1.5 * u, hy = gy - 0.98 * u;
-    car(cx);
-    if (!end && T > 0.55 && T < 1.56) {
-      g.globalCompositeOperation = 'lighter'; g.lineCap = 'round';
-      for (let i = 0; i < 3; i++) { const q = (T * 9.5 + i / 3) % 1, a = Math.max(0, q - 0.3), ax = mix(mx, hx, a), ay = mix(my, hy, a), bx = mix(mx, hx, q), by = mix(my, hy, q), gr = g.createLinearGradient(ax, ay, bx, by); gr.addColorStop(0, 'rgba(255,150,40,0)'); gr.addColorStop(1, 'rgba(255,232,160,1)'); g.strokeStyle = gr; g.lineWidth = 0.1 * u; g.beginPath(); g.moveTo(ax, ay); g.lineTo(bx, by); g.stroke(); }
-      if ((T * 19) % 1 < 0.62) { const s = (0.8 + 0.3 * Math.sin(T * 60)) * u, gr = g.createRadialGradient(mx, my, 0, mx, my, s); gr.addColorStop(0, 'rgba(255,246,214,1)'); gr.addColorStop(0.22, 'rgba(255,196,84,.85)'); gr.addColorStop(1, 'rgba(255,120,20,0)'); g.fillStyle = gr; g.fillRect(mx - s, my - s, s * 2, s * 2); }
-      g.globalCompositeOperation = 'source-over';
+  // Antler Pines: the door is shut until the tile is in the lower half of the screen, then he comes through it in real time.
+  // Everything is fetched and built when the tile is about two screens away. Without 3D the tile is simply open
+  apFrame(ms) {
+    const cv = document.getElementById('bb-ap'), k = this._ap || (this._ap = { el: null, st: '' });
+    if (!cv) { k.el = null; return; }
+    const el = cv.parentElement;
+    if (k.el !== el) { Object.assign(k, { el: el, st: '', ms: 0, v: 0, key: '', eng: null, pic: null, box: null, spot: -1, moveAt: 0, card: el.querySelector('.bb-ap-card'), him: el.querySelector('.bb-ap-him'), bg: el.querySelector('.bb-ap-bg'), dark: el.querySelector('.bb-ap-dark') }); for (let p = el.parentElement; p; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowY)) { k.box = p; break; } }
+    if (!k.box || !k.card) return;
+    const H = k.box.clientHeight; if (H < 50) { k.ms = 0; return; }
+    const r = el.getBoundingClientRect(), top = k.box.getBoundingClientRect().top, c = k.card.getBoundingClientRect(), y0 = (r.top - top) / H, y = (c.top - top) / H, dt = Math.min(250, ms - k.ms) / 1000;
+    if (k.ms && dt > 0) k.v += ((k.y - y) / dt - k.v) * 0.3;
+    k.y = y; k.ms = ms;
+    const set = (v) => { if (k.st === v) return; k.st = v; if (v) el.setAttribute('data-ap', v); else el.removeAttribute('data-ap'); k.key = ''; if (v !== 'go') { k.dark.style.opacity = ''; k.card.style.opacity = ''; el.toggleAttribute('data-cut', !v); } };
+    const calm = this._calm || !el.classList.contains('bb-focus'), far = y0 > 2.2 || (r.bottom - top) / H < -1.2;
+    if (far) { if (y0 > 1 && !calm && !k.dead) set('wait'); else set(''); return; }
+    const wide = c.width > 620, W0 = r.width;
+    if (!k.pic || k.pic.wide !== wide) { const B = (id) => { const i = new Image(); i.decoding = 'async'; i.src = BB_A(id); const o = { i: i, ok: false }; (i.decode ? i.decode() : new Promise((a) => { i.onload = a; })).then(() => { o.ok = true; }, () => { o.bad = true; }); return o; }, was = k.pic; k.pic = { wide: wide, big: was ? was.big : W0 > 700, man: was ? was.man : B('b98683b623771a7e090430dafdd48b2a'), killer: was ? was.killer : B(W0 > 700 ? '2657b9fda87ece1b9558f36155779e68' : '2b89b263031a0a9f31eaf28b2d005725'), woods: was ? was.woods : B('8f03cba494a58a2ead22b6d3bd225bbe'), door: wide ? B('27d7893669c9125209c7787dbf03f6dd') : B('4d6a98a1558d3ca2589fc9539e6ad8d1') }; }
+    const P = k.pic; if (!k.dead && P.man.ok && P.killer.ok && P.woods.ok && P.door.ok) {
+      if (!k.eng) { try { k.eng = AP.make(cv, { atlas: ([{"head":{"nx":4,"sx":0.25,"sy":0.33333,"w":0.24786,"h":0.33159,"q":[-18.608,-31.0,19.133,30.839]},"blade":{"uv":[0.5,0.66667,0.12767,0.33159],"q":[-5.272,-24.874,16.263,43.718]}},{"head":{"nx":4,"sx":0.25,"sy":0.33333,"w":0.24676,"h":0.33069,"q":[-18.608,-31.0,19.133,30.839]},"blade":{"uv":[0.5,0.66667,0.12702,0.33069],"q":[-5.272,-24.874,16.263,43.718]}}])[P.big ? 0 : 1], man: P.man.i, killer: P.killer.i, woods: P.woods.i, door: P.door.i }); if (k.eng) cv.addEventListener('webglcontextlost', () => { k.dead = true; }, { once: true }); } catch (e) { k.eng = null; } if (!k.eng) k.dead = true; k.wide = wide; }
+      else if (k.wide !== wide) { k.eng.door(P.door.i); k.wide = wide; k.key = ''; }
     }
-    if (!end && hit > -0.02 && hit < 0.5) { const q = c01(hit / 0.5), a = Math.pow(1 - q, 1.7), x = rx + 0.6 * u, y = gy - 1.1 * u, s = mix(5, 13, out(q * 1.6)) * u, gr = g.createRadialGradient(x, y, 0, x, y, s); g.globalCompositeOperation = 'lighter'; gr.addColorStop(0, 'rgba(255,240,205,' + a + ')'); gr.addColorStop(0.25, 'rgba(255,170,70,' + a * 0.75 + ')'); gr.addColorStop(1, 'rgba(255,90,10,0)'); g.fillStyle = gr; g.fillRect(x - s, y - s, s * 2, s * 2); g.globalCompositeOperation = 'source-over'; }
-    // its wheel, hood and door come at the screen
-    if (!end && hit > 0 && hit < 1.15) for (const b of [[0, 3.4, -3.2, 6.5, 1.0], [1, -1.6, -4.4, 5.2, 1.12], [2, 7.2, -1.2, 9.5, 0.86]]) { const q = hit / b[4]; if (q >= 1) continue; const s = mix(1.5, b[3], q * q) * u, x = rx + 0.8 * u + b[1] * u * q * 1.5, y = gy - 1.2 * u + b[2] * u * Math.sin(Math.PI * Math.min(1, q * 0.62)) + q * q * q * 7.5 * u; g.globalAlpha = c01((1 - q) * 6); fr(P.bits, 12, 3, b[0] * 12 + Math.floor(hit * 26) % 12, x - s / 2, y - s / 2, s, s); g.globalAlpha = 1; }
-    // the slide throws up a wall of dust that rolls from the car across the window, and the window opens behind it
-    if (!end) {
-      const S = Math.max(8.5 * u, Math.min(o.H * 0.46, 420)), low = Math.min(o.ch, o.H * 0.62), n = Math.max(4, Math.ceil(o.cw / (S * 0.42)));
-      for (let i = 0; i < n; i++) for (let j = 0; j < 2; j++) { const f = i / (n - 1), b = 1.95 + f * 0.26 + j * 0.07 + (i % 2) * 0.03, q = (T - b) / 1.62; if (q <= 0) continue; const e = out(q * 2.1), tx = o.L + o.cw * (1 - f) - 0.6 * u, ty = gy + u * 0.4 + low * (j ? 0.72 : 0.2) + (i % 2 ? 1 : -1) * low * 0.06; puff(mix(carEnd - u, tx, e), mix(gy - 0.4 * u, ty, e), S * (1.22 + (i % 3) * 0.12), q, 1, (i + j) % 2, ((i * 7 + j * 3) % 6 - 3) * 0.5); }
-      const w = ss(2.62, 3.12, T); k.card.style.opacity = w > 0 ? '1' : '0'; k.card.style.clipPath = w >= 1 ? '' : 'inset(-2px -8px ' + ((1 - w) * 100).toFixed(2) + '% -8px)';
-      // the car stays in front of its own dust
-      if (T > 2.2) { g.globalAlpha = ss(2.2, 3.0, T); car(cx); g.globalAlpha = 1; }
-    }
-    g.restore();
+    if (k.dead) { el.setAttribute('data-flat', ''); set(''); return; }
+    if (calm) set('');
+    else if (k.st === '') { if (y0 > 1) set('wait'); }
+    else if (k.st === 'wait') { if (y < 0.60 + Math.max(0, Math.min(0.16, k.v * 0.18)) && (k.eng || y < 0.4)) { if (k.eng && y > -0.25) { k.t = 0; k.t0 = -9; set('go'); this.setState((s) => ({ reel: Object.assign({}, s.reel, { antler: { i: 0, p: -1, k: 0 } }) })); } else set(''); } }
+    else if (y0 > 1) set('wait');
+    if (!calm) this.apWoods(k, ms, r);
+    if (!k.eng || (r.bottom - top) < 0 || (y0 > 1 && k.key)) return; // drawn once while still below the screen, so the door is built before it is seen
+    const W = r.width, d = Math.min(W > 900 ? 1.5 : 2, window.devicePixelRatio || 1), h = Math.ceil(Math.min(r.height, c.bottom - r.top + 104));
+    let t = 99; const S = AP.T;
+    if (k.st === 'go') { k.t += dt * (k.t < 0 ? 1 : Math.max(y < -0.1 ? 5 : y < 0.08 ? 2 : 1, 1 + 3 * Math.max(0, Math.min(1.5, k.v)))); t = k.t; if (t >= AP.END) { set(''); t = 99; } }
+    else if (k.st === 'wait') { if (ms - (k.rap || 0) > 2600) k.rap = ms; t = -4 + (ms - k.rap) / 1000; }
+    if (k.st === 'go') { [[-1.02, 'knock', 1.5], [-0.94, 'knock', 1], [-0.70, 'knock', 1], [-0.44, 'knock', 1], [S[0], 'chop', 1], [S[1], 'chop', 1.1], [S[2], 'burst', 1], [S[3], 'slash', 1], [S[3] + 0.06, 'burst', 1.5]].forEach((e) => { if (k.t0 < e[0] && t >= e[0] && t < e[0] + 0.3) this.sndPlay(e[1], { v: e[2] }); }); k.t0 = t; }
+    const key = [W, h, d, c.width, c.height, t === 99 ? '' : k.st === 'wait' ? Math.floor(ms / 32) : ms].map((v) => typeof v === 'number' ? Math.round(v * 2) / 2 : v).join(); if (key === k.key) return; k.key = key;
+    if (k.st === 'go') { const o = t < 0 ? 1 : 1 - Math.max(0, Math.min(1, (t - S[2]) / (S[3] + 0.5 - S[2]))); k.dark.style.opacity = o.toFixed(3); k.card.style.opacity = t < S[3] ? '0' : '1'; el.toggleAttribute('data-cut', t > S[3] + 0.78); }
+    cv.style.height = h + 'px';
+    k.eng.layout(W, h, { x: c.left - r.left, y: c.top - r.top, w: c.width, h: c.height }, d, c.height * (wide ? 0.47 : 0.34));
+    k.eng.draw(t, ms / 1000, 0, k.st === 'wait' ? (t < -3.82 ? -4 : -3.82) : t < 0 ? (t < -0.72 ? -0.95 : t < -0.46 ? -0.72 : -0.46) : 0);
+  }
+  // he is in one of a few places between the trees. Come close and the fog thickens; when it clears he is somewhere else, or nowhere for a while
+  apWoods(k, ms, r) {
+    const him = k.him; if (!him || !him.offsetWidth) return; const W = r.width, ptr = this._ptr || {}, live = Date.now() - (ptr.t || 0) < 12000, half = Math.min(W * 0.5, 620), SP = W > 700 ? [0.10, 0.40, 0.26, 0.56, 0.18] : [0.22, 0.46, 0.02, 0.36, 0.12];
+    if (k.px == null) k.px = 0; const want = live && W > 700 ? (0.5 - (ptr.x - r.left) / W) * 12 : 0; k.px += (want - k.px) * 0.06; const px = k.px.toFixed(1); if (px !== k.pxs) { k.pxs = px; k.bg.style.setProperty('--px', px); }
+    if (k.st === 'wait' || k.st === 'go') { if (k.spot >= 0) { him.classList.remove('bb-ap-there'); k.spot = -1; } k.moveAt = ms + 900; k.next = 0; return; }
+    if (k.spot < 0) { if (ms < k.moveAt) return; k.spot = k.next == null ? 0 : k.next; him.style.transform = 'translate3d(' + (SP[k.spot] * half).toFixed(1) + 'px,0,0) scale(' + (1 - (k.spot % 3) * 0.14).toFixed(2) + ')'; him.style.setProperty('--deep', [1, 0.84, 0.66][k.spot % 3]); k.seen = ms; k.hd = 13; him.classList.remove('bb-ap-gone'); him.classList.add('bb-ap-there'); k.bg.classList.remove('bb-ap-thick'); k.moveAt = ms + 9000 + (k.spot * 1700) % 4000; k.last = k.spot; }
+    const q = him.getBoundingClientRect(), hx = q.left + q.width / 2, near = live && Math.abs(ptr.x - hx) < 86 && ptr.y > q.top - 50 && ptr.y < q.top + q.height * 0.735;
+    // upright when he comes out of the fog; then his head goes over to the side, the way it does on the cover, and follows you a little
+    const tilt = ms - k.seen < 1300 ? 13 : Math.max(-7, Math.min(6, live ? (hx - ptr.x) / 48 : Math.sin(ms / 2600) * 2)); k.hd += (tilt - k.hd) * 0.055; const hd = k.hd.toFixed(1); if (hd !== k.hds) { k.hds = hd; him.style.setProperty('--hd', hd); }
+    if (near || ms > k.moveAt) { him.classList.toggle('bb-ap-gone', near); him.classList.remove('bb-ap-there'); k.bg.classList.toggle('bb-ap-thick', near); const s = [0, 1, 2, 3, 4].filter((i) => i !== k.last && (!live || Math.abs(r.left + W / 2 + SP[i] * half - ptr.x) > 170)); k.next = s[Math.floor(Math.random() * s.length)]; if (k.next == null) k.next = (k.last + 2) % 5; k.spot = -1; k.moveAt = ms + (near ? 1700 + Math.random() * 1500 : 2400); }
+  }
+  // the small button: the door slams shut again, three knocks, and he answers
+  apKnock() {
+    const k = this._ap; if (this._calm || !k || !k.eng || k.dead || !k.el.classList.contains('bb-focus')) return;
+    if (k.st === 'go') return; k.t = -1.05; k.t0 = -9; k.st = 'go'; k.key = ''; k.el.removeAttribute('data-cut'); k.el.setAttribute('data-ap', 'go'); k.card.style.opacity = '0'; k.dark.style.opacity = '1';
+    const y = k.card.getBoundingClientRect().top - k.box.getBoundingClientRect().top; if (y < 60 || y > k.box.clientHeight * 0.55) k.box.scrollBy({ top: y - Math.min(140, k.box.clientHeight * 0.16), behavior: 'smooth' });
   }
   // Five Borough Fight Club: the men wait on the shut window until it is in the lower half of the screen, then the knockout
   // plays in real time. Anyone scrolling fast sets it off a little sooner, and it hurries if the window nears the top
@@ -1678,11 +2039,13 @@ class Component extends DCLogic {
       if (k === 'launch') hiss(t0, 0.4, 900, 220, 0.14 * v);
       else if (k === 'boom') { hiss(t0, 1.2, 1300, 90, 0.6 * v); const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.setValueAtTime(68, t0); os.frequency.exponentialRampToValueAtTime(36, t0 + 0.5); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.42 * v, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.6); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + 0.65); }
       else if (k === 'crackle') for (let i = 0; i < 16; i++) hiss(t0 + Math.random() * 1.2, 0.05, 2600, 2600, 0.07 * v, 'highpass');
+      else if (k === 'knock' || k === 'chop' || k === 'burst') { const big = k === 'burst', kn = k === 'knock', os = ctx.createOscillator(), g = ctx.createGain(), d = big ? 0.42 : 0.16; os.type = 'triangle'; os.frequency.setValueAtTime(kn ? 210 : big ? 120 : 165, t0); os.frequency.exponentialRampToValueAtTime(big ? 38 : 70, t0 + d); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime((kn ? 0.3 : 0.5) * v, t0 + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + d + 0.02); hiss(t0, kn ? 0.05 : big ? 0.5 : 0.14, kn ? 900 : 3400, kn ? 500 : 260, (kn ? 0.2 : 0.55) * v); if (!kn) for (let i = 0; i < (big ? 22 : 6); i++) hiss(t0 + 0.02 + Math.random() * Math.random() * (big ? 1.1 : 0.3), 0.035, 1500, 900, (0.3 - i * 0.008) * v, 'bandpass'); }
       else if (k === 'pour') { hiss(t0, 2.0, 420, 1500, 0.30 * v, 'bandpass'); hiss(t0 + 0.1, 1.9, 2600, 4200, 0.07 * v, 'highpass'); for (let i = 0; i < 26; i++) { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + 0.2 + i * 0.07 + Math.random() * 0.04, f = 260 + i * 16 + Math.random() * 120; os.frequency.setValueAtTime(f, at); os.frequency.exponentialRampToValueAtTime(f * 1.9, at + 0.05); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.05 * v, at + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.06); os.connect(g); g.connect(out); os.start(at); os.stop(at + 0.07); } }
       else if (k === 'tap') { hiss(t0, 0.05, 1800, 900, 0.22 * v, 'bandpass'); hiss(t0 + 0.04, 0.04, 700, 400, 0.18 * v); }
       else if (k === 'gulp') { for (let i = 0; i < 4; i++) { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + i * 0.25; os.frequency.setValueAtTime(150, at); os.frequency.exponentialRampToValueAtTime(330, at + 0.09); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.20 * v, at + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.13); os.connect(g); g.connect(out); os.start(at); os.stop(at + 0.15); } }
       else if (k === 'clink') { [2093, 3322, 5274].forEach((f, i) => { const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.value = f; g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.07 * v / (i + 1), t0 + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.55 - i * 0.12); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + 0.6); }); hiss(t0, 0.04, 900, 500, 0.2 * v); }
       else if (k === 'buzz') { [0, 0.2].forEach((o, i) => { const os = ctx.createOscillator(), g = ctx.createGain(), at = t0 + o, len = i ? 0.45 : 0.07; os.type = 'sawtooth'; os.frequency.value = 120; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.035 * v, at + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, at + len); os.connect(g); g.connect(out); os.start(at); os.stop(at + len + 0.02); }); }
+      else if (k === 'slash') { hiss(t0 - 0.0, 0.2, 5200, 2400, 0.22 * v, 'highpass'); [2310, 3470, 5190].forEach((f, i) => { const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.value = f; g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.05 * v / (i + 1), t0 + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.7 - i * 0.16); os.connect(g); g.connect(out); os.start(t0); os.stop(t0 + 0.75); }); }
     } catch (e) {}
   }
   sndBells() {
@@ -2721,9 +3084,9 @@ class Component extends DCLogic {
         file: 'Wabbaseball.exe', short: 'Wabbaseball', name: 'Wabbaseball', type: 'Game', status: 'Out now',
         line: 'Retro pixel baseball built on real stats.',
         bio: 'Retro pixel baseball with real stats: Quick Play, Franchise, Battleworld Baseball and Homerun Derby. Free in your browser, on a computer or a phone.', url: 'https://wabbilly.com/wabbaseball/', cta: 'Play in browser' },
-      { id: 'commander', th: 'ic', rt: 'feed', ico: B('dbaa768704f041e226b60c2d34b670a8'),
+      { id: 'commander', th: 'ic', rt: 'feed', ico: B('31afc4a2360b9ba22e18f425e582bb9f'),
         sp: ['', '', '', ''],
-        slides: [['75d1439a2b32d4419e0e7cda922eb9d2', 'Rangers in Limerick'], ['df9c48b124982cd4b6122e8c409a7b2b', 'Muttrah harbor'], ['46108e2f2e437b795e276bbd1a07a015', 'Sniper over Westminster'], ['e91b36f0de90ec89c1e82016087a7c83', 'F-16 over San Juan de Ulúa'], ['457a3712dbd58d2e53b11087fc838e77', 'AC-130 over Leticia'], ['e7841fbab499fa6f8009dfd1d51d1a27', 'Giza Plateau']],
+        slides: [['6427253a85b89e97c8240236eb634bc7', 'Rangers in Limerick'], ['b059e1a712f4502ef39dc53f66868879', 'Muttrah harbor'], ['6427253a85b89e97c8240236eb634bc7', 'Sniper over Westminster'], ['6427253a85b89e97c8240236eb634bc7', 'F-16 over San Juan de Ulúa'], ['6427253a85b89e97c8240236eb634bc7', 'AC-130 over Leticia'], ['6427253a85b89e97c8240236eb634bc7', 'Giza Plateau']],
         file: 'InklinedCommander.exe', short: 'Inklined Commander', name: 'Inklined Commander', type: 'Game', status: 'In development',
         line: 'A turn-based command game over real city maps.',
         bio: 'A turn-based command game over real city maps. Send in snipers, Rangers or an AC-130, take the shot yourself, and keep the precision meter clean.', url: '', cta: 'In development' },
@@ -2733,22 +3096,22 @@ class Component extends DCLogic {
         file: 'SkipMan.exe', short: 'SkipMan', name: 'SkipMan', type: 'Mac and Windows app', status: 'Out now',
         line: 'Paste a link. Fix the tags. Done.',
         bio: 'Grab songs from YouTube, SoundCloud and more, fix the tags, and send them straight to Apple Music. All in one small retro window.', url: 'https://github.com/Wabbilly/SkipMan/releases/latest', cta: 'Download' },
-      { id: 'bokin', th: 'bk', rt: '', ico: B('cdab8e895b1b09f34a5b2688165e0308'),
-        sp: ['cdab8e895b1b09f34a5b2688165e0308', '0f419629d55f37ca9b385f4e888ace59', '03ce4ed440a237a7af80d7091baac724', 'bb996059f905fc37f5cfc18cfad61eb4'],
+      { id: 'bokin', th: 'bk', rt: '', ico: B('af88ad0e5946dbde4ebea161ead48fea'),
+        sp: ['af88ad0e5946dbde4ebea161ead48fea', '9d699b147bb111dd9ab32d873dc2c160', '7adca47c2ce149286ea400545699359a', '8a4f262d36b9b4bf3ca4486e959a03e9'],
         slides: [],
         file: 'bokin.community', short: 'Bokin', name: 'Bokin.Community', type: 'Community site', status: 'In planning',
         line: 'A members-only neighborhood directory for Hoboken.',
         bio: 'A members-only site for Hoboken. Residents and local businesses get verified, then find each other through what they can offer and what they could use.', url: '', cta: 'Coming soon' }
     ];
     // the order down the page: involvement, game development, then the site and the app
-    P.push({ id: 'recruiting', th: 'rc', rt: '', ico: B('20ee08816e8a3a4511300adc2d23e9fc'),
-      sp: ['20ee08816e8a3a4511300adc2d23e9fc', '398b310adc7882dd47de7a83d0c83019', '82c136e823e1cd3eba416545374cdd4c', '40860f6046922c53624ccd0510707e87'],
+    P.push({ id: 'recruiting', th: 'rc', rt: '', ico: B('2d6a96ad36354299d7b1270bff60584e'),
+      sp: ['2d6a96ad36354299d7b1270bff60584e', 'bc961c84bbded1158d031aeeb413c858', '052b8a951176a5c5128fc16a0fc14a24', '0811ce3ccc6ca4fe7e7a646936d8ffb4'],
       slides: [],
       file: 'Recruiting.exe', short: 'Recruitment/Staffing', name: 'Recruitment/Staffing', type: 'Service', status: 'Open',
       line: 'Recruiting and staffing support.',
       bio: 'Request a time to connect to discuss potential partnerships below.', url: '', cta: 'Contact me' });
-    P.push({ id: 'software', th: 'sw', rt: '', ico: B('96448a2034c56bf918d7aac4ae5728b6'),
-      sp: ['90c0cc9285b8955b4553c3e4e008ec88', '8ea92e702c56277e95a2d47d51b0eb81', '0fbd40a9116100784aac524c9790ce93', 'a211843243d93c2d85dc2123c0c145c1'],
+    P.push({ id: 'software', th: 'sw', rt: '', ico: B('9ffa70797d06fcc512ca46c7a99601e7'),
+      sp: ['7f892fd8a3a8fe587371b1bf27c48091', '419209e8814200ae14c7f00ab7d2046e', '390faffe10a594c529ef8261c03291b0', 'ddde35fa400adb2a0554f8252972dee1'],
       slides: [],
       file: 'Software.exe', short: 'Software Design/Integration', name: 'Software Design/Integration', type: 'Service', status: 'Open',
       line: 'Custom tools, automations and integrations.',
@@ -2758,7 +3121,7 @@ class Component extends DCLogic {
       slides: [['a24c85d6c7af83f7a9cfaafdb93b9a54', 'Head kick, Flushing'], ['ca18e09ea9d43f23129e26e1282f3198', 'The doorman ducks, Wall Street'], ['718adf88a7f94cb1afa7251f01cd3eab', 'Trunk Eddie\'s truck'], ['9cf55ec60ec9e66ee9623be476714214', 'The heavy bag']],
       file: 'FiveBoroughFightClub.exe', short: 'Five Borough Fight Club', name: 'Five Borough Fight Club', type: 'Steam Game', status: 'Early Access April 2027',
       line: 'An underground fight club franchise simulator.',
-      bio: 'Manage your own team through promotion and relegation of an eight-league "sport" of ridiculousness.', url: '', cta: 'Wishlist on Steam' });
+      bio: 'Manage your own team through promotion and relegation of an eight-league "sport" of ridiculousness.', url: '', cta: 'Wishlist on Steam', trailer: 'https://www.youtube.com/watch?v=TB7aFmX8Sus' });
     P.push({ id: 'courier', th: 'cc', rt: 'road', ico: B('ec7cdd97ce377577cdbb845a1de29e81'),
       sp: ['', '', '', ''],
       slides: [['0e5cbe801cbc05c7cdc381f1750da564', 'Hauling logs through zombies in New England'], ['137a68ff89f4030355b2e4d10ee8fb41', 'Trading fire with a raider truck in the snowy Rockies'], ['e7ee402edc028e53eb3c1b7013c7ba92', 'Picking a load at the Albuquerque depot'], ['09f6f99e149860a92d3642004a3d987c', 'Raider bikes closing in on the Florida coast'], ['10c2fbf744221cfee9410044e623edc7', 'Building up the car in the garage'], ['36afc702ac2eb3bb74c81693d579e733', 'The US map']],
@@ -2771,7 +3134,13 @@ class Component extends DCLogic {
       file: 'Bandits.exe', short: 'Bandits', name: 'Bandits', type: 'Bar simulator', status: 'Out now',
       line: 'The bar on Bedford and Leroy, open one more night.',
       bio: 'Bedford and Leroy. One more night.', url: 'https://wabbilly.com/bandits/', cta: 'Play in browser' });
-    const ORDER = ['bokin', 'wabbaseball', 'commander', 'fbfl', 'courier', 'bandits', 'skipman', 'yankees', 'recruiting', 'software'];
+    P.push({ id: 'antler', th: 'ap', rt: 'fog', ico: B('1bafbccc34d2d3c5bfdbd0d50bf86e36'),
+      sp: ['', '', '', '', '', ''],
+      slides: [['579feb073e23140dabf1b177dbeaee20', 'the road into Antler Pines'], ['6b63c4a9b40d94f051c9a215a1579f92', 'the gas station on the way in'], ['7e5da50c75a5cc0b9b52b9dde46c84b7', 'a missing poster by flashlight'], ['749f8d68dd26520a43366401c76c070e', 'somebody under the street light on Main Street'], ['0cc9ad8cc28e0d95d377cbc0b0189398', 'the killer at the gate of the old pool'], ['9789f9b5f4ac41efce0c238f8469fcac', 'face to face with him in the woods']],
+      file: 'AntlerPines.exe', short: 'Antler Pines', name: 'Antler Pines', type: 'Detective horror', status: 'In development',
+      line: 'A detective horror story in a fogged-in pine town.',
+      bio: 'You came looking for someone. So did he.', url: '', cta: 'Wishlist on Steam', trailer: 'https://www.youtube.com/watch?v=LzOO2W5wJww' });
+    const ORDER = ['bokin', 'wabbaseball', 'commander', 'fbfl', 'courier', 'bandits', 'antler', 'skipman', 'yankees', 'recruiting', 'software'];
     P.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
     const N = P.length;
 
@@ -2807,32 +3176,33 @@ class Component extends DCLogic {
       const isRecruit = p.id === 'recruiting';
       const isFbfl = p.id === 'fbfl';
       const isCourier = p.id === 'courier';
-      const isSoft = p.id === 'software';
+      const isAntler = p.id === 'antler';
       const isBandits = p.id === 'bandits';
+      const isSoft = p.id === 'software';
       const cur = n ? p.slides[c.i] : null;
       const capNum = !n ? '' : isYk ? 'CH ' + (c.i + 1) : isWabb ? 'CAM ' + (c.i + 1) : isCommander ? 'FEED ' + (c.i + 1) + '/' + n : isFbfl ? 'RD ' + (c.i + 1) : (c.i + 1) + '/' + n;
       return Object.assign({}, p, {
         nope: () => set({ err: p.id }),
         hasUrl: !!p.url && !isWabb,
-        noUrl: !p.url,
+        noUrl: !p.url && !isAntler,
+        hasTrailer: !!p.trailer, trailer: p.trailer || '', trailerLbl: 'Watch the ' + p.short + ' trailer on YouTube',
+        knock: () => this.apKnock(),
         shot: n ? B(p.slides[0][0]) : '',
         hasShot: n > 0,
         noShot: n === 0,
         shotAlt: 'Screenshot of ' + p.name,
-        flat: !isCommander && !isWabb && !isFbfl && !isCourier && !isBandits,
+        flat: !isCommander && !isWabb && !isFbfl && !isCourier && !isAntler && !isBandits,
         ancCls: 'bb-anchor' + (isFbfl ? ' bb-has-ko' : ''),
         hasBg: !isWabb,
         stageCls: isWabb ? 'bb-stage bb-stage-wb' : 'bb-stage',
         sp0: B(p.sp[0]), sp1: B(p.sp[1]), sp2: B(p.sp[2]), sp3: B(p.sp[3]),
-        sceneCls: 'bb-scene' + (isCommander ? ' bb-scene-ic' : '') + (isWabb ? ' bb-scene-wb' : '') + (isCourier ? ' bb-scene-cc' : '') + (isBandits ? ' bb-scene-bd' : '') + (focus ? ' bb-focus' : ''),
+        sceneCls: 'bb-scene' + (isCommander ? ' bb-scene-ic' : '') + (isWabb ? ' bb-scene-wb' : '') + (isCourier ? ' bb-scene-cc' : '') + (isAntler ? ' bb-scene-ap' : '') + (isBandits ? ' bb-scene-bd' : '') + (focus ? ' bb-focus' : ''),
         bgCls: 'bb-bg bb-tint-' + p.th,
         inCls: 'bb-in bb-th-' + p.th,
-        isYk: isYk, isWabb: isWabb, isCommander: isCommander, isSkip: isSkip, isBokin: isBokin, isRecruit: isRecruit, isFbfl: isFbfl, isCourier: isCourier, isBandits: isBandits, isSoft: isSoft, isAsk: isRecruit || isSoft, hasKick: isSoft, askKick: isSoft ? 'Service \u00b7 Open' : '',
+        isYk: isYk, isWabb: isWabb, isCommander: isCommander, isSkip: isSkip, isBokin: isBokin, isRecruit: isRecruit, isFbfl: isFbfl, isCourier: isCourier, isAntler: isAntler, isBandits: isBandits, isSoft: isSoft, isAsk: isRecruit || isSoft, hasKick: isSoft, askKick: isSoft ? 'Service \u00b7 Open' : '',
         ask: () => set({ reason: isSoft ? 'Software Design/Integration' : 'Recruiting/Staffing Support', reasonErr: false, reasonOpen: false }),
         roles: isRecruit ? 'Roles include cardiologist, gastroenterologist, neurologist, psychiatrist, OB/GYN, hospitalist, anesthesiologist, radiologist, general surgeon, primary care physician, nurse practitioner, physician assistant, CRNA and more.' : '',
-        cardCls: 'bb-card' + (isCommander ? ' bb-o-blast' : isSkip ? ' bb-o-dl' : isBokin ? ' bb-o-pop' : isWabb ? ' bb-o-fade' : isFbfl ? ' bb-ko-card' : isCourier ? ' bb-cc-card' : isBandits ? ' bb-bd-card' : ''),
-        titleLink: isYk,
-        titlePlain: !isYk,
+        cardCls: 'bb-card' + (isCommander ? ' bb-o-blast' : isSkip ? ' bb-o-dl' : isBokin ? ' bb-o-pop' : isWabb ? ' bb-o-fade' : isFbfl ? ' bb-ko-card' : isCourier ? ' bb-cc-card' : isAntler ? ' bb-ap-card' : isBandits ? ' bb-bd-card' : ''),
         stdTx: !isSkip && !isRecruit && !isSoft && !isBandits,
         hasReel: n > 0,
         reelCls: 'bb-reel bb-rt-' + p.rt + (isYk ? ' bb-an bb-tvon' : ''),
@@ -2857,16 +3227,18 @@ class Component extends DCLogic {
     const byId = {};
     items.forEach((p) => { byId[p.id] = p; });
 
-    // down the page: Involvement, Game Development, then Websites and Apps
+    // down the page: Involvement, Games, Play in Browser, then Websites and Apps
     const head = (hid, title, ico) => ({ isHead: true, isScene: false, isStub: false, hid: hid, title: title, hico: B(ico) });
     const stub = (title, file, ico, line) => ({ isHead: false, isScene: false, isStub: true, title: title, file: file, ico: B(ico), line: line });
     const PLAN = st.plan || DEFAULT_PLAN;
     const AREAS = {
-      involvement: { t: 'Involvement', ico: '551e79f7cd4db5327f70860f6746b497' },
-      games: { t: 'Game Development', bar: 'Games', bico: byId.wabbaseball.ico, ico: '46c409350c74f0ff9fd770944a7792b4' },
-      apps: { t: 'Websites and Apps', bar: 'Apps', bico: byId.skipman.ico, ico: 'dc4aa2ea5bd3e33061f03a0ee46850e9' },
-      recruiting: { t: 'Recruitment/Staffing', bar: 'Recruitment/Staffing', one: true, bico: B('20ee08816e8a3a4511300adc2d23e9fc'), ico: '20ee08816e8a3a4511300adc2d23e9fc' },
-      software: { t: 'Software Design/Integration', bar: 'Software Design/Integration', one: true, bico: B('96448a2034c56bf918d7aac4ae5728b6'), ico: '96448a2034c56bf918d7aac4ae5728b6' }
+      involvement: { t: 'Involvement', ico: 'eec7f69f047f6d8e362c464395078d9e' },
+      games: { t: 'Games', bar: 'Games', bico: byId.courier.ico, ico: 'f4bf5799d829f42882cf875b31dfc277' },
+      // no taskbar button on purpose: people should come to it by scrolling past the games
+      browser: { t: 'Play in Browser', ico: 'f4bf5799d829f42882cf875b31dfc277' },
+      apps: { t: 'Websites and Apps', bar: 'Apps', bico: byId.skipman.ico, ico: 'c642e7c7cf655b6f67e888fc9e32d69b' },
+      recruiting: { t: 'Recruitment/Staffing', bar: 'Recruitment/Staffing', one: true, bico: B('2d6a96ad36354299d7b1270bff60584e'), ico: '2d6a96ad36354299d7b1270bff60584e' },
+      software: { t: 'Software Design/Integration', bar: 'Software Design/Integration', one: true, bico: B('9ffa70797d06fcc512ca46c7a99601e7'), ico: '9ffa70797d06fcc512ca46c7a99601e7' }
     };
     const FIX = { top: ['isTop', 'Island'], tick: ['isTick', 'Scrolling ticker'], card: ['isCard', 'Business card'], contact: ['isContact', 'Request Contact'], shut: ['isShut', 'Shut Down button'] };
     let secN = 0;
@@ -2877,7 +3249,7 @@ class Component extends DCLogic {
       return Object.assign({ isHead: false, isScene: false, isStub: false, label: FIX[e.t][1] }, at, { [FIX[e.t][0]]: true });
     });
     const lastScene = feed.filter((f) => f.isScene).pop();
-    if (lastScene && !/bb-last/.test(lastScene.sceneCls)) lastScene.sceneCls += ' bb-last';
+    if (lastScene) lastScene.sceneCls += ' bb-last';
     const LIVE = PLAN.filter((e) => !e.ghost), liveIds = LIVE.filter((e) => e.t === 'scene').map((e) => e.id);
     const tickItems = items.filter((p) => liveIds.indexOf(p.id) >= 0).sort((a, b) => liveIds.indexOf(a.id) - liveIds.indexOf(b.id));
     const groups = []; LIVE.forEach((e) => { if (e.t !== 'scene') return; let g = groups.find((x) => x.id === e.g); if (!g) groups.push(g = { id: e.g, l: [] }); g.l.push(e.id); });
@@ -2896,10 +3268,10 @@ class Component extends DCLogic {
     const errs = [];
     if (errP) {
       for (let i = 0; i < 9; i++) {
-        errs.push({ left: (8 + i * 10) + 'px', top: (64 + i * 30) + 'px', delay: (i * 0.07).toFixed(2) + 's', file: errP.file, name: errP.name });
+        errs.push({ left: (8 + i * 10) + 'px', top: (64 + i * 30) + 'px', delay: (i * 0.07).toFixed(2) + 's', file: errP.file, name: errP.name, wait: errP.wait || 'is still in development.' });
       }
     }
-    const errTop = errs.length ? errs.pop() : { left: '0px', top: '0px', delay: '0s', file: '', name: '' };
+    const errTop = errs.length ? errs.pop() : { left: '0px', top: '0px', delay: '0s', file: '', name: '', wait: '' };
 
     // shut down: each icon bounces across the screen followed by copies of itself
     const stamps = [];
