@@ -1,0 +1,15 @@
+// What people say about their plate. First the reason, then the line. Every reason is one of the words check() uses.
+const pick = (L) => L[Math.random() * L.length | 0];
+const BAD = {
+  Raw: ['This one’s still thinking about it.', 'It’s cold in the middle. Actually cold.', 'I like it rare. This is a rumor of a burger.'],
+  Burnt: ['Is this the food or the pan?', 'I can hear this one.', 'Somebody went for a walk halfway through.'],
+  'Burnt bun': ['The bun’s seen things.', 'Tastes like a campfire. Not in a good way.'], 'Burnt fries': ['I asked for fries. These are pencils.', 'They snap. Fries shouldn’t snap.'], 'Burnt rings': ['Bracelets. These are bracelets.', 'That’s charcoal with a hole in it.'], 'Burnt chips': ['The chips are a little past it.', 'House chips. House fire chips.'],
+  'Pale fries': ['These fries are shy.', 'They could’ve used another minute. Or four.'], 'Pale rings': ['The rings gave up early.'], 'Pale chips': ['These are just warm potatoes.'],
+  Greasy: ['I could fix a hinge with this.', 'I need more napkins. All the napkins.'], 'Too salty': ['There’s a fry under this salt somewhere.', 'Water, please. A lot of it.'], 'Cheese never melted': ['The cheese is just visiting.'], 'Broken patty': ['Mine came in pieces. Two for one, I guess.'], 'Cold bun': ['The bun’s still asleep.'], 'Upside down': ['Pretty sure this is upside down.'], Leaning: ['Does it come with a hard hat?', 'It’s leaning. I respect it, but it’s leaning.'], 'Not well done': ['I said well done. This is medium done.'], 'Not crisp enough': ['I asked for extra crisp. This is regular crisp.'],
+};
+const GOOD = [[.94, ['That might be the best one I’ve had here.', 'Don’t talk to me. I’m eating.', 'Tell the kitchen I said thank you.', 'Okay. Who’s back there tonight?', 'I’m not sharing this.']], [.82, ['That’s a good plate.', 'Yeah. That’s the stuff.', 'Worth the wait.', 'You want a bite? No? Good.']], [.62, ['It’s fine. I’d eat it again.', 'Does the job.', 'Better than my kitchen.']], [0, ['I’m hungry, so. Fine.', 'Something’s missing. I can feel it.', 'It’s food. I’ll give it that.']]];
+export function verdict(sc, bad) { const said = bad.find((b) => b.startsWith('They said')); if (said && sc < .94) return pick([`I said ${said.slice(10)}. I remember saying it.`, `${said.slice(10).replace(/^n/, 'N')}. That was the whole request.`]); const b = sc < .86 && bad.find((q) => BAD[q]); return b ? pick(BAD[b]) : pick(GOOD.find((g) => sc >= g[0])[1]); }
+export const BACK = ['Could you take this back? Sorry. I’m not that sorry.', 'I can’t eat this. I tried. You saw me try.', 'Can the kitchen have another go?'];
+export const AGAIN = ['Now we’re talking.', 'See? That’s all I wanted.', 'Much better. Tell them we’re good.'];
+/** when it is your own plate */
+export function own(sc, bad) { if (bad.includes('Raw')) return 'Cold in the middle. You did this.'; const b = bad.find((q) => q.startsWith('Burnt')); if (b) return 'Tastes like the pan. Your pan.'; return sc > .92 ? 'You made that. It’s really good.' : sc > .7 ? 'You made that. It’s not bad.' : 'You made that. Nobody else has to know.'; }

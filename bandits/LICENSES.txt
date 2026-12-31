@@ -1,0 +1,46 @@
+People
+Microsoft Rocketbox Avatar Library
+https://github.com/microsoft/Microsoft-Rocketbox
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Changes made here: heads and bodies combined, clothes recoloured into the bar's
+blue shirt, zips, badges, nails and rings added, eyes and hair recoloured,
+textures resized.
+
+Surfaces and objects
+ambientCG (https://ambientcg.com) and Poly Haven (https://polyhaven.com), CC0.
+
+Kitchen sounds
+Recordings from Freesound (https://freesound.org), all CC0: 753538 HECKFRICKER,
+455653 Audeption, 459818 divebomber10, 581640 zar.265, 440587 ursenfuns,
+166338 spawklz, 637625 kyles. Cut, levelled and looped.
+
+Hands
+MakeHuman base mesh and skins (https://www.makehumancommunity.org), CC0.
+
+Lettering
+Norican, Saira, Courier Prime: SIL Open Font License 1.1.
+
+3D library
+three.js, MIT License, copyright (c) three.js authors, shipped with the game in js/three.module.min.js.
