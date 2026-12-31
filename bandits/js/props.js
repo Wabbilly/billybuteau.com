@@ -15,7 +15,7 @@ export class Props {
   constructor(G) {
     this.G = G; const N = this.N = G.W.nodes, L = G.light, S = G.snd; this.doors = new Doors(G); this.open = 0; this.spin = 0; this.ball = 0; this.bk = 0; this.fan = 1; this.fv = 3.4; this.throws = []; this.bits = []; this.T = 0; this.phone = 0; this.sh = new Shift(G, this); this.dartsYou = 0;
     const n = (k) => () => N[k].getWorldPosition(V()), th = (at, d, r, label, use, o = {}) => ({ at, d, r, label: typeof label === 'function' ? label : () => label, use, ...o }), P = () => G.P;
-    const tv = (k) => th(n(k), 2.6, .2, 'Change the channel', () => { this.chan[k] = this.chan[k] + 1 > 4 ? (this.scr[k].reel ? -1 : 0) : this.chan[k] + 1; S.play('switch', n(k)()); G.notice.did('tv'); });
+    const tv = (k) => th(n(k), 2.6, .2, 'Skip ahead', () => { this.skip(); S.play('switch', n(k)()); G.notice.did('tv'); }, { on: () => this.chan[k] < 0 });
     this.things = [
       ...this.doors.all.map((d) => th(() => d.touch(G.cam.position, G.cam.getWorldDirection(DV), DP), 1.75, .05, () => (d.room && d.lock && d.lock !== P() ? 'Knock' : abs(d.t) > .5 ? 'Close the door' : d.out ? (d.side(P().x, P().y) * (d.id === 'side' ? 1 : -1) > 0 ? 'Go in' : 'Step outside') : d.room ? (d.lock === P() ? 'Open the door' : 'Restroom') : P().y > 9.3 && P().x < 3.5 ? 'Back to the bar' : 'Kitchen'), () => this.useDoor(d), { door: d, pri: -.6, on: () => !P().seat && (zone(P().x, P().y) === 2 ? d.id === 'kitchen' : !d.room || zone(P().x, P().y) === d.room || P().y > 9) && !(d.swing && abs(d.t) > .5) })),
       th(() => B(1.45, 9.30, 1.12), 1.5, .10, 'Ring the bell', () => { S.play('bell', B(1.4, 9.34, 1.12)); G.notice.did('bell', { who: G.crowd.a.s5 }); }),
@@ -65,7 +65,7 @@ export class Props {
   solids() { return this.doors.boxes(); }
   neon(k, n) { const L = this.G.light; L[k] = L[k] ? 0 : 1; this.G.snd.play('chain', this.N[n].getWorldPosition(V())); this.G.notice.did('neon'); if (L[k]) { this.fk = { n, t: 0, k }; } this.G.relight(); }
   disco() { this.ball = this.ball ? 0 : 1; this.G.snd.play('switch'); const L = this.G.light; this.G.notice.did(this.ball ? 'disco' : 'discoff'); if (this.ball) { this.od = L.dim; L.dim = min(L.dim, .5); if (this.G.snd.track !== 0) this.G.snd.playTrack(0); this.G.ui.note('Lights down. It’s Friday somewhere.'); } else L.dim = this.od || 1; this.G.relight(); }
-  // ---- screens: five made-up channels -----------------------------------------------------------------------------
+  // ---- screens: one feed on all four. The painted pictures in tv.js only stand in until it has loaded ----------------
   screens() {
     this.chan = { tv0: 0, tv1: 1, tv2: 2, tv3: 0 }; this.scr = {}; for (const k of TV) { if (!this.N[k]) continue;
       const mk = (w, h, hi) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = hi ? THREE.LinearFilter : THREE.NearestFilter; t.generateMipmaps = !!hi; t.minFilter = hi ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; if (hi) t.anisotropy = 4; return { c, x: c.getContext('2d'), t }; };
@@ -82,6 +82,8 @@ export class Props {
       v.play().catch(() => { });
     }, { once: true });
   }
+  /** every set cuts to the next piece of the feed (cuts in data/tv.json), and from the last one back to the first */
+  skip() { const v = this.vid, C = this.loop?.cuts; if (!v || !C || v.readyState < 1) return; const t = v.currentTime + .03, n = C.find((c) => c.t > t); v.currentTime = n ? n.t + .02 : 0; }
   drawTV(k) {
     if (!this.scr[k]) return; const Q = this.scr[k], on = this.chan[k] < 0 && Q.reel, geo = this.N[k].geometry; if (Q.reel && geo.attributes.uv !== (on ? Q.cut : Q.own)) geo.setAttribute('uv', on ? Q.cut : Q.own); if (on) { if (Q.m.map !== Q.reel) { Q.m.map = Q.reel; Q.m.needsUpdate = true; } if (this.vid.paused && this.vid.readyState > 1) this.vid.play().catch(() => { }); return; } const psx = this.G.set.look === 'psx', { c, x, t } = psx ? Q.lo : Q.hi; if (Q.m.map !== t) { Q.m.map = t; Q.m.needsUpdate = true; } if (!psx) { const w = c.width, h = c.height, S = h / 198; x.setTransform(1, 0, 0, 1, 0, 0); if (S !== 1) { const o = this.tvc ||= document.createElement('canvas'); o.width = 352; o.height = 198; show(this.chan[k], o.getContext('2d'), 352, 198, this.T); x.drawImage(o, (352 - 198 * w / h) / 2, 0, 198 * w / h, 198, 0, 0, w, h); } else show(this.chan[k], x, w, h, this.T); t.needsUpdate = true; return; }
     const w = c.width, h = c.height, T = this.T, ch = this.chan[k], F = (s, col, a, b, cw, d) => { x.fillStyle = col; x.fillRect(a | 0, b | 0, cw | 0, d | 0); }, tx = (s, a, b, col = '#fff', f = 8, al = 'left') => { x.font = `700 ${f}px Sai,Arial`; x.textAlign = al; x.fillStyle = col; x.fillText(s, a, b); }; x.imageSmoothingEnabled = false;

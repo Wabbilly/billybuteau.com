@@ -56,7 +56,7 @@ export const TOPICS = {
   p5: [
     { q: 'What are you writing?', a: ['A novel. It’s about a man in a bar who’s writing a novel.'], r: [['How does it end?', 'He gets the check. That’s as far as I’ve got.', '~'], ['Is he any good?', 'Him? He’s brilliant. I’m the problem.', '~'], ['Am I in it?', 'You are now. You come in, you ask a question, and then something happens. Go do something.', '+']] },
     { q: 'How’s it going? The book.', w: 'heard0', a: ['I wrote a sentence tonight. Then I took out the good word.', 'So it’s just a sentence.'], r: [['What was the word?', 'Moist. You see the problem.', '~'], ['Keep going.', 'You sound like my editor. She also doesn’t exist.', '+']] },
-    { q: 'You thought the TV was a window?', w: 'in', a: ['It was showing a fireplace. I thought, that’s a nice place, across the street.', 'I waved.'], r: [['Did it wave back?', 'It crackled. I took it as a yes.', '~'], ['That’s okay.', 'It was four drinks ago. I’ve grown.', '+']] },
+    { q: 'You thought the TV was a window?', w: 'in', a: ['It was showing a car chase. I thought, that’s a lot for this block.', 'I waved.'], r: [['Did it wave back?', 'It exploded. I took it as a yes.', '~'], ['That’s okay.', 'It was four drinks ago. I’ve grown.', '+']] },
     { q: 'Read me a line?', a: ['“The bar was dark, like a bar.”', 'I know. I know. It’s a first draft.'], r: [['I’d read it.', 'You’d be the first. I mean that literally.', '+'], ['Maybe cut “like a bar.”', 'Then it’s just “The bar was dark.” Oh. Oh, that’s better. I hate you.', '~']] },
   ],
   p6: [
