@@ -1,0 +1,67 @@
+// Whatever is lying in a pan, a pot, a bowl or on a plate: loose pieces, something wet, noodles, a shake of this and that.
+import * as THREE from 'three';
+import { probe, amb0 } from './world.js';
+import { mat, DEF, cl, lerp, sm, Kit } from './items.js';
+import { Heap, LIQ, SPICE, FOODS, tpl, mix, blot, V, Q, X, Y, Z } from './food.js';
+const { sin, cos, PI, min, max, abs, hypot, random, exp, floor, sqrt, atan2 } = Math, TAU = PI * 2, R = (a, b) => a + random() * (b - a);
+DEF.soup = { tex: null, n: null, col: [255, 255, 255], ns: 1, rough: .07, f0: .045, emit: 0, alpha: .9, two: false, glass: true, metal: false };
+FOODS.speck = { n: 'seasoning', some: '', from: null, rate: 0, cuts: [], raw: [255, 255, 255], done: [255, 255, 255], dark: [255, 255, 255], paint: (b) => b.c };
+const obr = (amb) => (r, s, c, g, m) => { if (m.uniforms.uAmb) { m.uniforms.uAmb.value = amb; m.uniformsNeedUpdate = true; } };
+const attr = (a, n, z) => { const q = new THREE.BufferAttribute(a, n, z); q.setUsage(THREE.DynamicDrawUsage); return q; };
+/** the wet part: a level surface as wide as the vessel is at that height, or a puddle if there is not much */
+class Soup {
+  constructor(host, amb) {
+    const nr = this.nr = 15, ns = this.ns = 44, n = nr * ns + 1, I = []; for (let j = 0; j < ns; j++) { const k = (j + 1) % ns; I.push(0, 1 + k, 1 + j); for (let i = 0; i < nr - 1; i++) { const a = 1 + i * ns + j, b = 1 + i * ns + k, c = a + ns, d = b + ns; I.push(a, b, d, a, d, c); } }
+    const g = this.g = new THREE.BufferGeometry(); this.P = new Float32Array(n * 3); this.N = new Float32Array(n * 3); this.C = new Uint8Array(n * 4).fill(255); g.setAttribute('position', attr(this.P, 3)); g.setAttribute('normal', attr(this.N, 3)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(n * 2), 2)); g.setAttribute('col', attr(this.C, 4, true)); g.setIndex(I);
+    this.m = mat('soup', { fresh: true }); const me = this.mesh = new THREE.Mesh(g, this.m); me.frustumCulled = false; me.renderOrder = 1.5; me.visible = false; me.onBeforeRender = obr(amb); host.add(me); this.s = random() * 9;
+  }
+  set(t, y, r, puddle, c, a, boil, th, spots) {
+    const { nr, ns, P, N, C } = this; this.mesh.visible = r > .004; if (r <= .004) return; this.m.uniforms.uAlpha.value = a; this.m.uniforms.uRough.value = this.rough ?? .07; this.m.uniforms.uF0.value = lerp(.045, .022, cl((this.rough ?? 0) * 2.2)); const s = this.s, f = (x, z) => boil * (.0016 * sin(x * 160 + t * 9 + s) * cos(z * 150 - t * 7.3) + .0012 * sin((x + z) * 260 - t * 13) + .0010 * sin(x * 90 - z * 310 + t * 11)) + .00012 * sin(x * 70 + t * 2.1) * cos(z * 66 + t * 1.7), e = .0008;
+    for (let k = 0; k <= nr * ns; k++) { const i = k ? 1 + floor((k - 1) / ns) : 0, a_ = k ? ((k - 1) % ns) / ns * TAU : 0, q = i / nr, w = puddle ? 1 + puddle * (.16 * sin(a_ * 2 + s) + .11 * sin(a_ * 3 + s * 2) + .06 * sin(a_ * 7 + s)) : 1, rr = r * (i ? (i === nr ? 1 : i === nr - 1 ? .975 : q * .98) : 0) * w, x = cos(a_) * rr, z = sin(a_) * rr, h = f(x, z), edge = puddle && i === nr ? -th : 0, o = k * 3; P[o] = x; P[o + 1] = y + h + edge; P[o + 2] = z; let nx = -(f(x + e, z) - h) / e, nz = -(f(x, z + e) - h) / e; if (i === nr) { const l = puddle ? 1.4 : -.6; nx += cos(a_) * l; nz += sin(a_) * l; } const l = hypot(nx, 1, nz); N[o] = nx / l; N[o + 1] = 1 / l; N[o + 2] = nz / l; let q_ = c; if (spots) q_ = mix(c, spots, sm(.70, .78, blot(x * .8, z * .8, s)) * .6); const d = (.62 + .38 * (puddle ? 1 : 1 - sm(.80, 1, q) * .5)) * 200 / 255, u = k * 4; C[u] = min(255, q_[0] * d); C[u + 1] = min(255, q_[1] * d); C[u + 2] = min(255, q_[2] * d); }
+    const A = this.g.attributes; A.position.needsUpdate = A.normal.needsUpdate = A.col.needsUpdate = true;
+  }
+}
+/** a tangle of noodles, or a bundle of dry ones standing in a pot */
+class Nest {
+  constructor(host, amb) { this.host = host; this.amb = amb; this.me = null; this.k = ''; }
+  set(n, R_, y, h0, col, kind, dry, sc, sk = 0) {
+    const key = [n, R_.toFixed(3), y.toFixed(3), h0.toFixed(3), col.map((c) => c >> 3), sc ? sc.map((c) => c >> 4) + '/' + (sk * 12 | 0) : 0, kind, dry.toFixed(1)].join(); if (key === this.k) return; this.k = key; this.off(); if (n < 1) return; const K = new Kit(17), rib = kind !== 'spaghetti', w = kind === 'hand' ? .0042 : rib ? .0030 : .00105;
+    if (dry > .02) K.col(...mix([240, 206, 122], col, 1 - dry), () => { for (let i = 0; i < n * 2.2; i++) { const a = K.R(0, TAU), q = sqrt(K.R()) * .016, tl = .30 + .10 * K.R(), L = .245, x0 = cos(a) * q - R_ * .52, z0 = sin(a) * q, dx = sin(tl) * L, dy = cos(tl) * L * (.35 + .65 * dry); K.tube('noodle', [[x0, y + .002, z0], [x0 + dx * .5, y + dy * .55, z0 + K.R(-.012, .012)], [x0 + dx, y + dy, z0 * 2.4]], .00095, 4); } });
+    else for (let i = 0; i < n; i++) { const g = i / n, r = R_ * (.32 + .62 * sqrt(K.R())) * (1 - .30 * g * g), cx = K.R(-1, 1) * (R_ - r) * .9, cz = K.R(-1, 1) * (R_ - r) * .9, a0 = K.R(0, TAU), sp = K.R(1.1, 2.1) * PI * (K.R() < .5 ? 1 : -1), hh = y + .0015 + h0 * g * (.75 + .5 * K.R()), pts = []; const m = rib ? 15 : 14, e = K.R(.5, .95); for (let j = 0; j <= m; j++) { const t = j / m, a = a0 + sp * t, q = r * (1 - .22 * t) * (1 + .10 * sin(t * 9 + i)); const X_ = cx + cos(a) * q, Z_ = cz + sin(a) * q * e, d = hypot(X_, Z_) / R_, f = d > .96 ? .96 / d : 1; pts.push([X_ * f, hh * 1 + .0035 * sin(t * 11 + i * 1.7) * min(1, h0 * 60) + .0025 - (hh - y) * .55 * max(0, d - .45) ** 1.5, Z_ * f]); }
+      const sh = .80 + .24 * g, c = mix(mix(col, [col[0] * .82, col[1] * .80, col[2] * .74], K.R(0, .5)), sc || col, sk * K.R(.45, 1.05)); K.col(c[0] * sh, c[1] * sh, c[2] * sh, () => { if (!rib) return K.tube('noodle', pts, w, 4); const P = pts.map((p) => V(...p)); K.grid('noodle', 2, m, (u, v) => { const j = v * m, k = min(m - 1, floor(j)), p = P[k].clone().lerp(P[k + 1], j - k), t = P[min(m, k + 1)].clone().sub(P[max(0, k - (j - k < .5 ? 1 : 0))]).normalize(), s = V(-t.z, .35 * sin(v * 7 + i), t.x).normalize(); return p.addScaledVector(s, (u - .5) * 2 * w).toArray(); }); }); }
+    this.me = K.done(); this.me.traverse((m) => { if (m.isMesh) m.onBeforeRender = obr(this.amb); }); this.host.add(this.me);
+  }
+  off() { if (this.me) { this.host.remove(this.me); this.me.traverse((m) => m.geometry?.dispose()); this.me = null; } }
+}
+export const SAUCY = ['tomato', 'crushed', 'cheese', 'milk', 'egg', 'butter', 'vin', 'oil'];
+export class Mess {
+  /** sh: { R, floor(x,z), rad(y) inside radius at a height, y0, H, rect, max } */
+  constructor(G, host, sh) { this.G = G; this.host = host; this.sh = sh; sh.rad ||= () => sh.R; this.heap = new Heap(G, host, { R: sh.R, rect: sh.rect, max: sh.max, floor: sh.floor }); this.amb = this.heap.amb; this.liq = {}; this.sp = {}; this.nood = null; this.boil = 0; this.lvl = sh.y0 || 0; this.sk = ''; }
+  get ml() { let s = 0; for (const k in this.liq) s += this.liq[k]; return s; }
+  get wet() { return (this.liq.water || 0) + (this.liq.milk || 0) + (this.liq.stock || 0) + (this.liq.tomato || 0) * .4 + (this.liq.crushed || 0) * .4; }
+  get empty() { return !this.heap.n && this.ml < 1 && !this.nood; }
+  get food() { return this.heap.bits.filter((b) => b.k !== 'speck').length > 0 || this.ml > 3 || !!this.nood; }
+  add(L, at, sp) { this.heap.add(L, at || V(0, this.lvl + .05, 0), sp ?? this.sh.R * .45); }
+  pour(k, ml) { if (ml <= 0) return; this.liq[k] = (this.liq[k] || 0) + ml; const m = this.sh.cap || 1e4, t = this.ml; if (t > m) for (const q in this.liq) this.liq[q] *= m / t; this.dirty = 1; }
+  shake(k, a = .12) { this.sp[k] = (this.sp[k] || 0) + a; const c = SPICE[k], L = [], wet = k === 'hot', big = k === 'oreg', n = wet ? 1 : 3; for (let i = 0; i < n; i++) { const a = R(0, TAU), q = sqrt(random()) * this.sh.R * .7, s = wet ? R(.0035, .006) : big ? R(.0014, .0026) : R(.0008, .0014); L.push({ k: 'speck', c, f: wet ? 'coin' : 'cube', st: 9, s: [s, wet ? .0012 : s * .7, s], p: V((this.ax || 0) + cos(a) * q, this.lvl + .05, (this.az || 0) + sin(a) * q), v: V(0, -.3, 0), q: Q(), tq: Q().setFromAxisAngle(Y, a), d: 0, sd: random() * 9, r: s * .4, h: s * .7, hi: 0 }); } this.heap.add(L); const sk = this.heap.bits.filter((b) => b.k === 'speck'); if (sk.length > 36) { const d = new Set(sk.slice(0, sk.length - 36)); this.heap.bits = this.heap.bits.filter((b) => !d.has(b)); } for (const b of this.heap.bits) if (b.k !== 'speck' && random() < .5) b.coat = { c: b.coat ? mix(b.coat.c, c, .4) : c, a: min(.55, (b.coat?.a || 0) + (wet ? .10 : .05)) }; }
+  /** everything in it, taken out. o.dry: the water stays behind */
+  out(o = {}) { const r = { bits: this.heap.clear(), liq: {}, sp: this.sp, nood: this.nood }; for (const k in this.liq) if (!(o.dry && k === 'water')) r.liq[k] = this.liq[k]; this.liq = {}; this.sp = {}; this.nood = null; this.dirty = 1; this.look(); return r; }
+  in(r, at) { const s = r.bits.filter((b) => b.k !== 'speck').concat(r.bits.filter((b) => b.k === 'speck').slice(0, 14)); this.add(s, at); for (const k in r.liq) this.pour(k, r.liq[k]); for (const k in r.sp) this.sp[k] = (this.sp[k] || 0) + r.sp[k]; if (r.nood) this.nood = this.nood ? { ...this.nood, amt: min(1.6, this.nood.amt + r.nood.amt), done: min(this.nood.done, r.nood.done) } : { ...r.nood }; this.dirty = 1; this.look(); }
+  /** a forkful goes */
+  less(f) { for (const k in this.liq) this.liq[k] *= 1 - f; if (this.nood) { this.nood.amt -= f * this.nood.amt; if (this.nood.amt < .04) this.nood = null; } this.dirty = 1; }
+  stir(x, z, vx, vz) { this.heap.stir(x, z, vx, vz); if (this.nood && this.nood.me !== 0) this.nood.tw = (this.nood.tw || 0) + hypot(vx, vz) * .02; const s = this.sauce(); if (s) for (const b of this.heap.bits) if (b.k !== 'speck' && random() < .05) b.coat = { c: b.coat ? mix(b.coat.c, s.c, .3) : s.c, a: min(s.a, (b.coat?.a || 0) + .06) }; if (this.nood) this.nood.mixd = min(1, (this.nood.mixd || 0) + .012); }
+  /** what clings to things in here */
+  sauce() { let w = 0, c = [0, 0, 0]; for (const k of SAUCY) { const m = this.liq[k] || 0; if (m < 2) continue; const q = m * LIQ[k].t; w += q; for (let i = 0; i < 3; i++) c[i] += LIQ[k].c[i] * q; } return w > 4 ? { c: c.map((v) => v / w), a: min(.85, w / 90) * (this.wet > 700 ? .4 : 1) } : null; }
+  tint(un) { let w = 0, c = [0, 0, 0], t = 0; for (const k in this.liq) { if (un && k === 'flour') continue; const m = this.liq[k], q = m * (LIQ[k].t + .04); w += q; t += m; for (let i = 0; i < 3; i++) c[i] += (un && k === 'egg' ? [236, 226, 178] : LIQ[k].c)[i] * q; } if (!w) return { c: [200, 200, 200], a: 0 }; return { c: c.map((v) => v / w), a: 1 - exp(-w / t * 2.6) }; }
+  look() {
+    const G = this.G, S = this.sh, un = this.unm, ml = un ? this.ml - (this.liq.flour || 0) - (this.liq.egg || 0) * .4 : this.ml, t = G.t; if (!this.soup && ml > 0) this.soup = new Soup(this.host, this.amb); const y0 = S.y0 || 0;
+    if (this.soup) { let y = y0, r = 0, pud = 0; if (ml > .5) { let v = ml * 1e-6, dy = .0008, h = y0; const thin = min(1, ml / (S.full || 60)); if (thin < 1 && S.pud !== 0) { r = S.R * min(.97, .30 + .67 * sqrt(thin)); pud = 1 - thin * .8; y = y0 + .0012 + .0014 * thin; } else { while (v > 0 && h < (S.H || .2)) { const q = S.rad(h); v -= PI * q * q * dy; h += dy; } y = h; r = S.rad(h) * .995; } } this.lvl = y; const c = this.tint(un), fat = (this.liq.oil || 0) + (this.liq.butter || 0), a = max(.30, c.a) * (ml < 6 ? .8 : 1); { let th = 0; for (const k of ['tomato', 'crushed', 'flour', 'potato', 'cheese']) th += this.liq[k] || 0; this.soup.rough = lerp(.07, .48, cl(th / max(1, ml) * 1.3)); } this.soup.set(t, y, r, pud, c.c, a, this.boil * min(1, ml / 60), .0012, fat > 6 && this.wet > 20 ? [226, 170, 60] : null); }
+    const N = this.nood; if (N) { this.nest ||= new Nest(this.host, this.amb); const base = N.kind === 'spaghetti' ? mix([238, 204, 122], [250, 232, 176], N.done) : mix([250, 226, 150], [252, 236, 184], N.done), s = this.sauce(), k = s ? s.a * (.35 + .65 * (N.mixd ?? .5)) : 0, dry = N.kind === 'spaghetti' ? cl(1 - N.done * 3.2) : 0, wet = this.wet > 200; this.nest.set(floor(30 * min(1.4, N.amt) + 4), wet ? S.R * .86 : min(S.R * .92, .040 + .030 * N.amt + (S.R > .09 ? .008 : 0)), wet ? max(y0 + .002, this.lvl - .022) : y0 + .001, (wet ? .020 : .030) * min(1.2, N.amt), base, N.kind, dry, s ? s.c : null, k); if (this.nest.me) this.nest.me.rotation.y = N.tw || 0; } else this.nest?.off(), this.nest && (this.nest.k = '');
+    this.dirty = 0;
+  }
+  update(dt) { const f = this.sh.floor, L = this.lvl, wet = this.wet > 200; this.heap.step(dt); if (this.boil > .02 && this.heap.n && random() < dt * 5) { for (const b of this.heap.bits) if (random() < .25) { b.v.x += R(-.10, .10) * this.boil; b.v.z += R(-.10, .10) * this.boil; } this.heap.wake(.4); } const b = this.boil > .02; if (this.dirty || b && this.soup?.mesh.visible || this.wb && !b) { if (!b) this.boil = 0; this.look(); } this.wb = b; }
+  relight() { const p = V(); this.host.getWorldPosition(p); p.y += .06; probe(p, this.amb); }
+  /** the facts, for naming it */
+  sum() { const bits = {}; for (const b of this.heap.bits) { if (b.k === 'speck') continue; const q = bits[b.k] ||= { n: 0, d: 0, wet: 0, st: 0 }; q.n++; q.d += b.d; q.wet += b.wet || 0; const c = q.c ||= {}; c[b.st] = (c[b.st] || 0) + 1; if (c[b.st] >= (c[q.st] || 0)) q.st = b.st; } for (const k in bits) { bits[k].d /= bits[k].n; bits[k].wet /= bits[k].n; if (k === 'cheddar' || k === 'parm') bits[k].n += 3; } return { bits, liq: { ...this.liq }, spice: { ...this.sp }, noodle: this.nood?.kind }; }
+}
+export { Soup, Nest };

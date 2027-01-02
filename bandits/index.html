@@ -123,7 +123,11 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 @media (pointer:coarse){.tr{min-height:48px}.tab input{height:44px}}
 @media (max-width:640px) and (min-height:481px){.tab{flex-direction:column;height:calc(94dvh / var(--z));border-width:10px;border-radius:24px}.tab .np{flex:none;grid-template-columns:84px minmax(0,1fr);gap:10px 14px;padding:16px 16px 12px;align-items:center}.tab canvas{width:84px}.tab .nw{text-align:left;padding-right:30px}.tab h2{font-size:23px}.tab .pr,.tab .ct,.tab label{grid-column:1/-1}}
 @media (max-height:480px){.tab{width:min(860px,100%);height:calc(100dvh - 12px);border-width:8px;border-radius:20px}.tab .np{padding:10px 16px;grid-template-columns:62px minmax(0,1fr);gap:7px 12px;align-items:center}.tab canvas{width:62px}.tab .nw{text-align:left}.tab h2{font-size:20px}.tab p{font-size:14px;margin-top:1px}.tab .pr,.tab .ct,.tab label{grid-column:1/-1}.tab .ct button{height:44px}.tab .ct .go{min-width:122px;padding:0 14px}.tab input{height:30px}}
+/* passing out, and the apartment on top of the bar */
+#tip,#note,#say,#dot,#tabb,#touch,#tix,#score,#pourm{transition:opacity .6s}.out #tip,.out #note,.out #say,.out #dot,.out #tabb,.out #touch,.out #tix,.out #score,.out #pourm{opacity:0!important}.out #touch .tb,.out #tabb{pointer-events:none}#apt{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:40;background:#000}
+#wait{display:none;position:fixed;left:0;right:0;bottom:calc(16vh + env(safe-area-inset-bottom));text-align:center;font-size:19px;color:#d9ceb4;z-index:3}.back #wait{display:block}.back #start{display:none!important}
 </style>
+<script>if (/[?&]back\b/.test(location.search)) document.documentElement.classList.add('back');</script>
 <script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
 </head><body>
 <canvas id="c" aria-label="Bandits, seen from where you stand"></canvas>
@@ -133,7 +137,7 @@ body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opac
 <div id="tabb" class="hide"><button class="chip" id="bTab">Tab<b>$0</b></button><button class="chip" id="bSet" aria-label="Settings" aria-keyshortcuts="X"><kbd>X</kbd>Settings</button></div>
 <div id="touch" class="hide"><div id="stick"><i></i></div><button class="tb" id="bUse">Use</button><button class="tb hide" id="bSip">Sip</button><button class="tb hide" id="bPut">Put down</button><button class="tb hide" id="bAsk">Call the waitress</button></div>
 <div id="talk" class="hide" role="group" aria-label="Conversation"></div>
-<div id="over"></div>
+<div id="over"></div><p id="wait" role="status">Walking back to Bandits</p>
 <section id="start"><h1>Bandits Burger &amp; Dive</h1>
 <nav id="home" aria-label="Main menu"><button id="go" disabled aria-label="Play"></button><div id="hTime" role="group" aria-label="Time of day"></div><button id="hName"></button><button id="hSet" aria-label="Settings"></button><a id="hExit" href="https://wabbilly.com/" aria-label="Back to wabbilly.com"></a></nav><p id="msg" role="alert"></p></section>
 <div id="studio"></div><script src="js/studio.js"></script>

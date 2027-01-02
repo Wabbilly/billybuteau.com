@@ -1,5 +1,6 @@
 // Image pipeline: clean (HDR + bloom + film tone) or PSX (tiny frame, dithered 15-bit colour). Also where the drinks kick in.
 import * as THREE from 'three';
+import { withLids } from './lids.js';
 const quadGeo = new THREE.BufferGeometry(); quadGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3));
 const VS = 'varying vec2 u; void main(){ u=position.xy*.5+.5; gl_Position=vec4(position.xy,0.,1.); }';
 const pass = (fs, un) => new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: 'precision highp float; varying vec2 u;' + fs, uniforms: un, depthTest: false, depthWrite: false });
@@ -19,7 +20,7 @@ export class Post {
         for(int i=0;i<14;i++){ float f=(float(i)+.5)/14.,a=a0+float(i)*2.3999632; vec2 q=u+vec2(cos(a)/asp,sin(a))*rr*sqrt(f); if(q.x<0.||q.y<0.||q.x>1.||q.y>1.) continue; vec3 v=P(q)-c; float vv=dot(v,v); s+=max(dot(v,n)-.0035*-c.z-.0012,0.)/(vv+.0016)*max(1.-vv/(R*R*1.9),0.); }
         gl_FragColor=vec4(clamp(1.-s*R*.155*mix(.22,1.,smoothstep(.55,2.4,-c.z)),0.,1.),-c.z,0.,1.); }`, { d: { value: null }, px: { value: new THREE.Vector2() }, tn: { value: new THREE.Vector2() }, nr: { value: .025 }, fr: { value: 70 }, R: { value: .20 } });
     this.aob = pass(`uniform sampler2D t; uniform vec2 d; void main(){ vec2 c=texture2D(t,u).rg; float s=c.r,w=1.; for(int i=-3;i<=3;i++){ if(i==0) continue; vec2 q=texture2D(t,u+d*float(i)).rg; float k=exp(-float(i*i)*.13)*max(0.,1.-abs(q.g-c.g)/(.03+c.g*.03)); s+=q.r*k; w+=k; } gl_FragColor=vec4(s/w,c.g,0.,1.); }`, { t: { value: null }, d: { value: new THREE.Vector2() } });
-    this.fin = pass(`uniform sampler2D t,b1,b2,ao,cv; uniform float ex,time,bz,psx,fade,vig,blurIn,grain,con,sat,aok; uniform vec2 res,lo; uniform vec3 tint;
+    this.fin = pass(withLids(`uniform sampler2D t,b1,b2,ao,cv; uniform float ex,time,bz,psx,fade,vig,blurIn,grain,con,sat,aok; uniform vec2 res,lo; uniform vec3 tint;
       // AgX film curve (same maths three.js uses), plus a little punch
       vec3 agx(vec3 c){
         const mat3 A=mat3(.856627153315983,.137318972929847,.11189821299995,.0951212405381588,.761241990602591,.0767994186031903,.0482516061458583,.101439036467562,.811302368396859);
@@ -50,7 +51,7 @@ export class Post {
         else { // grain the size of real grain, strongest in the shadows and middle tones
           vec2 g=floor(u*res/max(1.,res.y/760.)); float n=h(g+fract(time*.37)*91.)+h(g*1.7+fract(time*.61)*57.)-1.; float l=dot(x,vec3(.3,.59,.11)); x+=n*grain*(.35+.9*exp(-(l-.32)*(l-.32)/.09))*vec3(1.05,1.,.95); }
         gl_FragColor=vec4(x*fade,1.);
-      }`, { t: { value: null }, b1: { value: null }, b2: { value: null }, ex: { value: 1.25 }, time: { value: 0 }, bz: { value: 0 }, psx: { value: 0 }, ao: { value: null }, cv: { value: null }, grain: { value: .055 }, con: { value: .30 }, sat: { value: 1.04 }, aok: { value: 1 }, fade: { value: 1 }, vig: { value: 1 }, blurIn: { value: 0 }, res: { value: new THREE.Vector2() }, lo: { value: new THREE.Vector2(426, 240) }, tint: { value: new THREE.Vector3(1.03, 1, .96) } });
+      }`), { lid: { value: 0 }, blr: { value: 0 }, t: { value: null }, b1: { value: null }, b2: { value: null }, ex: { value: 1.25 }, time: { value: 0 }, bz: { value: 0 }, psx: { value: 0 }, ao: { value: null }, cv: { value: null }, grain: { value: .055 }, con: { value: .30 }, sat: { value: 1.04 }, aok: { value: 1 }, fade: { value: 1 }, vig: { value: 1 }, blurIn: { value: 0 }, res: { value: new THREE.Vector2() }, lo: { value: new THREE.Vector2(426, 240) }, tint: { value: new THREE.Vector3(1.03, 1, .96) } });
   }
   size(w, h, dpr) {
     this.w = w; this.h = h; const r = this.r; r.setPixelRatio(dpr); r.setSize(w, h, false); const W = Math.max(2, Math.floor(w * dpr)), H = Math.max(2, Math.floor(h * dpr)); ['a', 'acc', 'q1', 'q2', 'o1', 'o2', 'm1', 'm2'].forEach((k) => this[k] && this[k].dispose());
@@ -70,6 +71,6 @@ export class Post {
     b.t.value = this.q1.texture; b.d.value.set(1 / this.q1.width, 0); this.run(this.blur, this.q2); b.t.value = this.q2.texture; b.d.value.set(0, 1 / this.q1.height); this.run(this.blur, this.q1);
     d.t.value = this.q1.texture; d.px.value.set(1 / this.q1.width, 1 / this.q1.height); d.th.value = 0; this.run(this.down, this.o1);
     for (let i = 0; i < 2; i++) { b.t.value = this.o1.texture; b.d.value.set((1 + i) / this.o1.width, 0); this.run(this.blur, this.o2); b.t.value = this.o2.texture; b.d.value.set(0, (1 + i) / this.o1.height); this.run(this.blur, this.o1); }
-    const f = this.fin.uniforms; f.t.value = src.texture; f.b1.value = this.q1.texture; f.b2.value = this.o1.texture; f.ao.value = this.m1.texture; f.cv.value = this.a.texture; for (const k of ['grain', 'con', 'sat', 'aok']) if (fx[k] !== undefined) f[k].value = fx[k]; f.aok.value = this.lite ? 0 : 1; if (fx.wb) f.tint.value.set(...fx.wb); f.ex.value = fx.exposure; f.time.value = fx.time % 1000; f.bz.value = fx.buzz; f.psx.value = this.psx ? 1 : 0; f.fade.value = fx.fade; f.blurIn.value = fx.blur || 0; this.run(this.fin, null);
+    const f = this.fin.uniforms; f.t.value = src.texture; f.b1.value = this.q1.texture; f.b2.value = this.o1.texture; f.ao.value = this.m1.texture; f.cv.value = this.a.texture; for (const k of ['grain', 'con', 'sat', 'aok']) if (fx[k] !== undefined) f[k].value = fx[k]; f.aok.value = this.lite ? 0 : 1; if (fx.wb) f.tint.value.set(...fx.wb); f.ex.value = fx.exposure; f.time.value = fx.time % 1000; f.bz.value = fx.buzz; f.psx.value = this.psx ? 1 : 0; f.fade.value = fx.fade; f.blurIn.value = fx.blur || 0; f.lid.value = fx.lid || 0; f.blr.value = fx.bleary || 0; this.run(this.fin, null);
   }
 }

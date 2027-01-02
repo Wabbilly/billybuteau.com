@@ -1,0 +1,20 @@
+Surfaces and objects
+ambientCG (https://ambientcg.com) and Poly Haven (https://polyhaven.com), CC0.
+
+Hands
+MakeHuman base mesh and skins (https://www.makehumancommunity.org), CC0.
+
+Kitchen sounds (audio/kitchen.mp3)
+Recordings from Freesound (https://freesound.org), all CC0: 753538 HECKFRICKER,
+455653 Audeption, 459818 divebomber10, 581640 zar.265, 440587 ursenfuns,
+166338 spawklz, 637625 kyles, 398960 bobgon55, 199490 martinimeniscus,
+199398 martinimeniscus, 149270 organicmanpl. Cut, levelled, joined and looped.
+
+Lettering
+Norican, Saira: SIL Open Font License 1.1.
+
+3D library
+three.js, MIT License, copyright (c) three.js authors, loaded from jsDelivr.
+
+Photographs on the walls and the fridge
+Billy's own, from the apartment. Not licensed for reuse.

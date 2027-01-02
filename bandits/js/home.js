@@ -73,16 +73,20 @@ export class Home {
   /** out of the bar and back to the sign, from wherever you are: sitting, talking, holding something, in the middle of a job. your tab stays open, orders nobody has started on are taken off it */
   leave() {
     const G = this.G; if (!G.playing || this.off) return; this.off = 1; G.unlock(); G.dip = 1; setTimeout(() => {
-      this.off = 0; const P = G.P, S = G.svc, C = G.crowd, L = this.L; if (G.games.on) G.games.leave(); if (G.talk.on) G.talk.leave(); P.eat.drop(); if (P.seat) { P.seat.by = null; P.seat = null; S.left(); }
+      this.off = 0; const L = this.L; this.clear();
+      const s = $('#start'); s.classList.remove('gone', 'hide'); s.classList.add('on'); s.inert = false; L.gone = 0; G.add(L.root); this.mode = 'home'; this.shown = true; this.t = this.u = this.w = 0; this.rate = 1; this.place(); this.step(0); G.dip = 0;
+    }, this.still ? 60 : 380);
+  }
+  /** put down whatever you were in the middle of, and take yourself out of the room */
+  clear() {
+    const G = this.G; G.black.n = G.black.f = 0; const P = G.P, S = G.svc, C = G.crowd; if (G.games.on) G.games.leave(); if (G.talk.on) G.talk.leave(); P.eat.drop(); if (P.seat) { P.seat.by = null; P.seat = null; S.left(); }
       if (P.held) { const it = P.held; P.held = null; it.by = null; if (it.put) { P.held = it; it.put(); if (P.held === it) P.held = null; } else C.drop(it); }
       for (const t of S.mine()) if (!S.cancel(t)) { const i = S.tab.findIndex((l) => l.p === t.p && l.n === nm(t.key)); if (i >= 0) S.tab.splice(i, 1); t.me = 0; } // what is already being made goes back to the pass
       S.asked = S.waved = S.bring = 0; G.ui.tabTotal(); Object.assign(G.body, { gut: 0, drunk: 0 }); G.bz = 0; P.tw = 1; P.up = 0; P.sip = 0; P.x = END.x; P.y = END.y; P.vx = P.vy = 0; G.in.hold = G.in.sip = G.in.zoom = false; G.zm = 0; G.notice.in_ = 0; G.notice.q = [];
       G.playing = false; for (const k of ['#tabb', '#dot', '#touch']) $(k).classList.add('hide'); G.ui.tip([]); G.ui.sp.clear(); G.ui.sh = ''; $('#say').innerHTML = ''; $('#note').classList.remove('on');
-      const s = $('#start'); s.classList.remove('gone', 'hide'); s.classList.add('on'); s.inert = false; L.gone = 0; G.add(L.root); this.mode = 'home'; this.shown = true; this.t = this.u = this.w = 0; this.rate = 1; this.place(); this.step(0); G.dip = 0;
-    }, this.still ? 60 : 380);
   }
   go(quick) {
-    const G = this.G; if (this.mode !== 'home') return; if (quick) { this.mode = 'done'; $('#start').classList.add('hide'); W.E.corner.value = 1; G.rem(this.L.root); this.L.gone = 1; G.cam.fov = G.fov; G.cam.updateProjectionMatrix(); return G.arrive(); } this.mode = 'swing'; this.u = 0; this.from = { p: this.pos.clone(), l: this.at.clone(), f: this.S.fov };
+    const G = this.G; if (this.mode !== 'home') return; if (quick) { this.mode = 'done'; $('#start').classList.add('hide'); W.E.corner.value = 1; G.rem(this.L.root); this.L.gone = 1; if (new URLSearchParams(location.search).has('back')) return this.end(); G.cam.fov = G.fov; G.cam.updateProjectionMatrix(); return G.arrive(); } this.mode = 'swing'; this.u = 0; this.from = { p: this.pos.clone(), l: this.at.clone(), f: this.S.fov };
     const s = $('#start'); s.classList.add('gone'); s.inert = true; setTimeout(() => s.classList.add('hide'), 320);
     if (this.still) { G.dip = 1; setTimeout(() => { this.u = 1; this.end(); G.dip = 0; }, 340); }
   }

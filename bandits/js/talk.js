@@ -24,7 +24,7 @@ export class Talk {
   // ---- how a conversation runs ----------------------------------------------------------------------------------------------------
   // a script yields: {tell} somebody says it, {ask} you choose, or a function to call. the choices come up while the last line is still being said, so nobody waits for them
   open(a, how = '') {
-    const G = this.G; if (this.on || a.gone || G.games?.on) return; if (a.id === 's4' && a.busy && how !== 'called') { G.svc.waved = 1; a.look(() => G.cam.position); a.gt = 1.5; a.say(deal(HANDS)); return; } // her hands are full: she comes back to you
+    const G = this.G; if (this.on || a.gone || G.out || G.games?.on) return; if (a.id === 's4' && a.busy && how !== 'called') { G.svc.waved = 1; a.look(() => G.cam.position); a.gt = 1.5; a.say(deal(HANDS)); return; } // her hands are full: she comes back to you
     this.t0 = performance.now(); this.who = a; this.how = how; a.halt = a.busy ? 0 : 1; a.look(() => G.cam.position); a.gt = 1e6; this.on = this.script(a); this.L = null; this.wait = 0; this.my = 0; this.line_ = this.you = ''; this.saidL = []; this.lh = null; this.cur = null; document.body.classList.add('talking'); const [n, r] = WHO[a.id] || ['Regular', G.crowd.desc(a)]; this.el.innerHTML = `<div class="nm"><b>${esc(n)}</b><i>${esc(r)}</i></div><div class="ln" aria-live="polite"></div><div class="od"></div><div class="op" role="group" aria-label="What to say"></div><div class="fo"></div>`; this.el.classList.remove('hide'); G.in.f = G.in.s = 0; this.next();
   }
   leave(say) {

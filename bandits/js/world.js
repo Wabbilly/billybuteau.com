@@ -411,6 +411,8 @@ const loader = new THREE.TextureLoader(); const texCache = {}; const white = new
 export let D = null; const base = 'tex/';
 /** a phone gets every picture at half size (signs and lettering whole): less to download, and four times less to keep in memory. ?small and ?full force one or the other */
 export const PHONE = (() => { const q = new URLSearchParams(location.search); return !q.has('full') && (q.has('small') || matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 600); })();
+/** ?full: the big pictures from the start */
+const FULL = new URLSearchParams(location.search).has('full');
 // phones and tablets get half-size pictures, or their browser runs out of room
 const SMALL = matchMedia('(pointer:coarse)').matches || (navigator.deviceMemory || 8) <= 4;
 function shrink(t) { const i = t.image, w = i.width, h = i.height; if (max2(w, h) <= 512) return; const c = document.createElement('canvas'); c.width = w >> 1; c.height = h >> 1; const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(i, 0, 0, c.width, c.height); t.image = c; t.needsUpdate = true; }
@@ -418,7 +420,7 @@ const max2 = (a, b) => (a > b ? a : b);
 let maxAni = 8; export const setAni = (n) => { maxAni = n; };
 export function tex(name, srgb = true, repeat = true) {
   const k = name + srgb; if (texCache[k]) return texCache[k];
-  total++; let t; const got_ = () => { if (SMALL && !/_o$|^fac|^fringe|^dr_|^corner|^lm_|^win$/.test(name) && (!PHONE || t.image.width > 1024)) shrink(t); tick(); };
+  total++; let t; const got_ = () => { if (SMALL && FULL && !/_o$|^fac|^fringe|^dr_|^corner|^lm_|^win$/.test(name)) shrink(t); tick(); };
   if (LOOSE || name.startsWith('lm_') || name === 'pics') t = loader.load(base + name + '.webp', got_, undefined, () => tick());
   else { t = new THREE.Texture(); pkReady.then(() => picture(PK[name])).then((i) => { t.image = i; if (i.close) t.flipY = false; t.needsUpdate = true; got_(); }).catch((e) => { console.warn('no picture', name, e); tick(); }); }
   t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; if (repeat) t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = maxAni; texCache[k] = t; return t;
@@ -427,8 +429,17 @@ export function tex(name, srgb = true, repeat = true) {
 const LOOSE = new URLSearchParams(location.search).has('loose'), PK = {}; let pkGo; const pkReady = new Promise((r) => { pkGo = r; });
 function picture(b) { return new Promise((ok, no) => { if (!b) return no('missing'); const B_ = new Blob([b], { type: 'image/webp' }), u = URL.createObjectURL(B_), i = new Image(); i.onload = () => { ok(i); setTimeout(() => URL.revokeObjectURL(u), 4000); }; i.onerror = () => { createImageBitmap(B_, { imageOrientation: 'flipY', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }).then(ok, no); }; i.src = u; }); }
 export async function packs(onp) {
-  if (LOOSE) return pkGo(); const I = await (await fetch(PHONE ? 'data/small.json' : 'data/look.json')).json(), n = I.map(() => 0);
+  if (LOOSE) return pkGo(); const I = await (await fetch(FULL ? 'data/look.json' : 'data/small.json')).json(), n = I.map(() => 0);
   await Promise.all(I.map(async (f, i) => { const b = await fetchBytes('data/' + f.f, (q) => { n[i] = q; onp && onp(n.reduce((a, c) => a + c, 0)); }); for (const [k, o, l] of f.p) PK[k] = b.subarray(o, o + l); })); pkGo();
+}
+/** everybody starts on the small pictures, so you are in sooner. a computer swaps the full-size ones in afterwards, a few a second, while you play. asks for them one pack at a time and behind everything else */
+export async function sharpen() {
+  if (LOOSE || FULL || PHONE || SMALL) return; const nap = (t) => new Promise((r) => setTimeout(r, t));
+  try {
+    const I = await (await fetch('data/sharp.json', { priority: 'low' })).json();
+    for (const f of I) { const b = await fetchBytes('data/' + f.f, null, { priority: 'low' }); for (const [k, o, l] of f.p) { PK[k] = b.subarray(o, o + l); const T = [texCache[k + true], texCache[k + false]].filter(Boolean); if (!T.length) continue; const i = await createImageBitmap(new Blob([PK[k]], { type: 'image/webp' }), { imageOrientation: 'flipY', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }).catch(() => picture(PK[k])); /* unpacked off to the side, so the swap is not a hiccup */ for (const t of T) { t.dispose(); t.image = i; t.flipY = !i.close; t.needsUpdate = true; } await nap(120); } }
+    return 1;
+  } catch (e) { console.warn('the small pictures stay', e); }
 }
 let total = 0, got = 0; export const progress = { cb: null, bytes: 0 }; const tick = () => { got++; progress.cb && progress.cb(got / Math.max(total, 1)); };
 export const texturesReady = () => new Promise((ok) => { const t = setInterval(() => { if (got >= total) { clearInterval(t); ok(); } }, 60); });
@@ -505,8 +516,8 @@ const pm = {}; export function pmat(name, col, extra = {}) { const k = name + (c
 
 // ---- load -------------------------------------------------------------------------------
 export const nodes = {}; export const root = new THREE.Group();
-async function fetchBytes(url, onp) {
-  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); if (!r.body) return new Uint8Array(await r.arrayBuffer());
+async function fetchBytes(url, onp, how) {
+  const r = await fetch(url, how); if (!r.ok) throw new Error(url + ' ' + r.status); if (!r.body) return new Uint8Array(await r.arrayBuffer());
   const rd = r.body.getReader(), ch = []; let n = 0; for (; ;) { const { done, value } = await rd.read(); if (done) break; ch.push(value); n += value.length; onp && onp(n); } const o = new Uint8Array(n); let p = 0; for (const c of ch) { o.set(c, p); p += c.length; }
   if (o[0] !== 0x89 || o[1] !== 0x50) return o;
   // mesh numbers are stored as a grey PNG: gather the picture data, inflate it, drop the filter byte in front of each row
